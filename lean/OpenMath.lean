@@ -32,5 +32,6 @@ import OpenMath.Hirsch261124548PhpThrRes
 import OpenMath.Bilardi261124099NonlinearMirror
 import OpenMath.Dobson261113347IsingClifford
 import OpenMath.Chukhin261106231OvConstDepth
+import OpenMath.GuruswamiLeeConj24
 
 -- Root module for OpenMath Lean 4 formalizations.

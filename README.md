@@ -1,10 +1,10 @@
 # Open Math — Verified Results
 
-This repository contains **199 verified mathematical results** and their verification artifacts (exact-arithmetic Python verifiers, independent adversarial audit and novelty reports, and **34 Lean 4 formalizations**).
+This repository contains **203 verified mathematical results** and their verification artifacts (exact-arithmetic Python verifiers, independent adversarial audit and novelty reports, and **35 Lean 4 formalizations**).
 
 > **Note:** Internal auditing, exact computation, and formalization of primary-source definitions do not constitute external peer review. See [`RESULTS.md`](RESULTS.md) and each target's `AUDIT.md` for full statements, scope, novelty receipts, and caveats.
 
-## Summary of Results (199 Verified)
+## Summary of Results (203 Verified)
 
 | # | Target | Conjecture / Problem | Verdict | Independent Python Verifier | Lean 4 Formalization |
 |---|---|---|---|---|---|
@@ -207,6 +207,10 @@ This repository contains **199 verified mathematical results** and their verific
 | 197 | [`bohm-2611.19613-caqe-farpr-oracle`](targets/bohm-2611.19613-caqe-farpr-oracle/PROOF.md) | Benjamin Böhm & Olaf Beyersdorff, `arXiv:2611.19613v1`, Section 4 | **Proved** (`audited`) | [`check-check-3.py`](targets/bohm-2611.19613-caqe-farpr-oracle/notes/check-check-3.py) (stdlib) | — |
 | 198 | [`wang-2611.23693-succinct-code-intersection`](targets/wang-2611.23693-succinct-code-intersection/PROOF.md) | Yiming Wang, `arXiv:2611.23693v1`, Section 3 Open Problem 3 | **Proved** (`audited`) | [`check-check-2.py`](targets/wang-2611.23693-succinct-code-intersection/notes/check-check-2.py) (stdlib) | — |
 | 199 | [`guruswami-tr15-105-symcsp-unimodal`](targets/guruswami-tr15-105-symcsp-unimodal/PROOF.md) | Venkatesan Guruswami & Euiwoong Lee, `ECCC TR15-105` / *Theory of Computing* 13(3) 2017, Conjecture 2.4 & Conjecture 1.1 | **Proved** (`audited`) | — | — |
+| 200 | [`buan-2610.34398-conj6.4`](targets/buan-2610.34398-conj6.4/PROOF.md) | Aslak B. Buan, Eric J. Hanson, & Bethany R. Marsh, `arXiv:2610.34398v1`, Section 6 Conjecture 6.4 | **Proved** (`audited`) | — | — |
+| 201 | [`hrz-1995-pp-parityp-pspace-oracle`](targets/hrz-1995-pp-parityp-pspace-oracle/PROOF.md) | Lane A. Hemaspaandra, Ajit Ramachandran, & Marius Zimand, 1995 / Lance Fortnow 2021 Problem 5.5 | **Proved** (`audited`) | — | — |
+| 202 | [`jukna-1203.5414-ind-clique-np`](targets/jukna-1203.5414-ind-clique-np/PROOF.md) | Stasys Jukna, `arXiv:1203.5414v2` / *Inf. Process. Lett.* 2012 / `ECCC TR12-039`, §5 L617–620 & L635–637 | **Proved** (`audited`) | — | — |
+| 203 | [`tiwari-2611.24918-r1`](targets/tiwari-2611.24918-r1/PROOF.md) | Utkarsh Tiwari, Utkarsh Thanvi, Armaan Sethi, Aalok Thakkar, & Neeldhara Misra, `arXiv:2611.24918v2`, 1D Geometric Infinite Energy | **Proved** (`audited`) | — | — |
 
 Full statements, proof summaries, novelty receipts, and caveats are recorded in [`RESULTS.md`](RESULTS.md) and each target's `TARGET.md` and `AUDIT.md`.
 
@@ -214,7 +218,7 @@ Full statements, proof summaries, novelty receipts, and caveats are recorded in 
 
 ### 1. Exact-Arithmetic Python Verifiers
 
-Every target directory includes both the finder's `verify.py` and an independent checker script under `notes/check-check-*.py` (136 of 199 independent checkers require Python 3.10+ standard library only; the remaining 64 use `sympy` and/or `mpmath`).
+Every target directory includes both the finder's `verify.py` and an independent checker script under `notes/check-check-*.py` (136 of 203 independent checkers require Python 3.10+ standard library only; the remaining 64 use `sympy` and/or `mpmath`).
 
 To run any single independent verifier:
 
@@ -222,7 +226,7 @@ To run any single independent verifier:
 python3 targets/<target-id>/notes/check-check-*.py
 ```
 
-To run all 199 independent verifiers:
+To run all 203 independent verifiers:
 
 ```bash
 for s in targets/*/notes/check-check-*.py; do
@@ -231,7 +235,7 @@ for s in targets/*/notes/check-check-*.py; do
 done
 ```
 
-### 2. Lean 4 Formal Verification (34 Modules)
+### 2. Lean 4 Formal Verification (35 Modules)
 
 The Lean 4 project in [`lean/`](lean/) uses `leanprover/lean4:v4.36.0` and Mathlib `v4.36.0`:
 
@@ -241,7 +245,7 @@ lake exe cache get   # download prebuilt Mathlib oleans (recommended)
 lake build
 ```
 
-All 34 formalizations imported in [`lean/OpenMath.lean`](lean/OpenMath.lean) compile with zero `sorry` and depend only on the standard Lean axioms (`propext`, `Classical.choice`, `Quot.sound`):
+All 35 formalizations imported in [`lean/OpenMath.lean`](lean/OpenMath.lean) compile with zero `sorry` and depend only on the standard Lean axioms (`propext`, `Classical.choice`, `Quot.sound`):
 
 - [`OpenMath.Ferrero251116335Conj18`](lean/OpenMath/Ferrero251116335Conj18.lean): `refutes_conjecture_1_8_infinite_family`, `refutes_conjecture_1_8_circ12`, `not_ferrero_conjecture_1_8`
 - [`OpenMath.Wei231017337Conj15`](lean/OpenMath/Wei231017337Conj15.lean): `refutes_wei_conjecture_1_5_witness`, `not_wei_conjecture_1_5`
@@ -277,6 +281,7 @@ All 34 formalizations imported in [`lean/OpenMath.lean`](lean/OpenMath.lean) com
 - [`OpenMath.Chukhin261106231OvConstDepth`](lean/OpenMath/Chukhin261106231OvConstDepth.lean): `theorem1_part2_pi3`, `theorem1_part3_all_depth3`, `theorem1_question_9_2_h3`, `theorem2_pi3_upper_bound`, `theorem2_sigma4_upper_bound`
 - [`OpenMath.Dobson261113347IsingClifford`](lean/OpenMath/Dobson261113347IsingClifford.lean): `S_sqrtX_S_eq_phase_H`, `pauliX_is_braid`, `pauliZ_is_braid`, `one_ancilla_S_gadget`, `synthesize_H_CZ_CNOT`
 - [`OpenMath.Hirsch261124548PhpThrRes`](lean/OpenMath/Hirsch261124548PhpThrRes.lean): `hirsch_php_thrres_upper_bound`, `lemma2_restriction`, `lemma3_exists_medium_line`, `lemma3_structural`, `part2_deterministic_heavy_line_survival`
+- [`OpenMath.GuruswamiLeeConj24`](lean/OpenMath/GuruswamiLeeConj24.lean): `lemma1_quadratic_separation`, `lemma2_second_deriv_neg_of_crit`, `guruswami_lee_conjecture_2_4`, `guruswami_lee_conjecture_2_4_unique_maximizer`
 
 ## Repository Layout
 
@@ -289,8 +294,8 @@ All 34 formalizations imported in [`lean/OpenMath.lean`](lean/OpenMath.lean) com
 │   ├── lake-manifest.json
 │   ├── lean-toolchain
 │   ├── OpenMath.lean
-│   └── OpenMath/        # 34 verified Lean 4 modules
-└── targets/             # 199 verified target directories
+│   └── OpenMath/        # 35 verified Lean 4 modules
+└── targets/             # 203 verified target directories
 ```
 
 Each target directory contains `TARGET.md`, `COUNTEREXAMPLE.md` or `PROOF.md`, `AUDIT.md`, `verify.py`, and `notes/` (independent checker script and report, audit helper/ruling notes where applicable, and Gate 2/3 novelty receipts).
