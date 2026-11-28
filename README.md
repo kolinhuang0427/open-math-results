@@ -1,10 +1,10 @@
 # Open Math — Verified Results
 
-This repository contains **211 verified mathematical results** and their verification artifacts (exact-arithmetic Python verifiers, independent adversarial audit and novelty reports, and **36 Lean 4 formalizations**).
+This repository contains **212 verified mathematical results** and their verification artifacts (exact-arithmetic Python verifiers, independent adversarial audit and novelty reports, and **37 Lean 4 formalizations**).
 
 > **Note:** Internal auditing, exact computation, and formalization of primary-source definitions do not constitute external peer review. See [`RESULTS.md`](RESULTS.md) and each target's `AUDIT.md` for full statements, scope, novelty receipts, and caveats.
 
-## Summary of Results (211 Verified)
+## Summary of Results (212 Verified)
 
 | # | Target | Conjecture / Problem | Verdict | Independent Python Verifier | Lean 4 Formalization |
 |---|---|---|---|---|---|
@@ -219,6 +219,7 @@ This repository contains **211 verified mathematical results** and their verific
 | 209 | [`palvolgyi-1007.1841-leaf-balance`](targets/palvolgyi-1007.1841-leaf-balance/PROOF.md) | [targets/palvolgyi-1007.1841-leaf-balance/](targets/palvolgyi-1007.1841-leaf-balance/) | **Proved** (`audited`) | — | — |
 | 210 | [`hemaspaandra-1997-dp-codp-1tt-oracle`](targets/hemaspaandra-1997-dp-codp-1tt-oracle/PROOF.md) | [targets/hemaspaandra-1997-dp-codp-1tt-oracle/](targets/hemaspaandra-1997-dp-codp-1tt-oracle/) | **Proved** (`audited`) | — | — |
 | 211 | [`goller-2611.03615-occ-log`](targets/goller-2611.03615-occ-log/PROOF.md) | [targets/goller-2611.03615-occ-log/](targets/goller-2611.03615-occ-log/) | **Proved** (`audited`) | — | — |
+| 212 | [`nordstrom-0910.3127-conj1`](targets/nordstrom-0910.3127-conj1/PROOF.md) | [targets/nordstrom-0910.3127-conj1/](targets/nordstrom-0910.3127-conj1/) | **Proved** (`audited`) | — | — |
 
 Full statements, proof summaries, novelty receipts, and caveats are recorded in [`RESULTS.md`](RESULTS.md) and each target's `TARGET.md` and `AUDIT.md`.
 
@@ -226,7 +227,7 @@ Full statements, proof summaries, novelty receipts, and caveats are recorded in 
 
 ### 1. Exact-Arithmetic Python Verifiers
 
-Every target directory includes both the finder's `verify.py` and an independent checker script under `notes/check-check-*.py` (136 of 211 independent checkers require Python 3.10+ standard library only; the remaining 64 use `sympy` and/or `mpmath`).
+Every target directory includes both the finder's `verify.py` and an independent checker script under `notes/check-check-*.py` (136 of 212 independent checkers require Python 3.10+ standard library only; the remaining 64 use `sympy` and/or `mpmath`).
 
 To run any single independent verifier:
 
@@ -234,7 +235,7 @@ To run any single independent verifier:
 python3 targets/<target-id>/notes/check-check-*.py
 ```
 
-To run all 211 independent verifiers:
+To run all 212 independent verifiers:
 
 ```bash
 for s in targets/*/notes/check-check-*.py; do
@@ -243,7 +244,7 @@ for s in targets/*/notes/check-check-*.py; do
 done
 ```
 
-### 2. Lean 4 Formal Verification (36 Modules)
+### 2. Lean 4 Formal Verification (37 Modules)
 
 The Lean 4 project in [`lean/`](lean/) uses `leanprover/lean4:v4.36.0` and Mathlib `v4.36.0`:
 
@@ -253,7 +254,7 @@ lake exe cache get   # download prebuilt Mathlib oleans (recommended)
 lake build
 ```
 
-All 36 formalizations imported in [`lean/OpenMath.lean`](lean/OpenMath.lean) compile with zero `sorry` and depend only on the standard Lean axioms (`propext`, `Classical.choice`, `Quot.sound`):
+All 37 formalizations imported in [`lean/OpenMath.lean`](lean/OpenMath.lean) compile with zero `sorry` and depend only on the standard Lean axioms (`propext`, `Classical.choice`, `Quot.sound`):
 
 - [`OpenMath.Ferrero251116335Conj18`](lean/OpenMath/Ferrero251116335Conj18.lean): `refutes_conjecture_1_8_infinite_family`, `refutes_conjecture_1_8_circ12`, `not_ferrero_conjecture_1_8`
 - [`OpenMath.Wei231017337Conj15`](lean/OpenMath/Wei231017337Conj15.lean): `refutes_wei_conjecture_1_5_witness`, `not_wei_conjecture_1_5`
@@ -291,6 +292,7 @@ All 36 formalizations imported in [`lean/OpenMath.lean`](lean/OpenMath.lean) com
 - [`OpenMath.Hirsch261124548PhpThrRes`](lean/OpenMath/Hirsch261124548PhpThrRes.lean): `hirsch_php_thrres_upper_bound`, `lemma2_restriction`, `lemma3_exists_medium_line`, `lemma3_structural`, `part2_deterministic_heavy_line_survival`
 - [`OpenMath.GuruswamiLeeConj24`](lean/OpenMath/GuruswamiLeeConj24.lean): `lemma1_quadratic_separation`, `lemma2_second_deriv_neg_of_crit`, `guruswami_lee_conjecture_2_4`, `guruswami_lee_conjecture_2_4_unique_maximizer`
 - [`OpenMath.JuknaIndClique`](lean/OpenMath/JuknaIndClique.lean): `theorem1_monotone_projection_equiv`, `corollary1_reduction_clique_iff`, `corollary1_end_to_end_reduction`, `corollary2_disjoint_clique_pair_collision`, `corollary2_exists_cross_nonedge`
+- [`OpenMath.KptWronskianRoots`](lean/OpenMath/KptWronskianRoots.lean): `eval_wronskianPoly`, `family_counterexample`, `explicit_counterexample`, `not_kpt_section6_open_question`, `not_kpt_section6_open_question_polynomial`
 
 ## Repository Layout
 
@@ -303,8 +305,8 @@ All 36 formalizations imported in [`lean/OpenMath.lean`](lean/OpenMath.lean) com
 │   ├── lake-manifest.json
 │   ├── lean-toolchain
 │   ├── OpenMath.lean
-│   └── OpenMath/        # 36 verified Lean 4 modules
-└── targets/             # 211 verified target directories
+│   └── OpenMath/        # 37 verified Lean 4 modules
+└── targets/             # 212 verified target directories
 ```
 
 Each target directory contains `TARGET.md`, `COUNTEREXAMPLE.md` or `PROOF.md`, `AUDIT.md`, `verify.py`, and `notes/` (independent checker script and report, audit helper/ruling notes where applicable, and Gate 2/3 novelty receipts).

@@ -2871,3 +2871,18 @@ None of these labels constitutes peer review, and each entry states what is not 
 - **What is not established**:
   - Constant depth $O(1)$ at size $O(\log n \log\log n)$ (`8.tex` L60–61) and eliminating the $\log\log n$ factor to reach $\mathrm{SIZE}(O(\log n))$ or $\mathrm{SIZEDEPTH}(O(\log n), O(1))$ (`8.tex` L42–53, L61–64) remain open.
   - Internal audit and finite circuit checks are not external peer review or a Lean formalization.
+
+---
+
+### [targets/nordstrom-0910.3127-conj1/](targets/nordstrom-0910.3127-conj1/)
+- **Label**: `written proof, internally audited`
+- **Source**: Jakob Nordström and Alexander Razborov, *"On Minimal Unsatisfiability and Time-Space Trade-offs for $k$-DNF Resolution"* (`arXiv:0910.3127v2` / ICALP 2011 / ECCC `TR09-100` / DOI `10.1007/978-3-642-22006-7_54`), §2 (`Definition 2.1`, `MinUnsatAndTimeSpaceTradeoffs.tex` lines 338–345) and §5 (`Conjecture 1`, lines 1484–1494).
+- **Exact statement**: *"Suppose that $\mathcal{D}$ is a minimally unsatisfiable $k$-DNF set for some arbitrary but fixed positive integer $k$. Then the number of variables in $\mathcal{D}$ is at most $O(|\mathcal{D}|)^k$."*
+- **Summary**: Affirmatively proves for all integers $k \ge 1$ and $m = |\mathcal{D}| \ge 1$ that $|\operatorname{Vars}(\mathcal{D})| \le m \sum_{j=1}^{k-1} (k(m-1))^j + \max(0, m(k(m-1))^{k-1}-1) < 3 k^{k-1} m^k$ (for $k,m \ge 2$, and $0$ when $m = 1$), recovering Tarsi's 1986 bound $m - 1$ at $k = 1$ and improving Ben-Sasson–Nordström's $(km)^{k+1}$ bound to $O_k(|\mathcal{D}|^k)$. Truncating the hitting-tree recursion at depth $k - 1$ captures a bounded core $U$ and frontier pairs $\mathcal{P}$ ($|\mathcal{P}| \le m(k(m-1))^{k-1}$) such that every residual variable in $Y = V \setminus U$ appears only as the final literal of $k$-terms attached to $\mathcal{P}$. A generalized Tarsi–Hall elimination on the frontier bipartite graph $(\mathcal{P}, Y)$ then enforces $|Y| \le \max(0, |\mathcal{P}| - 1)$.
+- **Verification**:
+  - `.venv/bin/python -u targets/nordstrom-0910.3127-conj1/verify.py` (pure-stdlib zero-float verification of Lemmas 1–2, Theorem 1 bounds, and Hall extension mechanism across $k=1,2,3$)
+  - `.venv/bin/python -u targets/nordstrom-0910.3127-conj1/notes/indep_check_check-3.py` (independent exact check passes across Theorem 1 identities for $k=1..10, m=1..15$ and constructive Lemmas 1–2 for $k=1,2,3$; see [AUDIT.md](targets/nordstrom-0910.3127-conj1/AUDIT.md) and [notes/check-check-3.md](targets/nordstrom-0910.3127-conj1/notes/check-check-3.md))
+- **Novelty receipt**: Gate 3 PASS ([notes/novelty-gate3.md](targets/nordstrom-0910.3127-conj1/notes/novelty-gate3.md), `2026-11-28T21:38:00Z`; clear across `isitsolved.com`, 1,048 `watch/snapshots/**` files, live arXiv `0910.3127v2`, GitHub, Zenodo, Crossref, OpenCitations, Nordström's 2013 LMCS survey/pubs, and web search; ECCC live curl reset, OpenAlex/S2 HTTP 429, and DBLP bot-wall caveats noted).
+- **What is not established**:
+  - The optimal $k$-dependent constant factor between Nordström–Razborov's $\Omega(m)^k$ lower bound and our $3k^{k-1}m^k$ upper bound remains open.
+  - Internal audit and finite exact checks verify the proof and small-$(k,m)$ instances, not external peer review or a Lean formalization.
