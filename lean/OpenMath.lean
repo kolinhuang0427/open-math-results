@@ -35,5 +35,6 @@ import OpenMath.Chukhin261106231OvConstDepth
 import OpenMath.GuruswamiLeeConj24
 import OpenMath.JuknaIndClique
 import OpenMath.KptWronskianRoots
+import OpenMath.NordstromRazborovConj1
 
 -- Root module for OpenMath Lean 4 formalizations.
