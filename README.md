@@ -1,10 +1,10 @@
 # Open Math — Verified Results
 
-This repository contains **198 verified mathematical results** and their verification artifacts (exact-arithmetic Python verifiers, independent adversarial audit and novelty reports, and **34 Lean 4 formalizations**).
+This repository contains **199 verified mathematical results** and their verification artifacts (exact-arithmetic Python verifiers, independent adversarial audit and novelty reports, and **34 Lean 4 formalizations**).
 
 > **Note:** Internal auditing, exact computation, and formalization of primary-source definitions do not constitute external peer review. See [`RESULTS.md`](RESULTS.md) and each target's `AUDIT.md` for full statements, scope, novelty receipts, and caveats.
 
-## Summary of Results (198 Verified)
+## Summary of Results (199 Verified)
 
 | # | Target | Conjecture / Problem | Verdict | Independent Python Verifier | Lean 4 Formalization |
 |---|---|---|---|---|---|
@@ -206,6 +206,7 @@ This repository contains **198 verified mathematical results** and their verific
 | 196 | [`canonne-2611.26951-farness-szk`](targets/canonne-2611.26951-farness-szk/PROOF.md) | Clément Canonne, Sam Polgar, Aditya Vikram Singh, Sri Aravindan Thyagarajan, & Joy Qiping Yang, `arXiv:2611.26951v1`, Section 5.2 Open Problem 4 | **Proved** (`audited`) | [`check-check-1.py`](targets/canonne-2611.26951-farness-szk/notes/check-check-1.py) (stdlib) | — |
 | 197 | [`bohm-2611.19613-caqe-farpr-oracle`](targets/bohm-2611.19613-caqe-farpr-oracle/PROOF.md) | Benjamin Böhm & Olaf Beyersdorff, `arXiv:2611.19613v1`, Section 4 | **Proved** (`audited`) | [`check-check-3.py`](targets/bohm-2611.19613-caqe-farpr-oracle/notes/check-check-3.py) (stdlib) | — |
 | 198 | [`wang-2611.23693-succinct-code-intersection`](targets/wang-2611.23693-succinct-code-intersection/PROOF.md) | Yiming Wang, `arXiv:2611.23693v1`, Section 3 Open Problem 3 | **Proved** (`audited`) | [`check-check-2.py`](targets/wang-2611.23693-succinct-code-intersection/notes/check-check-2.py) (stdlib) | — |
+| 199 | [`guruswami-tr15-105-symcsp-unimodal`](targets/guruswami-tr15-105-symcsp-unimodal/PROOF.md) | Venkatesan Guruswami & Euiwoong Lee, `ECCC TR15-105` / *Theory of Computing* 13(3) 2017, Conjecture 2.4 & Conjecture 1.1 | **Proved** (`audited`) | — | — |
 
 Full statements, proof summaries, novelty receipts, and caveats are recorded in [`RESULTS.md`](RESULTS.md) and each target's `TARGET.md` and `AUDIT.md`.
 
@@ -213,7 +214,7 @@ Full statements, proof summaries, novelty receipts, and caveats are recorded in 
 
 ### 1. Exact-Arithmetic Python Verifiers
 
-Every target directory includes both the finder's `verify.py` and an independent checker script under `notes/check-check-*.py` (136 of 198 independent checkers require Python 3.10+ standard library only; the remaining 64 use `sympy` and/or `mpmath`).
+Every target directory includes both the finder's `verify.py` and an independent checker script under `notes/check-check-*.py` (136 of 199 independent checkers require Python 3.10+ standard library only; the remaining 64 use `sympy` and/or `mpmath`).
 
 To run any single independent verifier:
 
@@ -221,7 +222,7 @@ To run any single independent verifier:
 python3 targets/<target-id>/notes/check-check-*.py
 ```
 
-To run all 198 independent verifiers:
+To run all 199 independent verifiers:
 
 ```bash
 for s in targets/*/notes/check-check-*.py; do
@@ -289,7 +290,7 @@ All 34 formalizations imported in [`lean/OpenMath.lean`](lean/OpenMath.lean) com
 │   ├── lean-toolchain
 │   ├── OpenMath.lean
 │   └── OpenMath/        # 34 verified Lean 4 modules
-└── targets/             # 198 verified target directories
+└── targets/             # 199 verified target directories
 ```
 
 Each target directory contains `TARGET.md`, `COUNTEREXAMPLE.md` or `PROOF.md`, `AUDIT.md`, `verify.py`, and `notes/` (independent checker script and report, audit helper/ruling notes where applicable, and Gate 2/3 novelty receipts).
