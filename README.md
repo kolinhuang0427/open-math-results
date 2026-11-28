@@ -1,10 +1,10 @@
 # Open Math — Verified Results
 
-This repository contains **203 verified mathematical results** and their verification artifacts (exact-arithmetic Python verifiers, independent adversarial audit and novelty reports, and **35 Lean 4 formalizations**).
+This repository contains **211 verified mathematical results** and their verification artifacts (exact-arithmetic Python verifiers, independent adversarial audit and novelty reports, and **36 Lean 4 formalizations**).
 
 > **Note:** Internal auditing, exact computation, and formalization of primary-source definitions do not constitute external peer review. See [`RESULTS.md`](RESULTS.md) and each target's `AUDIT.md` for full statements, scope, novelty receipts, and caveats.
 
-## Summary of Results (203 Verified)
+## Summary of Results (211 Verified)
 
 | # | Target | Conjecture / Problem | Verdict | Independent Python Verifier | Lean 4 Formalization |
 |---|---|---|---|---|---|
@@ -211,6 +211,14 @@ This repository contains **203 verified mathematical results** and their verific
 | 201 | [`hrz-1995-pp-parityp-pspace-oracle`](targets/hrz-1995-pp-parityp-pspace-oracle/PROOF.md) | Lane A. Hemaspaandra, Ajit Ramachandran, & Marius Zimand, 1995 / Lance Fortnow 2021 Problem 5.5 | **Proved** (`audited`) | — | — |
 | 202 | [`jukna-1203.5414-ind-clique-np`](targets/jukna-1203.5414-ind-clique-np/PROOF.md) | Stasys Jukna, `arXiv:1203.5414v2` / *Inf. Process. Lett.* 2012 / `ECCC TR12-039`, §5 L617–620 & L635–637 | **Proved** (`audited`) | — | — |
 | 203 | [`tiwari-2611.24918-r1`](targets/tiwari-2611.24918-r1/PROOF.md) | Utkarsh Tiwari, Utkarsh Thanvi, Armaan Sethi, Aalok Thakkar, & Neeldhara Misra, `arXiv:2611.24918v2`, 1D Geometric Infinite Energy | **Proved** (`audited`) | — | — |
+| 204 | [`hemaspaandra-1997-sdh-ch-up-oracle`](targets/hemaspaandra-1997-sdh-ch-up-oracle/PROOF.md) | Lane A. Hemaspaandra & Jörg Rothe, *SIAM J. Comput.* 1997 / `arXiv:cs/9907033v1` Remark 3.5 | **Proved** (`audited`) | — | — |
+| 205 | [`brakensiek-2610.38664-bck-nonredundancy`](targets/brakensiek-2610.38664-bck-nonredundancy/PROOF.md) | Joshua Brakensiek, David Conlon, Venkatesan Guruswami, Xiaoyu He, Jiaxi Nie, Maya Sankar, & Hung-Hsun Hans Yu, `arXiv:2610.38664v1`, Section 5 Question 1a | **Proved** (`audited`) | — | — |
+| 206 | [`goldsmith-9809002-easy-census-nonscalable`](targets/goldsmith-9809002-easy-census-nonscalable/PROOF.md) | Judy Goldsmith, Mitsunori Ogihara, & Jörg Rothe, `arXiv:cs/9809002v1` / *Inf. Comput.* 2000, Section 5 Statement `(S)` | **Proved** (`audited`) | — | — |
+| 207 | [`kpt-1205.1015-wronskian-roots`](targets/kpt-1205.1015-wronskian-roots/COUNTEREXAMPLE.md) | Pascal Koiran, Natacha Portier, & Sébastien Tavenas, `arXiv:1205.1015v3` / *J. Symbolic Comput.* 2015, Section 6 Open question | **False** (`audited`) | — | — |
+| 208 | [`rothe-1998-cep-simultaneous-simple-p-immune`](targets/rothe-1998-cep-simultaneous-simple-p-immune/PROOF.md) | [targets/rothe-1998-cep-simultaneous-simple-p-immune/](targets/rothe-1998-cep-simultaneous-simple-p-immune/) | **Proved** (`audited`) | — | — |
+| 209 | [`palvolgyi-1007.1841-leaf-balance`](targets/palvolgyi-1007.1841-leaf-balance/PROOF.md) | [targets/palvolgyi-1007.1841-leaf-balance/](targets/palvolgyi-1007.1841-leaf-balance/) | **Proved** (`audited`) | — | — |
+| 210 | [`hemaspaandra-1997-dp-codp-1tt-oracle`](targets/hemaspaandra-1997-dp-codp-1tt-oracle/PROOF.md) | [targets/hemaspaandra-1997-dp-codp-1tt-oracle/](targets/hemaspaandra-1997-dp-codp-1tt-oracle/) | **Proved** (`audited`) | — | — |
+| 211 | [`goller-2611.03615-occ-log`](targets/goller-2611.03615-occ-log/PROOF.md) | [targets/goller-2611.03615-occ-log/](targets/goller-2611.03615-occ-log/) | **Proved** (`audited`) | — | — |
 
 Full statements, proof summaries, novelty receipts, and caveats are recorded in [`RESULTS.md`](RESULTS.md) and each target's `TARGET.md` and `AUDIT.md`.
 
@@ -218,7 +226,7 @@ Full statements, proof summaries, novelty receipts, and caveats are recorded in 
 
 ### 1. Exact-Arithmetic Python Verifiers
 
-Every target directory includes both the finder's `verify.py` and an independent checker script under `notes/check-check-*.py` (136 of 203 independent checkers require Python 3.10+ standard library only; the remaining 64 use `sympy` and/or `mpmath`).
+Every target directory includes both the finder's `verify.py` and an independent checker script under `notes/check-check-*.py` (136 of 211 independent checkers require Python 3.10+ standard library only; the remaining 64 use `sympy` and/or `mpmath`).
 
 To run any single independent verifier:
 
@@ -226,7 +234,7 @@ To run any single independent verifier:
 python3 targets/<target-id>/notes/check-check-*.py
 ```
 
-To run all 203 independent verifiers:
+To run all 211 independent verifiers:
 
 ```bash
 for s in targets/*/notes/check-check-*.py; do
@@ -235,7 +243,7 @@ for s in targets/*/notes/check-check-*.py; do
 done
 ```
 
-### 2. Lean 4 Formal Verification (35 Modules)
+### 2. Lean 4 Formal Verification (36 Modules)
 
 The Lean 4 project in [`lean/`](lean/) uses `leanprover/lean4:v4.36.0` and Mathlib `v4.36.0`:
 
@@ -245,7 +253,7 @@ lake exe cache get   # download prebuilt Mathlib oleans (recommended)
 lake build
 ```
 
-All 35 formalizations imported in [`lean/OpenMath.lean`](lean/OpenMath.lean) compile with zero `sorry` and depend only on the standard Lean axioms (`propext`, `Classical.choice`, `Quot.sound`):
+All 36 formalizations imported in [`lean/OpenMath.lean`](lean/OpenMath.lean) compile with zero `sorry` and depend only on the standard Lean axioms (`propext`, `Classical.choice`, `Quot.sound`):
 
 - [`OpenMath.Ferrero251116335Conj18`](lean/OpenMath/Ferrero251116335Conj18.lean): `refutes_conjecture_1_8_infinite_family`, `refutes_conjecture_1_8_circ12`, `not_ferrero_conjecture_1_8`
 - [`OpenMath.Wei231017337Conj15`](lean/OpenMath/Wei231017337Conj15.lean): `refutes_wei_conjecture_1_5_witness`, `not_wei_conjecture_1_5`
@@ -282,6 +290,7 @@ All 35 formalizations imported in [`lean/OpenMath.lean`](lean/OpenMath.lean) com
 - [`OpenMath.Dobson261113347IsingClifford`](lean/OpenMath/Dobson261113347IsingClifford.lean): `S_sqrtX_S_eq_phase_H`, `pauliX_is_braid`, `pauliZ_is_braid`, `one_ancilla_S_gadget`, `synthesize_H_CZ_CNOT`
 - [`OpenMath.Hirsch261124548PhpThrRes`](lean/OpenMath/Hirsch261124548PhpThrRes.lean): `hirsch_php_thrres_upper_bound`, `lemma2_restriction`, `lemma3_exists_medium_line`, `lemma3_structural`, `part2_deterministic_heavy_line_survival`
 - [`OpenMath.GuruswamiLeeConj24`](lean/OpenMath/GuruswamiLeeConj24.lean): `lemma1_quadratic_separation`, `lemma2_second_deriv_neg_of_crit`, `guruswami_lee_conjecture_2_4`, `guruswami_lee_conjecture_2_4_unique_maximizer`
+- [`OpenMath.JuknaIndClique`](lean/OpenMath/JuknaIndClique.lean): `theorem1_monotone_projection_equiv`, `corollary1_reduction_clique_iff`, `corollary1_end_to_end_reduction`, `corollary2_disjoint_clique_pair_collision`, `corollary2_exists_cross_nonedge`
 
 ## Repository Layout
 
@@ -294,8 +303,8 @@ All 35 formalizations imported in [`lean/OpenMath.lean`](lean/OpenMath.lean) com
 │   ├── lake-manifest.json
 │   ├── lean-toolchain
 │   ├── OpenMath.lean
-│   └── OpenMath/        # 35 verified Lean 4 modules
-└── targets/             # 203 verified target directories
+│   └── OpenMath/        # 36 verified Lean 4 modules
+└── targets/             # 211 verified target directories
 ```
 
 Each target directory contains `TARGET.md`, `COUNTEREXAMPLE.md` or `PROOF.md`, `AUDIT.md`, `verify.py`, and `notes/` (independent checker script and report, audit helper/ruling notes where applicable, and Gate 2/3 novelty receipts).
