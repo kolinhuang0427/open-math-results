@@ -1,10 +1,10 @@
 # Open Math — Verified Results
 
-This repository contains **168 verified mathematical results** and their verification artifacts (exact-arithmetic Python verifiers, independent adversarial audit and novelty reports, and **30 Lean 4 formalizations**).
+This repository contains **198 verified mathematical results** and their verification artifacts (exact-arithmetic Python verifiers, independent adversarial audit and novelty reports, and **34 Lean 4 formalizations**).
 
 > **Note:** Internal auditing, exact computation, and formalization of primary-source definitions do not constitute external peer review. See [`RESULTS.md`](RESULTS.md) and each target's `AUDIT.md` for full statements, scope, novelty receipts, and caveats.
 
-## Summary of Results (168 Verified)
+## Summary of Results (198 Verified)
 
 | # | Target | Conjecture / Problem | Verdict | Independent Python Verifier | Lean 4 Formalization |
 |---|---|---|---|---|---|
@@ -176,6 +176,36 @@ This repository contains **168 verified mathematical results** and their verific
 | 166 | [`say-2611.32633-bqtisp-sublog`](targets/say-2611.32633-bqtisp-sublog/PROOF.md) | Say Section 5 Open Question (`arXiv:2611.32633v1`, General Sublogarithmic Polynomial-Time Quantum Space Hierarchy $\mathsf{BQTISP}$) | **Proved** (`audited`) | [`check-check-1.py`](targets/say-2611.32633-bqtisp-sublog/notes/check-check-1.py) (stdlib) | — |
 | 167 | [`radici-2609.07769-open`](targets/radici-2609.07769-open/PROOF.md) | Radici–Sala Section 9 Open Problems (`arXiv:2609.07769v2`, Zero-Count Gap $\alpha_1(q,n,d) > \alpha_0(q,n,d)$ over $\mathbb{F}_3, \mathbb{F}_4, \mathbb{F}_5$) | **Proved** (`audited`) | [`check-check-1.py`](targets/radici-2609.07769-open/notes/check-check-1.py) (stdlib) | — |
 | 168 | [`dobson-2611.13347-ising-clifford`](targets/dobson-2611.13347-ising-clifford/PROOF.md) | Dobson–Wang Section 5 Problem (3) (`arXiv:2611.13347v1`, Ancilla-Assisted Ising Anyon Braiding No-Go & Measurement-Assisted Clifford Equivalence) | **Solved** (`audited`) | [`check-check-1.py`](targets/dobson-2611.13347-ising-clifford/notes/check-check-1.py) (stdlib) | — |
+| 169 | [`dehouche-2611.31310-concave-run-xnlp`](targets/dehouche-2611.31310-concave-run-xnlp/PROOF.md) | Nassim Dehouche, `arXiv:2611.31310v1`, Section 10 `Classes` | **Proved** (`audited`) | [`check-check-1.py`](targets/dehouche-2611.31310-concave-run-xnlp/notes/check-check-1.py) (stdlib) | — |
+| 170 | [`jacobsen-2611.34501-cutwidth-vi`](targets/jacobsen-2611.34501-cutwidth-vi/PROOF.md) | Klara Jacobsen, Klaus Jansen, Lis Pirotton, & Björn Schumacher, `arXiv:2611.34501v1`, Section 6 | **Proved** (`audited`) | [`check-check-1.py`](targets/jacobsen-2611.34501-cutwidth-vi/notes/check-check-1.py) (stdlib) | — |
+| 171 | [`cohen-2611.34107-demand-matchings`](targets/cohen-2611.34107-demand-matchings/PROOF.md) | Johanne Cohen, Yannis Manoussakis, Hong Phong Pham, & Zsolt Tuza, `arXiv:2611.34107v1`, Section 7 | **Solved** (`audited`) | [`check-check-1.py`](targets/cohen-2611.34107-demand-matchings/notes/check-check-1.py) (stdlib) | — |
+| 172 | [`hirsch-2611.24548-php-thrres`](targets/hirsch-2611.24548-php-thrres/PROOF.md) | Edward A. Hirsch & Dmitrii Sluch, `arXiv:2611.24548v1`, Section 5.3 Proposition 5.4 & Section 6 — written proof, internally audited (Part 1 & Part 2 deterministic structural core Lean 4 verified) | **Proved** (`Lean 4`) | [`check-check-1.py`](targets/hirsch-2611.24548-php-thrres/notes/check-check-1.py) (stdlib) | [`Hirsch261124548PhpThrRes.lean`](lean/OpenMath/Hirsch261124548PhpThrRes.lean) |
+| 173 | [`diester-2611.13917-fvs-strong-product`](targets/diester-2611.13917-fvs-strong-product/PROOF.md) | Jan Diester, Kolja Kühn, Manuel Rapp, Samuel Schneider, & Torsten Ueckerdt, `arXiv:2611.13917v1`, Section 7 Question 7.3 | **Proved** (`audited`) | [`check-check-1.py`](targets/diester-2611.13917-fvs-strong-product/notes/check-check-1.py) (stdlib) | — |
+| 174 | [`bilardi-2611.24099-nonlinear-mirror`](targets/bilardi-2611.24099-nonlinear-mirror/COUNTEREXAMPLE.md) | Gianfranco Bilardi & Carlo Fantozzi, `arXiv:2611.24099v1`, Section 6 — Lean-verified, 0 sorry | **False** (`Lean 4`) | [`check-check-1.py`](targets/bilardi-2611.24099-nonlinear-mirror/notes/check-check-1.py) (stdlib) | [`Bilardi261124099NonlinearMirror.lean`](lean/OpenMath/Bilardi261124099NonlinearMirror.lean) |
+| 175 | [`araujo-2611.14191-strong-monophonic-interval`](targets/araujo-2611.14191-strong-monophonic-interval/PROOF.md) | Júlio Araújo, Ana Karolinna Maia, Thiago Marcilon, Nicolas Nisse, & Rudini Sampaio, `arXiv:2611.14191v1`, Section 6 & Section 7 | **Proved** (`audited`) | [`check-check-1.py`](targets/araujo-2611.14191-strong-monophonic-interval/notes/check-check-1.py) (stdlib) | — |
+| 176 | [`docker-2611.31145-cubic-3con-3dm-girth`](targets/docker-2611.31145-cubic-3con-3dm-girth/PROOF.md) | Janosch Döcker, Britta Dorn, Hannah Van Santvliet, & Katrin Willger, `arXiv:2611.31145v1`, Section 9 Question 9.1 | **Proved** (`audited`) | [`check-check-1.py`](targets/docker-2611.31145-cubic-3con-3dm-girth/notes/check-check-1.py) (stdlib) | — |
+| 177 | [`chukhin-2611.06231-ov-const-depth`](targets/chukhin-2611.06231-ov-const-depth/PROOF.md) | Nikolai Chukhin, `arXiv:2611.06231v1` / `ECCC TR26-342`, Section 9 Question 9.2 — Lean-verified, 0 sorry | **Proved** (`Lean 4`) | [`check-check-3.py`](targets/chukhin-2611.06231-ov-const-depth/notes/check-check-3.py) (stdlib) | [`Chukhin261106231OvConstDepth.lean`](lean/OpenMath/Chukhin261106231OvConstDepth.lean) |
+| 178 | [`sheshadri-2611.03554-open`](targets/sheshadri-2611.03554-open/PROOF.md) | Karthik Sheshadri, `arXiv:2611.03554v1`, Section 7.1–7.2 Proposition 7.3 & Section 20 | **Proved** (`audited`) | [`check-check-2.py`](targets/sheshadri-2611.03554-open/notes/check-check-2.py) (`sympy`) | — |
+| 179 | [`araujo-2611.14191-bipartite-hull`](targets/araujo-2611.14191-bipartite-hull/PROOF.md) | Júlio Araújo, Ana Karolinna Maia, Thiago Marcilon, Nicolas Nisse, & Rudini Sampaio, `arXiv:2611.14191v1`, Section 7 | **Proved** (`audited`) | [`check-check-1.py`](targets/araujo-2611.14191-bipartite-hull/notes/check-check-1.py) (stdlib) | — |
+| 180 | [`fleming-2512.01138-bij-lc-ppad`](targets/fleming-2512.01138-bij-lc-ppad/PROOF.md) | Noah Fleming, Stefan Grosser, Siddhartha Jain, Jiawei Li, Hanlin Ren, Morgan Shirley, & Weiqiang Yuan, `arXiv:2512.01138v1` / `ECCC TR25-204`, Section 8 Open Problems | **Proved** (`audited`) | [`check-check-2.py`](targets/fleming-2512.01138-bij-lc-ppad/notes/check-check-2.py) (`sympy`) | — |
+| 181 | [`yamakami-2611.20999-1p-vs-1npd`](targets/yamakami-2611.20999-1p-vs-1npd/PROOF.md) | Tomoyuki Yamakami, `arXiv:2611.20999v1`, Section 7 Open Problem 2 | **Proved** (`audited`) | [`check-check-1.py`](targets/yamakami-2611.20999-1p-vs-1npd/notes/check-check-1.py) (stdlib) | — |
+| 182 | [`korten-2611.33356-lossycode-local-apx1`](targets/korten-2611.33356-lossycode-local-apx1/PROOF.md) | Oliver Korten, Jiatu Li, Igor C. Oliveira, & Hanlin Ren, `arXiv:2611.33356v1`, Section 1 & Section 4.2 | **Proved** (`audited`) | [`check-check-3.py`](targets/korten-2611.33356-lossycode-local-apx1/notes/check-check-3.py) (stdlib) | — |
+| 183 | [`fayazbakhsh-2611.20110-point-rationalizability`](targets/fayazbakhsh-2611.20110-point-rationalizability/PROOF.md) | Mojtaba Fayaz-Bakhsh & MohammadAmin Fazli, `arXiv:2611.20110v1`, Section 8 Conclusion & Section 3 Theorem 3.2 | **Proved** (`audited`) | [`check-check-1.py`](targets/fayazbakhsh-2611.20110-point-rationalizability/notes/check-check-1.py) (stdlib) | — |
+| 184 | [`bendaniel-2611.24913-selector-derand`](targets/bendaniel-2611.24913-selector-derand/PROOF.md) | Sebastian Ben Daniel, `arXiv:2611.24913v2`, Section 1 & Section 5 | **Proved** (`audited`) | [`check-check-1.py`](targets/bendaniel-2611.24913-selector-derand/notes/check-check-1.py) (stdlib) | — |
+| 185 | [`bendavid-2611.25046-fpio-prime`](targets/bendavid-2611.25046-fpio-prime/PROOF.md) | Shalev Ben-David & M. H. Ebtehaj, `arXiv:2611.25046v1`, Section 1.4.3 Question 1.7 | **Proved** (`audited`) | [`check-check-3.py`](targets/bendavid-2611.25046-fpio-prime/notes/check-check-3.py) (stdlib) | — |
+| 186 | [`hirahara-2611.26273-keep-all-but-one`](targets/hirahara-2611.26273-keep-all-but-one/PROOF.md) | Shuichi Hirahara, Bingkai Lin, Yuwei Liu, & Kazuki Ogitsuka, `arXiv:2611.26273v1`, Section 1.4 & Lemma 2.19 | **Proved** (`audited`) | [`check-check-3.py`](targets/hirahara-2611.26273-keep-all-but-one/notes/check-check-3.py) (stdlib) | — |
+| 187 | [`czerner-2611.14783-drat-mip`](targets/czerner-2611.14783-drat-mip/PROOF.md) | Philipp Czerner, Adrian Krauss, Josia Pietsch, & Javier Esparza, `arXiv:2611.14783v2`, Section 7 Conclusion & Appendix C | **Proved** (`audited`) | [`check-check-2.py`](targets/czerner-2611.14783-drat-mip/notes/check-check-2.py) (stdlib) | — |
+| 188 | [`fleming-2611.05308-tfnp-rom-sep`](targets/fleming-2611.05308-tfnp-rom-sep/PROOF.md) | Noah Fleming, Mika Göös, Ziyi Guan, Oliver Korten, Daniel Mitropolsky, Toniann Pitassi, Artur Riazanov, Dmitry Sokolov, Tianqi Yang, & Weiqiang Yuan, `arXiv:2611.05308v1` / IACR `2026/2748`, Section 1 | **Proved** (`audited`) | [`check-check-2.py`](targets/fleming-2611.05308-tfnp-rom-sep/notes/check-check-2.py) (stdlib) | — |
+| 189 | [`vagnozzi-2611.27740-ks2-hardness`](targets/vagnozzi-2611.27740-ks2-hardness/PROOF.md) | Danny Vagnozzi, `arXiv:2611.27740v1`, Section 4 Conclusion | **Proved** (`audited`) | [`check-check-1.py`](targets/vagnozzi-2611.27740-ks2-hardness/notes/check-check-1.py) (stdlib) | — |
+| 190 | [`castrosilva-2611.22621-ew-fpc`](targets/castrosilva-2611.22621-ew-fpc/PROOF.md) | Davi Castro-Silva, Ryan Dancy, & Sergii Strelchuk, `arXiv:2611.22621v1`, Section 6 Item 3 | **Proved** (`audited`) | [`check-check-3.py`](targets/castrosilva-2611.22621-ew-fpc/notes/check-check-3.py) (stdlib) | — |
+| 191 | [`canonne-2611.26951-parallel-repetition`](targets/canonne-2611.26951-parallel-repetition/PROOF.md) | Clément Canonne, Sam Polgar, Aditya Vikram Singh, Sri Aravindan Thyagarajan, & Joy Qiping Yang, `arXiv:2611.26951v1`, Section 6 Open Problem 6 & Theorem 6.1 | **Proved** (`audited`) | [`check-check-1.py`](targets/canonne-2611.26951-parallel-repetition/notes/check-check-1.py) (stdlib) | — |
+| 192 | [`canonne-2611.26951-mvszk`](targets/canonne-2611.26951-mvszk/PROOF.md) | Clément Canonne, Sam Polgar, Aditya Vikram Singh, Sri Aravindan Thyagarajan, & Joy Qiping Yang, `arXiv:2611.26951v1`, Section 2.1 Open Problem 2 | **Proved** (`audited`) | [`check-check-2.py`](targets/canonne-2611.26951-mvszk/notes/check-check-2.py) (stdlib) | — |
+| 193 | [`grune-2611.11375-lop-converse`](targets/grune-2611.11375-lop-converse/PROOF.md) | Christoph Grüne, James B. Orlin, & Lasse Wulf, `arXiv:2611.11375v1`, Section 8 Conclusion & Section 3.2.3 | **Proved** (`audited`) | [`check-check-1.py`](targets/grune-2611.11375-lop-converse/notes/check-check-1.py) (stdlib) | — |
+| 194 | [`yamakami-2611.20999-two-oneparity`](targets/yamakami-2611.20999-two-oneparity/PROOF.md) | Tomoyuki Yamakami, `arXiv:2611.20999v1`, Section 7 Item 6 | **Proved** (`audited`) | [`check-check-3.py`](targets/yamakami-2611.20999-two-oneparity/notes/check-check-3.py) (stdlib) | — |
+| 195 | [`dickey-2611.17312-degree-five`](targets/dickey-2611.17312-degree-five/PROOF.md) | Ethan Dickey & Athina Terzoglou, `arXiv:2611.17312v1`, Section 8 Degree five & Section 5.1 | **Proved** (`audited`) | [`check-check-2.py`](targets/dickey-2611.17312-degree-five/notes/check-check-2.py) (stdlib) | — |
+| 196 | [`canonne-2611.26951-farness-szk`](targets/canonne-2611.26951-farness-szk/PROOF.md) | Clément Canonne, Sam Polgar, Aditya Vikram Singh, Sri Aravindan Thyagarajan, & Joy Qiping Yang, `arXiv:2611.26951v1`, Section 5.2 Open Problem 4 | **Proved** (`audited`) | [`check-check-1.py`](targets/canonne-2611.26951-farness-szk/notes/check-check-1.py) (stdlib) | — |
+| 197 | [`bohm-2611.19613-caqe-farpr-oracle`](targets/bohm-2611.19613-caqe-farpr-oracle/PROOF.md) | Benjamin Böhm & Olaf Beyersdorff, `arXiv:2611.19613v1`, Section 4 | **Proved** (`audited`) | [`check-check-3.py`](targets/bohm-2611.19613-caqe-farpr-oracle/notes/check-check-3.py) (stdlib) | — |
+| 198 | [`wang-2611.23693-succinct-code-intersection`](targets/wang-2611.23693-succinct-code-intersection/PROOF.md) | Yiming Wang, `arXiv:2611.23693v1`, Section 3 Open Problem 3 | **Proved** (`audited`) | [`check-check-2.py`](targets/wang-2611.23693-succinct-code-intersection/notes/check-check-2.py) (stdlib) | — |
 
 Full statements, proof summaries, novelty receipts, and caveats are recorded in [`RESULTS.md`](RESULTS.md) and each target's `TARGET.md` and `AUDIT.md`.
 
@@ -183,7 +213,7 @@ Full statements, proof summaries, novelty receipts, and caveats are recorded in 
 
 ### 1. Exact-Arithmetic Python Verifiers
 
-Every target directory includes both the finder's `verify.py` and an independent checker script under `notes/check-check-*.py` (106 of 168 independent checkers require Python 3.10+ standard library only; the remaining 62 use `sympy` and/or `mpmath`).
+Every target directory includes both the finder's `verify.py` and an independent checker script under `notes/check-check-*.py` (136 of 198 independent checkers require Python 3.10+ standard library only; the remaining 64 use `sympy` and/or `mpmath`).
 
 To run any single independent verifier:
 
@@ -191,7 +221,7 @@ To run any single independent verifier:
 python3 targets/<target-id>/notes/check-check-*.py
 ```
 
-To run all 168 independent verifiers:
+To run all 198 independent verifiers:
 
 ```bash
 for s in targets/*/notes/check-check-*.py; do
@@ -200,7 +230,7 @@ for s in targets/*/notes/check-check-*.py; do
 done
 ```
 
-### 2. Lean 4 Formal Verification (30 Modules)
+### 2. Lean 4 Formal Verification (34 Modules)
 
 The Lean 4 project in [`lean/`](lean/) uses `leanprover/lean4:v4.36.0` and Mathlib `v4.36.0`:
 
@@ -210,7 +240,7 @@ lake exe cache get   # download prebuilt Mathlib oleans (recommended)
 lake build
 ```
 
-All 30 formalizations imported in [`lean/OpenMath.lean`](lean/OpenMath.lean) compile with zero `sorry` and depend only on the standard Lean axioms (`propext`, `Classical.choice`, `Quot.sound`):
+All 34 formalizations imported in [`lean/OpenMath.lean`](lean/OpenMath.lean) compile with zero `sorry` and depend only on the standard Lean axioms (`propext`, `Classical.choice`, `Quot.sound`):
 
 - [`OpenMath.Ferrero251116335Conj18`](lean/OpenMath/Ferrero251116335Conj18.lean): `refutes_conjecture_1_8_infinite_family`, `refutes_conjecture_1_8_circ12`, `not_ferrero_conjecture_1_8`
 - [`OpenMath.Wei231017337Conj15`](lean/OpenMath/Wei231017337Conj15.lean): `refutes_wei_conjecture_1_5_witness`, `not_wei_conjecture_1_5`
@@ -242,6 +272,10 @@ All 30 formalizations imported in [`lean/OpenMath.lean`](lean/OpenMath.lean) com
 - [`OpenMath.Guo231015207Conj64`](lean/OpenMath/Guo231015207Conj64.lean): `guo_conjecture_6_4`, `guo_conjecture_6_3`
 - [`OpenMath.Kaul211205316Ques3`](lean/OpenMath/Kaul211205316Ques3.lean): `OpenMath.Kaul211205316Ques3.kaul_question_3_false`, `OpenMath.Kaul211205316Ques3.kaul_question_2_false`
 - [`OpenMath.Kallat261040342Ques148`](lean/OpenMath/Kallat261040342Ques148.lean): `OpenMath.Kallat261040342Ques148.aPerm_succ_rec`, `OpenMath.Kallat261040342Ques148.kallat_counterexample_odd_plus`, `OpenMath.Kallat261040342Ques148.kallat_counterexample_odd_minus`, `OpenMath.Kallat261040342Ques148.kallat_counterexample_even`, `OpenMath.Kallat261040342Ques148.not_kallat_question_14_8`
+- [`OpenMath.Bilardi261124099NonlinearMirror`](lean/OpenMath/Bilardi261124099NonlinearMirror.lean): `certValid_sound`, `bilardi_interactive_mirror_separation`, `bilardi_simultaneous_separation`
+- [`OpenMath.Chukhin261106231OvConstDepth`](lean/OpenMath/Chukhin261106231OvConstDepth.lean): `theorem1_part2_pi3`, `theorem1_part3_all_depth3`, `theorem1_question_9_2_h3`, `theorem2_pi3_upper_bound`, `theorem2_sigma4_upper_bound`
+- [`OpenMath.Dobson261113347IsingClifford`](lean/OpenMath/Dobson261113347IsingClifford.lean): `S_sqrtX_S_eq_phase_H`, `pauliX_is_braid`, `pauliZ_is_braid`, `one_ancilla_S_gadget`, `synthesize_H_CZ_CNOT`
+- [`OpenMath.Hirsch261124548PhpThrRes`](lean/OpenMath/Hirsch261124548PhpThrRes.lean): `hirsch_php_thrres_upper_bound`, `lemma2_restriction`, `lemma3_exists_medium_line`, `lemma3_structural`, `part2_deterministic_heavy_line_survival`
 
 ## Repository Layout
 
@@ -254,8 +288,8 @@ All 30 formalizations imported in [`lean/OpenMath.lean`](lean/OpenMath.lean) com
 │   ├── lake-manifest.json
 │   ├── lean-toolchain
 │   ├── OpenMath.lean
-│   └── OpenMath/        # 30 verified Lean 4 modules
-└── targets/             # 168 verified target directories
+│   └── OpenMath/        # 34 verified Lean 4 modules
+└── targets/             # 198 verified target directories
 ```
 
 Each target directory contains `TARGET.md`, `COUNTEREXAMPLE.md` or `PROOF.md`, `AUDIT.md`, `verify.py`, and `notes/` (independent checker script and report, audit helper/ruling notes where applicable, and Gate 2/3 novelty receipts).

@@ -28,5 +28,9 @@ import OpenMath.Vasilyev261120344Q73
 import OpenMath.Guo231015207Conj64
 import OpenMath.Kaul211205316Ques3
 import OpenMath.Kallat261040342Ques148
+import OpenMath.Hirsch261124548PhpThrRes
+import OpenMath.Bilardi261124099NonlinearMirror
+import OpenMath.Dobson261113347IsingClifford
+import OpenMath.Chukhin261106231OvConstDepth
 
 -- Root module for OpenMath Lean 4 formalizations.
