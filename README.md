@@ -1,10 +1,10 @@
 # Open Math — Verified Results
 
-This repository contains **215 verified mathematical results** and their verification artifacts (exact-arithmetic Python verifiers, independent adversarial audit and novelty reports, and **38 Lean 4 formalizations**).
+This repository contains **219 verified mathematical results** and their verification artifacts (exact-arithmetic Python verifiers, independent adversarial audit and novelty reports, and **39 Lean 4 formalizations**).
 
 > **Note:** Internal auditing, exact computation, and formalization of primary-source definitions do not constitute external peer review. See [`RESULTS.md`](RESULTS.md) and each target's `AUDIT.md` for full statements, scope, novelty receipts, and caveats.
 
-## Summary of Results (215 Verified)
+## Summary of Results (219 Verified)
 
 | # | Target | Conjecture / Problem | Verdict | Independent Python Verifier | Lean 4 Formalization |
 |---|---|---|---|---|---|
@@ -223,6 +223,10 @@ This repository contains **215 verified mathematical results** and their verific
 | 213 | [`szczepara-1996-minimal-clones`](targets/szczepara-1996-minimal-clones/COUNTEREXAMPLE.md) | [targets/szczepara-1996-minimal-clones/](targets/szczepara-1996-minimal-clones/) | **False** (`audited`) | — | — |
 | 214 | [`lautemann-1998-reg-qgunfo`](targets/lautemann-1998-reg-qgunfo/PROOF.md) | [targets/lautemann-1998-reg-qgunfo/](targets/lautemann-1998-reg-qgunfo/) | **Proved** (`audited`) | — | — |
 | 215 | [`barrington-1994-weak-or-mod6`](targets/barrington-1994-weak-or-mod6/PROOF.md) | [targets/barrington-1994-weak-or-mod6/](targets/barrington-1994-weak-or-mod6/) | **Proved** (`audited`) | — | — |
+| 216 | [`liberatore-cs0209032-conj1`](targets/liberatore-cs0209032-conj1/PROOF.md) | [targets/liberatore-cs0209032-conj1/](targets/liberatore-cs0209032-conj1/) | **Proved** (`audited`) | — | — |
+| 217 | [`kuroda-cs9907022-liind`](targets/kuroda-cs9907022-liind/PROOF.md) | [targets/kuroda-cs9907022-liind/](targets/kuroda-cs9907022-liind/) | **Proved** (`audited`) | — | — |
+| 218 | [`bauland-2004-isoimp-trichotomy`](targets/bauland-2004-isoimp-trichotomy/PROOF.md) | [targets/bauland-2004-isoimp-trichotomy/](targets/bauland-2004-isoimp-trichotomy/) | **Proved** (`audited`) | — | — |
+| 219 | [`hemaspaandra-1998-el2-join-closure`](targets/hemaspaandra-1998-el2-join-closure/PROOF.md) | [targets/hemaspaandra-1998-el2-join-closure/](targets/hemaspaandra-1998-el2-join-closure/) | **Proved** (`audited`) | — | — |
 
 Full statements, proof summaries, novelty receipts, and caveats are recorded in [`RESULTS.md`](RESULTS.md) and each target's `TARGET.md` and `AUDIT.md`.
 
@@ -230,7 +234,7 @@ Full statements, proof summaries, novelty receipts, and caveats are recorded in 
 
 ### 1. Exact-Arithmetic Python Verifiers
 
-Every target directory includes both the finder's `verify.py` and an independent checker script under `notes/check-check-*.py` (136 of 215 independent checkers require Python 3.10+ standard library only; the remaining 64 use `sympy` and/or `mpmath`).
+Every target directory includes both the finder's `verify.py` and an independent checker script under `notes/check-check-*.py` (136 of 219 independent checkers require Python 3.10+ standard library only; the remaining 64 use `sympy` and/or `mpmath`).
 
 To run any single independent verifier:
 
@@ -238,7 +242,7 @@ To run any single independent verifier:
 python3 targets/<target-id>/notes/check-check-*.py
 ```
 
-To run all 215 independent verifiers:
+To run all 219 independent verifiers:
 
 ```bash
 for s in targets/*/notes/check-check-*.py; do
@@ -247,7 +251,7 @@ for s in targets/*/notes/check-check-*.py; do
 done
 ```
 
-### 2. Lean 4 Formal Verification (38 Modules)
+### 2. Lean 4 Formal Verification (39 Modules)
 
 The Lean 4 project in [`lean/`](lean/) uses `leanprover/lean4:v4.36.0` and Mathlib `v4.36.0`:
 
@@ -257,7 +261,7 @@ lake exe cache get   # download prebuilt Mathlib oleans (recommended)
 lake build
 ```
 
-All 38 formalizations imported in [`lean/OpenMath.lean`](lean/OpenMath.lean) compile with zero `sorry` and depend only on the standard Lean axioms (`propext`, `Classical.choice`, `Quot.sound`):
+All 39 formalizations imported in [`lean/OpenMath.lean`](lean/OpenMath.lean) compile with zero `sorry` and depend only on the standard Lean axioms (`propext`, `Classical.choice`, `Quot.sound`):
 
 - [`OpenMath.Ferrero251116335Conj18`](lean/OpenMath/Ferrero251116335Conj18.lean): `refutes_conjecture_1_8_infinite_family`, `refutes_conjecture_1_8_circ12`, `not_ferrero_conjecture_1_8`
 - [`OpenMath.Wei231017337Conj15`](lean/OpenMath/Wei231017337Conj15.lean): `refutes_wei_conjecture_1_5_witness`, `not_wei_conjecture_1_5`
@@ -297,6 +301,7 @@ All 38 formalizations imported in [`lean/OpenMath.lean`](lean/OpenMath.lean) com
 - [`OpenMath.JuknaIndClique`](lean/OpenMath/JuknaIndClique.lean): `theorem1_monotone_projection_equiv`, `corollary1_reduction_clique_iff`, `corollary1_end_to_end_reduction`, `corollary2_disjoint_clique_pair_collision`, `corollary2_exists_cross_nonedge`
 - [`OpenMath.KptWronskianRoots`](lean/OpenMath/KptWronskianRoots.lean): `eval_wronskianPoly`, `family_counterexample`, `explicit_counterexample`, `not_kpt_section6_open_question`, `not_kpt_section6_open_question_polynomial`
 - [`OpenMath.NordstromRazborovConj1`](lean/OpenMath/NordstromRazborovConj1.lean): `corollary_m_eq_one`, `corollary_tarsi_k_eq_one`, `corollary_k_eq_two`, `corollary_general_bound`, `nordstrom_razborov_conjecture_1`
+- [`OpenMath.SzczeparaConj131`](lean/OpenMath/SzczeparaConj131.lean): `fixityCount_f'_mr`, `fixityCount_gap_mr`, `theorem1_seven_element_witness`, `szczepara_conjecture_131_false`, `theorem2_all_sizes_ge_7`
 
 ## Repository Layout
 
@@ -309,8 +314,8 @@ All 38 formalizations imported in [`lean/OpenMath.lean`](lean/OpenMath.lean) com
 │   ├── lake-manifest.json
 │   ├── lean-toolchain
 │   ├── OpenMath.lean
-│   └── OpenMath/        # 38 verified Lean 4 modules
-└── targets/             # 215 verified target directories
+│   └── OpenMath/        # 39 verified Lean 4 modules
+└── targets/             # 219 verified target directories
 ```
 
 Each target directory contains `TARGET.md`, `COUNTEREXAMPLE.md` or `PROOF.md`, `AUDIT.md`, `verify.py`, and `notes/` (independent checker script and report, audit helper/ruling notes where applicable, and Gate 2/3 novelty receipts).
