@@ -1,6 +1,6 @@
 # Open Math — Verified Results
 
-This repository contains **220 verified mathematical results** and their verification artifacts (exact-arithmetic Python verifiers, independent adversarial audit and novelty reports, and **39 Lean 4 formalizations**).
+This repository contains **220 verified mathematical results** and their verification artifacts (exact-arithmetic Python verifiers, independent adversarial audit and novelty reports, and **40 Lean 4 formalizations**).
 
 > **Note:** Internal auditing, exact computation, and formalization of primary-source definitions do not constitute external peer review. See [`RESULTS.md`](RESULTS.md) and each target's `AUDIT.md` for full statements, scope, novelty receipts, and caveats.
 
@@ -252,7 +252,7 @@ for s in targets/*/notes/check-check-*.py; do
 done
 ```
 
-### 2. Lean 4 Formal Verification (39 Modules)
+### 2. Lean 4 Formal Verification (40 Modules)
 
 The Lean 4 project in [`lean/`](lean/) uses `leanprover/lean4:v4.36.0` and Mathlib `v4.36.0`:
 
@@ -262,7 +262,7 @@ lake exe cache get   # download prebuilt Mathlib oleans (recommended)
 lake build
 ```
 
-All 39 formalizations imported in [`lean/OpenMath.lean`](lean/OpenMath.lean) compile with zero `sorry` and depend only on the standard Lean axioms (`propext`, `Classical.choice`, `Quot.sound`):
+All 40 formalizations imported in [`lean/OpenMath.lean`](lean/OpenMath.lean) compile with zero `sorry` and depend only on the standard Lean axioms (`propext`, `Classical.choice`, `Quot.sound`):
 
 - [`OpenMath.Ferrero251116335Conj18`](lean/OpenMath/Ferrero251116335Conj18.lean): `refutes_conjecture_1_8_infinite_family`, `refutes_conjecture_1_8_circ12`, `not_ferrero_conjecture_1_8`
 - [`OpenMath.Wei231017337Conj15`](lean/OpenMath/Wei231017337Conj15.lean): `refutes_wei_conjecture_1_5_witness`, `not_wei_conjecture_1_5`
@@ -303,6 +303,7 @@ All 39 formalizations imported in [`lean/OpenMath.lean`](lean/OpenMath.lean) com
 - [`OpenMath.KptWronskianRoots`](lean/OpenMath/KptWronskianRoots.lean): `eval_wronskianPoly`, `family_counterexample`, `explicit_counterexample`, `not_kpt_section6_open_question`, `not_kpt_section6_open_question_polynomial`
 - [`OpenMath.NordstromRazborovConj1`](lean/OpenMath/NordstromRazborovConj1.lean): `corollary_m_eq_one`, `corollary_tarsi_k_eq_one`, `corollary_k_eq_two`, `corollary_general_bound`, `nordstrom_razborov_conjecture_1`
 - [`OpenMath.SzczeparaConj131`](lean/OpenMath/SzczeparaConj131.lean): `fixityCount_f'_mr`, `fixityCount_gap_mr`, `theorem1_seven_element_witness`, `szczepara_conjecture_131_false`, `theorem2_all_sizes_ge_7`
+- [`OpenMath.PalvolgyiLeafBalance`](lean/OpenMath/PalvolgyiLeafBalance.lean): `theorem1_Wm`, `theorem1_fn`, `corollary2_no_improvement_CP0`, `corollary2_no_improvement_CP1`, `corollary2_not_tendsto_one`
 
 ## Repository Layout
 
@@ -315,7 +316,7 @@ All 39 formalizations imported in [`lean/OpenMath.lean`](lean/OpenMath.lean) com
 │   ├── lake-manifest.json
 │   ├── lean-toolchain
 │   ├── OpenMath.lean
-│   └── OpenMath/        # 39 verified Lean 4 modules
+│   └── OpenMath/        # 40 verified Lean 4 modules
 └── targets/             # 220 verified target directories
 ```
 

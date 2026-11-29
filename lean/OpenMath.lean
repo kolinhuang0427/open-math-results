@@ -37,5 +37,6 @@ import OpenMath.JuknaIndClique
 import OpenMath.KptWronskianRoots
 import OpenMath.NordstromRazborovConj1
 import OpenMath.SzczeparaConj131
+import OpenMath.PalvolgyiLeafBalance
 
 -- Root module for OpenMath Lean 4 formalizations.
