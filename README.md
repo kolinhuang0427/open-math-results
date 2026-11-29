@@ -1,10 +1,10 @@
 # Open Math — Verified Results
 
-This repository contains **220 verified mathematical results** and their verification artifacts (exact-arithmetic Python verifiers, independent adversarial audit and novelty reports, and **40 Lean 4 formalizations**).
+This repository contains **224 verified mathematical results** and their verification artifacts (exact-arithmetic Python verifiers, independent adversarial audit and novelty reports, and **40 Lean 4 formalizations**).
 
 > **Note:** Internal auditing, exact computation, and formalization of primary-source definitions do not constitute external peer review. See [`RESULTS.md`](RESULTS.md) and each target's `AUDIT.md` for full statements, scope, novelty receipts, and caveats.
 
-## Summary of Results (220 Verified)
+## Summary of Results (224 Verified)
 
 | # | Target | Conjecture / Problem | Verdict | Independent Python Verifier | Lean 4 Formalization |
 |---|---|---|---|---|---|
@@ -228,6 +228,10 @@ This repository contains **220 verified mathematical results** and their verific
 | 218 | [`bauland-2004-isoimp-trichotomy`](targets/bauland-2004-isoimp-trichotomy/PROOF.md) | [targets/bauland-2004-isoimp-trichotomy/](targets/bauland-2004-isoimp-trichotomy/) | **Proved** (`audited`) | — | — |
 | 219 | [`hemaspaandra-1998-el2-join-closure`](targets/hemaspaandra-1998-el2-join-closure/PROOF.md) | [targets/hemaspaandra-1998-el2-join-closure/](targets/hemaspaandra-1998-el2-join-closure/) | **Proved** (`audited`) | — | — |
 | 220 | [`jukna-1005.1009-minrank`](targets/jukna-1005.1009-minrank/PROOF.md) | [targets/jukna-1005.1009-minrank/](targets/jukna-1005.1009-minrank/) | **Proved** (`audited`) | — | — |
+| 221 | [`cavalar-2611.23109-derand-sunflowers`](targets/cavalar-2611.23109-derand-sunflowers/PROOF.md) | [targets/cavalar-2611.23109-derand-sunflowers/](targets/cavalar-2611.23109-derand-sunflowers/) | **Proved** (`audited`) | [`check-check-2.py`](targets/cavalar-2611.23109-derand-sunflowers/notes/check-check-2.py) (stdlib) | — |
+| 222 | [`part-2611.01055-tseitin-threshold`](targets/part-2611.01055-tseitin-threshold/PROOF.md) | [targets/part-2611.01055-tseitin-threshold/](targets/part-2611.01055-tseitin-threshold/) | **Proved** (`audited`) | — | — |
+| 223 | [`lautemann-1998-qgrpun-bc-cfl`](targets/lautemann-1998-qgrpun-bc-cfl/PROOF.md) | [targets/lautemann-1998-qgrpun-bc-cfl/](targets/lautemann-1998-qgrpun-bc-cfl/) | **Proved** (`audited`) | — | — |
+| 224 | [`chandrasekaran-2611.07266-cubic-decomp`](targets/chandrasekaran-2611.07266-cubic-decomp/PROOF.md) | [targets/chandrasekaran-2611.07266-cubic-decomp/](targets/chandrasekaran-2611.07266-cubic-decomp/) | **Solved** (`audited`) | — | — |
 
 Full statements, proof summaries, novelty receipts, and caveats are recorded in [`RESULTS.md`](RESULTS.md) and each target's `TARGET.md` and `AUDIT.md`.
 
@@ -235,7 +239,7 @@ Full statements, proof summaries, novelty receipts, and caveats are recorded in 
 
 ### 1. Exact-Arithmetic Python Verifiers
 
-Every target directory includes both the finder's `verify.py` and an independent checker script under `notes/check-check-*.py` (136 of 220 independent checkers require Python 3.10+ standard library only; the remaining 64 use `sympy` and/or `mpmath`).
+Every target directory includes both the finder's `verify.py` and an independent checker script under `notes/check-check-*.py` (137 of 224 independent checkers require Python 3.10+ standard library only; the remaining 64 use `sympy` and/or `mpmath`).
 
 To run any single independent verifier:
 
@@ -243,7 +247,7 @@ To run any single independent verifier:
 python3 targets/<target-id>/notes/check-check-*.py
 ```
 
-To run all 220 independent verifiers:
+To run all 224 independent verifiers:
 
 ```bash
 for s in targets/*/notes/check-check-*.py; do
@@ -317,7 +321,7 @@ All 40 formalizations imported in [`lean/OpenMath.lean`](lean/OpenMath.lean) com
 │   ├── lean-toolchain
 │   ├── OpenMath.lean
 │   └── OpenMath/        # 40 verified Lean 4 modules
-└── targets/             # 220 verified target directories
+└── targets/             # 224 verified target directories
 ```
 
 Each target directory contains `TARGET.md`, `COUNTEREXAMPLE.md` or `PROOF.md`, `AUDIT.md`, `verify.py`, and `notes/` (independent checker script and report, audit helper/ruling notes where applicable, and Gate 2/3 novelty receipts).
