@@ -1,10 +1,10 @@
 # Open Math — Verified Results
 
-This repository contains **271 verified mathematical results** and their verification artifacts (exact-arithmetic Python verifiers, independent adversarial audit and novelty reports, and **48 Lean 4 formalizations**).
+This repository contains **280 verified mathematical results** and their verification artifacts (exact-arithmetic Python verifiers, independent adversarial audit and novelty reports, and **48 Lean 4 formalizations**).
 
 > **Note:** Internal auditing, exact computation, and formalization of primary-source definitions do not constitute external peer review. See [`RESULTS.md`](RESULTS.md) and each target's `AUDIT.md` for full statements, scope, novelty receipts, and caveats.
 
-## Summary of Results (271 Verified)
+## Summary of Results (280 Verified)
 
 | # | Target | Conjecture / Problem | Verdict | Independent Python Verifier | Lean 4 Formalization |
 |---|---|---|---|---|---|
@@ -272,6 +272,15 @@ This repository contains **271 verified mathematical results** and their verific
 | 262 | [`yamakami-2004-ph-immune-simple-oracle`](targets/yamakami-2004-ph-immune-simple-oracle/PROOF.md) | [targets/yamakami-2004-ph-immune-simple-oracle/](targets/yamakami-2004-ph-immune-simple-oracle/) | **Proved** (`audited`) | — | — |
 | 263 | [`rojas-0304100-padic-valuations`](targets/rojas-0304100-padic-valuations/PROOF.md) | [targets/rojas-0304100-padic-valuations/](targets/rojas-0304100-padic-valuations/) | **Proved** (`audited`) | — | — |
 | 264 | [`koiran-0907.5575-varying-binomial-pit`](targets/koiran-0907.5575-varying-binomial-pit/PROOF.md) | [targets/koiran-0907.5575-varying-binomial-pit/](targets/koiran-0907.5575-varying-binomial-pit/) | **Proved** (`audited`) | — | — |
+| 265 | [`garcia-marco-1607.05494-partial-deriv-dim`](targets/garcia-marco-1607.05494-partial-deriv-dim/PROOF.md) | [targets/garcia-marco-1607.05494-partial-deriv-dim/](targets/garcia-marco-1607.05494-partial-deriv-dim/) | **Proved** (`audited`) | — | — |
+| 266 | [`stewart-cs0112002-npsb-npsa-hierarchy`](targets/stewart-cs0112002-npsb-npsa-hierarchy/PROOF.md) | [targets/stewart-cs0112002-npsb-npsa-hierarchy/](targets/stewart-cs0112002-npsb-npsa-hierarchy/) | **Proved** (`audited`) | — | — |
+| 267 | [`gopalan-2006-sat-diameter-exponent`](targets/gopalan-2006-sat-diameter-exponent/PROOF.md) | [targets/gopalan-2006-sat-diameter-exponent/](targets/gopalan-2006-sat-diameter-exponent/) | **Proved** (`audited`) | — | — |
+| 268 | [`pighizzini-1208.2755-2nfa-reversal-hierarchy`](targets/pighizzini-1208.2755-2nfa-reversal-hierarchy/PROOF.md) | [targets/pighizzini-1208.2755-2nfa-reversal-hierarchy/](targets/pighizzini-1208.2755-2nfa-reversal-hierarchy/) | **Proved** (`audited`) | — | — |
+| 269 | [`grenet-1210.5879-char2-sdr`](targets/grenet-1210.5879-char2-sdr/PROOF.md) | [targets/grenet-1210.5879-char2-sdr/](targets/grenet-1210.5879-char2-sdr/) | **Proved** (`audited`) | — | — |
+| 270 | [`briquel-0902.2300-partial-permanent-many-one`](targets/briquel-0902.2300-partial-permanent-many-one/PROOF.md) | [targets/briquel-0902.2300-partial-permanent-many-one/](targets/briquel-0902.2300-partial-permanent-many-one/) | **Proved** (`audited`) | — | — |
+| 271 | [`borchert-1999-ep-union-oracle`](targets/borchert-1999-ep-union-oracle/PROOF.md) | [targets/borchert-1999-ep-union-oracle/](targets/borchert-1999-ep-union-oracle/) | **Proved** (`audited`) | — | — |
+| 272 | [`aehlig-2007-csnl-oracle-composition`](targets/aehlig-2007-csnl-oracle-composition/PROOF.md) | [targets/aehlig-2007-csnl-oracle-composition/](targets/aehlig-2007-csnl-oracle-composition/) | **Proved** (`audited`) | — | — |
+| 273 | [`faliszewski-cs0506082-psel-extended-low`](targets/faliszewski-cs0506082-psel-extended-low/PROOF.md) | [targets/faliszewski-cs0506082-psel-extended-low/](targets/faliszewski-cs0506082-psel-extended-low/) | **Proved** (`audited`) | — | — |
 
 Full statements, proof summaries, novelty receipts, and caveats are recorded in [`RESULTS.md`](RESULTS.md) and each target's `TARGET.md` and `AUDIT.md`.
 
@@ -279,7 +288,7 @@ Full statements, proof summaries, novelty receipts, and caveats are recorded in 
 
 ### 1. Exact-Arithmetic Python Verifiers
 
-Every target directory includes both the finder's `verify.py` and an independent checker script under `notes/check-check-*.py` (138 of 271 independent checkers require Python 3.10+ standard library only; the remaining 64 use `sympy` and/or `mpmath`).
+Every target directory includes both the finder's `verify.py` and an independent checker script under `notes/check-check-*.py` (138 of 280 independent checkers require Python 3.10+ standard library only; the remaining 64 use `sympy` and/or `mpmath`).
 
 To run any single independent verifier:
 
@@ -287,7 +296,7 @@ To run any single independent verifier:
 python3 targets/<target-id>/notes/check-check-*.py
 ```
 
-To run all 271 independent verifiers:
+To run all 280 independent verifiers:
 
 ```bash
 for s in targets/*/notes/check-check-*.py; do
@@ -368,7 +377,7 @@ All 48 formalizations imported in [`lean/OpenMath.lean`](lean/OpenMath.lean) com
 │   ├── lean-toolchain
 │   ├── OpenMath.lean
 │   └── OpenMath/        # 48 verified Lean 4 modules
-└── targets/             # 271 verified target directories
+└── targets/             # 280 verified target directories
 ```
 
 Each target directory contains `TARGET.md`, `COUNTEREXAMPLE.md` or `PROOF.md`, `AUDIT.md`, `verify.py`, and `notes/` (independent checker script and report, audit helper/ruling notes where applicable, and Gate 2/3 novelty receipts).
