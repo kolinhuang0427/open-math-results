@@ -46,5 +46,6 @@ import OpenMath.Khot2013ApproxResistSupport
 import OpenMath.Jukna2006UnboundedQuadratic
 import OpenMath.Agrawal2011DetImmanants
 import OpenMath.Jukna2013InPlaceXorGap
+import OpenMath.Jukna2015SchnorrCounting
 
 -- Root module for OpenMath Lean 4 formalizations.
