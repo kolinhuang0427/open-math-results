@@ -1,10 +1,10 @@
 # Open Math — Verified Results
 
-This repository contains **251 verified mathematical results** and their verification artifacts (exact-arithmetic Python verifiers, independent adversarial audit and novelty reports, and **43 Lean 4 formalizations**).
+This repository contains **252 verified mathematical results** and their verification artifacts (exact-arithmetic Python verifiers, independent adversarial audit and novelty reports, and **43 Lean 4 formalizations**).
 
 > **Note:** Internal auditing, exact computation, and formalization of primary-source definitions do not constitute external peer review. See [`RESULTS.md`](RESULTS.md) and each target's `AUDIT.md` for full statements, scope, novelty receipts, and caveats.
 
-## Summary of Results (251 Verified)
+## Summary of Results (252 Verified)
 
 | # | Target | Conjecture / Problem | Verdict | Independent Python Verifier | Lean 4 Formalization |
 |---|---|---|---|---|---|
@@ -259,6 +259,7 @@ This repository contains **251 verified mathematical results** and their verific
 | 249 | [`burgisser-1511.02927-kronecker-monoid-holes`](targets/burgisser-1511.02927-kronecker-monoid-holes/PROOF.md) | [targets/burgisser-1511.02927-kronecker-monoid-holes/](targets/burgisser-1511.02927-kronecker-monoid-holes/) | **Proved** (`audited`) | — | — |
 | 250 | [`jukna-1502.01865-schnorr-counting`](targets/jukna-1502.01865-schnorr-counting/PROOF.md) | [targets/jukna-1502.01865-schnorr-counting/](targets/jukna-1502.01865-schnorr-counting/) | **Proved** (`audited`) | — | — |
 | 251 | [`hemaspaandra-cs0410021-reconstruction-complexity`](targets/hemaspaandra-cs0410021-reconstruction-complexity/PROOF.md) | [targets/hemaspaandra-cs0410021-reconstruction-complexity/](targets/hemaspaandra-cs0410021-reconstruction-complexity/) | **Proved** (`audited`) | — | — |
+| 252 | [`fortnow-2009-cf-ker-peq-oracle`](targets/fortnow-2009-cf-ker-peq-oracle/PROOF.md) | [targets/fortnow-2009-cf-ker-peq-oracle/](targets/fortnow-2009-cf-ker-peq-oracle/) | **Proved** (`audited`) | — | — |
 
 Full statements, proof summaries, novelty receipts, and caveats are recorded in [`RESULTS.md`](RESULTS.md) and each target's `TARGET.md` and `AUDIT.md`.
 
@@ -266,7 +267,7 @@ Full statements, proof summaries, novelty receipts, and caveats are recorded in 
 
 ### 1. Exact-Arithmetic Python Verifiers
 
-Every target directory includes both the finder's `verify.py` and an independent checker script under `notes/check-check-*.py` (138 of 251 independent checkers require Python 3.10+ standard library only; the remaining 64 use `sympy` and/or `mpmath`).
+Every target directory includes both the finder's `verify.py` and an independent checker script under `notes/check-check-*.py` (138 of 252 independent checkers require Python 3.10+ standard library only; the remaining 64 use `sympy` and/or `mpmath`).
 
 To run any single independent verifier:
 
@@ -274,7 +275,7 @@ To run any single independent verifier:
 python3 targets/<target-id>/notes/check-check-*.py
 ```
 
-To run all 251 independent verifiers:
+To run all 252 independent verifiers:
 
 ```bash
 for s in targets/*/notes/check-check-*.py; do
@@ -351,7 +352,7 @@ All 43 formalizations imported in [`lean/OpenMath.lean`](lean/OpenMath.lean) com
 │   ├── lean-toolchain
 │   ├── OpenMath.lean
 │   └── OpenMath/        # 43 verified Lean 4 modules
-└── targets/             # 251 verified target directories
+└── targets/             # 252 verified target directories
 ```
 
 Each target directory contains `TARGET.md`, `COUNTEREXAMPLE.md` or `PROOF.md`, `AUDIT.md`, `verify.py`, and `notes/` (independent checker script and report, audit helper/ruling notes where applicable, and Gate 2/3 novelty receipts).
