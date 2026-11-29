@@ -1,10 +1,10 @@
 # Open Math — Verified Results
 
-This repository contains **224 verified mathematical results** and their verification artifacts (exact-arithmetic Python verifiers, independent adversarial audit and novelty reports, and **40 Lean 4 formalizations**).
+This repository contains **236 verified mathematical results** and their verification artifacts (exact-arithmetic Python verifiers, independent adversarial audit and novelty reports, and **41 Lean 4 formalizations**).
 
 > **Note:** Internal auditing, exact computation, and formalization of primary-source definitions do not constitute external peer review. See [`RESULTS.md`](RESULTS.md) and each target's `AUDIT.md` for full statements, scope, novelty receipts, and caveats.
 
-## Summary of Results (224 Verified)
+## Summary of Results (236 Verified)
 
 | # | Target | Conjecture / Problem | Verdict | Independent Python Verifier | Lean 4 Formalization |
 |---|---|---|---|---|---|
@@ -232,6 +232,18 @@ This repository contains **224 verified mathematical results** and their verific
 | 222 | [`part-2611.01055-tseitin-threshold`](targets/part-2611.01055-tseitin-threshold/PROOF.md) | [targets/part-2611.01055-tseitin-threshold/](targets/part-2611.01055-tseitin-threshold/) | **Proved** (`audited`) | — | — |
 | 223 | [`lautemann-1998-qgrpun-bc-cfl`](targets/lautemann-1998-qgrpun-bc-cfl/PROOF.md) | [targets/lautemann-1998-qgrpun-bc-cfl/](targets/lautemann-1998-qgrpun-bc-cfl/) | **Proved** (`audited`) | — | — |
 | 224 | [`chandrasekaran-2611.07266-cubic-decomp`](targets/chandrasekaran-2611.07266-cubic-decomp/PROOF.md) | [targets/chandrasekaran-2611.07266-cubic-decomp/](targets/chandrasekaran-2611.07266-cubic-decomp/) | **Solved** (`audited`) | — | — |
+| 225 | [`kjelstrom-2611.04381-approx-member`](targets/kjelstrom-2611.04381-approx-member/PROOF.md) | [targets/kjelstrom-2611.04381-approx-member/](targets/kjelstrom-2611.04381-approx-member/) | **Proved** (`audited`) | — | — |
+| 226 | [`krajicek-1509.03048-gamma-subst`](targets/krajicek-1509.03048-gamma-subst/PROOF.md) | [targets/krajicek-1509.03048-gamma-subst/](targets/krajicek-1509.03048-gamma-subst/) | **No (Negative)** (`audited`) | — | — |
+| 227 | [`balaji-1510.08267-node-query-hereditary`](targets/balaji-1510.08267-node-query-hereditary/COUNTEREXAMPLE.md) | [targets/balaji-1510.08267-node-query-hereditary/](targets/balaji-1510.08267-node-query-hereditary/) | **False** (`audited`) | — | — |
+| 228 | [`yianni-2611.30887-explicit-robust`](targets/yianni-2611.30887-explicit-robust/PROOF.md) | [targets/yianni-2611.30887-explicit-robust/](targets/yianni-2611.30887-explicit-robust/) | **Proved** (`audited`) | [`check-check-2.py`](targets/yianni-2611.30887-explicit-robust/notes/check-check-2.py) (stdlib) | — |
+| 229 | [`li-1312.6242-mat2-lb`](targets/li-1312.6242-mat2-lb/PROOF.md) | [targets/li-1312.6242-mat2-lb/](targets/li-1312.6242-mat2-lb/) | **Proved** (`audited`) | — | — |
+| 230 | [`dershowitz-0707.4255-promise-disjointness`](targets/dershowitz-0707.4255-promise-disjointness/PROOF.md) | [targets/dershowitz-0707.4255-promise-disjointness/](targets/dershowitz-0707.4255-promise-disjointness/) | **Proved** (`audited`) | — | — |
+| 231 | [`buhrman-1999-pnp1-ph-in-pp`](targets/buhrman-1999-pnp1-ph-in-pp/PROOF.md) | [targets/buhrman-1999-pnp1-ph-in-pp/](targets/buhrman-1999-pnp1-ph-in-pp/) | **Proved** (`audited`) | — | — |
+| 232 | [`kintali-1011.3840-positive-balanced-nl`](targets/kintali-1011.3840-positive-balanced-nl/PROOF.md) | [targets/kintali-1011.3840-positive-balanced-nl/](targets/kintali-1011.3840-positive-balanced-nl/) | **Proved** (`audited`) | — | — |
+| 233 | [`alexeev-1102.0072-nonabelian-grouptensor`](targets/alexeev-1102.0072-nonabelian-grouptensor/PROOF.md) | [targets/alexeev-1102.0072-nonabelian-grouptensor/](targets/alexeev-1102.0072-nonabelian-grouptensor/) | **Proved** (`audited`) | — | — |
+| 234 | [`cook-1208.2721-unstructured-lipschitz`](targets/cook-1208.2721-unstructured-lipschitz/PROOF.md) | [targets/cook-1208.2721-unstructured-lipschitz/](targets/cook-1208.2721-unstructured-lipschitz/) | **Proved** (`audited`) | — | — |
+| 235 | [`galesi-2015-cp2-space-lb`](targets/galesi-2015-cp2-space-lb/PROOF.md) | [targets/galesi-2015-cp2-space-lb/](targets/galesi-2015-cp2-space-lb/) | **Proved** (`audited`) | — | — |
+| 236 | [`valiant-1992-depth3-cyclic-shifts`](targets/valiant-1992-depth3-cyclic-shifts/PROOF.md) | [targets/valiant-1992-depth3-cyclic-shifts/](targets/valiant-1992-depth3-cyclic-shifts/) | **Proved** (`audited`) | — | — |
 
 Full statements, proof summaries, novelty receipts, and caveats are recorded in [`RESULTS.md`](RESULTS.md) and each target's `TARGET.md` and `AUDIT.md`.
 
@@ -239,7 +251,7 @@ Full statements, proof summaries, novelty receipts, and caveats are recorded in 
 
 ### 1. Exact-Arithmetic Python Verifiers
 
-Every target directory includes both the finder's `verify.py` and an independent checker script under `notes/check-check-*.py` (137 of 224 independent checkers require Python 3.10+ standard library only; the remaining 64 use `sympy` and/or `mpmath`).
+Every target directory includes both the finder's `verify.py` and an independent checker script under `notes/check-check-*.py` (138 of 236 independent checkers require Python 3.10+ standard library only; the remaining 64 use `sympy` and/or `mpmath`).
 
 To run any single independent verifier:
 
@@ -247,7 +259,7 @@ To run any single independent verifier:
 python3 targets/<target-id>/notes/check-check-*.py
 ```
 
-To run all 224 independent verifiers:
+To run all 236 independent verifiers:
 
 ```bash
 for s in targets/*/notes/check-check-*.py; do
@@ -256,7 +268,7 @@ for s in targets/*/notes/check-check-*.py; do
 done
 ```
 
-### 2. Lean 4 Formal Verification (40 Modules)
+### 2. Lean 4 Formal Verification (41 Modules)
 
 The Lean 4 project in [`lean/`](lean/) uses `leanprover/lean4:v4.36.0` and Mathlib `v4.36.0`:
 
@@ -266,7 +278,7 @@ lake exe cache get   # download prebuilt Mathlib oleans (recommended)
 lake build
 ```
 
-All 40 formalizations imported in [`lean/OpenMath.lean`](lean/OpenMath.lean) compile with zero `sorry` and depend only on the standard Lean axioms (`propext`, `Classical.choice`, `Quot.sound`):
+All 41 formalizations imported in [`lean/OpenMath.lean`](lean/OpenMath.lean) compile with zero `sorry` and depend only on the standard Lean axioms (`propext`, `Classical.choice`, `Quot.sound`):
 
 - [`OpenMath.Ferrero251116335Conj18`](lean/OpenMath/Ferrero251116335Conj18.lean): `refutes_conjecture_1_8_infinite_family`, `refutes_conjecture_1_8_circ12`, `not_ferrero_conjecture_1_8`
 - [`OpenMath.Wei231017337Conj15`](lean/OpenMath/Wei231017337Conj15.lean): `refutes_wei_conjecture_1_5_witness`, `not_wei_conjecture_1_5`
@@ -308,6 +320,7 @@ All 40 formalizations imported in [`lean/OpenMath.lean`](lean/OpenMath.lean) com
 - [`OpenMath.NordstromRazborovConj1`](lean/OpenMath/NordstromRazborovConj1.lean): `corollary_m_eq_one`, `corollary_tarsi_k_eq_one`, `corollary_k_eq_two`, `corollary_general_bound`, `nordstrom_razborov_conjecture_1`
 - [`OpenMath.SzczeparaConj131`](lean/OpenMath/SzczeparaConj131.lean): `fixityCount_f'_mr`, `fixityCount_gap_mr`, `theorem1_seven_element_witness`, `szczepara_conjecture_131_false`, `theorem2_all_sizes_ge_7`
 - [`OpenMath.PalvolgyiLeafBalance`](lean/OpenMath/PalvolgyiLeafBalance.lean): `theorem1_Wm`, `theorem1_fn`, `corollary2_no_improvement_CP0`, `corollary2_no_improvement_CP1`, `corollary2_not_tendsto_one`
+- [`OpenMath.JuknaSchnitgerMinRank`](lean/OpenMath/JuknaSchnitgerMinRank.lean): `theorem3_1_poly_gap`, `theorem3_2_sqrt_log_gap`, `theorem3_3_conditional_near_linear`, `fourierLP_le_two_pow_div_opt`, `prop4_fourier_lp_collapse`
 
 ## Repository Layout
 
@@ -320,8 +333,8 @@ All 40 formalizations imported in [`lean/OpenMath.lean`](lean/OpenMath.lean) com
 │   ├── lake-manifest.json
 │   ├── lean-toolchain
 │   ├── OpenMath.lean
-│   └── OpenMath/        # 40 verified Lean 4 modules
-└── targets/             # 224 verified target directories
+│   └── OpenMath/        # 41 verified Lean 4 modules
+└── targets/             # 236 verified target directories
 ```
 
 Each target directory contains `TARGET.md`, `COUNTEREXAMPLE.md` or `PROOF.md`, `AUDIT.md`, `verify.py`, and `notes/` (independent checker script and report, audit helper/ruling notes where applicable, and Gate 2/3 novelty receipts).

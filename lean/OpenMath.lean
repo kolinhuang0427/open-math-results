@@ -38,5 +38,6 @@ import OpenMath.KptWronskianRoots
 import OpenMath.NordstromRazborovConj1
 import OpenMath.SzczeparaConj131
 import OpenMath.PalvolgyiLeafBalance
+import OpenMath.JuknaSchnitgerMinRank
 
 -- Root module for OpenMath Lean 4 formalizations.
