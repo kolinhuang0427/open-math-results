@@ -43,5 +43,8 @@ import OpenMath.Lautemann1998QgrpunBcCfl
 import OpenMath.Valiant1992Depth3Permutations
 import OpenMath.Balaji2015NodeQueryHereditary
 import OpenMath.Khot2013ApproxResistSupport
+import OpenMath.Jukna2006UnboundedQuadratic
+import OpenMath.Agrawal2011DetImmanants
+import OpenMath.Jukna2013InPlaceXorGap
 
 -- Root module for OpenMath Lean 4 formalizations.

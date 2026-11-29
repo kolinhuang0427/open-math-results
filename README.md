@@ -1,10 +1,10 @@
 # Open Math — Verified Results
 
-This repository contains **264 verified mathematical results** and their verification artifacts (exact-arithmetic Python verifiers, independent adversarial audit and novelty reports, and **45 Lean 4 formalizations**).
+This repository contains **271 verified mathematical results** and their verification artifacts (exact-arithmetic Python verifiers, independent adversarial audit and novelty reports, and **48 Lean 4 formalizations**).
 
 > **Note:** Internal auditing, exact computation, and formalization of primary-source definitions do not constitute external peer review. See [`RESULTS.md`](RESULTS.md) and each target's `AUDIT.md` for full statements, scope, novelty receipts, and caveats.
 
-## Summary of Results (264 Verified)
+## Summary of Results (271 Verified)
 
 | # | Target | Conjecture / Problem | Verdict | Independent Python Verifier | Lean 4 Formalization |
 |---|---|---|---|---|---|
@@ -279,7 +279,7 @@ Full statements, proof summaries, novelty receipts, and caveats are recorded in 
 
 ### 1. Exact-Arithmetic Python Verifiers
 
-Every target directory includes both the finder's `verify.py` and an independent checker script under `notes/check-check-*.py` (138 of 264 independent checkers require Python 3.10+ standard library only; the remaining 64 use `sympy` and/or `mpmath`).
+Every target directory includes both the finder's `verify.py` and an independent checker script under `notes/check-check-*.py` (138 of 271 independent checkers require Python 3.10+ standard library only; the remaining 64 use `sympy` and/or `mpmath`).
 
 To run any single independent verifier:
 
@@ -287,7 +287,7 @@ To run any single independent verifier:
 python3 targets/<target-id>/notes/check-check-*.py
 ```
 
-To run all 264 independent verifiers:
+To run all 271 independent verifiers:
 
 ```bash
 for s in targets/*/notes/check-check-*.py; do
@@ -296,7 +296,7 @@ for s in targets/*/notes/check-check-*.py; do
 done
 ```
 
-### 2. Lean 4 Formal Verification (45 Modules)
+### 2. Lean 4 Formal Verification (48 Modules)
 
 The Lean 4 project in [`lean/`](lean/) uses `leanprover/lean4:v4.36.0` and Mathlib `v4.36.0`:
 
@@ -306,7 +306,7 @@ lake exe cache get   # download prebuilt Mathlib oleans (recommended)
 lake build
 ```
 
-All 45 formalizations imported in [`lean/OpenMath.lean`](lean/OpenMath.lean) compile with zero `sorry` and depend only on the standard Lean axioms (`propext`, `Classical.choice`, `Quot.sound`):
+All 48 formalizations imported in [`lean/OpenMath.lean`](lean/OpenMath.lean) compile with zero `sorry` and depend only on the standard Lean axioms (`propext`, `Classical.choice`, `Quot.sound`):
 
 - [`OpenMath.Ferrero251116335Conj18`](lean/OpenMath/Ferrero251116335Conj18.lean): `refutes_conjecture_1_8_infinite_family`, `refutes_conjecture_1_8_circ12`, `not_ferrero_conjecture_1_8`
 - [`OpenMath.Wei231017337Conj15`](lean/OpenMath/Wei231017337Conj15.lean): `refutes_wei_conjecture_1_5_witness`, `not_wei_conjecture_1_5`
@@ -353,6 +353,8 @@ All 45 formalizations imported in [`lean/OpenMath.lean`](lean/OpenMath.lean) com
 - [`OpenMath.Valiant1992Depth3Permutations`](lean/OpenMath/Valiant1992Depth3Permutations.lean): `valiant_1992_conjecture1_boolean`, `theorem2_degree4`, `theorem3_sparse_3n`, `theorem4_general_average_degree`, `small_n_counterexamples`
 - [`OpenMath.Balaji2015NodeQueryHereditary`](lean/OpenMath/Balaji2015NodeQueryHereditary.lean): `propP_isHereditary`, `main_theorem_log_sq`, `refutation_question1`
 - [`OpenMath.Khot2013ApproxResistSupport`](lean/OpenMath/Khot2013ApproxResistSupport.lean): `theorem1_refutes_one_point_sufficiency`, `corollary1_all_arities_ge_6`, `proposition1_f6_not_in_FPart`, `proposition2_ah_example_8_7`, `proposition3_glst_plus`
+- [`OpenMath.Agrawal2011DetImmanants`](lean/OpenMath/Agrawal2011DetImmanants.lean): `theorem2_jacobian_det_zero_any_ring_and_projection`, `counterexample_3_4_4_4`, `counterexample_3_3_3_3_3`, `counterexample_2_2_4_16_256`, `refutation_minor_conjecture`
+- [`OpenMath.Jukna2013InPlaceXorGap`](lean/OpenMath/Jukna2013InPlaceXorGap.lean): `lemma1_cycle_properties`, `lemma2_general_xor_complexity`, `theorem3_inplace_xor_complexity`, `theorem4_explicit_separation`, `affirmative_jukna_sergeev_followup`
 
 ## Repository Layout
 
@@ -365,8 +367,8 @@ All 45 formalizations imported in [`lean/OpenMath.lean`](lean/OpenMath.lean) com
 │   ├── lake-manifest.json
 │   ├── lean-toolchain
 │   ├── OpenMath.lean
-│   └── OpenMath/        # 45 verified Lean 4 modules
-└── targets/             # 264 verified target directories
+│   └── OpenMath/        # 48 verified Lean 4 modules
+└── targets/             # 271 verified target directories
 ```
 
 Each target directory contains `TARGET.md`, `COUNTEREXAMPLE.md` or `PROOF.md`, `AUDIT.md`, `verify.py`, and `notes/` (independent checker script and report, audit helper/ruling notes where applicable, and Gate 2/3 novelty receipts).

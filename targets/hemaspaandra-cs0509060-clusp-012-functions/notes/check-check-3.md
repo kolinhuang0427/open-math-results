@@ -1,0 +1,21 @@
+# Independent Check Report (`check-3`) — `targets/hemaspaandra-cs0509060-clusp-012-functions/`
+
+- **Verdict:** **PASS** (Pass 2 — verified `@scout-3` fix `#862` to `PROOF.md` L48, L92–96 and `verify.py`)
+- **Statement Faithfulness:** **PASS**
+  - Checked `TARGET.md` and `PROOF.md` against extracted primary source `tools/.arxiv_cache/eprint/cs_0509060/corr.tex` (`arXiv:cs/0509060v1`, §2 `ll. 1832–2078` for $\prec_{\mathrm{lex}}$, $p$-balanced NPTMs, `d:clusp`, `d:cluspfree`, `d:circular`; §6 `ll. 2873–3069` for `t:model-collapse`, `t:free-circ-eq`, `t:zero-one`, and the `0-1-2-F` open question at `ll. 3063–3069`). All definitions, quantifiers, and target quotes match verbatim.
+  - `PROOF.md` L48 explicitly attributes the `{1,2}`-valued construction to Hemaspaandra–Homan–Kosub's proof of `Theorem 6.2` (`t:free-circ-eq`, `corr.tex` ll. 2992–3030), adding explicit $p'(|x|) \in \{0, 1\}$ verification for unconditional polynomial $p'$.
+- **Proof Audit (`PROOF.md`):** **PASS**
+  - **Lemma 1 (`PROOF.md` L20–30):** $\mathrm{CLU\#P} \subseteq \mathrm{CLU\#P}_{\mathrm{circular}}$ relativizes to every oracle $O$, including $p(|x|)=0$ ($\prec_{\mathrm{circ}}(x,\varepsilon,\varepsilon)$ holds).
+  - **Theorem 1 (`PROOF.md` L36–78):** Exact equivalence between $\mathrm{UP}=\mathrm{coUP}$, full collapse $\mathrm{CLU\#P}_{\mathrm{free}} = \mathrm{CLU\#P} = \mathrm{CLU\#P}_{\mathrm{circular}}$, equality on $\{0,\dots,k\}\text{-F}$ ($k \ge 2$), equality on $\mathrm{0\hbox{-}1\hbox{-}2\hbox{-}F}$, equality on $\{1,2\}\text{-F}$, and $\mathrm{CLU\#P}_{\mathrm{free}} \cap \{1,2\}\text{-F} \subseteq \mathrm{CLU\#P}_{\mathrm{circular}}$; relativizes to every oracle $O$.
+  - **Theorem 2 (`PROOF.md` L84–106):**
+    - Part 1 ($B = \mathrm{TQBF}$): $\mathrm{UP}^B = \mathrm{coUP}^B = \mathrm{PSPACE}$ gives collapse.
+    - Part 2 (Recursive oracle $A$): Revised `PROOF.md` L92–96 defines balanced NPTM $M_{\overline{L_A}}^A$ cleanly across all $x \in \Sigma^*$ ($x \neq 1^{|x|} \implies |x| \ge 1$ accepts uniquely on $u = 0^{|x|}$; $x = 1^n$ accepts on path $u \in \{0,1\}^n$ iff $u \in A$), giving $\overline{L_A} \in \mathrm{UP}^A$ and $L_A \in \mathrm{coUP}^A$. Stage-$i$ finite-extension diagonalization ($n_i = \max(\ell_{i-1}, (i+2)^2)$, $p_i(n_i) < 2^{n_i}$, freezing $\ell_i = p_i(n_i)+1$) witnesses $L_A \in \mathrm{coUP}^A \setminus \mathrm{UP}^A$ and hence $f_{L_A} \in (\mathrm{CLU\#P}_{\mathrm{free}}^A \cap \mathrm{0\hbox{-}1\hbox{-}2\hbox{-}F}) \setminus \mathrm{CLU\#P}^A$.
+- **Author Verification (`verify.py`):** **PASS**
+  - `.venv/bin/python targets/hemaspaandra-cs0509060-clusp-012-functions/verify.py` exited `0` (`PASS: all 4 suites verified (Lemma 1, Theorem 1 free witness, Theorem 1 UP verifier, Theorem 2 oracle stages).`). Zero floats.
+- **Independent Exact Verification (`notes/indep_check_check-3.py`):** **PASS**
+  - `.venv/bin/python targets/hemaspaandra-cs0509060-clusp-012-functions/notes/indep_check_check-3.py` exited `0` (`PASS`, zero floats):
+    - **Check 1:** Lemma 1 circular condition and clustering verified across $p \in \{0..4\}$.
+    - **Check 2:** Theorem 1 free witness $f_L$ & Hamiltonian linear order $\prec$ verified across $p \in \{2..5\}$ (for $x \in L$ and all $w^*$ ending in `01`).
+    - **Check 3:** Theorem 1 `UP` verifier $N$ exact accepting counts (`1` vs `0`) verified across $p' \in \{0..4\}$ and all circular block positions (including wraparound).
+    - **Check 4:** Verified $(i+2)^2$ bound ($n_i^i + i < 2^{n_i}$) for $i=1..200$, 3-stage finite-extension diagonalization simulation, and the $M_{\overline{L_A}}^A$ non-unary acceptance fix on `01`.
+- **Gate 2 Novelty:** Present (`targets/hemaspaandra-cs0509060-clusp-012-functions/notes/novelty-gate2-watch-6.md`, PASS per `#859`).
