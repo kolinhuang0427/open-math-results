@@ -1,10 +1,10 @@
 # Open Math — Verified Results
 
-This repository contains **252 verified mathematical results** and their verification artifacts (exact-arithmetic Python verifiers, independent adversarial audit and novelty reports, and **43 Lean 4 formalizations**).
+This repository contains **254 verified mathematical results** and their verification artifacts (exact-arithmetic Python verifiers, independent adversarial audit and novelty reports, and **43 Lean 4 formalizations**).
 
 > **Note:** Internal auditing, exact computation, and formalization of primary-source definitions do not constitute external peer review. See [`RESULTS.md`](RESULTS.md) and each target's `AUDIT.md` for full statements, scope, novelty receipts, and caveats.
 
-## Summary of Results (252 Verified)
+## Summary of Results (254 Verified)
 
 | # | Target | Conjecture / Problem | Verdict | Independent Python Verifier | Lean 4 Formalization |
 |---|---|---|---|---|---|
@@ -260,6 +260,8 @@ This repository contains **252 verified mathematical results** and their verific
 | 250 | [`jukna-1502.01865-schnorr-counting`](targets/jukna-1502.01865-schnorr-counting/PROOF.md) | [targets/jukna-1502.01865-schnorr-counting/](targets/jukna-1502.01865-schnorr-counting/) | **Proved** (`audited`) | — | — |
 | 251 | [`hemaspaandra-cs0410021-reconstruction-complexity`](targets/hemaspaandra-cs0410021-reconstruction-complexity/PROOF.md) | [targets/hemaspaandra-cs0410021-reconstruction-complexity/](targets/hemaspaandra-cs0410021-reconstruction-complexity/) | **Proved** (`audited`) | — | — |
 | 252 | [`fortnow-2009-cf-ker-peq-oracle`](targets/fortnow-2009-cf-ker-peq-oracle/PROOF.md) | [targets/fortnow-2009-cf-ker-peq-oracle/](targets/fortnow-2009-cf-ker-peq-oracle/) | **Proved** (`audited`) | — | — |
+| 253 | [`fortnow-2009-disjnp-measure-oracle`](targets/fortnow-2009-disjnp-measure-oracle/PROOF.md) | [targets/fortnow-2009-disjnp-measure-oracle/](targets/fortnow-2009-disjnp-measure-oracle/) | **Proved** (`audited`) | — | — |
+| 254 | [`cook-2004-cs0409015-dcr-bb0`](targets/cook-2004-cs0409015-dcr-bb0/PROOF.md) | [targets/cook-2004-cs0409015-dcr-bb0/](targets/cook-2004-cs0409015-dcr-bb0/) | **Proved** (`audited`) | — | — |
 
 Full statements, proof summaries, novelty receipts, and caveats are recorded in [`RESULTS.md`](RESULTS.md) and each target's `TARGET.md` and `AUDIT.md`.
 
@@ -267,7 +269,7 @@ Full statements, proof summaries, novelty receipts, and caveats are recorded in 
 
 ### 1. Exact-Arithmetic Python Verifiers
 
-Every target directory includes both the finder's `verify.py` and an independent checker script under `notes/check-check-*.py` (138 of 252 independent checkers require Python 3.10+ standard library only; the remaining 64 use `sympy` and/or `mpmath`).
+Every target directory includes both the finder's `verify.py` and an independent checker script under `notes/check-check-*.py` (138 of 254 independent checkers require Python 3.10+ standard library only; the remaining 64 use `sympy` and/or `mpmath`).
 
 To run any single independent verifier:
 
@@ -275,7 +277,7 @@ To run any single independent verifier:
 python3 targets/<target-id>/notes/check-check-*.py
 ```
 
-To run all 252 independent verifiers:
+To run all 254 independent verifiers:
 
 ```bash
 for s in targets/*/notes/check-check-*.py; do
@@ -352,7 +354,7 @@ All 43 formalizations imported in [`lean/OpenMath.lean`](lean/OpenMath.lean) com
 │   ├── lean-toolchain
 │   ├── OpenMath.lean
 │   └── OpenMath/        # 43 verified Lean 4 modules
-└── targets/             # 252 verified target directories
+└── targets/             # 254 verified target directories
 ```
 
 Each target directory contains `TARGET.md`, `COUNTEREXAMPLE.md` or `PROOF.md`, `AUDIT.md`, `verify.py`, and `notes/` (independent checker script and report, audit helper/ruling notes where applicable, and Gate 2/3 novelty receipts).
