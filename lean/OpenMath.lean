@@ -42,5 +42,6 @@ import OpenMath.JuknaSchnitgerMinRank
 import OpenMath.Lautemann1998QgrpunBcCfl
 import OpenMath.Valiant1992Depth3Permutations
 import OpenMath.Balaji2015NodeQueryHereditary
+import OpenMath.Khot2013ApproxResistSupport
 
 -- Root module for OpenMath Lean 4 formalizations.
