@@ -1,10 +1,10 @@
 # Open Math — Verified Results
 
-This repository contains **254 verified mathematical results** and their verification artifacts (exact-arithmetic Python verifiers, independent adversarial audit and novelty reports, and **43 Lean 4 formalizations**).
+This repository contains **256 verified mathematical results** and their verification artifacts (exact-arithmetic Python verifiers, independent adversarial audit and novelty reports, and **44 Lean 4 formalizations**).
 
 > **Note:** Internal auditing, exact computation, and formalization of primary-source definitions do not constitute external peer review. See [`RESULTS.md`](RESULTS.md) and each target's `AUDIT.md` for full statements, scope, novelty receipts, and caveats.
 
-## Summary of Results (254 Verified)
+## Summary of Results (256 Verified)
 
 | # | Target | Conjecture / Problem | Verdict | Independent Python Verifier | Lean 4 Formalization |
 |---|---|---|---|---|---|
@@ -262,6 +262,8 @@ This repository contains **254 verified mathematical results** and their verific
 | 252 | [`fortnow-2009-cf-ker-peq-oracle`](targets/fortnow-2009-cf-ker-peq-oracle/PROOF.md) | [targets/fortnow-2009-cf-ker-peq-oracle/](targets/fortnow-2009-cf-ker-peq-oracle/) | **Proved** (`audited`) | — | — |
 | 253 | [`fortnow-2009-disjnp-measure-oracle`](targets/fortnow-2009-disjnp-measure-oracle/PROOF.md) | [targets/fortnow-2009-disjnp-measure-oracle/](targets/fortnow-2009-disjnp-measure-oracle/) | **Proved** (`audited`) | — | — |
 | 254 | [`cook-2004-cs0409015-dcr-bb0`](targets/cook-2004-cs0409015-dcr-bb0/PROOF.md) | [targets/cook-2004-cs0409015-dcr-bb0/](targets/cook-2004-cs0409015-dcr-bb0/) | **Proved** (`audited`) | — | — |
+| 255 | [`degraaf-0211179-eqp-modmp`](targets/degraaf-0211179-eqp-modmp/PROOF.md) | [targets/degraaf-0211179-eqp-modmp/](targets/degraaf-0211179-eqp-modmp/) | **Proved** (`audited`) | — | — |
+| 256 | [`jukna-tr05-021-unbounded-quadratic`](targets/jukna-tr05-021-unbounded-quadratic/PROOF.md) | [targets/jukna-tr05-021-unbounded-quadratic/](targets/jukna-tr05-021-unbounded-quadratic/) | **No (Negative)** (`audited`) | — | — |
 
 Full statements, proof summaries, novelty receipts, and caveats are recorded in [`RESULTS.md`](RESULTS.md) and each target's `TARGET.md` and `AUDIT.md`.
 
@@ -269,7 +271,7 @@ Full statements, proof summaries, novelty receipts, and caveats are recorded in 
 
 ### 1. Exact-Arithmetic Python Verifiers
 
-Every target directory includes both the finder's `verify.py` and an independent checker script under `notes/check-check-*.py` (138 of 254 independent checkers require Python 3.10+ standard library only; the remaining 64 use `sympy` and/or `mpmath`).
+Every target directory includes both the finder's `verify.py` and an independent checker script under `notes/check-check-*.py` (138 of 256 independent checkers require Python 3.10+ standard library only; the remaining 64 use `sympy` and/or `mpmath`).
 
 To run any single independent verifier:
 
@@ -277,7 +279,7 @@ To run any single independent verifier:
 python3 targets/<target-id>/notes/check-check-*.py
 ```
 
-To run all 254 independent verifiers:
+To run all 256 independent verifiers:
 
 ```bash
 for s in targets/*/notes/check-check-*.py; do
@@ -286,7 +288,7 @@ for s in targets/*/notes/check-check-*.py; do
 done
 ```
 
-### 2. Lean 4 Formal Verification (43 Modules)
+### 2. Lean 4 Formal Verification (44 Modules)
 
 The Lean 4 project in [`lean/`](lean/) uses `leanprover/lean4:v4.36.0` and Mathlib `v4.36.0`:
 
@@ -296,7 +298,7 @@ lake exe cache get   # download prebuilt Mathlib oleans (recommended)
 lake build
 ```
 
-All 43 formalizations imported in [`lean/OpenMath.lean`](lean/OpenMath.lean) compile with zero `sorry` and depend only on the standard Lean axioms (`propext`, `Classical.choice`, `Quot.sound`):
+All 44 formalizations imported in [`lean/OpenMath.lean`](lean/OpenMath.lean) compile with zero `sorry` and depend only on the standard Lean axioms (`propext`, `Classical.choice`, `Quot.sound`):
 
 - [`OpenMath.Ferrero251116335Conj18`](lean/OpenMath/Ferrero251116335Conj18.lean): `refutes_conjecture_1_8_infinite_family`, `refutes_conjecture_1_8_circ12`, `not_ferrero_conjecture_1_8`
 - [`OpenMath.Wei231017337Conj15`](lean/OpenMath/Wei231017337Conj15.lean): `refutes_wei_conjecture_1_5_witness`, `not_wei_conjecture_1_5`
@@ -341,6 +343,7 @@ All 43 formalizations imported in [`lean/OpenMath.lean`](lean/OpenMath.lean) com
 - [`OpenMath.JuknaSchnitgerMinRank`](lean/OpenMath/JuknaSchnitgerMinRank.lean): `theorem3_1_poly_gap`, `theorem3_2_sqrt_log_gap`, `theorem3_3_conditional_near_linear`, `fourierLP_le_two_pow_div_opt`, `prop4_fourier_lp_collapse`
 - [`OpenMath.Lautemann1998QgrpunBcCfl`](lean/OpenMath/Lautemann1998QgrpunBcCfl.lean): `lemma3_lindsey`, `theorem2_L_xor_not_bool_comb_CFL`, `theorem2_L_xor_not_in_BCCFL`, `theorem2_L_xor_not_in_BCCFLStar`, `corollary_BCCFL_strict_subset_FOQGrpUn`
 - [`OpenMath.Valiant1992Depth3Permutations`](lean/OpenMath/Valiant1992Depth3Permutations.lean): `valiant_1992_conjecture1_boolean`, `theorem2_degree4`, `theorem3_sparse_3n`, `theorem4_general_average_degree`, `small_n_counterexamples`
+- [`OpenMath.Balaji2015NodeQueryHereditary`](lean/OpenMath/Balaji2015NodeQueryHereditary.lean): `propP_isHereditary`, `main_theorem_log_sq`, `refutation_question1`
 
 ## Repository Layout
 
@@ -353,8 +356,8 @@ All 43 formalizations imported in [`lean/OpenMath.lean`](lean/OpenMath.lean) com
 │   ├── lake-manifest.json
 │   ├── lean-toolchain
 │   ├── OpenMath.lean
-│   └── OpenMath/        # 43 verified Lean 4 modules
-└── targets/             # 254 verified target directories
+│   └── OpenMath/        # 44 verified Lean 4 modules
+└── targets/             # 256 verified target directories
 ```
 
 Each target directory contains `TARGET.md`, `COUNTEREXAMPLE.md` or `PROOF.md`, `AUDIT.md`, `verify.py`, and `notes/` (independent checker script and report, audit helper/ruling notes where applicable, and Gate 2/3 novelty receipts).

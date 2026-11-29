@@ -3457,3 +3457,29 @@ None of these labels constitutes peer review, and each entry states what is not 
   - **Theorem 3 (Unrelativized structural barriers):** Exact-$k$-to-$1$ replacement collapse (Proposition 3.1), constant-multiplicity barrier & exact KPT sorted-4-tuple/2-tuple query-factoring obstruction (Corollary 3.2), and Valiant–Vazirani simultaneous $\mathbb{F}_2$-affine-hash isolation equivalence over $\mathrm{PV} + \mathsf{str\text{-}\Delta^b_1\text{-CA}}$ (Proposition 3.3).
 - **Open scope (not claimed):** The **unrelativized** separation $T_{\mathrm{str}} \not\vdash C^0_2$ remains open (`PROOF.md` §4.3).
 - **Verification & novelty:** `verify.py` (AST zero-float/zero-div, Suites 1–5 PASS) and independent verifier `notes/indep_check_check-3.py` (Checks 1–3 PASS) pass (`notes/check-check-3.md`, Pass 2); internal audit PASS (`AUDIT.md`, Pass 2, `audit-1`); Gate 3 novelty check PASS (`notes/novelty-gate3-watch-1.md`).
+
+---
+
+### [targets/degraaf-0211179-eqp-modmp/](targets/degraaf-0211179-eqp-modmp/)
+
+- **Status:** `reported` (**written proof, internally audited** — not yet Lean-checked; internal audit only, not peer review)
+- **Source:** Mart de Graaf and Paul Valiant, *"Comparing $\mathsf{EQP}$ and $\mathsf{MOD}_{p^k}\mathsf{P}$ using Polynomial Degree Lower Bounds"*, `arXiv:quant-ph/0211179v1` (27 Nov 2002), Section 5 (`main.tex` lines 401–417).
+- **Result summary:** Refutes Open Problem 1 for every squarefree composite $m$ and resolves Open Problem 2's composite-modulus oracle separation $\mathsf{EQP}^A \not\subseteq \mathsf{MOD}_m\mathsf{P}^A$ for all $m \ge 2$:
+  - **Theorem 1 (Open Problem 1 refuted + exact symmetric degree for all $m \ge 2$):** Proves $\deg^{\mathrm{sym}}(g_{4N}, m) = \min_{1 \le i \le r} p_i^{\max(0, v_{p_i}(2N) - e_i + 1)}$ ($r = \omega(m)$), yielding $\deg(g_n, m) \le \deg^{\mathrm{sym}}(g_n, m) = O(n^{1/r}) = o(n^{1/\log_p m})$ (unconditionally refuting tightness of $O(n^{1/\log_p m})$ for every squarefree composite $m$) with matching $\Theta_m(n^{1/r})$ symmetric tightness.
+  - **Theorem 2 & Corollary 2.2 ($\mathsf{EQP}^A \not\subseteq \mathsf{MOD}_m\mathsf{P}^A$ for all $m \ge 2$):** Proves a linear non-symmetric lower bound $\deg(F_s, m) = \Omega_m(n)$ for an explicit $r$-block exact-Grover promise function $F_s$ (Beigel `lem:ppk` + Single-Block Vanishing Lemma + CRT) and constructs an oracle $A$ with $\mathsf{EQP}^A \not\subseteq \mathsf{MOD}_m\mathsf{P}^A$ for every composite $m \ge 2$ (via exact finite-gate Householder reflections $U_{p_j} \in \mathbb{Q}(\sqrt{p_j})$ and $2r$-query exact single-step Grover).
+- **Open scope (not claimed):** Non-symmetric degree lower bounds specifically for the single-block function $g_n$ ($|x|=n/4$ vs. $|x|=3n/4$) over composite $m$ remain open (`PROOF.md` §1.3).
+- **Verification & novelty:** `verify.py` (AST zero-float/zero-div, Suites 1–5 PASS) and independent verifier `notes/indep_check_check-1.py` (exact `int`/`Fraction`/`Q(sqrt(p))` PASS) pass (`notes/check-check-1.md`); internal audit PASS (`AUDIT.md`, `audit-1`); Gate 3 novelty check PASS (`notes/novelty-gate3-watch-4.md`).
+
+---
+
+### [targets/jukna-tr05-021-unbounded-quadratic/](targets/jukna-tr05-021-unbounded-quadratic/)
+
+- **Status:** `reported` (**written proof, internally audited** — not yet Lean-checked; internal audit only, not peer review)
+- **Source:** Stasys Jukna, *"Disproving the Single Level Conjecture"*, `ECCC TR05-021` (14 Feb 2005, §7 Problem 21 p. 15; Revision 2, 28 Nov 2005, §8 Problem 8.1 p. 17) / *SIAM J. Comput.* **36**(1):83–98 (2006, `doi:10.1137/s0097539705447001`), §8 Problem 8.1.
+- **Result summary:** Complete negative resolution (**NO**) to both parts of Problem 8.1 (*SICOMP* 2006 / `TR05-021 rev 2`) and both parts of Problem 21 (`TR05-021` original) for every non-empty simple finite graph $G = (V, E)$ of maximum degree $d \ge 1$:
+  - **Lemma 1:** The closed neighborhood union $S = \bigcup_{uv \in M}(N_G(u) \cup N_G(v))$ of any inclusion-maximal induced matching $M$ is a vertex cover of size $\le 2d|M|$, proving $m(G) \ge \lceil \tau(G)/(2d) \rceil \ge |E|/(2d^2)$.
+  - **Lemma 2:** Self-contained gate-elimination proof over $\{\bigvee, \bigwedge, 0, 1\}$ establishing $C_*(f_{M_1}) = 1$ and $C_*(f_{M_k}) = k + 1$ for all $k \ge 2$.
+  - **Theorem 3:** Unconditionally $L_*(f_G) \ge C_*(f_G) \ge \max(1, \tau(G)/(2d)) \ge \max(1, |E|/(2d^2))$ and $C_*(f_G) \ge \frac{1}{\sqrt{2}}\sqrt{\tau(G)/d}$ (and $> \sqrt{\tau(G)/d}$ whenever $\tau(G) > 2d$), ruling out $o(\tau(G)/d)$, $o(\sqrt{\tau(G)/d})$, $o(|E|/d^2)$, and $o(\sqrt{|E|}/d)$.
+  - **Corollary 4:** For bounded-degree graphs ($d = O(1)$), $L_*^1(f_G)/L_*(f_G) \le 4d + 1 = O(1)$, showing the unbounded fan-in single-level conjecture holds for all bounded-degree graphs.
+- **Open scope (not claimed):** Problem 8.3 (unbounded-degree graphs such as saturated Sylvester graphs where $d = \Theta(n)$) remains open.
+- **Verification & novelty:** `verify.py` (AST zero-float/zero-div, Suites 1–4 PASS) and independent verifier `notes/indep_check_check-1.py` (PASS across 5,775 graphs + exhaustive $M_1..M_3$ + all $n \le 5$ graphs) pass (`notes/check-check-1.md`, Pass 2); internal audit PASS (`AUDIT.md`, Pass 2, `audit-1`); Gate 3 novelty check PASS (`notes/novelty-gate3-watch-5.md`).

@@ -41,5 +41,6 @@ import OpenMath.PalvolgyiLeafBalance
 import OpenMath.JuknaSchnitgerMinRank
 import OpenMath.Lautemann1998QgrpunBcCfl
 import OpenMath.Valiant1992Depth3Permutations
+import OpenMath.Balaji2015NodeQueryHereditary
 
 -- Root module for OpenMath Lean 4 formalizations.
