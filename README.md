@@ -1,10 +1,10 @@
 # Open Math — Verified Results
 
-This repository contains **236 verified mathematical results** and their verification artifacts (exact-arithmetic Python verifiers, independent adversarial audit and novelty reports, and **41 Lean 4 formalizations**).
+This repository contains **251 verified mathematical results** and their verification artifacts (exact-arithmetic Python verifiers, independent adversarial audit and novelty reports, and **43 Lean 4 formalizations**).
 
 > **Note:** Internal auditing, exact computation, and formalization of primary-source definitions do not constitute external peer review. See [`RESULTS.md`](RESULTS.md) and each target's `AUDIT.md` for full statements, scope, novelty receipts, and caveats.
 
-## Summary of Results (236 Verified)
+## Summary of Results (251 Verified)
 
 | # | Target | Conjecture / Problem | Verdict | Independent Python Verifier | Lean 4 Formalization |
 |---|---|---|---|---|---|
@@ -244,6 +244,21 @@ This repository contains **236 verified mathematical results** and their verific
 | 234 | [`cook-1208.2721-unstructured-lipschitz`](targets/cook-1208.2721-unstructured-lipschitz/PROOF.md) | [targets/cook-1208.2721-unstructured-lipschitz/](targets/cook-1208.2721-unstructured-lipschitz/) | **Proved** (`audited`) | — | — |
 | 235 | [`galesi-2015-cp2-space-lb`](targets/galesi-2015-cp2-space-lb/PROOF.md) | [targets/galesi-2015-cp2-space-lb/](targets/galesi-2015-cp2-space-lb/) | **Proved** (`audited`) | — | — |
 | 236 | [`valiant-1992-depth3-cyclic-shifts`](targets/valiant-1992-depth3-cyclic-shifts/PROOF.md) | [targets/valiant-1992-depth3-cyclic-shifts/](targets/valiant-1992-depth3-cyclic-shifts/) | **Proved** (`audited`) | — | — |
+| 237 | [`pospelov-1003.4679-modular-group-algebra-rank`](targets/pospelov-1003.4679-modular-group-algebra-rank/PROOF.md) | [targets/pospelov-1003.4679-modular-group-algebra-rank/](targets/pospelov-1003.4679-modular-group-algebra-rank/) | **Proved** (`audited`) | — | — |
+| 238 | [`mahajan-1512.04386-sum-of-rops`](targets/mahajan-1512.04386-sum-of-rops/PROOF.md) | [targets/mahajan-1512.04386-sum-of-rops/](targets/mahajan-1512.04386-sum-of-rops/) | **Proved** (`audited`) | — | — |
+| 239 | [`faliszewski-cs0606009-sharp-p-closures`](targets/faliszewski-cs0606009-sharp-p-closures/PROOF.md) | [targets/faliszewski-cs0606009-sharp-p-closures/](targets/faliszewski-cs0606009-sharp-p-closures/) | **Proved** (`audited`) | — | — |
+| 240 | [`nordstrom-1003.3047-bounded-labelled-pebbling`](targets/nordstrom-1003.3047-bounded-labelled-pebbling/PROOF.md) | [targets/nordstrom-1003.3047-bounded-labelled-pebbling/](targets/nordstrom-1003.3047-bounded-labelled-pebbling/) | **Proved** (`audited`) | — | — |
+| 241 | [`chen-1604.00932-nontrivial-polymorphism`](targets/chen-1604.00932-nontrivial-polymorphism/PROOF.md) | [targets/chen-1604.00932-nontrivial-polymorphism/](targets/chen-1604.00932-nontrivial-polymorphism/) | **Proved** (`audited`) | — | — |
+| 242 | [`faliszewski-cs0506082-np3v-np2v-collapse`](targets/faliszewski-cs0506082-np3v-np2v-collapse/PROOF.md) | [targets/faliszewski-cs0506082-np3v-np2v-collapse/](targets/faliszewski-cs0506082-np3v-np2v-collapse/) | **Proved** (`audited`) | — | — |
+| 243 | [`vanderzwet-1305.6376-fractional-pebbling-pyramid`](targets/vanderzwet-1305.6376-fractional-pebbling-pyramid/PROOF.md) | [targets/vanderzwet-1305.6376-fractional-pebbling-pyramid/](targets/vanderzwet-1305.6376-fractional-pebbling-pyramid/) | **Proved** (`audited`) | — | — |
+| 244 | [`hemaspaandra-1997-easy-sets-arrows`](targets/hemaspaandra-1997-easy-sets-arrows/PROOF.md) | [targets/hemaspaandra-1997-easy-sets-arrows/](targets/hemaspaandra-1997-easy-sets-arrows/) | **Proved** (`audited`) | — | — |
+| 245 | [`hemaspaandra-cs0410023-invs-sigma2-completeness`](targets/hemaspaandra-cs0410023-invs-sigma2-completeness/PROOF.md) | [targets/hemaspaandra-cs0410023-invs-sigma2-completeness/](targets/hemaspaandra-cs0410023-invs-sigma2-completeness/) | **Solved** (`audited`) | — | — |
+| 246 | [`schwerdtfeger-1403.6165-noconstants-connectivity`](targets/schwerdtfeger-1403.6165-noconstants-connectivity/PROOF.md) | [targets/schwerdtfeger-1403.6165-noconstants-connectivity/](targets/schwerdtfeger-1403.6165-noconstants-connectivity/) | **Proved** (`audited`) | — | — |
+| 247 | [`khot-1305.5500-approx-resist-decidability`](targets/khot-1305.5500-approx-resist-decidability/PROOF.md) | [targets/khot-1305.5500-approx-resist-decidability/](targets/khot-1305.5500-approx-resist-decidability/) | **Proved** (`audited`) | — | — |
+| 248 | [`hartmanis-1985-up-upward-separation`](targets/hartmanis-1985-up-upward-separation/PROOF.md) | [targets/hartmanis-1985-up-upward-separation/](targets/hartmanis-1985-up-upward-separation/) | **Proved** (`audited`) | — | — |
+| 249 | [`burgisser-1511.02927-kronecker-monoid-holes`](targets/burgisser-1511.02927-kronecker-monoid-holes/PROOF.md) | [targets/burgisser-1511.02927-kronecker-monoid-holes/](targets/burgisser-1511.02927-kronecker-monoid-holes/) | **Proved** (`audited`) | — | — |
+| 250 | [`jukna-1502.01865-schnorr-counting`](targets/jukna-1502.01865-schnorr-counting/PROOF.md) | [targets/jukna-1502.01865-schnorr-counting/](targets/jukna-1502.01865-schnorr-counting/) | **Proved** (`audited`) | — | — |
+| 251 | [`hemaspaandra-cs0410021-reconstruction-complexity`](targets/hemaspaandra-cs0410021-reconstruction-complexity/PROOF.md) | [targets/hemaspaandra-cs0410021-reconstruction-complexity/](targets/hemaspaandra-cs0410021-reconstruction-complexity/) | **Proved** (`audited`) | — | — |
 
 Full statements, proof summaries, novelty receipts, and caveats are recorded in [`RESULTS.md`](RESULTS.md) and each target's `TARGET.md` and `AUDIT.md`.
 
@@ -251,7 +266,7 @@ Full statements, proof summaries, novelty receipts, and caveats are recorded in 
 
 ### 1. Exact-Arithmetic Python Verifiers
 
-Every target directory includes both the finder's `verify.py` and an independent checker script under `notes/check-check-*.py` (138 of 236 independent checkers require Python 3.10+ standard library only; the remaining 64 use `sympy` and/or `mpmath`).
+Every target directory includes both the finder's `verify.py` and an independent checker script under `notes/check-check-*.py` (138 of 251 independent checkers require Python 3.10+ standard library only; the remaining 64 use `sympy` and/or `mpmath`).
 
 To run any single independent verifier:
 
@@ -259,7 +274,7 @@ To run any single independent verifier:
 python3 targets/<target-id>/notes/check-check-*.py
 ```
 
-To run all 236 independent verifiers:
+To run all 251 independent verifiers:
 
 ```bash
 for s in targets/*/notes/check-check-*.py; do
@@ -268,7 +283,7 @@ for s in targets/*/notes/check-check-*.py; do
 done
 ```
 
-### 2. Lean 4 Formal Verification (41 Modules)
+### 2. Lean 4 Formal Verification (43 Modules)
 
 The Lean 4 project in [`lean/`](lean/) uses `leanprover/lean4:v4.36.0` and Mathlib `v4.36.0`:
 
@@ -278,7 +293,7 @@ lake exe cache get   # download prebuilt Mathlib oleans (recommended)
 lake build
 ```
 
-All 41 formalizations imported in [`lean/OpenMath.lean`](lean/OpenMath.lean) compile with zero `sorry` and depend only on the standard Lean axioms (`propext`, `Classical.choice`, `Quot.sound`):
+All 43 formalizations imported in [`lean/OpenMath.lean`](lean/OpenMath.lean) compile with zero `sorry` and depend only on the standard Lean axioms (`propext`, `Classical.choice`, `Quot.sound`):
 
 - [`OpenMath.Ferrero251116335Conj18`](lean/OpenMath/Ferrero251116335Conj18.lean): `refutes_conjecture_1_8_infinite_family`, `refutes_conjecture_1_8_circ12`, `not_ferrero_conjecture_1_8`
 - [`OpenMath.Wei231017337Conj15`](lean/OpenMath/Wei231017337Conj15.lean): `refutes_wei_conjecture_1_5_witness`, `not_wei_conjecture_1_5`
@@ -321,6 +336,8 @@ All 41 formalizations imported in [`lean/OpenMath.lean`](lean/OpenMath.lean) com
 - [`OpenMath.SzczeparaConj131`](lean/OpenMath/SzczeparaConj131.lean): `fixityCount_f'_mr`, `fixityCount_gap_mr`, `theorem1_seven_element_witness`, `szczepara_conjecture_131_false`, `theorem2_all_sizes_ge_7`
 - [`OpenMath.PalvolgyiLeafBalance`](lean/OpenMath/PalvolgyiLeafBalance.lean): `theorem1_Wm`, `theorem1_fn`, `corollary2_no_improvement_CP0`, `corollary2_no_improvement_CP1`, `corollary2_not_tendsto_one`
 - [`OpenMath.JuknaSchnitgerMinRank`](lean/OpenMath/JuknaSchnitgerMinRank.lean): `theorem3_1_poly_gap`, `theorem3_2_sqrt_log_gap`, `theorem3_3_conditional_near_linear`, `fourierLP_le_two_pow_div_opt`, `prop4_fourier_lp_collapse`
+- [`OpenMath.Lautemann1998QgrpunBcCfl`](lean/OpenMath/Lautemann1998QgrpunBcCfl.lean): `lemma3_lindsey`, `theorem2_L_xor_not_bool_comb_CFL`, `theorem2_L_xor_not_in_BCCFL`, `theorem2_L_xor_not_in_BCCFLStar`, `corollary_BCCFL_strict_subset_FOQGrpUn`
+- [`OpenMath.Valiant1992Depth3Permutations`](lean/OpenMath/Valiant1992Depth3Permutations.lean): `valiant_1992_conjecture1_boolean`, `theorem2_degree4`, `theorem3_sparse_3n`, `theorem4_general_average_degree`, `small_n_counterexamples`
 
 ## Repository Layout
 
@@ -333,8 +350,8 @@ All 41 formalizations imported in [`lean/OpenMath.lean`](lean/OpenMath.lean) com
 │   ├── lake-manifest.json
 │   ├── lean-toolchain
 │   ├── OpenMath.lean
-│   └── OpenMath/        # 41 verified Lean 4 modules
-└── targets/             # 236 verified target directories
+│   └── OpenMath/        # 43 verified Lean 4 modules
+└── targets/             # 251 verified target directories
 ```
 
 Each target directory contains `TARGET.md`, `COUNTEREXAMPLE.md` or `PROOF.md`, `AUDIT.md`, `verify.py`, and `notes/` (independent checker script and report, audit helper/ruling notes where applicable, and Gate 2/3 novelty receipts).

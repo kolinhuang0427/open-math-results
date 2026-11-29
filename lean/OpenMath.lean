@@ -39,5 +39,7 @@ import OpenMath.NordstromRazborovConj1
 import OpenMath.SzczeparaConj131
 import OpenMath.PalvolgyiLeafBalance
 import OpenMath.JuknaSchnitgerMinRank
+import OpenMath.Lautemann1998QgrpunBcCfl
+import OpenMath.Valiant1992Depth3Permutations
 
 -- Root module for OpenMath Lean 4 formalizations.
