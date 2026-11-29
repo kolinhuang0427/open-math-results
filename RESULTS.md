@@ -2994,3 +2994,22 @@ None of these labels constitutes peer review, and each entry states what is not 
 - **What is not established**:
   - Whether any individual fixed level $\mathrm{EL}_k$ for $k \ge 3$ is closed under join remains open ($A, B \in \bigcap_{k \ge 2} \mathrm{EL}_k$ with $A \oplus B \notin \mathrm{EL}_2$ settles $k=2$ and "all levels", not fixed $k \ge 3$).
   - Internal audit and finite stage/machine verification checks are not external peer review or a Lean formalization.
+
+---
+
+### [targets/jukna-1005.1009-minrank/](targets/jukna-1005.1009-minrank/)
+- **Label**: `written proof, internally audited`
+- **Source**: Stasys Jukna, `arXiv:1005.1009v1` / ECCC TR09-008 / *J. Comput. Syst. Sci.* 77(6) (2011), 1023–1038 (`DOI:10.1016/j.jcss.2009.09.003`), §9 (`main.tex` lines 1576–1694: Problems 9.3 `probl:gap` lines 1663–1666, 9.4 lines 1682–1685, 9.5 lines 1691–1694; and LP lower-bound question).
+- **Summary**: Settles all three §9 open problems (Problems 9.3, 9.4, 9.5) plus the $\mathrm{LP}(A)$ lower-bound question, while leaving Conjectures 1 (`conj:gen`) and 2 (`conj:goal`, `main.tex` lines 326–333) open:
+  - **Problem 9.5 (affirmative, Theorem 1 & Remark 1.1)**: Establishes exact $2^{n-r}$ fiber size for any consistent matrix $G$ over $\mathbb{F}_2$ ($q^{n-r}$ over $\mathbb{F}_q$ in Remark 1.1), yielding the unconditional bound $\mathrm{opt}(A) \le 2^{n - \operatorname{mr}_{\mathrm{row}}(A)}$ and dropping the star-monotone assumption from Theorem 4.11 (`thm:weak-row`).
+  - **Problem 9.4 (negative, Theorem 2)**: Shows $\mathrm{cl}(G_{A(H)}) = 4$ for every nonempty triangle-free graph $H$, yet constructs $H_n$ with $\operatorname{mr}(A(H_n)) > \frac{1}{40} n^{1/5}$ for $n \ge 40^5$, ruling out any unbounded lower bound on $\mathrm{cl}(G_A)$ in terms of $\operatorname{mr}(A)$.
+  - **Problem 9.3 (`probl:gap`, Theorem 3)**: Against the $n/2$ ceiling when $\operatorname{mr}(A) \ge 2$, proves a $> \frac{1}{80} n^{1/5}$ gap even at minimal $\operatorname{mr}_{\mathrm{col}} = \operatorname{mr}_{\mathrm{row}} = 2$, a self-contained $> \frac{\sqrt{n}}{8 \log_2 n}$ bound for $n \ge 64$, and an $\Omega(n/\log^2 n)$ bound via $\operatorname{mr}(A(H)) \ge \operatorname{minrk}_{\mathbb{F}_2}(\overline{H}) - 1$, directed $D \sim \mathcal{G}_{n, 1/\sqrt{2}}$ coupling, and Golovnev–Regev–Weinstein (`arXiv:1607.04842`, Theorem 2 `thm_mrk_gnp`).
+  - **Proposition 4**: Establishes $\mathrm{LP}(I_r) = \mathrm{LP}(I_r \mid *^T) = r + 1$, refuting $\log_2 \mathrm{LP}(A) = \Omega(\operatorname{mr}(A))$.
+- **Verification**:
+  - `.venv/bin/python -u targets/jukna-1005.1009-minrank/verify.py` (`[1/7]`–`[7/7]` `PASS`)
+  - `.venv/bin/python -u targets/jukna-1005.1009-minrank/notes/indep_check_check-2.py` (`INDEP_CHECK PASS: Thm 1 F_2/F_5 equidistribution, Lemma 2.1 cl=4, exhaustive 3x3 mr_col<=1 & n=4 Haemers bridge, inequalities & LP verified.`; see [AUDIT.md](targets/jukna-1005.1009-minrank/AUDIT.md) and [notes/check-check-2.md](targets/jukna-1005.1009-minrank/notes/check-check-2.md))
+- **Novelty receipt**: Gate 3 PASS ([notes/novelty-gate3.md](targets/jukna-1005.1009-minrank/notes/novelty-gate3.md), `2026-11-28T23:45Z`; clear across `isitsolved.com`, 1,156 `watch/snapshots/**` files, live arXiv `1005.1009v1`, S2 11 citers via `DOI:10.1016/j.jcss.2009.09.003` [`ARXIV:1005.1009` re-query HTTP 429 after Gate 2 returned identical 11], Crossref/OpenCitations, OpenAlex `W1997575430`, Zenodo, GitHub, and web search).
+- **What is not established**:
+  - Conjecture 1 (`conj:gen`) and Conjecture 2 (`conj:goal`, `main.tex` lines 326–333) remain open.
+  - Theorem 3(3)'s $\Omega(n/\log^2 n)$ gap relies externally on Golovnev–Regev–Weinstein (`arXiv:1607.04842`, Theorem 2 `thm_mrk_gnp`), whereas Theorem 3(1)–(2) are self-contained.
+  - Internal audit (`audit-2` re-audit PASS, `2026-11-28T23:42:15Z`) and finite exact checks are not external peer review or a Lean formalization.
