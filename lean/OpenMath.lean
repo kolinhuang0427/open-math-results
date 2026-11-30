@@ -48,5 +48,6 @@ import OpenMath.Agrawal2011DetImmanants
 import OpenMath.Jukna2013InPlaceXorGap
 import OpenMath.Jukna2015SchnorrCounting
 import OpenMath.Briquel2009PartialPermanent
+import OpenMath.Bulatov2012MaxCoCloneGalois
 
 -- Root module for OpenMath Lean 4 formalizations.
