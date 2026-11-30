@@ -1,10 +1,10 @@
 # Open Math — Verified Results
 
-This repository contains **306 verified mathematical results** and their verification artifacts (exact-arithmetic Python verifiers, independent adversarial audit and novelty reports, and **51 Lean 4 formalizations**).
+This repository contains **313 verified mathematical results** and their verification artifacts (exact-arithmetic Python verifiers, independent adversarial audit and novelty reports, and **52 Lean 4 formalizations**).
 
 > **Note:** Internal auditing, exact computation, and formalization of primary-source definitions do not constitute external peer review. See [`RESULTS.md`](RESULTS.md) and each target's `AUDIT.md` for full statements, scope, novelty receipts, and caveats.
 
-## Summary of Results (306 Verified)
+## Summary of Results (313 Verified)
 
 | # | Target | Conjecture / Problem | Verdict | Independent Python Verifier | Lean 4 Formalization |
 |---|---|---|---|---|---|
@@ -307,6 +307,13 @@ This repository contains **306 verified mathematical results** and their verific
 | 297 | [`mouawad-1402.4926-vcr-cactus-graphs`](targets/mouawad-1402.4926-vcr-cactus-graphs/PROOF.md) | [targets/mouawad-1402.4926-vcr-cactus-graphs/](targets/mouawad-1402.4926-vcr-cactus-graphs/) | **Proved** (`audited`) | — | — |
 | 298 | [`fenner-1202.6395-p-randomness-conjecture`](targets/fenner-1202.6395-p-randomness-conjecture/PROOF.md) | [targets/fenner-1202.6395-p-randomness-conjecture/](targets/fenner-1202.6395-p-randomness-conjecture/) | **Proved** (`audited`) | — | — |
 | 299 | [`aichinger-1504.02663-variety-independence-complexity`](targets/aichinger-1504.02663-variety-independence-complexity/PROOF.md) | [targets/aichinger-1504.02663-variety-independence-complexity/](targets/aichinger-1504.02663-variety-independence-complexity/) | **Proved** (`audited`) | — | — |
+| 300 | [`chen-1310.1016-qcore-uniqueness`](targets/chen-1310.1016-qcore-uniqueness/COUNTEREXAMPLE.md) | [targets/chen-1310.1016-qcore-uniqueness/](targets/chen-1310.1016-qcore-uniqueness/) | **False** (`audited`) | — | — |
+| 301 | [`hitchcock-cs0408043-strong-dim-pi03`](targets/hitchcock-cs0408043-strong-dim-pi03/PROOF.md) | [targets/hitchcock-cs0408043-strong-dim-pi03/](targets/hitchcock-cs0408043-strong-dim-pi03/) | **Proved** (`audited`) | — | — |
+| 302 | [`krebs-1307.4897-nc0-regular-proof-systems`](targets/krebs-1307.4897-nc0-regular-proof-systems/PROOF.md) | [targets/krebs-1307.4897-nc0-regular-proof-systems/](targets/krebs-1307.4897-nc0-regular-proof-systems/) | **No (Negative)** (`audited`) | — | — |
+| 303 | [`mayordomo-0903.4101-plogon-dimension-compressibility`](targets/mayordomo-0903.4101-plogon-dimension-compressibility/PROOF.md) | [targets/mayordomo-0903.4101-plogon-dimension-compressibility/](targets/mayordomo-0903.4101-plogon-dimension-compressibility/) | **Proved** (`audited`) | — | — |
+| 304 | [`brzozowski-1203.2873-definite-syntactic`](targets/brzozowski-1203.2873-definite-syntactic/PROOF.md) | [targets/brzozowski-1203.2873-definite-syntactic/](targets/brzozowski-1203.2873-definite-syntactic/) | **Proved** (`audited`) | — | — |
+| 305 | [`glasser-1504.04181-skolem-arithmetic-csp`](targets/glasser-1504.04181-skolem-arithmetic-csp/COUNTEREXAMPLE.md) | [targets/glasser-1504.04181-skolem-arithmetic-csp/](targets/glasser-1504.04181-skolem-arithmetic-csp/) | **False** (`audited`) | — | — |
+| 306 | [`tesson-2001-plp-ba2`](targets/tesson-2001-plp-ba2/COUNTEREXAMPLE.md) | [targets/tesson-2001-plp-ba2/](targets/tesson-2001-plp-ba2/) | **False** (`audited`) | — | — |
 
 Full statements, proof summaries, novelty receipts, and caveats are recorded in [`RESULTS.md`](RESULTS.md) and each target's `TARGET.md` and `AUDIT.md`.
 
@@ -314,7 +321,7 @@ Full statements, proof summaries, novelty receipts, and caveats are recorded in 
 
 ### 1. Exact-Arithmetic Python Verifiers
 
-Every target directory includes both the finder's `verify.py` and an independent checker script under `notes/check-check-*.py` (138 of 306 independent checkers require Python 3.10+ standard library only; the remaining 64 use `sympy` and/or `mpmath`).
+Every target directory includes both the finder's `verify.py` and an independent checker script under `notes/check-check-*.py` (138 of 313 independent checkers require Python 3.10+ standard library only; the remaining 64 use `sympy` and/or `mpmath`).
 
 To run any single independent verifier:
 
@@ -322,7 +329,7 @@ To run any single independent verifier:
 python3 targets/<target-id>/notes/check-check-*.py
 ```
 
-To run all 306 independent verifiers:
+To run all 313 independent verifiers:
 
 ```bash
 for s in targets/*/notes/check-check-*.py; do
@@ -331,7 +338,7 @@ for s in targets/*/notes/check-check-*.py; do
 done
 ```
 
-### 2. Lean 4 Formal Verification (51 Modules)
+### 2. Lean 4 Formal Verification (52 Modules)
 
 The Lean 4 project in [`lean/`](lean/) uses `leanprover/lean4:v4.36.0` and Mathlib `v4.36.0`:
 
@@ -341,7 +348,7 @@ lake exe cache get   # download prebuilt Mathlib oleans (recommended)
 lake build
 ```
 
-All 51 formalizations imported in [`lean/OpenMath.lean`](lean/OpenMath.lean) compile with zero `sorry` and depend only on the standard Lean axioms (`propext`, `Classical.choice`, `Quot.sound`):
+All 52 formalizations imported in [`lean/OpenMath.lean`](lean/OpenMath.lean) compile with zero `sorry` and depend only on the standard Lean axioms (`propext`, `Classical.choice`, `Quot.sound`):
 
 - [`OpenMath.Ferrero251116335Conj18`](lean/OpenMath/Ferrero251116335Conj18.lean): `refutes_conjecture_1_8_infinite_family`, `refutes_conjecture_1_8_circ12`, `not_ferrero_conjecture_1_8`
 - [`OpenMath.Wei231017337Conj15`](lean/OpenMath/Wei231017337Conj15.lean): `refutes_wei_conjecture_1_5_witness`, `not_wei_conjecture_1_5`
@@ -393,6 +400,7 @@ All 51 formalizations imported in [`lean/OpenMath.lean`](lean/OpenMath.lean) com
 - [`OpenMath.Jukna2015SchnorrCounting`](lean/OpenMath/Jukna2015SchnorrCounting.lean): `corollaryB1_sts13`, `corollaryB2_clique_sqrt`, `corollaryB2_exponential`, `theoremA_C01_bounds`, `corollaryB1_complexity_gap`
 - [`OpenMath.Briquel2009PartialPermanent`](lean/OpenMath/Briquel2009PartialPermanent.lean): `per_eq_cassini_decode`, `n_cube_le_log_L_bound`, `recoverN_eq`, `briquel_koiran_many_one_reduction`, `reduction_complexity_bounds`
 - [`OpenMath.Bulatov2012MaxCoCloneGalois`](lean/OpenMath/Bulatov2012MaxCoCloneGalois.lean): `nonempty_maxCoClone_empty_eq_inv_BF`, `nonempty_galois_empty_nonvacuous`, `essentially_unary_nonmonotone_generates_N2`, `postClonePred_monotone_only_I2_M2`, `boolean_F2_intrinsic_of_post_lattice`
+- [`OpenMath.Beyersdorff2013SemSpaceWHardness`](lean/OpenMath/Beyersdorff2013SemSpaceWHardness.lean): `lemma52_prime_implicate_three`, `hasSemSpaceLe_three_imp_strictResSpaceLe_three`, `theorem3_ss3_imp_rs3`, `theorem3_ext_ss3_iff_rs3`, `prop4_k4_local_obstruction`
 
 ## Repository Layout
 
@@ -405,8 +413,8 @@ All 51 formalizations imported in [`lean/OpenMath.lean`](lean/OpenMath.lean) com
 │   ├── lake-manifest.json
 │   ├── lean-toolchain
 │   ├── OpenMath.lean
-│   └── OpenMath/        # 51 verified Lean 4 modules
-└── targets/             # 306 verified target directories
+│   └── OpenMath/        # 52 verified Lean 4 modules
+└── targets/             # 313 verified target directories
 ```
 
 Each target directory contains `TARGET.md`, `COUNTEREXAMPLE.md` or `PROOF.md`, `AUDIT.md`, `verify.py`, and `notes/` (independent checker script and report, audit helper/ruling notes where applicable, and Gate 2/3 novelty receipts).
