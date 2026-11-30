@@ -1,10 +1,10 @@
 # Open Math — Verified Results
 
-This repository contains **293 verified mathematical results** and their verification artifacts (exact-arithmetic Python verifiers, independent adversarial audit and novelty reports, and **50 Lean 4 formalizations**).
+This repository contains **299 verified mathematical results** and their verification artifacts (exact-arithmetic Python verifiers, independent adversarial audit and novelty reports, and **50 Lean 4 formalizations**).
 
 > **Note:** Internal auditing, exact computation, and formalization of primary-source definitions do not constitute external peer review. See [`RESULTS.md`](RESULTS.md) and each target's `AUDIT.md` for full statements, scope, novelty receipts, and caveats.
 
-## Summary of Results (293 Verified)
+## Summary of Results (299 Verified)
 
 | # | Target | Conjecture / Problem | Verdict | Independent Python Verifier | Lean 4 Formalization |
 |---|---|---|---|---|---|
@@ -294,6 +294,12 @@ This repository contains **293 verified mathematical results** and their verific
 | 284 | [`pudlak-1411.3304-herbrand-prenex`](targets/pudlak-1411.3304-herbrand-prenex/PROOF.md) | [targets/pudlak-1411.3304-herbrand-prenex/](targets/pudlak-1411.3304-herbrand-prenex/) | **No (Negative)** (`audited`) | — | — |
 | 285 | [`brodsky-cs0302028-kary-tree-classes`](targets/brodsky-cs0302028-kary-tree-classes/PROOF.md) | [targets/brodsky-cs0302028-kary-tree-classes/](targets/brodsky-cs0302028-kary-tree-classes/) | **Proved** (`audited`) | — | — |
 | 286 | [`beyersdorff-1310.7627-semspace-whardness`](targets/beyersdorff-1310.7627-semspace-whardness/PROOF.md) | [targets/beyersdorff-1310.7627-semspace-whardness/](targets/beyersdorff-1310.7627-semspace-whardness/) | **Proved** (`audited`) | — | — |
+| 287 | [`fenner-cs0208044-gales-supergales-balance`](targets/fenner-cs0208044-gales-supergales-balance/PROOF.md) | [targets/fenner-cs0208044-gales-supergales-balance/](targets/fenner-cs0208044-gales-supergales-balance/) | **Proved** (`audited`) | — | — |
+| 288 | [`balaji-tr14-183-skew-circuits`](targets/balaji-tr14-183-skew-circuits/PROOF.md) | [targets/balaji-tr14-183-skew-circuits/](targets/balaji-tr14-183-skew-circuits/) | **Proved** (`audited`) | — | — |
+| 289 | [`johnson-1403.6347-k-coloring-shortest-path`](targets/johnson-1403.6347-k-coloring-shortest-path/PROOF.md) | [targets/johnson-1403.6347-k-coloring-shortest-path/](targets/johnson-1403.6347-k-coloring-shortest-path/) | **Proved** (`audited`) | — | — |
+| 290 | [`brzozowski-1103.2986-factor-free-syntactic`](targets/brzozowski-1103.2986-factor-free-syntactic/PROOF.md) | [targets/brzozowski-1103.2986-factor-free-syntactic/](targets/brzozowski-1103.2986-factor-free-syntactic/) | **Proved** (`audited`) | — | — |
+| 291 | [`brzozowski-2014-l-trivial-syntactic`](targets/brzozowski-2014-l-trivial-syntactic/PROOF.md) | [targets/brzozowski-2014-l-trivial-syntactic/](targets/brzozowski-2014-l-trivial-syntactic/) | **Proved** (`audited`) | — | — |
+| 292 | [`hell-1608.03368-digraph-semilattice`](targets/hell-1608.03368-digraph-semilattice/PROOF.md) | [targets/hell-1608.03368-digraph-semilattice/](targets/hell-1608.03368-digraph-semilattice/) | **Proved** (`audited`) | — | — |
 
 Full statements, proof summaries, novelty receipts, and caveats are recorded in [`RESULTS.md`](RESULTS.md) and each target's `TARGET.md` and `AUDIT.md`.
 
@@ -301,7 +307,7 @@ Full statements, proof summaries, novelty receipts, and caveats are recorded in 
 
 ### 1. Exact-Arithmetic Python Verifiers
 
-Every target directory includes both the finder's `verify.py` and an independent checker script under `notes/check-check-*.py` (138 of 293 independent checkers require Python 3.10+ standard library only; the remaining 64 use `sympy` and/or `mpmath`).
+Every target directory includes both the finder's `verify.py` and an independent checker script under `notes/check-check-*.py` (138 of 299 independent checkers require Python 3.10+ standard library only; the remaining 64 use `sympy` and/or `mpmath`).
 
 To run any single independent verifier:
 
@@ -309,7 +315,7 @@ To run any single independent verifier:
 python3 targets/<target-id>/notes/check-check-*.py
 ```
 
-To run all 293 independent verifiers:
+To run all 299 independent verifiers:
 
 ```bash
 for s in targets/*/notes/check-check-*.py; do
@@ -392,7 +398,7 @@ All 50 formalizations imported in [`lean/OpenMath.lean`](lean/OpenMath.lean) com
 │   ├── lean-toolchain
 │   ├── OpenMath.lean
 │   └── OpenMath/        # 50 verified Lean 4 modules
-└── targets/             # 293 verified target directories
+└── targets/             # 299 verified target directories
 ```
 
 Each target directory contains `TARGET.md`, `COUNTEREXAMPLE.md` or `PROOF.md`, `AUDIT.md`, `verify.py`, and `notes/` (independent checker script and report, audit helper/ruling notes where applicable, and Gate 2/3 novelty receipts).
