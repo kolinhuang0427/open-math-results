@@ -1,10 +1,10 @@
 # Open Math — Verified Results
 
-This repository contains **287 verified mathematical results** and their verification artifacts (exact-arithmetic Python verifiers, independent adversarial audit and novelty reports, and **50 Lean 4 formalizations**).
+This repository contains **288 verified mathematical results** and their verification artifacts (exact-arithmetic Python verifiers, independent adversarial audit and novelty reports, and **50 Lean 4 formalizations**).
 
 > **Note:** Internal auditing, exact computation, and formalization of primary-source definitions do not constitute external peer review. See [`RESULTS.md`](RESULTS.md) and each target's `AUDIT.md` for full statements, scope, novelty receipts, and caveats.
 
-## Summary of Results (287 Verified)
+## Summary of Results (288 Verified)
 
 | # | Target | Conjecture / Problem | Verdict | Independent Python Verifier | Lean 4 Formalization |
 |---|---|---|---|---|---|
@@ -288,6 +288,7 @@ This repository contains **287 verified mathematical results** and their verific
 | 278 | [`hemaspaandra-1104.2312-mee-conp-classification`](targets/hemaspaandra-1104.2312-mee-conp-classification/PROOF.md) | [targets/hemaspaandra-1104.2312-mee-conp-classification/](targets/hemaspaandra-1104.2312-mee-conp-classification/) | **Proved** (`audited`) | — | — |
 | 279 | [`soltys-cs0505087-qla-weak-li`](targets/soltys-cs0505087-qla-weak-li/PROOF.md) | [targets/soltys-cs0505087-qla-weak-li/](targets/soltys-cs0505087-qla-weak-li/) | **No (Negative)** (`audited`) | — | — |
 | 280 | [`steindl-1604.01757-completely-regular-smp`](targets/steindl-1604.01757-completely-regular-smp/PROOF.md) | [targets/steindl-1604.01757-completely-regular-smp/](targets/steindl-1604.01757-completely-regular-smp/) | **Proved** (`audited`) | — | — |
+| 281 | [`chen-1604.00932-group-polymorphism`](targets/chen-1604.00932-group-polymorphism/PROOF.md) | [targets/chen-1604.00932-group-polymorphism/](targets/chen-1604.00932-group-polymorphism/) | **Proved** (`audited`) | — | — |
 
 Full statements, proof summaries, novelty receipts, and caveats are recorded in [`RESULTS.md`](RESULTS.md) and each target's `TARGET.md` and `AUDIT.md`.
 
@@ -295,7 +296,7 @@ Full statements, proof summaries, novelty receipts, and caveats are recorded in 
 
 ### 1. Exact-Arithmetic Python Verifiers
 
-Every target directory includes both the finder's `verify.py` and an independent checker script under `notes/check-check-*.py` (138 of 287 independent checkers require Python 3.10+ standard library only; the remaining 64 use `sympy` and/or `mpmath`).
+Every target directory includes both the finder's `verify.py` and an independent checker script under `notes/check-check-*.py` (138 of 288 independent checkers require Python 3.10+ standard library only; the remaining 64 use `sympy` and/or `mpmath`).
 
 To run any single independent verifier:
 
@@ -303,7 +304,7 @@ To run any single independent verifier:
 python3 targets/<target-id>/notes/check-check-*.py
 ```
 
-To run all 287 independent verifiers:
+To run all 288 independent verifiers:
 
 ```bash
 for s in targets/*/notes/check-check-*.py; do
@@ -386,7 +387,7 @@ All 50 formalizations imported in [`lean/OpenMath.lean`](lean/OpenMath.lean) com
 │   ├── lean-toolchain
 │   ├── OpenMath.lean
 │   └── OpenMath/        # 50 verified Lean 4 modules
-└── targets/             # 287 verified target directories
+└── targets/             # 288 verified target directories
 ```
 
 Each target directory contains `TARGET.md`, `COUNTEREXAMPLE.md` or `PROOF.md`, `AUDIT.md`, `verify.py`, and `notes/` (independent checker script and report, audit helper/ruling notes where applicable, and Gate 2/3 novelty receipts).
