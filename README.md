@@ -1,10 +1,10 @@
 # Open Math — Verified Results
 
-This repository contains **313 verified mathematical results** and their verification artifacts (exact-arithmetic Python verifiers, independent adversarial audit and novelty reports, and **52 Lean 4 formalizations**).
+This repository contains **314 verified mathematical results** and their verification artifacts (exact-arithmetic Python verifiers, independent adversarial audit and novelty reports, and **52 Lean 4 formalizations**).
 
 > **Note:** Internal auditing, exact computation, and formalization of primary-source definitions do not constitute external peer review. See [`RESULTS.md`](RESULTS.md) and each target's `AUDIT.md` for full statements, scope, novelty receipts, and caveats.
 
-## Summary of Results (313 Verified)
+## Summary of Results (314 Verified)
 
 | # | Target | Conjecture / Problem | Verdict | Independent Python Verifier | Lean 4 Formalization |
 |---|---|---|---|---|---|
@@ -314,6 +314,7 @@ This repository contains **313 verified mathematical results** and their verific
 | 304 | [`brzozowski-1203.2873-definite-syntactic`](targets/brzozowski-1203.2873-definite-syntactic/PROOF.md) | [targets/brzozowski-1203.2873-definite-syntactic/](targets/brzozowski-1203.2873-definite-syntactic/) | **Proved** (`audited`) | — | — |
 | 305 | [`glasser-1504.04181-skolem-arithmetic-csp`](targets/glasser-1504.04181-skolem-arithmetic-csp/COUNTEREXAMPLE.md) | [targets/glasser-1504.04181-skolem-arithmetic-csp/](targets/glasser-1504.04181-skolem-arithmetic-csp/) | **False** (`audited`) | — | — |
 | 306 | [`tesson-2001-plp-ba2`](targets/tesson-2001-plp-ba2/COUNTEREXAMPLE.md) | [targets/tesson-2001-plp-ba2/](targets/tesson-2001-plp-ba2/) | **False** (`audited`) | — | — |
+| 307 | [`bienvenu-1103.1529-ergodic-uniform-vs-blind`](targets/bienvenu-1103.1529-ergodic-uniform-vs-blind/PROOF.md) | [targets/bienvenu-1103.1529-ergodic-uniform-vs-blind/](targets/bienvenu-1103.1529-ergodic-uniform-vs-blind/) | **Proved** (`audited`) | — | — |
 
 Full statements, proof summaries, novelty receipts, and caveats are recorded in [`RESULTS.md`](RESULTS.md) and each target's `TARGET.md` and `AUDIT.md`.
 
@@ -321,7 +322,7 @@ Full statements, proof summaries, novelty receipts, and caveats are recorded in 
 
 ### 1. Exact-Arithmetic Python Verifiers
 
-Every target directory includes both the finder's `verify.py` and an independent checker script under `notes/check-check-*.py` (138 of 313 independent checkers require Python 3.10+ standard library only; the remaining 64 use `sympy` and/or `mpmath`).
+Every target directory includes both the finder's `verify.py` and an independent checker script under `notes/check-check-*.py` (138 of 314 independent checkers require Python 3.10+ standard library only; the remaining 64 use `sympy` and/or `mpmath`).
 
 To run any single independent verifier:
 
@@ -329,7 +330,7 @@ To run any single independent verifier:
 python3 targets/<target-id>/notes/check-check-*.py
 ```
 
-To run all 313 independent verifiers:
+To run all 314 independent verifiers:
 
 ```bash
 for s in targets/*/notes/check-check-*.py; do
@@ -414,7 +415,7 @@ All 52 formalizations imported in [`lean/OpenMath.lean`](lean/OpenMath.lean) com
 │   ├── lean-toolchain
 │   ├── OpenMath.lean
 │   └── OpenMath/        # 52 verified Lean 4 modules
-└── targets/             # 313 verified target directories
+└── targets/             # 314 verified target directories
 ```
 
 Each target directory contains `TARGET.md`, `COUNTEREXAMPLE.md` or `PROOF.md`, `AUDIT.md`, `verify.py`, and `notes/` (independent checker script and report, audit helper/ruling notes where applicable, and Gate 2/3 novelty receipts).
