@@ -1,10 +1,10 @@
 # Open Math — Verified Results
 
-This repository contains **284 verified mathematical results** and their verification artifacts (exact-arithmetic Python verifiers, independent adversarial audit and novelty reports, and **49 Lean 4 formalizations**).
+This repository contains **285 verified mathematical results** and their verification artifacts (exact-arithmetic Python verifiers, independent adversarial audit and novelty reports, and **50 Lean 4 formalizations**).
 
 > **Note:** Internal auditing, exact computation, and formalization of primary-source definitions do not constitute external peer review. See [`RESULTS.md`](RESULTS.md) and each target's `AUDIT.md` for full statements, scope, novelty receipts, and caveats.
 
-## Summary of Results (284 Verified)
+## Summary of Results (285 Verified)
 
 | # | Target | Conjecture / Problem | Verdict | Independent Python Verifier | Lean 4 Formalization |
 |---|---|---|---|---|---|
@@ -285,6 +285,7 @@ This repository contains **284 verified mathematical results** and their verific
 | 275 | [`hemaspaandra-cs9910006-unnormalized-selfpath`](targets/hemaspaandra-cs9910006-unnormalized-selfpath/PROOF.md) | [targets/hemaspaandra-cs9910006-unnormalized-selfpath/](targets/hemaspaandra-cs9910006-unnormalized-selfpath/) | **Proved** (`audited`) | — | — |
 | 276 | [`mahajan-1603.04606-monotone-proj-intermediate`](targets/mahajan-1603.04606-monotone-proj-intermediate/PROOF.md) | [targets/mahajan-1603.04606-monotone-proj-intermediate/](targets/mahajan-1603.04606-monotone-proj-intermediate/) | **Proved** (`audited`) | — | — |
 | 277 | [`fortnow-1012.2034-linear-robust-simulations`](targets/fortnow-1012.2034-linear-robust-simulations/PROOF.md) | [targets/fortnow-1012.2034-linear-robust-simulations/](targets/fortnow-1012.2034-linear-robust-simulations/) | **Proved** (`audited`) | — | — |
+| 278 | [`hemaspaandra-1104.2312-mee-conp-classification`](targets/hemaspaandra-1104.2312-mee-conp-classification/PROOF.md) | [targets/hemaspaandra-1104.2312-mee-conp-classification/](targets/hemaspaandra-1104.2312-mee-conp-classification/) | **Proved** (`audited`) | — | — |
 
 Full statements, proof summaries, novelty receipts, and caveats are recorded in [`RESULTS.md`](RESULTS.md) and each target's `TARGET.md` and `AUDIT.md`.
 
@@ -292,7 +293,7 @@ Full statements, proof summaries, novelty receipts, and caveats are recorded in 
 
 ### 1. Exact-Arithmetic Python Verifiers
 
-Every target directory includes both the finder's `verify.py` and an independent checker script under `notes/check-check-*.py` (138 of 284 independent checkers require Python 3.10+ standard library only; the remaining 64 use `sympy` and/or `mpmath`).
+Every target directory includes both the finder's `verify.py` and an independent checker script under `notes/check-check-*.py` (138 of 285 independent checkers require Python 3.10+ standard library only; the remaining 64 use `sympy` and/or `mpmath`).
 
 To run any single independent verifier:
 
@@ -300,7 +301,7 @@ To run any single independent verifier:
 python3 targets/<target-id>/notes/check-check-*.py
 ```
 
-To run all 284 independent verifiers:
+To run all 285 independent verifiers:
 
 ```bash
 for s in targets/*/notes/check-check-*.py; do
@@ -309,7 +310,7 @@ for s in targets/*/notes/check-check-*.py; do
 done
 ```
 
-### 2. Lean 4 Formal Verification (49 Modules)
+### 2. Lean 4 Formal Verification (50 Modules)
 
 The Lean 4 project in [`lean/`](lean/) uses `leanprover/lean4:v4.36.0` and Mathlib `v4.36.0`:
 
@@ -319,7 +320,7 @@ lake exe cache get   # download prebuilt Mathlib oleans (recommended)
 lake build
 ```
 
-All 49 formalizations imported in [`lean/OpenMath.lean`](lean/OpenMath.lean) compile with zero `sorry` and depend only on the standard Lean axioms (`propext`, `Classical.choice`, `Quot.sound`):
+All 50 formalizations imported in [`lean/OpenMath.lean`](lean/OpenMath.lean) compile with zero `sorry` and depend only on the standard Lean axioms (`propext`, `Classical.choice`, `Quot.sound`):
 
 - [`OpenMath.Ferrero251116335Conj18`](lean/OpenMath/Ferrero251116335Conj18.lean): `refutes_conjecture_1_8_infinite_family`, `refutes_conjecture_1_8_circ12`, `not_ferrero_conjecture_1_8`
 - [`OpenMath.Wei231017337Conj15`](lean/OpenMath/Wei231017337Conj15.lean): `refutes_wei_conjecture_1_5_witness`, `not_wei_conjecture_1_5`
@@ -369,6 +370,7 @@ All 49 formalizations imported in [`lean/OpenMath.lean`](lean/OpenMath.lean) com
 - [`OpenMath.Agrawal2011DetImmanants`](lean/OpenMath/Agrawal2011DetImmanants.lean): `theorem2_jacobian_det_zero_any_ring_and_projection`, `counterexample_3_4_4_4`, `counterexample_3_3_3_3_3`, `counterexample_2_2_4_16_256`, `refutation_minor_conjecture`
 - [`OpenMath.Jukna2013InPlaceXorGap`](lean/OpenMath/Jukna2013InPlaceXorGap.lean): `lemma1_cycle_properties`, `lemma2_general_xor_complexity`, `theorem3_inplace_xor_complexity`, `theorem4_explicit_separation`, `affirmative_jukna_sergeev_followup`
 - [`OpenMath.Jukna2015SchnorrCounting`](lean/OpenMath/Jukna2015SchnorrCounting.lean): `corollaryB1_sts13`, `corollaryB2_clique_sqrt`, `corollaryB2_exponential`, `theoremA_C01_bounds`, `corollaryB1_complexity_gap`
+- [`OpenMath.Briquel2009PartialPermanent`](lean/OpenMath/Briquel2009PartialPermanent.lean): `per_eq_cassini_decode`, `n_cube_le_log_L_bound`, `recoverN_eq`, `briquel_koiran_many_one_reduction`, `reduction_complexity_bounds`
 
 ## Repository Layout
 
@@ -381,8 +383,8 @@ All 49 formalizations imported in [`lean/OpenMath.lean`](lean/OpenMath.lean) com
 │   ├── lake-manifest.json
 │   ├── lean-toolchain
 │   ├── OpenMath.lean
-│   └── OpenMath/        # 49 verified Lean 4 modules
-└── targets/             # 284 verified target directories
+│   └── OpenMath/        # 50 verified Lean 4 modules
+└── targets/             # 285 verified target directories
 ```
 
 Each target directory contains `TARGET.md`, `COUNTEREXAMPLE.md` or `PROOF.md`, `AUDIT.md`, `verify.py`, and `notes/` (independent checker script and report, audit helper/ruling notes where applicable, and Gate 2/3 novelty receipts).

@@ -47,5 +47,6 @@ import OpenMath.Jukna2006UnboundedQuadratic
 import OpenMath.Agrawal2011DetImmanants
 import OpenMath.Jukna2013InPlaceXorGap
 import OpenMath.Jukna2015SchnorrCounting
+import OpenMath.Briquel2009PartialPermanent
 
 -- Root module for OpenMath Lean 4 formalizations.
