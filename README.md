@@ -1,10 +1,10 @@
 # Open Math — Verified Results
 
-This repository contains **304 verified mathematical results** and their verification artifacts (exact-arithmetic Python verifiers, independent adversarial audit and novelty reports, and **51 Lean 4 formalizations**).
+This repository contains **306 verified mathematical results** and their verification artifacts (exact-arithmetic Python verifiers, independent adversarial audit and novelty reports, and **51 Lean 4 formalizations**).
 
 > **Note:** Internal auditing, exact computation, and formalization of primary-source definitions do not constitute external peer review. See [`RESULTS.md`](RESULTS.md) and each target's `AUDIT.md` for full statements, scope, novelty receipts, and caveats.
 
-## Summary of Results (304 Verified)
+## Summary of Results (306 Verified)
 
 | # | Target | Conjecture / Problem | Verdict | Independent Python Verifier | Lean 4 Formalization |
 |---|---|---|---|---|---|
@@ -305,6 +305,8 @@ This repository contains **304 verified mathematical results** and their verific
 | 295 | [`jackson-1512.03127-brandt-inverse-membership`](targets/jackson-1512.03127-brandt-inverse-membership/PROOF.md) | [targets/jackson-1512.03127-brandt-inverse-membership/](targets/jackson-1512.03127-brandt-inverse-membership/) | **Proved** (`audited`) | — | — |
 | 296 | [`martin-1312.7605-counting-quantifier-cliques`](targets/martin-1312.7605-counting-quantifier-cliques/PROOF.md) | [targets/martin-1312.7605-counting-quantifier-cliques/](targets/martin-1312.7605-counting-quantifier-cliques/) | **Proved** (`audited`) | — | — |
 | 297 | [`mouawad-1402.4926-vcr-cactus-graphs`](targets/mouawad-1402.4926-vcr-cactus-graphs/PROOF.md) | [targets/mouawad-1402.4926-vcr-cactus-graphs/](targets/mouawad-1402.4926-vcr-cactus-graphs/) | **Proved** (`audited`) | — | — |
+| 298 | [`fenner-1202.6395-p-randomness-conjecture`](targets/fenner-1202.6395-p-randomness-conjecture/PROOF.md) | [targets/fenner-1202.6395-p-randomness-conjecture/](targets/fenner-1202.6395-p-randomness-conjecture/) | **Proved** (`audited`) | — | — |
+| 299 | [`aichinger-1504.02663-variety-independence-complexity`](targets/aichinger-1504.02663-variety-independence-complexity/PROOF.md) | [targets/aichinger-1504.02663-variety-independence-complexity/](targets/aichinger-1504.02663-variety-independence-complexity/) | **Proved** (`audited`) | — | — |
 
 Full statements, proof summaries, novelty receipts, and caveats are recorded in [`RESULTS.md`](RESULTS.md) and each target's `TARGET.md` and `AUDIT.md`.
 
@@ -312,7 +314,7 @@ Full statements, proof summaries, novelty receipts, and caveats are recorded in 
 
 ### 1. Exact-Arithmetic Python Verifiers
 
-Every target directory includes both the finder's `verify.py` and an independent checker script under `notes/check-check-*.py` (138 of 304 independent checkers require Python 3.10+ standard library only; the remaining 64 use `sympy` and/or `mpmath`).
+Every target directory includes both the finder's `verify.py` and an independent checker script under `notes/check-check-*.py` (138 of 306 independent checkers require Python 3.10+ standard library only; the remaining 64 use `sympy` and/or `mpmath`).
 
 To run any single independent verifier:
 
@@ -320,7 +322,7 @@ To run any single independent verifier:
 python3 targets/<target-id>/notes/check-check-*.py
 ```
 
-To run all 304 independent verifiers:
+To run all 306 independent verifiers:
 
 ```bash
 for s in targets/*/notes/check-check-*.py; do
@@ -404,7 +406,7 @@ All 51 formalizations imported in [`lean/OpenMath.lean`](lean/OpenMath.lean) com
 │   ├── lean-toolchain
 │   ├── OpenMath.lean
 │   └── OpenMath/        # 51 verified Lean 4 modules
-└── targets/             # 304 verified target directories
+└── targets/             # 306 verified target directories
 ```
 
 Each target directory contains `TARGET.md`, `COUNTEREXAMPLE.md` or `PROOF.md`, `AUDIT.md`, `verify.py`, and `notes/` (independent checker script and report, audit helper/ruling notes where applicable, and Gate 2/3 novelty receipts).
