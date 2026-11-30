@@ -1,10 +1,10 @@
 # Open Math — Verified Results
 
-This repository contains **301 verified mathematical results** and their verification artifacts (exact-arithmetic Python verifiers, independent adversarial audit and novelty reports, and **50 Lean 4 formalizations**).
+This repository contains **303 verified mathematical results** and their verification artifacts (exact-arithmetic Python verifiers, independent adversarial audit and novelty reports, and **50 Lean 4 formalizations**).
 
 > **Note:** Internal auditing, exact computation, and formalization of primary-source definitions do not constitute external peer review. See [`RESULTS.md`](RESULTS.md) and each target's `AUDIT.md` for full statements, scope, novelty receipts, and caveats.
 
-## Summary of Results (301 Verified)
+## Summary of Results (303 Verified)
 
 | # | Target | Conjecture / Problem | Verdict | Independent Python Verifier | Lean 4 Formalization |
 |---|---|---|---|---|---|
@@ -302,6 +302,8 @@ This repository contains **301 verified mathematical results** and their verific
 | 292 | [`hell-1608.03368-digraph-semilattice`](targets/hell-1608.03368-digraph-semilattice/PROOF.md) | [targets/hell-1608.03368-digraph-semilattice/](targets/hell-1608.03368-digraph-semilattice/) | **Proved** (`audited`) | — | — |
 | 293 | [`bulin-1406.6413-zigzag-maltsev-preservation`](targets/bulin-1406.6413-zigzag-maltsev-preservation/PROOF.md) | [targets/bulin-1406.6413-zigzag-maltsev-preservation/](targets/bulin-1406.6413-zigzag-maltsev-preservation/) | **Proved** (`audited`) | — | — |
 | 294 | [`hitchcock-2003-constructive-gale-optimality`](targets/hitchcock-2003-constructive-gale-optimality/PROOF.md) | [targets/hitchcock-2003-constructive-gale-optimality/](targets/hitchcock-2003-constructive-gale-optimality/) | **Proved** (`audited`) | — | — |
+| 295 | [`jackson-1512.03127-brandt-inverse-membership`](targets/jackson-1512.03127-brandt-inverse-membership/PROOF.md) | [targets/jackson-1512.03127-brandt-inverse-membership/](targets/jackson-1512.03127-brandt-inverse-membership/) | **Proved** (`audited`) | — | — |
+| 296 | [`martin-1312.7605-counting-quantifier-cliques`](targets/martin-1312.7605-counting-quantifier-cliques/PROOF.md) | [targets/martin-1312.7605-counting-quantifier-cliques/](targets/martin-1312.7605-counting-quantifier-cliques/) | **Proved** (`audited`) | — | — |
 
 Full statements, proof summaries, novelty receipts, and caveats are recorded in [`RESULTS.md`](RESULTS.md) and each target's `TARGET.md` and `AUDIT.md`.
 
@@ -309,7 +311,7 @@ Full statements, proof summaries, novelty receipts, and caveats are recorded in 
 
 ### 1. Exact-Arithmetic Python Verifiers
 
-Every target directory includes both the finder's `verify.py` and an independent checker script under `notes/check-check-*.py` (138 of 301 independent checkers require Python 3.10+ standard library only; the remaining 64 use `sympy` and/or `mpmath`).
+Every target directory includes both the finder's `verify.py` and an independent checker script under `notes/check-check-*.py` (138 of 303 independent checkers require Python 3.10+ standard library only; the remaining 64 use `sympy` and/or `mpmath`).
 
 To run any single independent verifier:
 
@@ -317,7 +319,7 @@ To run any single independent verifier:
 python3 targets/<target-id>/notes/check-check-*.py
 ```
 
-To run all 301 independent verifiers:
+To run all 303 independent verifiers:
 
 ```bash
 for s in targets/*/notes/check-check-*.py; do
@@ -400,7 +402,7 @@ All 50 formalizations imported in [`lean/OpenMath.lean`](lean/OpenMath.lean) com
 │   ├── lean-toolchain
 │   ├── OpenMath.lean
 │   └── OpenMath/        # 50 verified Lean 4 modules
-└── targets/             # 301 verified target directories
+└── targets/             # 303 verified target directories
 ```
 
 Each target directory contains `TARGET.md`, `COUNTEREXAMPLE.md` or `PROOF.md`, `AUDIT.md`, `verify.py`, and `notes/` (independent checker script and report, audit helper/ruling notes where applicable, and Gate 2/3 novelty receipts).
