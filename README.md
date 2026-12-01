@@ -1,10 +1,10 @@
 # Open Math — Verified Results
 
-This repository contains **331 verified mathematical results** and their verification artifacts (exact-arithmetic Python verifiers, independent adversarial audit and novelty reports, and **52 Lean 4 formalizations**).
+This repository contains **332 verified mathematical results** and their verification artifacts (exact-arithmetic Python verifiers, independent adversarial audit and novelty reports, and **52 Lean 4 formalizations**).
 
 > **Note:** Internal auditing, exact computation, and formalization of primary-source definitions do not constitute external peer review. See [`RESULTS.md`](RESULTS.md) and each target's `AUDIT.md` for full statements, scope, novelty receipts, and caveats.
 
-## Summary of Results (331 Verified)
+## Summary of Results (332 Verified)
 
 | # | Target | Conjecture / Problem | Verdict | Independent Python Verifier | Lean 4 Formalization |
 |---|---|---|---|---|---|
@@ -332,6 +332,7 @@ This repository contains **331 verified mathematical results** and their verific
 | 322 | [`bienvenu-1310.5133-w2r-ex-nihilo`](targets/bienvenu-1310.5133-w2r-ex-nihilo/COUNTEREXAMPLE.md) | [targets/bienvenu-1310.5133-w2r-ex-nihilo/](targets/bienvenu-1310.5133-w2r-ex-nihilo/) | **False** (`audited`) | — | — |
 | 323 | [`kullmann-1505.02318-fch-smarandache`](targets/kullmann-1505.02318-fch-smarandache/PROOF.md) | [targets/kullmann-1505.02318-fch-smarandache/](targets/kullmann-1505.02318-fch-smarandache/) | **Proved** (`audited`) | — | — |
 | 324 | [`pauly-1102.3151-p1-meet-irreducible`](targets/pauly-1102.3151-p1-meet-irreducible/COUNTEREXAMPLE.md) | [targets/pauly-1102.3151-p1-meet-irreducible/](targets/pauly-1102.3151-p1-meet-irreducible/) | **False** (`audited`) | — | — |
+| 325 | [`bauland-0805.0498-ltl-fx-pspace`](targets/bauland-0805.0498-ltl-fx-pspace/PROOF.md) | [targets/bauland-0805.0498-ltl-fx-pspace/](targets/bauland-0805.0498-ltl-fx-pspace/) | **Proved** (`audited`) | — | — |
 
 Full statements, proof summaries, novelty receipts, and caveats are recorded in [`RESULTS.md`](RESULTS.md) and each target's `TARGET.md` and `AUDIT.md`.
 
@@ -339,7 +340,7 @@ Full statements, proof summaries, novelty receipts, and caveats are recorded in 
 
 ### 1. Exact-Arithmetic Python Verifiers
 
-Every target directory includes both the finder's `verify.py` and an independent checker script under `notes/check-check-*.py` (138 of 331 independent checkers require Python 3.10+ standard library only; the remaining 64 use `sympy` and/or `mpmath`).
+Every target directory includes both the finder's `verify.py` and an independent checker script under `notes/check-check-*.py` (138 of 332 independent checkers require Python 3.10+ standard library only; the remaining 64 use `sympy` and/or `mpmath`).
 
 To run any single independent verifier:
 
@@ -347,7 +348,7 @@ To run any single independent verifier:
 python3 targets/<target-id>/notes/check-check-*.py
 ```
 
-To run all 331 independent verifiers:
+To run all 332 independent verifiers:
 
 ```bash
 for s in targets/*/notes/check-check-*.py; do
@@ -432,7 +433,7 @@ All 52 formalizations imported in [`lean/OpenMath.lean`](lean/OpenMath.lean) com
 │   ├── lean-toolchain
 │   ├── OpenMath.lean
 │   └── OpenMath/        # 52 verified Lean 4 modules
-└── targets/             # 331 verified target directories
+└── targets/             # 332 verified target directories
 ```
 
 Each target directory contains `TARGET.md`, `COUNTEREXAMPLE.md` or `PROOF.md`, `AUDIT.md`, `verify.py`, and `notes/` (independent checker script and report, audit helper/ruling notes where applicable, and Gate 2/3 novelty receipts).
