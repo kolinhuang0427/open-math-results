@@ -54,5 +54,6 @@ import OpenMath.Balaji2014SkewCircuits
 import OpenMath.RigidityTensorsDisjointnessVolR1
 import OpenMath.MagnificationMetaNonadaptiveMkpR2
 import OpenMath.Tesson2001PlpBa2
+import OpenMath.Hansel1992OneLetterFactorization
 
 -- Root module for OpenMath Lean 4 formalizations.

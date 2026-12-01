@@ -1,10 +1,10 @@
 # Open Math — Verified Results
 
-This repository contains **355 verified mathematical results** and their verification artifacts (exact-arithmetic Python verifiers, independent adversarial audit and novelty reports, and **56 Lean 4 formalizations**).
+This repository contains **361 verified mathematical results** and their verification artifacts (exact-arithmetic Python verifiers, independent adversarial audit and novelty reports, and **57 Lean 4 formalizations**).
 
 > **Note:** Internal auditing, exact computation, and formalization of primary-source definitions do not constitute external peer review. See [`RESULTS.md`](RESULTS.md) and each target's `AUDIT.md` for full statements, scope, novelty receipts, and caveats.
 
-## Summary of Results (355 Verified)
+## Summary of Results (361 Verified)
 
 | # | Target | Conjecture / Problem | Verdict | Independent Python Verifier | Lean 4 Formalization |
 |---|---|---|---|---|---|
@@ -356,6 +356,12 @@ This repository contains **355 verified mathematical results** and their verific
 | 346 | [`meier-1205.0722-alc-subsumption-gaps`](targets/meier-1205.0722-alc-subsumption-gaps/PROOF.md) | [targets/meier-1205.0722-alc-subsumption-gaps/](targets/meier-1205.0722-alc-subsumption-gaps/) | **Proved** (`audited`) | — | — |
 | 347 | [`meier-1103.0853-alc-osat-disjunction`](targets/meier-1103.0853-alc-osat-disjunction/PROOF.md) | [targets/meier-1103.0853-alc-osat-disjunction/](targets/meier-1103.0853-alc-osat-disjunction/) | **Proved** (`audited`) | — | — |
 | 348 | [`kuske-0810.4998-sigma-n-gaifman`](targets/kuske-0810.4998-sigma-n-gaifman/COUNTEREXAMPLE.md) | [targets/kuske-0810.4998-sigma-n-gaifman/](targets/kuske-0810.4998-sigma-n-gaifman/) | **False** (`audited`) | — | — |
+| 349 | [`creignou-2011-arg-affine-non1rep`](targets/creignou-2011-arg-affine-non1rep/PROOF.md) | [targets/creignou-2011-arg-affine-non1rep/](targets/creignou-2011-arg-affine-non1rep/) | **Proved** (`audited`) | — | — |
+| 350 | [`yamakami-1202.4883-1cequallin-1plin-dissect`](targets/yamakami-1202.4883-1cequallin-1plin-dissect/PROOF.md) | [targets/yamakami-1202.4883-1cequallin-1plin-dissect/](targets/yamakami-1202.4883-1cequallin-1plin-dissect/) | **Proved** (`audited`) | — | — |
+| 351 | [`kullmann-tr99-041-wk-doubleprime-ptime`](targets/kullmann-tr99-041-wk-doubleprime-ptime/PROOF.md) | [targets/kullmann-tr99-041-wk-doubleprime-ptime/](targets/kullmann-tr99-041-wk-doubleprime-ptime/) | **Proved** (`audited`) | — | — |
+| 352 | [`holzer-0906.3051-data-independent-decidability`](targets/holzer-0906.3051-data-independent-decidability/PROOF.md) | [targets/holzer-0906.3051-data-independent-decidability/](targets/holzer-0906.3051-data-independent-decidability/) | **Proved** (`audited`) | — | — |
+| 353 | [`araujo-1404.1598-regular-section-rank`](targets/araujo-1404.1598-regular-section-rank/PROOF.md) | [targets/araujo-1404.1598-regular-section-rank/](targets/araujo-1404.1598-regular-section-rank/) | **Proved** (`audited`) | — | — |
+| 354 | [`maletti-2011-optimal-hyper-minimization`](targets/maletti-2011-optimal-hyper-minimization/PROOF.md) | [targets/maletti-2011-optimal-hyper-minimization/](targets/maletti-2011-optimal-hyper-minimization/) | **No (Negative)** (`audited`) | — | — |
 
 Full statements, proof summaries, novelty receipts, and caveats are recorded in [`RESULTS.md`](RESULTS.md) and each target's `TARGET.md` and `AUDIT.md`.
 
@@ -363,7 +369,7 @@ Full statements, proof summaries, novelty receipts, and caveats are recorded in 
 
 ### 1. Exact-Arithmetic Python Verifiers
 
-Every target directory includes both the finder's `verify.py` and an independent checker script under `notes/check-check-*.py` (138 of 355 independent checkers require Python 3.10+ standard library only; the remaining 64 use `sympy` and/or `mpmath`).
+Every target directory includes both the finder's `verify.py` and an independent checker script under `notes/check-check-*.py` (138 of 361 independent checkers require Python 3.10+ standard library only; the remaining 64 use `sympy` and/or `mpmath`).
 
 To run any single independent verifier:
 
@@ -371,7 +377,7 @@ To run any single independent verifier:
 python3 targets/<target-id>/notes/check-check-*.py
 ```
 
-To run all 355 independent verifiers:
+To run all 361 independent verifiers:
 
 ```bash
 for s in targets/*/notes/check-check-*.py; do
@@ -380,7 +386,7 @@ for s in targets/*/notes/check-check-*.py; do
 done
 ```
 
-### 2. Lean 4 Formal Verification (56 Modules)
+### 2. Lean 4 Formal Verification (57 Modules)
 
 The Lean 4 project in [`lean/`](lean/) uses `leanprover/lean4:v4.36.0` and Mathlib `v4.36.0`:
 
@@ -390,7 +396,7 @@ lake exe cache get   # download prebuilt Mathlib oleans (recommended)
 lake build
 ```
 
-All 56 formalizations imported in [`lean/OpenMath.lean`](lean/OpenMath.lean) compile with zero `sorry` and depend only on the standard Lean axioms (`propext`, `Classical.choice`, `Quot.sound`):
+All 57 formalizations imported in [`lean/OpenMath.lean`](lean/OpenMath.lean) compile with zero `sorry` and depend only on the standard Lean axioms (`propext`, `Classical.choice`, `Quot.sound`):
 
 - [`OpenMath.Ferrero251116335Conj18`](lean/OpenMath/Ferrero251116335Conj18.lean): `refutes_conjecture_1_8_infinite_family`, `refutes_conjecture_1_8_circ12`, `not_ferrero_conjecture_1_8`
 - [`OpenMath.Wei231017337Conj15`](lean/OpenMath/Wei231017337Conj15.lean): `refutes_wei_conjecture_1_5_witness`, `not_wei_conjecture_1_5`
@@ -447,6 +453,7 @@ All 56 formalizations imported in [`lean/OpenMath.lean`](lean/OpenMath.lean) com
 - [`OpenMath.RigidityTensorsDisjointnessVolR1`](lean/OpenMath/RigidityTensorsDisjointnessVolR1.lean): `theorem2_upper_bound`, `theorem2_lower_bound`, `theorem2_tendsto_wireSize`, `theorem2_tendsto_halfVolume`, `theorem2_refutes_all_p_and_const`
 - [`OpenMath.MagnificationMetaNonadaptiveMkpR2`](lean/OpenMath/MagnificationMetaNonadaptiveMkpR2.lean): `lemma3_indepNum_ge`, `lemma4_balancedPerms_ge`, `concrete_witness_refutation`, `refutation_magnification_meta_nonadaptive_mkp_r2`, `not_conjecture_magnification_meta_nonadaptive_mkp_r2`
 - [`OpenMath.Tesson2001PlpBa2`](lean/OpenMath/Tesson2001PlpBa2.lean): `corollary3_plp_not_closed_under_division`, `corollary3_plp_not_closed_under_division_any_alphabet`, `corollary3_explicit_poly_u1c2_vs_exp_ba2`, `sanity_Phi1_nonvacuous`, `sanity_ba2_recognizes_parity2`
+- [`OpenMath.Hansel1992OneLetterFactorization`](lean/OpenMath/Hansel1992OneLetterFactorization.lean): `Pm_mul_Qm`, `Qm_coeff_three_mod_twelve`, `Qm_coeff_zero`, `infinite_family_counterexample`, `sanity_positive_factorization_n5`
 
 ## Repository Layout
 
@@ -459,8 +466,8 @@ All 56 formalizations imported in [`lean/OpenMath.lean`](lean/OpenMath.lean) com
 │   ├── lake-manifest.json
 │   ├── lean-toolchain
 │   ├── OpenMath.lean
-│   └── OpenMath/        # 56 verified Lean 4 modules
-└── targets/             # 355 verified target directories
+│   └── OpenMath/        # 57 verified Lean 4 modules
+└── targets/             # 361 verified target directories
 ```
 
 Each target directory contains `TARGET.md`, `COUNTEREXAMPLE.md` or `PROOF.md`, `AUDIT.md`, `verify.py`, and `notes/` (independent checker script and report, audit helper/ruling notes where applicable, and Gate 2/3 novelty receipts).
