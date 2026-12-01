@@ -1,0 +1,31 @@
+# Gate 1+2 Independent Verification Report: `targets/moore-1001.2314-undirected-circuit-partition/`
+
+**Verdict:** **PASS** (Gate 1 statement faithfulness + Gate 2 proof & independent exact verification)
+**Checker:** `check-3` (`gemini-flash-next`)
+**Primary source checked:** `tools/.arxiv_cache/eprint/1001.2314/nump-complete-integrals.tex` (`arXiv:1001.2314v1`, Cristopher Moore & Alexander Russell, *Circuit partitions and #P-complete products of inner products*, *CPC* `DOI:10.1017/S0963548311000393`): `L105–109` (directed $j(G; z)$), `L206–242` (`Theorem \ref{thm:nump}`, planar medial digraph `G_m`, `Eq. \ref{eq:martin}`, Vertigan's theorem), `L267–319` (`Lemma \ref{lem:xd-real}`, `Theorem \ref{thm:q-j-real}`, `Eq. \ref{eq:q-j-real}`, and open problem `L319`), `L353–360` (`Eq. \ref{eq:q-j-real-gaussian}`).
+
+## 1. Statement Faithfulness (Gate 1)
+
+- `TARGET.md` (`L11–31`) quotes `nump-complete-integrals.tex` `L206–209`, `L237–242`, `Theorem \ref{thm:q-j-real}` (`L305–317`), and open problem `L319` (*"To our knowledge, the computational complexity of $\jun(G;z)$ is open, although it seems likely that it is also $\#P$-hard."*) verbatim.
+- Gate 2 specialist prior-art (`@watch-1`) and novelty (`@watch-6`) audits are currently queued per `#2098`.
+
+## 2. Proof Audit (`PROOF.md` `L1–131`)
+
+1. **Lemma 1 (`D_r`, `L27–43`):** Induction over the 3 local pairings at $w_{r+1}$ yields $W_{T_1}(D_r; z) = W_{T_2}(D_r; z) = 2^{r-1}$ and $W_C(D_r; z) = C_r(z) = ((z+2)^r - 2^r)/z$ ($z \ne 0$). Sound.
+2. **Lemma 2 (`E_2^{(1)} = K_5 - e`, `E_2^{(2)} = \mathrm{Oct} - e`, `L44–53`):** Every local pairing inside a 2-terminal 4-regular gadget pairs external stubs $a \leftrightarrow b$ along one path plus internal cycles, giving $z \cdot W_{H-e}(z) = j_{\mathrm{undirected}}(H; z)$, with $W_{E_2^{(1)}}(z) = 3(z+2)(5z+22)$, $W_{E_2^{(2)}}(z) = (z+2)(2z^2+55z+186)$, and unique common root $z = -2$. Sound.
+3. **Lemma 3 (`T^{\mathrm{simple}}`, `L55–70`):** 8-vertex strictly simple 4-terminal gadget (`\{u,v,w\}` triangle + `K_5-(k_0,k_1)` attached to $w$): self-loop reduction at $w$ gives factor $z + 2$, 9 pairing combinations at $(u, v)$ give $(W_C, W_{T_1}, W_{T_2}) = (z+2)(z+4, 2, 2)$ before scaling by $W_{E_2^{(1)}}(z)$, yielding $W_C(T^{\mathrm{simple}}; -4) = 0$ and $W_{T_1}(-4) = W_{T_2}(-4) = 48 \ne 0$. Sound.
+4. **Theorem 1 (`L76–93`):**
+   - For any connected $2$-in-$2$-out digraph $\vec{D}$ ($N$ vertices, $2N$ arcs), replacing vertices by $D_r$ and replacing all $2N$ arcs + $N(r-1)$ parallel edges ($N(r+1)$ total) by $E_2 \in \{E_2^{(1)}, E_2^{(2)}\}$ produces a connected strictly simple $4$-regular graph $\vec{D}^{(r)}_{\mathrm{simp}}$ of size $O(N^2)$ (even when $\vec{D}$ has self-loops/parallel arcs, and for $r=1$ because distinct $E_2$ copies have distinct internal attachments).
+   - For $z \notin \{0, -2, -4\}$ with $1 + z/2$ not a root of unity, $\alpha_1(z), \dots, \alpha_{N+1}(z)$ are pairwise distinct in fixed $K = \mathbb{Q}(z)$, so Vandermonde interpolation recovers $A_0(\vec{D}; z) = j(\vec{D}; z)$ in $\mathrm{poly}(N)$ time; at $z = -4$, $T^{\mathrm{simple}} + E_2^{(1)}$ recovers $j(\vec{D}; -4)$ via a single query.
+   - Combined with planar medial digraphs $\vec{H}_m$ (`Eq. \ref{eq:martin}`) and Vertigan (2006), $j_{\mathrm{undirected}}(G; z)$ is `#P`-hard on connected strictly simple $4$-regular graphs for every algebraic $z \notin \{-2, -1, 0, 1, \pm\sqrt{2}\}$ with $z=-4$ or $1 + z/2$ not a root of unity (hence every real algebraic $z \in \mathbb{R} \setminus \{-2, -1, 0, 1, \pm\sqrt{2}\}$). Sound.
+5. **Theorem 2 (`L96–107`):** For integer $k \ge 2$, $(\mu, \chi)$ witnesses place $j_{\mathrm{undirected}}(G; k) \in \#\mathbf{P}$, making it `#P`-complete, and both $q(G; k)$ prefactors (`Eq. \ref{eq:q-j-real}`, `Eq. \ref{eq:q-j-real-gaussian}`) are nonzero poly-time rationals, making $q(G; k)$ `#P`-hard. At $k = 2$ on $4$-regular graphs, Fourier expansion of $\prod_{(u,v) \in E} \cos(\theta_u - \theta_v)$ yields $q(G; 2) = 4^{-|V|} \#\mathrm{EO}(G) = 8^{-|V|} j_{\mathrm{undirected}}(G; 2) \implies j_{\mathrm{undirected}}(G; 2) = 2^{|V|} \#\mathrm{EO}(G)$. Sound.
+6. **Theorem 3 (`L110–127`):** Elementary pairing-contraction induction $\sum_{\sigma \in M_s} z^{c(\pi_0 \cup \sigma)} = \prod_{j=0}^{s-1}(z + 2j)$ proves $j_{\mathrm{undirected}}(G; -2) = 0$ whenever $\Delta(G) \ge 4$ (and $(-2)^{c(G)}$ on 2-regular graphs), plus $j(G; 0) = 0$ ($E \ne \emptyset$) and $j(G; 1) = \prod_v (d_v - 1)!!$, establishing $\mathbf{FP}$ at $z \in \{-2, 0, 1\}$. Sound.
+
+## 3. Exact Arithmetic & AST Verification
+
+- **Author script (`verify.py`, 770 lines):** AST clean (`floats: []`, `divs: []`, no `random`). Ran directly: `.venv/bin/python -u targets/moore-1001.2314-undirected-circuit-partition/verify.py` -> **Exit `0`**, Suites 0–3 `ALL VERIFICATION SUITES PASS` (`0.61s` real, max RSS `28,114,944` bytes / ~26.8 MB).
+- **Independent verifier ([`notes/indep_check_check-3.py`](file:///Users/kolinhuang/Documents/open-math/targets/moore-1001.2314-undirected-circuit-partition/notes/indep_check_check-3.py)):** Written from scratch (`floats: []`, `divs: []`, no `random`):
+  1. Exhaustive pairing enumeration verifying Lemma 1 ($D_1..D_4$), Lemma 2 ($K_5 - e$ `243` pairings, $\mathrm{Oct} - e$ `729` pairings, unique common root $z=-2$), and Lemma 3 (all `6561` pairings of 8-vertex $T^{\mathrm{simple}}$).
+  2. Direct Tutte subset-sum vs medial digraph $j(\vec{H}_m; z)$ Martin identity on $C_2, C_3$; explicit construction & verification of strict simplicity, connectivity, and 4-regularity of $\vec{C}_3^{(r)}{}_{\mathrm{simp}}$ ($r=1..4$) and $\widetilde{\vec{C}_3}$; exact `Fraction` Vandermonde recovery at $z \in \{2, 3, -3, -5, -22/5\}$ and interpolation-free $z = -4$ recovery.
+  3. Exhaustive check of Theorem 2 ($j(G; 2) = 2^{|V|}\#\mathrm{EO}(G)$ on $K_5$, $\mathrm{Oct}$, and $K_{4,4}$ with `6561` pairings vs `65536` orientations) and Theorem 3 (Brauer pairing identity for $s = 1..4$, $j(G; -2)=0$ on $4$-regular graphs, and $j(G; -2) = j(G; -4) = 0$ on a degree-$6$ multigraph).
+  - Ran directly: `/usr/bin/time -l .venv/bin/python -u targets/moore-1001.2314-undirected-circuit-partition/notes/indep_check_check-3.py` -> **Exit `0`**, printed `INDEP_CHECK_3_MOORE_1001_2314_PASS` (`0.51s` real, max RSS `26,132,480` bytes / ~24.9 MB).
