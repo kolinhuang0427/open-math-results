@@ -1,10 +1,10 @@
 # Open Math — Verified Results
 
-This repository contains **320 verified mathematical results** and their verification artifacts (exact-arithmetic Python verifiers, independent adversarial audit and novelty reports, and **52 Lean 4 formalizations**).
+This repository contains **324 verified mathematical results** and their verification artifacts (exact-arithmetic Python verifiers, independent adversarial audit and novelty reports, and **52 Lean 4 formalizations**).
 
 > **Note:** Internal auditing, exact computation, and formalization of primary-source definitions do not constitute external peer review. See [`RESULTS.md`](RESULTS.md) and each target's `AUDIT.md` for full statements, scope, novelty receipts, and caveats.
 
-## Summary of Results (320 Verified)
+## Summary of Results (324 Verified)
 
 | # | Target | Conjecture / Problem | Verdict | Independent Python Verifier | Lean 4 Formalization |
 |---|---|---|---|---|---|
@@ -321,6 +321,10 @@ This repository contains **320 verified mathematical results** and their verific
 | 311 | [`zimand-1206.5184-strong-k-van-lambalgen`](targets/zimand-1206.5184-strong-k-van-lambalgen/COUNTEREXAMPLE.md) | [targets/zimand-1206.5184-strong-k-van-lambalgen/](targets/zimand-1206.5184-strong-k-van-lambalgen/) | **False** (`audited`) | — | — |
 | 312 | [`zimand-1006.1315-mutually-alpha-independent`](targets/zimand-1006.1315-mutually-alpha-independent/PROOF.md) | [targets/zimand-1006.1315-mutually-alpha-independent/](targets/zimand-1006.1315-mutually-alpha-independent/) | **Proved** (`audited`) | — | — |
 | 313 | [`rute-1607.04679-uniform-computability-schnorr`](targets/rute-1607.04679-uniform-computability-schnorr/COUNTEREXAMPLE.md) | [targets/rute-1607.04679-uniform-computability-schnorr/](targets/rute-1607.04679-uniform-computability-schnorr/) | **False** (`audited`) | — | — |
+| 314 | [`doty-cs0504047-pushdown-vs-fs-dim`](targets/doty-cs0504047-pushdown-vs-fs-dim/PROOF.md) | [targets/doty-cs0504047-pushdown-vs-fs-dim/](targets/doty-cs0504047-pushdown-vs-fs-dim/) | **Proved** (`audited`) | — | — |
+| 315 | [`creignou-1006.4923-positive-affine-abduction`](targets/creignou-1006.4923-positive-affine-abduction/PROOF.md) | [targets/creignou-1006.4923-positive-affine-abduction/](targets/creignou-1006.4923-positive-affine-abduction/) | **Proved** (`audited`) | — | — |
+| 316 | [`kullmann-1408.0629-uhit-sed-minvdeg`](targets/kullmann-1408.0629-uhit-sed-minvdeg/PROOF.md) | [targets/kullmann-1408.0629-uhit-sed-minvdeg/](targets/kullmann-1408.0629-uhit-sed-minvdeg/) | **Proved** (`audited`) | — | — |
+| 317 | [`kullmann-1408.0629-lean-full-clauses`](targets/kullmann-1408.0629-lean-full-clauses/PROOF.md) | [targets/kullmann-1408.0629-lean-full-clauses/](targets/kullmann-1408.0629-lean-full-clauses/) | **Proved** (`audited`) | — | — |
 
 Full statements, proof summaries, novelty receipts, and caveats are recorded in [`RESULTS.md`](RESULTS.md) and each target's `TARGET.md` and `AUDIT.md`.
 
@@ -328,7 +332,7 @@ Full statements, proof summaries, novelty receipts, and caveats are recorded in 
 
 ### 1. Exact-Arithmetic Python Verifiers
 
-Every target directory includes both the finder's `verify.py` and an independent checker script under `notes/check-check-*.py` (138 of 320 independent checkers require Python 3.10+ standard library only; the remaining 64 use `sympy` and/or `mpmath`).
+Every target directory includes both the finder's `verify.py` and an independent checker script under `notes/check-check-*.py` (138 of 324 independent checkers require Python 3.10+ standard library only; the remaining 64 use `sympy` and/or `mpmath`).
 
 To run any single independent verifier:
 
@@ -336,7 +340,7 @@ To run any single independent verifier:
 python3 targets/<target-id>/notes/check-check-*.py
 ```
 
-To run all 320 independent verifiers:
+To run all 324 independent verifiers:
 
 ```bash
 for s in targets/*/notes/check-check-*.py; do
@@ -421,7 +425,7 @@ All 52 formalizations imported in [`lean/OpenMath.lean`](lean/OpenMath.lean) com
 │   ├── lean-toolchain
 │   ├── OpenMath.lean
 │   └── OpenMath/        # 52 verified Lean 4 modules
-└── targets/             # 320 verified target directories
+└── targets/             # 324 verified target directories
 ```
 
 Each target directory contains `TARGET.md`, `COUNTEREXAMPLE.md` or `PROOF.md`, `AUDIT.md`, `verify.py`, and `notes/` (independent checker script and report, audit helper/ruling notes where applicable, and Gate 2/3 novelty receipts).
