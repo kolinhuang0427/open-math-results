@@ -50,5 +50,6 @@ import OpenMath.Jukna2015SchnorrCounting
 import OpenMath.Briquel2009PartialPermanent
 import OpenMath.Bulatov2012MaxCoCloneGalois
 import OpenMath.Beyersdorff2013SemSpaceWHardness
+import OpenMath.Balaji2014SkewCircuits
 
 -- Root module for OpenMath Lean 4 formalizations.
