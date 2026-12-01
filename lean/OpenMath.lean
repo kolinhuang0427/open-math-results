@@ -51,5 +51,7 @@ import OpenMath.Briquel2009PartialPermanent
 import OpenMath.Bulatov2012MaxCoCloneGalois
 import OpenMath.Beyersdorff2013SemSpaceWHardness
 import OpenMath.Balaji2014SkewCircuits
+import OpenMath.RigidityTensorsDisjointnessVolR1
+import OpenMath.MagnificationMetaNonadaptiveMkpR2
 
 -- Root module for OpenMath Lean 4 formalizations.

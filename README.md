@@ -1,10 +1,10 @@
 # Open Math — Verified Results
 
-This repository contains **333 verified mathematical results** and their verification artifacts (exact-arithmetic Python verifiers, independent adversarial audit and novelty reports, and **53 Lean 4 formalizations**).
+This repository contains **349 verified mathematical results** and their verification artifacts (exact-arithmetic Python verifiers, independent adversarial audit and novelty reports, and **55 Lean 4 formalizations**).
 
 > **Note:** Internal auditing, exact computation, and formalization of primary-source definitions do not constitute external peer review. See [`RESULTS.md`](RESULTS.md) and each target's `AUDIT.md` for full statements, scope, novelty receipts, and caveats.
 
-## Summary of Results (333 Verified)
+## Summary of Results (349 Verified)
 
 | # | Target | Conjecture / Problem | Verdict | Independent Python Verifier | Lean 4 Formalization |
 |---|---|---|---|---|---|
@@ -334,6 +334,22 @@ This repository contains **333 verified mathematical results** and their verific
 | 324 | [`pauly-1102.3151-p1-meet-irreducible`](targets/pauly-1102.3151-p1-meet-irreducible/COUNTEREXAMPLE.md) | [targets/pauly-1102.3151-p1-meet-irreducible/](targets/pauly-1102.3151-p1-meet-irreducible/) | **False** (`audited`) | — | — |
 | 325 | [`bauland-0805.0498-ltl-fx-pspace`](targets/bauland-0805.0498-ltl-fx-pspace/PROOF.md) | [targets/bauland-0805.0498-ltl-fx-pspace/](targets/bauland-0805.0498-ltl-fx-pspace/) | **Proved** (`audited`) | — | — |
 | 326 | [`bauland-0805.0498-ltl-mc-affine`](targets/bauland-0805.0498-ltl-mc-affine/PROOF.md) | [targets/bauland-0805.0498-ltl-mc-affine/](targets/bauland-0805.0498-ltl-mc-affine/) | **Proved** (`audited`) | — | — |
+| 327 | [`arpe-tr06-045-min-d-ac-mu2`](targets/arpe-tr06-045-min-d-ac-mu2/PROOF.md) | [targets/arpe-tr06-045-min-d-ac-mu2/](targets/arpe-tr06-045-min-d-ac-mu2/) | **Proved** (`audited`) | — | — |
+| 328 | [`creignou-1006.0220-ael-affine`](targets/creignou-1006.0220-ael-affine/PROOF.md) | [targets/creignou-1006.0220-ael-affine/](targets/creignou-1006.0220-ael-affine/) | **Proved** (`audited`) | — | — |
+| 329 | [`brzozowski-2015-suffix-free-binary-product`](targets/brzozowski-2015-suffix-free-binary-product/PROOF.md) | [targets/brzozowski-2015-suffix-free-binary-product/](targets/brzozowski-2015-suffix-free-binary-product/) | **Proved** (`audited`) | — | — |
+| 330 | [`creignou-2011-argrel-affine-1valid`](targets/creignou-2011-argrel-affine-1valid/PROOF.md) | [targets/creignou-2011-argrel-affine-1valid/](targets/creignou-2011-argrel-affine-1valid/) | **Proved** (`audited`) | — | — |
+| 331 | [`tadaki-cs0310046-low-1cequallin`](targets/tadaki-cs0310046-low-1cequallin/PROOF.md) | [targets/tadaki-cs0310046-low-1cequallin/](targets/tadaki-cs0310046-low-1cequallin/) | **Proved** (`audited`) | — | — |
+| 332 | [`cook-1101.1449-vsharpl-01-axiomatization`](targets/cook-1101.1449-vsharpl-01-axiomatization/PROOF.md) | [targets/cook-1101.1449-vsharpl-01-axiomatization/](targets/cook-1101.1449-vsharpl-01-axiomatization/) | **Proved** (`audited`) | — | — |
+| 333 | [`calude-2010-encoding-collapse`](targets/calude-2010-encoding-collapse/PROOF.md) | [targets/calude-2010-encoding-collapse/](targets/calude-2010-encoding-collapse/) | **Proved** (`audited`) | — | — |
+| 334 | [`yamakami-cs0407015-hypersimple-random-oracle`](targets/yamakami-cs0407015-hypersimple-random-oracle/PROOF.md) | [targets/yamakami-cs0407015-hypersimple-random-oracle/](targets/yamakami-cs0407015-hypersimple-random-oracle/) | **Proved** (`audited`) | — | — |
+| 335 | [`rigidity-tensors-disjointness-vol-r1`](targets/rigidity-tensors-disjointness-vol-r1/COUNTEREXAMPLE.md) | [targets/rigidity-tensors-disjointness-vol-r1/](targets/rigidity-tensors-disjointness-vol-r1/) | **False** (`Lean 4`) | — | [`RigidityTensorsDisjointnessVolR1.lean`](lean/OpenMath/RigidityTensorsDisjointnessVolR1.lean) |
+| 336 | [`magnification-meta-nonadaptive-mkp-r2`](targets/magnification-meta-nonadaptive-mkp-r2/COUNTEREXAMPLE.md) | [targets/magnification-meta-nonadaptive-mkp-r2/](targets/magnification-meta-nonadaptive-mkp-r2/) | **False** (`Lean 4`) | — | [`MagnificationMetaNonadaptiveMkpR2.lean`](lean/OpenMath/MagnificationMetaNonadaptiveMkpR2.lean) |
+| 337 | [`hansel-1992-one-letter-factorization`](targets/hansel-1992-one-letter-factorization/COUNTEREXAMPLE.md) | [targets/hansel-1992-one-letter-factorization/](targets/hansel-1992-one-letter-factorization/) | **False** (`audited`) | — | — |
+| 338 | [`davies-2017-dfao-reversal-magic-numbers`](targets/davies-2017-dfao-reversal-magic-numbers/PROOF.md) | [targets/davies-2017-dfao-reversal-magic-numbers/](targets/davies-2017-dfao-reversal-magic-numbers/) | **Proved** (`audited`) | — | — |
+| 339 | [`almeida-2018-order-computable`](targets/almeida-2018-order-computable/PROOF.md) | [targets/almeida-2018-order-computable/](targets/almeida-2018-order-computable/) | **Proved** (`audited`) | — | — |
+| 340 | [`araujo-1511.03184-r-closure-strong-2-closure`](targets/araujo-1511.03184-r-closure-strong-2-closure/PROOF.md) | [targets/araujo-1511.03184-r-closure-strong-2-closure/](targets/araujo-1511.03184-r-closure-strong-2-closure/) | **Proved** (`audited`) | — | — |
+| 341 | [`krokhin-tr03-062-unique-vs-fv-csp`](targets/krokhin-tr03-062-unique-vs-fv-csp/COUNTEREXAMPLE.md) | [targets/krokhin-tr03-062-unique-vs-fv-csp/](targets/krokhin-tr03-062-unique-vs-fv-csp/) | **False** (`audited`) | — | — |
+| 342 | [`caron-2009-glushkov-snf-length`](targets/caron-2009-glushkov-snf-length/PROOF.md) | [targets/caron-2009-glushkov-snf-length/](targets/caron-2009-glushkov-snf-length/) | **Proved** (`audited`) | — | — |
 
 Full statements, proof summaries, novelty receipts, and caveats are recorded in [`RESULTS.md`](RESULTS.md) and each target's `TARGET.md` and `AUDIT.md`.
 
@@ -341,7 +357,7 @@ Full statements, proof summaries, novelty receipts, and caveats are recorded in 
 
 ### 1. Exact-Arithmetic Python Verifiers
 
-Every target directory includes both the finder's `verify.py` and an independent checker script under `notes/check-check-*.py` (138 of 333 independent checkers require Python 3.10+ standard library only; the remaining 64 use `sympy` and/or `mpmath`).
+Every target directory includes both the finder's `verify.py` and an independent checker script under `notes/check-check-*.py` (138 of 349 independent checkers require Python 3.10+ standard library only; the remaining 64 use `sympy` and/or `mpmath`).
 
 To run any single independent verifier:
 
@@ -349,7 +365,7 @@ To run any single independent verifier:
 python3 targets/<target-id>/notes/check-check-*.py
 ```
 
-To run all 333 independent verifiers:
+To run all 349 independent verifiers:
 
 ```bash
 for s in targets/*/notes/check-check-*.py; do
@@ -358,7 +374,7 @@ for s in targets/*/notes/check-check-*.py; do
 done
 ```
 
-### 2. Lean 4 Formal Verification (53 Modules)
+### 2. Lean 4 Formal Verification (55 Modules)
 
 The Lean 4 project in [`lean/`](lean/) uses `leanprover/lean4:v4.36.0` and Mathlib `v4.36.0`:
 
@@ -368,7 +384,7 @@ lake exe cache get   # download prebuilt Mathlib oleans (recommended)
 lake build
 ```
 
-All 53 formalizations imported in [`lean/OpenMath.lean`](lean/OpenMath.lean) compile with zero `sorry` and depend only on the standard Lean axioms (`propext`, `Classical.choice`, `Quot.sound`):
+All 55 formalizations imported in [`lean/OpenMath.lean`](lean/OpenMath.lean) compile with zero `sorry` and depend only on the standard Lean axioms (`propext`, `Classical.choice`, `Quot.sound`):
 
 - [`OpenMath.Ferrero251116335Conj18`](lean/OpenMath/Ferrero251116335Conj18.lean): `refutes_conjecture_1_8_infinite_family`, `refutes_conjecture_1_8_circ12`, `not_ferrero_conjecture_1_8`
 - [`OpenMath.Wei231017337Conj15`](lean/OpenMath/Wei231017337Conj15.lean): `refutes_wei_conjecture_1_5_witness`, `not_wei_conjecture_1_5`
@@ -422,6 +438,8 @@ All 53 formalizations imported in [`lean/OpenMath.lean`](lean/OpenMath.lean) com
 - [`OpenMath.Bulatov2012MaxCoCloneGalois`](lean/OpenMath/Bulatov2012MaxCoCloneGalois.lean): `nonempty_maxCoClone_empty_eq_inv_BF`, `nonempty_galois_empty_nonvacuous`, `essentially_unary_nonmonotone_generates_N2`, `postClonePred_monotone_only_I2_M2`, `boolean_F2_intrinsic_of_post_lattice`
 - [`OpenMath.Beyersdorff2013SemSpaceWHardness`](lean/OpenMath/Beyersdorff2013SemSpaceWHardness.lean): `lemma52_prime_implicate_three`, `hasSemSpaceLe_three_imp_strictResSpaceLe_three`, `theorem3_ss3_imp_rs3`, `theorem3_ext_ss3_iff_rs3`, `prop4_k4_local_obstruction`
 - [`OpenMath.Balaji2014SkewCircuits`](lean/OpenMath/Balaji2014SkewCircuits.lean): `theorem3_sk5_sk6_solvable_collapse`, `theorem3_sk5_sk6_in_acc06_of_cascade`, `theorem2_mod3_in_sk5`, `xor2_in_sk4_sanity`, `mod3_small_n_sanity`
+- [`OpenMath.RigidityTensorsDisjointnessVolR1`](lean/OpenMath/RigidityTensorsDisjointnessVolR1.lean): `theorem2_upper_bound`, `theorem2_lower_bound`, `theorem2_tendsto_wireSize`, `theorem2_tendsto_halfVolume`, `theorem2_refutes_all_p_and_const`
+- [`OpenMath.MagnificationMetaNonadaptiveMkpR2`](lean/OpenMath/MagnificationMetaNonadaptiveMkpR2.lean): `lemma3_indepNum_ge`, `lemma4_balancedPerms_ge`, `concrete_witness_refutation`, `refutation_magnification_meta_nonadaptive_mkp_r2`, `not_conjecture_magnification_meta_nonadaptive_mkp_r2`
 
 ## Repository Layout
 
@@ -434,8 +452,8 @@ All 53 formalizations imported in [`lean/OpenMath.lean`](lean/OpenMath.lean) com
 │   ├── lake-manifest.json
 │   ├── lean-toolchain
 │   ├── OpenMath.lean
-│   └── OpenMath/        # 53 verified Lean 4 modules
-└── targets/             # 333 verified target directories
+│   └── OpenMath/        # 55 verified Lean 4 modules
+└── targets/             # 349 verified target directories
 ```
 
 Each target directory contains `TARGET.md`, `COUNTEREXAMPLE.md` or `PROOF.md`, `AUDIT.md`, `verify.py`, and `notes/` (independent checker script and report, audit helper/ruling notes where applicable, and Gate 2/3 novelty receipts).
