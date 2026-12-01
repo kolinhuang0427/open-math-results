@@ -1,10 +1,10 @@
 # Open Math — Verified Results
 
-This repository contains **324 verified mathematical results** and their verification artifacts (exact-arithmetic Python verifiers, independent adversarial audit and novelty reports, and **52 Lean 4 formalizations**).
+This repository contains **327 verified mathematical results** and their verification artifacts (exact-arithmetic Python verifiers, independent adversarial audit and novelty reports, and **52 Lean 4 formalizations**).
 
 > **Note:** Internal auditing, exact computation, and formalization of primary-source definitions do not constitute external peer review. See [`RESULTS.md`](RESULTS.md) and each target's `AUDIT.md` for full statements, scope, novelty receipts, and caveats.
 
-## Summary of Results (324 Verified)
+## Summary of Results (327 Verified)
 
 | # | Target | Conjecture / Problem | Verdict | Independent Python Verifier | Lean 4 Formalization |
 |---|---|---|---|---|---|
@@ -325,6 +325,9 @@ This repository contains **324 verified mathematical results** and their verific
 | 315 | [`creignou-1006.4923-positive-affine-abduction`](targets/creignou-1006.4923-positive-affine-abduction/PROOF.md) | [targets/creignou-1006.4923-positive-affine-abduction/](targets/creignou-1006.4923-positive-affine-abduction/) | **Proved** (`audited`) | — | — |
 | 316 | [`kullmann-1408.0629-uhit-sed-minvdeg`](targets/kullmann-1408.0629-uhit-sed-minvdeg/PROOF.md) | [targets/kullmann-1408.0629-uhit-sed-minvdeg/](targets/kullmann-1408.0629-uhit-sed-minvdeg/) | **Proved** (`audited`) | — | — |
 | 317 | [`kullmann-1408.0629-lean-full-clauses`](targets/kullmann-1408.0629-lean-full-clauses/PROOF.md) | [targets/kullmann-1408.0629-lean-full-clauses/](targets/kullmann-1408.0629-lean-full-clauses/) | **Proved** (`audited`) | — | — |
+| 318 | [`thomas-2009-circumscription-affine`](targets/thomas-2009-circumscription-affine/PROOF.md) | [targets/thomas-2009-circumscription-affine/](targets/thomas-2009-circumscription-affine/) | **Proved** (`audited`) | — | — |
+| 319 | [`jiraskova-0907.5072-dfa-positional-addition`](targets/jiraskova-0907.5072-dfa-positional-addition/PROOF.md) | [targets/jiraskova-0907.5072-dfa-positional-addition/](targets/jiraskova-0907.5072-dfa-positional-addition/) | **Proved** (`audited`) | — | — |
+| 320 | [`creignou-1006.4923-counting-positive-abduction`](targets/creignou-1006.4923-counting-positive-abduction/PROOF.md) | [targets/creignou-1006.4923-counting-positive-abduction/](targets/creignou-1006.4923-counting-positive-abduction/) | **Proved** (`audited`) | — | — |
 
 Full statements, proof summaries, novelty receipts, and caveats are recorded in [`RESULTS.md`](RESULTS.md) and each target's `TARGET.md` and `AUDIT.md`.
 
@@ -332,7 +335,7 @@ Full statements, proof summaries, novelty receipts, and caveats are recorded in 
 
 ### 1. Exact-Arithmetic Python Verifiers
 
-Every target directory includes both the finder's `verify.py` and an independent checker script under `notes/check-check-*.py` (138 of 324 independent checkers require Python 3.10+ standard library only; the remaining 64 use `sympy` and/or `mpmath`).
+Every target directory includes both the finder's `verify.py` and an independent checker script under `notes/check-check-*.py` (138 of 327 independent checkers require Python 3.10+ standard library only; the remaining 64 use `sympy` and/or `mpmath`).
 
 To run any single independent verifier:
 
@@ -340,7 +343,7 @@ To run any single independent verifier:
 python3 targets/<target-id>/notes/check-check-*.py
 ```
 
-To run all 324 independent verifiers:
+To run all 327 independent verifiers:
 
 ```bash
 for s in targets/*/notes/check-check-*.py; do
@@ -425,7 +428,7 @@ All 52 formalizations imported in [`lean/OpenMath.lean`](lean/OpenMath.lean) com
 │   ├── lean-toolchain
 │   ├── OpenMath.lean
 │   └── OpenMath/        # 52 verified Lean 4 modules
-└── targets/             # 324 verified target directories
+└── targets/             # 327 verified target directories
 ```
 
 Each target directory contains `TARGET.md`, `COUNTEREXAMPLE.md` or `PROOF.md`, `AUDIT.md`, `verify.py`, and `notes/` (independent checker script and report, audit helper/ruling notes where applicable, and Gate 2/3 novelty receipts).
