@@ -1,10 +1,10 @@
 # Open Math — Verified Results
 
-This repository contains **316 verified mathematical results** and their verification artifacts (exact-arithmetic Python verifiers, independent adversarial audit and novelty reports, and **52 Lean 4 formalizations**).
+This repository contains **320 verified mathematical results** and their verification artifacts (exact-arithmetic Python verifiers, independent adversarial audit and novelty reports, and **52 Lean 4 formalizations**).
 
 > **Note:** Internal auditing, exact computation, and formalization of primary-source definitions do not constitute external peer review. See [`RESULTS.md`](RESULTS.md) and each target's `AUDIT.md` for full statements, scope, novelty receipts, and caveats.
 
-## Summary of Results (316 Verified)
+## Summary of Results (320 Verified)
 
 | # | Target | Conjecture / Problem | Verdict | Independent Python Verifier | Lean 4 Formalization |
 |---|---|---|---|---|---|
@@ -317,6 +317,10 @@ This repository contains **316 verified mathematical results** and their verific
 | 307 | [`bienvenu-1103.1529-ergodic-uniform-vs-blind`](targets/bienvenu-1103.1529-ergodic-uniform-vs-blind/PROOF.md) | [targets/bienvenu-1103.1529-ergodic-uniform-vs-blind/](targets/bienvenu-1103.1529-ergodic-uniform-vs-blind/) | **Proved** (`audited`) | — | — |
 | 308 | [`calude-nlin0304019-cantor-randomness-unbounded`](targets/calude-nlin0304019-cantor-randomness-unbounded/PROOF.md) | [targets/calude-nlin0304019-cantor-randomness-unbounded/](targets/calude-nlin0304019-cantor-randomness-unbounded/) | **Proved** (`audited`) | — | — |
 | 309 | [`joosten-1309.1779-upper-bound-conjecture`](targets/joosten-1309.1779-upper-bound-conjecture/COUNTEREXAMPLE.md) | [targets/joosten-1309.1779-upper-bound-conjecture/](targets/joosten-1309.1779-upper-bound-conjecture/) | **False** (`audited`) | — | — |
+| 310 | [`kullmann-1010.5756-matching-lean-literal-degree`](targets/kullmann-1010.5756-matching-lean-literal-degree/PROOF.md) | [targets/kullmann-1010.5756-matching-lean-literal-degree/](targets/kullmann-1010.5756-matching-lean-literal-degree/) | **Proved** (`audited`) | — | — |
+| 311 | [`zimand-1206.5184-strong-k-van-lambalgen`](targets/zimand-1206.5184-strong-k-van-lambalgen/COUNTEREXAMPLE.md) | [targets/zimand-1206.5184-strong-k-van-lambalgen/](targets/zimand-1206.5184-strong-k-van-lambalgen/) | **False** (`audited`) | — | — |
+| 312 | [`zimand-1006.1315-mutually-alpha-independent`](targets/zimand-1006.1315-mutually-alpha-independent/PROOF.md) | [targets/zimand-1006.1315-mutually-alpha-independent/](targets/zimand-1006.1315-mutually-alpha-independent/) | **Proved** (`audited`) | — | — |
+| 313 | [`rute-1607.04679-uniform-computability-schnorr`](targets/rute-1607.04679-uniform-computability-schnorr/COUNTEREXAMPLE.md) | [targets/rute-1607.04679-uniform-computability-schnorr/](targets/rute-1607.04679-uniform-computability-schnorr/) | **False** (`audited`) | — | — |
 
 Full statements, proof summaries, novelty receipts, and caveats are recorded in [`RESULTS.md`](RESULTS.md) and each target's `TARGET.md` and `AUDIT.md`.
 
@@ -324,7 +328,7 @@ Full statements, proof summaries, novelty receipts, and caveats are recorded in 
 
 ### 1. Exact-Arithmetic Python Verifiers
 
-Every target directory includes both the finder's `verify.py` and an independent checker script under `notes/check-check-*.py` (138 of 316 independent checkers require Python 3.10+ standard library only; the remaining 64 use `sympy` and/or `mpmath`).
+Every target directory includes both the finder's `verify.py` and an independent checker script under `notes/check-check-*.py` (138 of 320 independent checkers require Python 3.10+ standard library only; the remaining 64 use `sympy` and/or `mpmath`).
 
 To run any single independent verifier:
 
@@ -332,7 +336,7 @@ To run any single independent verifier:
 python3 targets/<target-id>/notes/check-check-*.py
 ```
 
-To run all 316 independent verifiers:
+To run all 320 independent verifiers:
 
 ```bash
 for s in targets/*/notes/check-check-*.py; do
@@ -417,7 +421,7 @@ All 52 formalizations imported in [`lean/OpenMath.lean`](lean/OpenMath.lean) com
 │   ├── lean-toolchain
 │   ├── OpenMath.lean
 │   └── OpenMath/        # 52 verified Lean 4 modules
-└── targets/             # 316 verified target directories
+└── targets/             # 320 verified target directories
 ```
 
 Each target directory contains `TARGET.md`, `COUNTEREXAMPLE.md` or `PROOF.md`, `AUDIT.md`, `verify.py`, and `notes/` (independent checker script and report, audit helper/ruling notes where applicable, and Gate 2/3 novelty receipts).
