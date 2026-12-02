@@ -1,10 +1,10 @@
 # Open Math — Verified Results
 
-This repository contains **380 verified mathematical results** and their verification artifacts (exact-arithmetic Python verifiers, independent adversarial audit and novelty reports, and **60 Lean 4 formalizations**).
+This repository contains **381 verified mathematical results** and their verification artifacts (exact-arithmetic Python verifiers, independent adversarial audit and novelty reports, and **60 Lean 4 formalizations**).
 
 > **Note:** Internal auditing, exact computation, and formalization of primary-source definitions do not constitute external peer review. See [`RESULTS.md`](RESULTS.md) and each target's `AUDIT.md` for full statements, scope, novelty receipts, and caveats.
 
-## Summary of Results (380 Verified)
+## Summary of Results (381 Verified)
 
 | # | Target | Conjecture / Problem | Verdict | Independent Python Verifier | Lean 4 Formalization |
 |---|---|---|---|---|---|
@@ -381,6 +381,7 @@ This repository contains **380 verified mathematical results** and their verific
 | 371 | [`muller-1303.6424-mdl-splitjunction`](targets/muller-1303.6424-mdl-splitjunction/PROOF.md) | [targets/muller-1303.6424-mdl-splitjunction/](targets/muller-1303.6424-mdl-splitjunction/) | **Proved** (`audited`) | — | — |
 | 372 | [`gwynne-1310.5746-w2-not-uck`](targets/gwynne-1310.5746-w2-not-uck/PROOF.md) | [targets/gwynne-1310.5746-w2-not-uck/](targets/gwynne-1310.5746-w2-not-uck/) | **Proved** (`audited`) | — | — |
 | 373 | [`ebbing-1104.1034-mdlmc0-diamond-vee`](targets/ebbing-1104.1034-mdlmc0-diamond-vee/PROOF.md) | [targets/ebbing-1104.1034-mdlmc0-diamond-vee/](targets/ebbing-1104.1034-mdlmc0-diamond-vee/) | **Proved** (`audited`) | — | — |
+| 374 | [`communication-krw-strict-support-tree-r1`](targets/communication-krw-strict-support-tree-r1/COUNTEREXAMPLE.md) | [targets/communication-krw-strict-support-tree-r1/](targets/communication-krw-strict-support-tree-r1/) | **False** (`audited`) | — | — |
 
 Full statements, proof summaries, novelty receipts, and caveats are recorded in [`RESULTS.md`](RESULTS.md) and each target's `TARGET.md` and `AUDIT.md`.
 
@@ -388,7 +389,7 @@ Full statements, proof summaries, novelty receipts, and caveats are recorded in 
 
 ### 1. Exact-Arithmetic Python Verifiers
 
-Every target directory includes both the finder's `verify.py` and an independent checker script under `notes/check-check-*.py` (138 of 380 independent checkers require Python 3.10+ standard library only; the remaining 64 use `sympy` and/or `mpmath`).
+Every target directory includes both the finder's `verify.py` and an independent checker script under `notes/check-check-*.py` (138 of 381 independent checkers require Python 3.10+ standard library only; the remaining 64 use `sympy` and/or `mpmath`).
 
 To run any single independent verifier:
 
@@ -396,7 +397,7 @@ To run any single independent verifier:
 python3 targets/<target-id>/notes/check-check-*.py
 ```
 
-To run all 380 independent verifiers:
+To run all 381 independent verifiers:
 
 ```bash
 for s in targets/*/notes/check-check-*.py; do
@@ -489,7 +490,7 @@ All 60 formalizations imported in [`lean/OpenMath.lean`](lean/OpenMath.lean) com
 │   ├── lean-toolchain
 │   ├── OpenMath.lean
 │   └── OpenMath/        # 60 verified Lean 4 modules
-└── targets/             # 380 verified target directories
+└── targets/             # 381 verified target directories
 ```
 
 Each target directory contains `TARGET.md`, `COUNTEREXAMPLE.md` or `PROOF.md`, `AUDIT.md`, `verify.py`, and `notes/` (independent checker script and report, audit helper/ruling notes where applicable, and Gate 2/3 novelty receipts).
