@@ -1,10 +1,10 @@
 # Open Math — Verified Results
 
-This repository contains **366 verified mathematical results** and their verification artifacts (exact-arithmetic Python verifiers, independent adversarial audit and novelty reports, and **57 Lean 4 formalizations**).
+This repository contains **380 verified mathematical results** and their verification artifacts (exact-arithmetic Python verifiers, independent adversarial audit and novelty reports, and **60 Lean 4 formalizations**).
 
 > **Note:** Internal auditing, exact computation, and formalization of primary-source definitions do not constitute external peer review. See [`RESULTS.md`](RESULTS.md) and each target's `AUDIT.md` for full statements, scope, novelty receipts, and caveats.
 
-## Summary of Results (366 Verified)
+## Summary of Results (380 Verified)
 
 | # | Target | Conjecture / Problem | Verdict | Independent Python Verifier | Lean 4 Formalization |
 |---|---|---|---|---|---|
@@ -367,6 +367,20 @@ This repository contains **366 verified mathematical results** and their verific
 | 357 | [`nguyen-2011-constant-target-gi`](targets/nguyen-2011-constant-target-gi/PROOF.md) | [targets/nguyen-2011-constant-target-gi/](targets/nguyen-2011-constant-target-gi/) | **Proved** (`audited`) | — | — |
 | 358 | [`meier-0906.1489-hybrid-affine-sat`](targets/meier-0906.1489-hybrid-affine-sat/PROOF.md) | [targets/meier-0906.1489-hybrid-affine-sat/](targets/meier-0906.1489-hybrid-affine-sat/) | **Proved** (`audited`) | — | — |
 | 359 | [`yamakami-1303.1717-cfl-lowness`](targets/yamakami-1303.1717-cfl-lowness/PROOF.md) | [targets/yamakami-1303.1717-cfl-lowness/](targets/yamakami-1303.1717-cfl-lowness/) | **Proved** (`audited`) | — | — |
+| 360 | [`ebbing-1210.3321-negative-eso-horn`](targets/ebbing-1210.3321-negative-eso-horn/COUNTEREXAMPLE.md) | [targets/ebbing-1210.3321-negative-eso-horn/](targets/ebbing-1210.3321-negative-eso-horn/) | **False** (`audited`) | — | — |
+| 361 | [`algorithmic-method-small-field-prg-r1`](targets/algorithmic-method-small-field-prg-r1/COUNTEREXAMPLE.md) | [targets/algorithmic-method-small-field-prg-r1/](targets/algorithmic-method-small-field-prg-r1/) | **False** (`Lean 4`) | — | [`AlgorithmicMethodSmallFieldPrgR1.lean`](lean/OpenMath/AlgorithmicMethodSmallFieldPrgR1.lean) |
+| 362 | [`yamakami-1303.1717-bhcfl-separations`](targets/yamakami-1303.1717-bhcfl-separations/PROOF.md) | [targets/yamakami-1303.1717-bhcfl-separations/](targets/yamakami-1303.1717-bhcfl-separations/) | **Proved** (`audited`) | — | — |
+| 363 | [`chen-tr01-095-div-mod-pminus1`](targets/chen-tr01-095-div-mod-pminus1/PROOF.md) | [targets/chen-tr01-095-div-mod-pminus1/](targets/chen-tr01-095-div-mod-pminus1/) | **Proved** (`audited`) | — | — |
+| 364 | [`durand-1503.01144-bcindep-strict-semantics`](targets/durand-1503.01144-bcindep-strict-semantics/PROOF.md) | [targets/durand-1503.01144-bcindep-strict-semantics/](targets/durand-1503.01144-bcindep-strict-semantics/) | **Proved** (`audited`) | — | — |
+| 365 | [`goller-1204.1196-monotone-hybrid-qpmp`](targets/goller-1204.1196-monotone-hybrid-qpmp/COUNTEREXAMPLE.md) | [targets/goller-1204.1196-monotone-hybrid-qpmp/](targets/goller-1204.1196-monotone-hybrid-qpmp/) | **False** (`audited`) | — | — |
+| 366 | [`davies-1705.07150-trim-dfa-monoid`](targets/davies-1705.07150-trim-dfa-monoid/PROOF.md) | [targets/davies-1705.07150-trim-dfa-monoid/](targets/davies-1705.07150-trim-dfa-monoid/) | **Proved** (`audited`) | — | — |
+| 367 | [`goller-1204.1196-monotone-hybrid-rationals`](targets/goller-1204.1196-monotone-hybrid-rationals/PROOF.md) | [targets/goller-1204.1196-monotone-hybrid-rationals/](targets/goller-1204.1196-monotone-hybrid-rationals/) | **Proved** (`audited`) | — | — |
+| 368 | [`furia-1205.0178-reversal-hierarchy`](targets/furia-1205.0178-reversal-hierarchy/PROOF.md) | [targets/furia-1205.0178-reversal-hierarchy/](targets/furia-1205.0178-reversal-hierarchy/) | **Proved** (`audited`) | — | — |
+| 369 | [`furia-1205.0178-rndt-generalization`](targets/furia-1205.0178-rndt-generalization/PROOF.md) | [targets/furia-1205.0178-rndt-generalization/](targets/furia-1205.0178-rndt-generalization/) | **Proved** (`audited`) | — | — |
+| 370 | [`gwynne-1309.3060-xor-pc-tw`](targets/gwynne-1309.3060-xor-pc-tw/PROOF.md) | [targets/gwynne-1309.3060-xor-pc-tw/](targets/gwynne-1309.3060-xor-pc-tw/) | **Proved** (`audited`) | — | — |
+| 371 | [`muller-1303.6424-mdl-splitjunction`](targets/muller-1303.6424-mdl-splitjunction/PROOF.md) | [targets/muller-1303.6424-mdl-splitjunction/](targets/muller-1303.6424-mdl-splitjunction/) | **Proved** (`audited`) | — | — |
+| 372 | [`gwynne-1310.5746-w2-not-uck`](targets/gwynne-1310.5746-w2-not-uck/PROOF.md) | [targets/gwynne-1310.5746-w2-not-uck/](targets/gwynne-1310.5746-w2-not-uck/) | **Proved** (`audited`) | — | — |
+| 373 | [`ebbing-1104.1034-mdlmc0-diamond-vee`](targets/ebbing-1104.1034-mdlmc0-diamond-vee/PROOF.md) | [targets/ebbing-1104.1034-mdlmc0-diamond-vee/](targets/ebbing-1104.1034-mdlmc0-diamond-vee/) | **Proved** (`audited`) | — | — |
 
 Full statements, proof summaries, novelty receipts, and caveats are recorded in [`RESULTS.md`](RESULTS.md) and each target's `TARGET.md` and `AUDIT.md`.
 
@@ -374,7 +388,7 @@ Full statements, proof summaries, novelty receipts, and caveats are recorded in 
 
 ### 1. Exact-Arithmetic Python Verifiers
 
-Every target directory includes both the finder's `verify.py` and an independent checker script under `notes/check-check-*.py` (138 of 366 independent checkers require Python 3.10+ standard library only; the remaining 64 use `sympy` and/or `mpmath`).
+Every target directory includes both the finder's `verify.py` and an independent checker script under `notes/check-check-*.py` (138 of 380 independent checkers require Python 3.10+ standard library only; the remaining 64 use `sympy` and/or `mpmath`).
 
 To run any single independent verifier:
 
@@ -382,7 +396,7 @@ To run any single independent verifier:
 python3 targets/<target-id>/notes/check-check-*.py
 ```
 
-To run all 366 independent verifiers:
+To run all 380 independent verifiers:
 
 ```bash
 for s in targets/*/notes/check-check-*.py; do
@@ -391,7 +405,7 @@ for s in targets/*/notes/check-check-*.py; do
 done
 ```
 
-### 2. Lean 4 Formal Verification (57 Modules)
+### 2. Lean 4 Formal Verification (60 Modules)
 
 The Lean 4 project in [`lean/`](lean/) uses `leanprover/lean4:v4.36.0` and Mathlib `v4.36.0`:
 
@@ -401,7 +415,7 @@ lake exe cache get   # download prebuilt Mathlib oleans (recommended)
 lake build
 ```
 
-All 57 formalizations imported in [`lean/OpenMath.lean`](lean/OpenMath.lean) compile with zero `sorry` and depend only on the standard Lean axioms (`propext`, `Classical.choice`, `Quot.sound`):
+All 60 formalizations imported in [`lean/OpenMath.lean`](lean/OpenMath.lean) compile with zero `sorry` and depend only on the standard Lean axioms (`propext`, `Classical.choice`, `Quot.sound`):
 
 - [`OpenMath.Ferrero251116335Conj18`](lean/OpenMath/Ferrero251116335Conj18.lean): `refutes_conjecture_1_8_infinite_family`, `refutes_conjecture_1_8_circ12`, `not_ferrero_conjecture_1_8`
 - [`OpenMath.Wei231017337Conj15`](lean/OpenMath/Wei231017337Conj15.lean): `refutes_wei_conjecture_1_5_witness`, `not_wei_conjecture_1_5`
@@ -459,6 +473,9 @@ All 57 formalizations imported in [`lean/OpenMath.lean`](lean/OpenMath.lean) com
 - [`OpenMath.MagnificationMetaNonadaptiveMkpR2`](lean/OpenMath/MagnificationMetaNonadaptiveMkpR2.lean): `lemma3_indepNum_ge`, `lemma4_balancedPerms_ge`, `concrete_witness_refutation`, `refutation_magnification_meta_nonadaptive_mkp_r2`, `not_conjecture_magnification_meta_nonadaptive_mkp_r2`
 - [`OpenMath.Tesson2001PlpBa2`](lean/OpenMath/Tesson2001PlpBa2.lean): `corollary3_plp_not_closed_under_division`, `corollary3_plp_not_closed_under_division_any_alphabet`, `corollary3_explicit_poly_u1c2_vs_exp_ba2`, `sanity_Phi1_nonvacuous`, `sanity_ba2_recognizes_parity2`
 - [`OpenMath.Hansel1992OneLetterFactorization`](lean/OpenMath/Hansel1992OneLetterFactorization.lean): `Pm_mul_Qm`, `Qm_coeff_three_mod_twelve`, `Qm_coeff_zero`, `infinite_family_counterexample`, `sanity_positive_factorization_n5`
+- [`OpenMath.Kuske2008SigmaNGaifman`](lean/OpenMath/Kuske2008SigmaNGaifman.lean): `minimal_n3_counterexample`, `uniform_refutation_all_n_ge_3`, `refute_kuske_lohrey_conjecture`, `sanity_sigma0_locality_holds`, `sanity_small_La_regime`
+- [`OpenMath.AlgorithmicMethodSmallFieldPrgR1`](lean/OpenMath/AlgorithmicMethodSmallFieldPrgR1.lean): `concrete_witness_2_pow_30`, `asymptotic_refutation_three_halves`, `refutation_algorithmic_method_small_field_prg_r1`, `not_conjecture_galoisField`, `not_conjecture_algorithmic_method_small_field_prg_r1`
+- [`OpenMath.Salamon2009SeriesParallelSlowdown`](lean/OpenMath/Salamon2009SeriesParallelSlowdown.lean): `refute_any_constant_below_two`, `refute_any_constant_below_two_rat`, `sanity_sp_network_ratio_one`, `sanity_Z2_satisfies_four_thirds`, `sanity_Z_makespan_lt_sp_lower_bound`
 
 ## Repository Layout
 
@@ -471,8 +488,8 @@ All 57 formalizations imported in [`lean/OpenMath.lean`](lean/OpenMath.lean) com
 │   ├── lake-manifest.json
 │   ├── lean-toolchain
 │   ├── OpenMath.lean
-│   └── OpenMath/        # 57 verified Lean 4 modules
-└── targets/             # 366 verified target directories
+│   └── OpenMath/        # 60 verified Lean 4 modules
+└── targets/             # 380 verified target directories
 ```
 
 Each target directory contains `TARGET.md`, `COUNTEREXAMPLE.md` or `PROOF.md`, `AUDIT.md`, `verify.py`, and `notes/` (independent checker script and report, audit helper/ruling notes where applicable, and Gate 2/3 novelty receipts).
