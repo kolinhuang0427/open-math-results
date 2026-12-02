@@ -1,10 +1,10 @@
 # Open Math — Verified Results
 
-This repository contains **365 verified mathematical results** and their verification artifacts (exact-arithmetic Python verifiers, independent adversarial audit and novelty reports, and **57 Lean 4 formalizations**).
+This repository contains **366 verified mathematical results** and their verification artifacts (exact-arithmetic Python verifiers, independent adversarial audit and novelty reports, and **57 Lean 4 formalizations**).
 
 > **Note:** Internal auditing, exact computation, and formalization of primary-source definitions do not constitute external peer review. See [`RESULTS.md`](RESULTS.md) and each target's `AUDIT.md` for full statements, scope, novelty receipts, and caveats.
 
-## Summary of Results (365 Verified)
+## Summary of Results (366 Verified)
 
 | # | Target | Conjecture / Problem | Verdict | Independent Python Verifier | Lean 4 Formalization |
 |---|---|---|---|---|---|
@@ -366,6 +366,7 @@ This repository contains **365 verified mathematical results** and their verific
 | 356 | [`gonze-1704.04047-three-letter-tn`](targets/gonze-1704.04047-three-letter-tn/PROOF.md) | [targets/gonze-1704.04047-three-letter-tn/](targets/gonze-1704.04047-three-letter-tn/) | **Proved** (`audited`) | — | — |
 | 357 | [`nguyen-2011-constant-target-gi`](targets/nguyen-2011-constant-target-gi/PROOF.md) | [targets/nguyen-2011-constant-target-gi/](targets/nguyen-2011-constant-target-gi/) | **Proved** (`audited`) | — | — |
 | 358 | [`meier-0906.1489-hybrid-affine-sat`](targets/meier-0906.1489-hybrid-affine-sat/PROOF.md) | [targets/meier-0906.1489-hybrid-affine-sat/](targets/meier-0906.1489-hybrid-affine-sat/) | **Proved** (`audited`) | — | — |
+| 359 | [`yamakami-1303.1717-cfl-lowness`](targets/yamakami-1303.1717-cfl-lowness/PROOF.md) | [targets/yamakami-1303.1717-cfl-lowness/](targets/yamakami-1303.1717-cfl-lowness/) | **Proved** (`audited`) | — | — |
 
 Full statements, proof summaries, novelty receipts, and caveats are recorded in [`RESULTS.md`](RESULTS.md) and each target's `TARGET.md` and `AUDIT.md`.
 
@@ -373,7 +374,7 @@ Full statements, proof summaries, novelty receipts, and caveats are recorded in 
 
 ### 1. Exact-Arithmetic Python Verifiers
 
-Every target directory includes both the finder's `verify.py` and an independent checker script under `notes/check-check-*.py` (138 of 365 independent checkers require Python 3.10+ standard library only; the remaining 64 use `sympy` and/or `mpmath`).
+Every target directory includes both the finder's `verify.py` and an independent checker script under `notes/check-check-*.py` (138 of 366 independent checkers require Python 3.10+ standard library only; the remaining 64 use `sympy` and/or `mpmath`).
 
 To run any single independent verifier:
 
@@ -381,7 +382,7 @@ To run any single independent verifier:
 python3 targets/<target-id>/notes/check-check-*.py
 ```
 
-To run all 365 independent verifiers:
+To run all 366 independent verifiers:
 
 ```bash
 for s in targets/*/notes/check-check-*.py; do
@@ -471,7 +472,7 @@ All 57 formalizations imported in [`lean/OpenMath.lean`](lean/OpenMath.lean) com
 │   ├── lean-toolchain
 │   ├── OpenMath.lean
 │   └── OpenMath/        # 57 verified Lean 4 modules
-└── targets/             # 365 verified target directories
+└── targets/             # 366 verified target directories
 ```
 
 Each target directory contains `TARGET.md`, `COUNTEREXAMPLE.md` or `PROOF.md`, `AUDIT.md`, `verify.py`, and `notes/` (independent checker script and report, audit helper/ruling notes where applicable, and Gate 2/3 novelty receipts).
