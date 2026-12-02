@@ -58,5 +58,6 @@ import OpenMath.Hansel1992OneLetterFactorization
 import OpenMath.Kuske2008SigmaNGaifman
 import OpenMath.AlgorithmicMethodSmallFieldPrgR1
 import OpenMath.Salamon2009SeriesParallelSlowdown
+import OpenMath.Goller2012MonotoneHybridQpmp
 
 -- Root module for OpenMath Lean 4 formalizations.
