@@ -1,10 +1,10 @@
 # Open Math — Verified Results
 
-This repository contains **384 verified mathematical results** and their verification artifacts (exact-arithmetic Python verifiers, independent adversarial audit and novelty reports, and **62 Lean 4 formalizations**).
+This repository contains **385 verified mathematical results** and their verification artifacts (exact-arithmetic Python verifiers, independent adversarial audit and novelty reports, and **62 Lean 4 formalizations**).
 
 > **Note:** Internal auditing, exact computation, and formalization of primary-source definitions do not constitute external peer review. See [`RESULTS.md`](RESULTS.md) and each target's `AUDIT.md` for full statements, scope, novelty receipts, and caveats.
 
-## Summary of Results (384 Verified)
+## Summary of Results (385 Verified)
 
 | # | Target | Conjecture / Problem | Verdict | Independent Python Verifier | Lean 4 Formalization |
 |---|---|---|---|---|---|
@@ -385,6 +385,7 @@ This repository contains **384 verified mathematical results** and their verific
 | 375 | [`sloan-tr05-023-biclique-min-volume`](targets/sloan-tr05-023-biclique-min-volume/PROOF.md) | [targets/sloan-tr05-023-biclique-min-volume/](targets/sloan-tr05-023-biclique-min-volume/) | **Proved** (`audited`) | — | — |
 | 376 | [`bauland-0812.4848-ltl-sat-affine`](targets/bauland-0812.4848-ltl-sat-affine/PROOF.md) | 158. Affine LTL Satisfiability (`L` and `L_0` Clones): `NP`-Completeness for 10 `F`/`G`/`X` Fragments & `PSPACE`-Completeness for All 16 `U`-Fragments (`targets/bauland-0812.4848-ltl-sat-affine/`) | **Proved** (`audited`) | — | — |
 | 377 | [`tantau-tr00-077-hypercube-walks`](targets/tantau-tr00-077-hypercube-walks/PROOF.md) | [targets/tantau-tr00-077-hypercube-walks/](targets/tantau-tr00-077-hypercube-walks/) | **Proved** (`audited`) | — | — |
+| 378 | [`proof-complexity-cpls-cheb-psd-r1`](targets/proof-complexity-cpls-cheb-psd-r1/COUNTEREXAMPLE.md) | [targets/proof-complexity-cpls-cheb-psd-r1/](targets/proof-complexity-cpls-cheb-psd-r1/) | **False** (`audited`) | — | — |
 
 Full statements, proof summaries, novelty receipts, and caveats are recorded in [`RESULTS.md`](RESULTS.md) and each target's `TARGET.md` and `AUDIT.md`.
 
@@ -392,7 +393,7 @@ Full statements, proof summaries, novelty receipts, and caveats are recorded in 
 
 ### 1. Exact-Arithmetic Python Verifiers
 
-Every target directory includes both the finder's `verify.py` and an independent checker script under `notes/check-check-*.py` (138 of 384 independent checkers require Python 3.10+ standard library only; the remaining 64 use `sympy` and/or `mpmath`).
+Every target directory includes both the finder's `verify.py` and an independent checker script under `notes/check-check-*.py` (138 of 385 independent checkers require Python 3.10+ standard library only; the remaining 64 use `sympy` and/or `mpmath`).
 
 To run any single independent verifier:
 
@@ -400,7 +401,7 @@ To run any single independent verifier:
 python3 targets/<target-id>/notes/check-check-*.py
 ```
 
-To run all 384 independent verifiers:
+To run all 385 independent verifiers:
 
 ```bash
 for s in targets/*/notes/check-check-*.py; do
@@ -495,7 +496,7 @@ All 62 formalizations imported in [`lean/OpenMath.lean`](lean/OpenMath.lean) com
 │   ├── lean-toolchain
 │   ├── OpenMath.lean
 │   └── OpenMath/        # 62 verified Lean 4 modules
-└── targets/             # 384 verified target directories
+└── targets/             # 385 verified target directories
 ```
 
 Each target directory contains `TARGET.md`, `COUNTEREXAMPLE.md` or `PROOF.md`, `AUDIT.md`, `verify.py`, and `notes/` (independent checker script and report, audit helper/ruling notes where applicable, and Gate 2/3 novelty receipts).
