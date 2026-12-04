@@ -1,10 +1,10 @@
 # Open Math — Verified Results
 
-This repository contains **413 verified mathematical results** and their verification artifacts (exact-arithmetic Python verifiers, independent adversarial audit and novelty reports, and **65 Lean 4 formalizations**).
+This repository contains **416 verified mathematical results** and their verification artifacts (exact-arithmetic Python verifiers, independent adversarial audit and novelty reports, and **65 Lean 4 formalizations**).
 
 > **Note:** Internal auditing, exact computation, and formalization of primary-source definitions do not constitute external peer review. See [`RESULTS.md`](RESULTS.md) and each target's `AUDIT.md` for full statements, scope, novelty receipts, and caveats.
 
-## Summary of Results (413 Verified)
+## Summary of Results (416 Verified)
 
 | # | Target | Conjecture / Problem | Verdict | Independent Python Verifier | Lean 4 Formalization |
 |---|---|---|---|---|---|
@@ -414,6 +414,9 @@ This repository contains **413 verified mathematical results** and their verific
 | 404 | [`masopust-1208.5002-dpda-alphabet-hierarchy`](targets/masopust-1208.5002-dpda-alphabet-hierarchy/PROOF.md) | [targets/masopust-1208.5002-dpda-alphabet-hierarchy/](targets/masopust-1208.5002-dpda-alphabet-hierarchy/) | **Proved** (`audited`) | — | — |
 | 405 | [`martin-1103.6212-qcsp-trees-pspace`](targets/martin-1103.6212-qcsp-trees-pspace/PROOF.md) | [targets/martin-1103.6212-qcsp-trees-pspace/](targets/martin-1103.6212-qcsp-trees-pspace/) | **Proved** (`audited`) | — | — |
 | 406 | [`flarup-0705.3751-bounded-rank-permanent`](targets/flarup-0705.3751-bounded-rank-permanent/PROOF.md) | [targets/flarup-0705.3751-bounded-rank-permanent/](targets/flarup-0705.3751-bounded-rank-permanent/) | **Proved** (`audited`) | — | — |
+| 407 | [`mahajan-tr06-100-elt-rigidity`](targets/mahajan-tr06-100-elt-rigidity/PROOF.md) | [targets/mahajan-tr06-100-elt-rigidity/](targets/mahajan-tr06-100-elt-rigidity/) | **Proved** (`audited`) | — | — |
+| 408 | [`beyersdorff-1310.7627-relwidwhd`](targets/beyersdorff-1310.7627-relwidwhd/COUNTEREXAMPLE.md) | [targets/beyersdorff-1310.7627-relwidwhd/](targets/beyersdorff-1310.7627-relwidwhd/) | **False** (`audited`) | — | — |
+| 409 | [`chitnis-1105.0707-cc-parameterized`](targets/chitnis-1105.0707-cc-parameterized/PROOF.md) | [targets/chitnis-1105.0707-cc-parameterized/](targets/chitnis-1105.0707-cc-parameterized/) | **Proved** (`audited`) | — | — |
 
 Full statements, proof summaries, novelty receipts, and caveats are recorded in [`RESULTS.md`](RESULTS.md) and each target's `TARGET.md` and `AUDIT.md`.
 
@@ -421,7 +424,7 @@ Full statements, proof summaries, novelty receipts, and caveats are recorded in 
 
 ### 1. Exact-Arithmetic Python Verifiers
 
-Every target directory includes both the finder's `verify.py` and an independent checker script under `notes/check-check-*.py` (138 of 413 independent checkers require Python 3.10+ standard library only; the remaining 64 use `sympy` and/or `mpmath`).
+Every target directory includes both the finder's `verify.py` and an independent checker script under `notes/check-check-*.py` (138 of 416 independent checkers require Python 3.10+ standard library only; the remaining 64 use `sympy` and/or `mpmath`).
 
 To run any single independent verifier:
 
@@ -429,7 +432,7 @@ To run any single independent verifier:
 python3 targets/<target-id>/notes/check-check-*.py
 ```
 
-To run all 413 independent verifiers:
+To run all 416 independent verifiers:
 
 ```bash
 for s in targets/*/notes/check-check-*.py; do
@@ -527,7 +530,7 @@ All 65 formalizations imported in [`lean/OpenMath.lean`](lean/OpenMath.lean) com
 │   ├── lean-toolchain
 │   ├── OpenMath.lean
 │   └── OpenMath/        # 65 verified Lean 4 modules
-└── targets/             # 413 verified target directories
+└── targets/             # 416 verified target directories
 ```
 
 Each target directory contains `TARGET.md`, `COUNTEREXAMPLE.md` or `PROOF.md`, `AUDIT.md`, `verify.py`, and `notes/` (independent checker script and report, audit helper/ruling notes where applicable, and Gate 2/3 novelty receipts).
