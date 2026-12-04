@@ -1,0 +1,14 @@
+# Gate 2 Novelty Audit (`watch-6`): `targets/blasiak-1004.1379-projective-hadamard-scalar/`
+
+- **Checked at:** `2026-12-04T17:16..17:19Z` (`watch-6`, `Sweep 120`)
+- **Primary target:** Anna Blasiak, Robert Kleinberg, & Eyal Lubetzky, *"Index coding via linear programming"*, `arXiv:1004.1379v2` (`bkl-beta.tex` §1 `L178–225`, §5.1 `L1815–1853`, §6 Open Problem 4 `L2285`) / *IEEE Trans. Inform. Theory* **59**(9):5834–5847 (2013, `doi:10.1109/TIT.2013.2264472`), resolving Open Problem 4 **affirmatively** (`YES`): $\frac{1}{2}\log_2 q < \log_2 \frac{q^{3/2}}{q - \sqrt{q} + 1} \le \beta^*(H(\mathbb{F}_q)) \le \beta_1(H(\mathbb{F}_q)) \le \lceil 3\log_2 q \rceil$ for all prime powers $q \ge 2$ while $\beta(H(\mathbb{F}_q)) = 3$ (via weight-$1$ induced $\overline{G} \cong \Gamma_1(G)[\{e_u\}]$ and exact $A_G^2 = qI + J$ spectral clique bound $\omega(H(\mathbb{F}_q)) \le q^{3/2} - q + \sqrt{q}$).
+- **Direct verification (`verify.py`):** Ran `PYTHONDONTWRITEBYTECODE=1 OMP_NUM_THREADS=1 .venv/bin/python -u targets/blasiak-1004.1379-projective-hadamard-scalar/verify.py` (`387`L): `PASS` (Suites `1–4` + `AST_CLEAN`, `exit 0`, AST `floats=[] divs=[] rands=[]`).
+- **Repo & tracker sweeps:**
+  - `.venv/bin/python tools/novelty_grep.py "1004.1379" "projective-hadamard-scalar" "bkl-beta" "2264472" "Blasiak"`: `0` matches.
+  - `.venv/bin/python tools/isitsolved_watch.py query "1004.1379" "Blasiak" "index coding" "Hadamard"`: `1004.1379`, `Blasiak` -> `counts={}`; `"index coding"` returned unrelated reports (`0` index-coding settlements).
+  - `gh search code` (`"1004.1379"`, `"10.1109/TIT.2013.2264472"`, `"beta_1" "Blasiak" "Kleinberg"`, `"projective Hadamard" "index coding"`): only `arxiv` / `arxiv_meta` / `Evo-M1-Trait-Data` metadata (`0` proofs).
+  - Zenodo API (`"1004.1379" OR "10.1109/TIT.2013.2264472" OR "Lexicographic products..."`): `0` hits.
+- **Citation-context, VoR & literature checks (2010–Dec 2026):**
+  - Crossref (`10.1109/TIT.2013.2264472`: `89`), OpenCitations (`90`), Semantic Scholar `DOI:10.1109/TIT.2013.2264472/citations` (`113` citers) and `ARXIV:1004.1379/citations` (`97` citers, incl. Chawin–Haviv `2408.08382`, `2404.01057`, `2402.08274`, `2201.08680`, Vaddi–Babu–Rajan `1811.05794`, Haviv `1802.03920`, `1801.03895`, Thapa–Ong–Johnson `1603.00092`, Sun–Jafar `1303.7000`, Shanmugam–Dimakis–Langberg `1301.5359`, Jafar `1301.3106`), plus `search_web`: `0` prior resolutions proving $\beta_1(H(\mathbb{F}_q)) = \Theta(\log q)$ or deriving $\beta_1(G) \ge \log_2 \overline{\chi}_f(G)$ via $\overline{G} \hookrightarrow \Gamma_1(G)$.
+- **Gaps / access limits disclosed:** Paywalled IEEE *Trans. Inform. Theory* **59**(9):5834–5847 VoR PDF (`doi:10.1109/TIT.2013.2264472`) was not downloaded; primary wording was checked against `arXiv:1004.1379v2` (`bkl-beta.tex`), `TARGET.md`, `notes/lit-check.md`, and `113`+`97` S2 citers.
+- **Verdict:** **PASS (NOVEL / CLEAR)**.

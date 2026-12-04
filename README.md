@@ -1,10 +1,10 @@
 # Open Math — Verified Results
 
-This repository contains **385 verified mathematical results** and their verification artifacts (exact-arithmetic Python verifiers, independent adversarial audit and novelty reports, and **63 Lean 4 formalizations**).
+This repository contains **399 verified mathematical results** and their verification artifacts (exact-arithmetic Python verifiers, independent adversarial audit and novelty reports, and **64 Lean 4 formalizations**).
 
 > **Note:** Internal auditing, exact computation, and formalization of primary-source definitions do not constitute external peer review. See [`RESULTS.md`](RESULTS.md) and each target's `AUDIT.md` for full statements, scope, novelty receipts, and caveats.
 
-## Summary of Results (385 Verified)
+## Summary of Results (399 Verified)
 
 | # | Target | Conjecture / Problem | Verdict | Independent Python Verifier | Lean 4 Formalization |
 |---|---|---|---|---|---|
@@ -386,6 +386,20 @@ This repository contains **385 verified mathematical results** and their verific
 | 376 | [`bauland-0812.4848-ltl-sat-affine`](targets/bauland-0812.4848-ltl-sat-affine/PROOF.md) | 158. Affine LTL Satisfiability (`L` and `L_0` Clones): `NP`-Completeness for 10 `F`/`G`/`X` Fragments & `PSPACE`-Completeness for All 16 `U`-Fragments (`targets/bauland-0812.4848-ltl-sat-affine/`) | **Proved** (`audited`) | — | — |
 | 377 | [`tantau-tr00-077-hypercube-walks`](targets/tantau-tr00-077-hypercube-walks/PROOF.md) | [targets/tantau-tr00-077-hypercube-walks/](targets/tantau-tr00-077-hypercube-walks/) | **Proved** (`audited`) | — | — |
 | 378 | [`proof-complexity-cpls-cheb-psd-r1`](targets/proof-complexity-cpls-cheb-psd-r1/COUNTEREXAMPLE.md) | [targets/proof-complexity-cpls-cheb-psd-r1/](targets/proof-complexity-cpls-cheb-psd-r1/) | **False** (`audited`) | — | — |
+| 379 | [`blaser-0707.4565-interlace-open-lines`](targets/blaser-0707.4565-interlace-open-lines/PROOF.md) | [targets/blaser-0707.4565-interlace-open-lines/](targets/blaser-0707.4565-interlace-open-lines/) | **Proved** (`audited`) | — | — |
+| 380 | [`hemaspaandra-0804.2729-s5-unimodal-xor`](targets/hemaspaandra-0804.2729-s5-unimodal-xor/PROOF.md) | [targets/hemaspaandra-0804.2729-s5-unimodal-xor/](targets/hemaspaandra-0804.2729-s5-unimodal-xor/) | **Proved** (`audited`) | — | — |
+| 381 | [`barbero-1610.03406-if-gh1-or`](targets/barbero-1610.03406-if-gh1-or/PROOF.md) | [targets/barbero-1610.03406-if-gh1-or/](targets/barbero-1610.03406-if-gh1-or/) | **Proved** (`audited`) | — | — |
+| 382 | [`kalyanaraman-tr08-021-rationalize-three-matchings`](targets/kalyanaraman-tr08-021-rationalize-three-matchings/PROOF.md) | [targets/kalyanaraman-tr08-021-rationalize-three-matchings/](targets/kalyanaraman-tr08-021-rationalize-three-matchings/) | **Proved** (`audited`) | — | — |
+| 383 | [`friesen-1208.2920-circulant-fooling-rank`](targets/friesen-1208.2920-circulant-fooling-rank/PROOF.md) | [targets/friesen-1208.2920-circulant-fooling-rank/](targets/friesen-1208.2920-circulant-fooling-rank/) | **No (Negative)** (`audited`) | — | — |
+| 384 | [`krebs-1504.04708-ctlmc-er-and`](targets/krebs-1504.04708-ctlmc-er-and/PROOF.md) | [targets/krebs-1504.04708-ctlmc-er-and/](targets/krebs-1504.04708-ctlmc-er-and/) | **Proved** (`audited`) | — | — |
+| 385 | [`vijayaraghavan-tr09-009-eclr`](targets/vijayaraghavan-tr09-009-eclr/PROOF.md) | [targets/vijayaraghavan-tr09-009-eclr/](targets/vijayaraghavan-tr09-009-eclr/) | **Proved** (`audited`) | — | — |
+| 386 | [`mundhenk-0806.4130-hl-us-trans-sat`](targets/mundhenk-0806.4130-hl-us-trans-sat/PROOF.md) | [targets/mundhenk-0806.4130-hl-us-trans-sat/](targets/mundhenk-0806.4130-hl-us-trans-sat/) | **Proved** (`audited`) | — | — |
+| 387 | [`garcia-marco-1607.05420-affine-powers-bitsize`](targets/garcia-marco-1607.05420-affine-powers-bitsize/PROOF.md) | [targets/garcia-marco-1607.05420-affine-powers-bitsize/](targets/garcia-marco-1607.05420-affine-powers-bitsize/) | **Proved** (`audited`) | — | — |
+| 388 | [`gwynne-1310.5746-pc-not-uck`](targets/gwynne-1310.5746-pc-not-uck/PROOF.md) | [targets/gwynne-1310.5746-pc-not-uck/](targets/gwynne-1310.5746-pc-not-uck/) | **Proved** (`audited`) | — | — |
+| 389 | [`forbes-1606.05050-ips-matrix-identities`](targets/forbes-1606.05050-ips-matrix-identities/PROOF.md) | [targets/forbes-1606.05050-ips-matrix-identities/](targets/forbes-1606.05050-ips-matrix-identities/) | **Proved** (`audited`) | — | — |
+| 390 | [`blasiak-1004.1379-projective-hadamard-scalar`](targets/blasiak-1004.1379-projective-hadamard-scalar/PROOF.md) | [targets/blasiak-1004.1379-projective-hadamard-scalar/](targets/blasiak-1004.1379-projective-hadamard-scalar/) | **Proved** (`audited`) | — | — |
+| 391 | [`brzozowski-1008.1666-transient-4var`](targets/brzozowski-1008.1666-transient-4var/PROOF.md) | [targets/brzozowski-1008.1666-transient-4var/](targets/brzozowski-1008.1666-transient-4var/) | **Proved** (`audited`) | — | — |
+| 392 | [`pauly-0910.5107-2weak`](targets/pauly-0910.5107-2weak/PROOF.md) | [targets/pauly-0910.5107-2weak/](targets/pauly-0910.5107-2weak/) | **Proved** (`audited`) | — | — |
 
 Full statements, proof summaries, novelty receipts, and caveats are recorded in [`RESULTS.md`](RESULTS.md) and each target's `TARGET.md` and `AUDIT.md`.
 
@@ -393,7 +407,7 @@ Full statements, proof summaries, novelty receipts, and caveats are recorded in 
 
 ### 1. Exact-Arithmetic Python Verifiers
 
-Every target directory includes both the finder's `verify.py` and an independent checker script under `notes/check-check-*.py` (138 of 385 independent checkers require Python 3.10+ standard library only; the remaining 64 use `sympy` and/or `mpmath`).
+Every target directory includes both the finder's `verify.py` and an independent checker script under `notes/check-check-*.py` (138 of 399 independent checkers require Python 3.10+ standard library only; the remaining 64 use `sympy` and/or `mpmath`).
 
 To run any single independent verifier:
 
@@ -401,7 +415,7 @@ To run any single independent verifier:
 python3 targets/<target-id>/notes/check-check-*.py
 ```
 
-To run all 385 independent verifiers:
+To run all 399 independent verifiers:
 
 ```bash
 for s in targets/*/notes/check-check-*.py; do
@@ -410,7 +424,7 @@ for s in targets/*/notes/check-check-*.py; do
 done
 ```
 
-### 2. Lean 4 Formal Verification (63 Modules)
+### 2. Lean 4 Formal Verification (64 Modules)
 
 The Lean 4 project in [`lean/`](lean/) uses `leanprover/lean4:v4.36.0` and Mathlib `v4.36.0`:
 
@@ -420,7 +434,7 @@ lake exe cache get   # download prebuilt Mathlib oleans (recommended)
 lake build
 ```
 
-All 63 formalizations imported in [`lean/OpenMath.lean`](lean/OpenMath.lean) compile with zero `sorry` and depend only on the standard Lean axioms (`propext`, `Classical.choice`, `Quot.sound`):
+All 64 formalizations imported in [`lean/OpenMath.lean`](lean/OpenMath.lean) compile with zero `sorry` and depend only on the standard Lean axioms (`propext`, `Classical.choice`, `Quot.sound`):
 
 - [`OpenMath.Ferrero251116335Conj18`](lean/OpenMath/Ferrero251116335Conj18.lean): `refutes_conjecture_1_8_infinite_family`, `refutes_conjecture_1_8_circ12`, `not_ferrero_conjecture_1_8`
 - [`OpenMath.Wei231017337Conj15`](lean/OpenMath/Wei231017337Conj15.lean): `refutes_wei_conjecture_1_5_witness`, `not_wei_conjecture_1_5`
@@ -484,6 +498,7 @@ All 63 formalizations imported in [`lean/OpenMath.lean`](lean/OpenMath.lean) com
 - [`OpenMath.Goller2012MonotoneHybridQpmp`](lean/OpenMath/Goller2012MonotoneHybridQpmp.lean): `refute_polynomial_gap_model_property`, `sanity_k0_small_model`, `sanity_k1_exact_threshold`, `sanity_sharp_threshold_all_k`, `sanity_dirSuc_failure_when_non_adjacent`
 - [`OpenMath.CommunicationKrwStrictSupportTreeR1`](lean/OpenMath/CommunicationKrwStrictSupportTreeR1.lean): `lemma5_bracketDepth_ge_three`, `refutation_family`, `concrete_refutation_r32`, `remark4_arbitrary_small_prob`, `not_conjecture_communication_krw_strict_support_tree_r1`
 - [`OpenMath.ProofComplexityCplsChebPsdR1`](lean/OpenMath/ProofComplexityCplsChebPsdR1.lean): `witnessP_mem_blockDegLe`, `lemma3_expectDk_values`, `concrete_refutation_t2_n8`, `not_conjecture_proof_complexity_cpls_cheb_psd_r1`
+- [`OpenMath.Gwynne2013W2NotUck`](lean/OpenMath/Gwynne2013W2NotUck.lean): `settle_con_diffw2u2`, `refute_W2_subset_Uk`, `sanity_F1_exact_U3_not_U2`, `sanity_F_exact_hardness_and_whardness`, `sanity_inU_zero_iff`
 
 ## Repository Layout
 
@@ -496,8 +511,8 @@ All 63 formalizations imported in [`lean/OpenMath.lean`](lean/OpenMath.lean) com
 │   ├── lake-manifest.json
 │   ├── lean-toolchain
 │   ├── OpenMath.lean
-│   └── OpenMath/        # 63 verified Lean 4 modules
-└── targets/             # 385 verified target directories
+│   └── OpenMath/        # 64 verified Lean 4 modules
+└── targets/             # 399 verified target directories
 ```
 
 Each target directory contains `TARGET.md`, `COUNTEREXAMPLE.md` or `PROOF.md`, `AUDIT.md`, `verify.py`, and `notes/` (independent checker script and report, audit helper/ruling notes where applicable, and Gate 2/3 novelty receipts).

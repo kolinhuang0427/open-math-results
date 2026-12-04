@@ -61,5 +61,6 @@ import OpenMath.Salamon2009SeriesParallelSlowdown
 import OpenMath.Goller2012MonotoneHybridQpmp
 import OpenMath.CommunicationKrwStrictSupportTreeR1
 import OpenMath.ProofComplexityCplsChebPsdR1
+import OpenMath.Gwynne2013W2NotUck
 
 -- Root module for OpenMath Lean 4 formalizations.

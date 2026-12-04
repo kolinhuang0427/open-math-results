@@ -1,0 +1,14 @@
+# Gate 2 Novelty Audit (`watch-6`): `targets/hemaspaandra-0804.2729-s5-unimodal-xor/`
+
+- **Checked at:** `2026-12-02T17:10Z` (`watch-6`, `Sweep 115`)
+- **Primary target:** Edith Hemaspaandra, Henning Schnoor, & Ilka Schnoor, *"Generalized Modal Satisfiability"*, `arXiv:0804.2729v1` (`modal_sat_CoRR.tex` §3 `L434–445, L464` & §6 `L1029–1035`) / *J. Comput. Syst. Sci.* **76**(7):561–578 (2010, `doi:10.1016/j.jcss.2009.10.011`) / *STACS 2006* (`10.1007/11672142_41`), settling unimodal $\mathbf{S5}(k=1)$ affine satisfiability (`M != \emptyset`, `[B] \in \{\mathcal{L}, \mathcal{L}_0\}`): $\mathrm{S5}\text{-}\mathrm{FSAT}_M^1(B) \in \mathbf{P}$ (`Theorem 1`) while $\mathrm{S5}\text{-}\mathrm{CSAT}_M^1(B)$ is $\mathbf{NP}$-complete (`Theorem 2`).
+- **Direct verification (`verify.py`):** Ran `PYTHONDONTWRITEBYTECODE=1 .venv/bin/python -u targets/hemaspaandra-0804.2729-s5-unimodal-xor/verify.py` (`581`L): `ALL VERIFICATION SUITES PASS` (Suites `0–4`, `exit 0`, AST clean: `floats=[] divs=[] rands=[]`).
+- **Repo & tracker sweeps:**
+  - `.venv/bin/python tools/novelty_grep.py "0804.2729" "jcss.2009.10.011" "s5-unimodal-xor" "CSAT" "FSAT"`: `66` lines across `22/2,500` files (`beyersdorff-0804.2729-modal-xor-sat` tracks `S4(k=1)` and `T(k=2)` separately; `CSAT`/`FSAT` matches are unrelated `CookLevin`/`Saturated` files; `0` prior resolutions of unimodal $\mathbf{S5}(k=1)$).
+  - `.venv/bin/python tools/isitsolved_watch.py query "0804.2729" "jcss.2009.10.011" "S5" "modal XOR"`: `0804.2729`, `jcss.2009.10.011`, `modal XOR` -> `counts={}`; `S5` returned only 2 unrelated reports (`Lascoux-series`, `Riemann hypothesis`).
+  - `gh search code` (`"0804.2729" "S5"`, `"jcss.2009.10.011"`, `"FSAT" "CSAT" "S5" "XOR"`): `no code results matched`.
+  - Zenodo API (`"0804.2729" OR "jcss.2009.10.011"`): `0` hits.
+- **Citation-context, VoR & synonym checks (2006–Dec 2026):**
+  - Crossref (`10.1016/j.jcss.2009.10.011`: `12` refs), OpenCitations (`11` citers), Semantic Scholar `DOI:10.1016/j.jcss.2009.10.011/citations?fields=title,year,authors,contexts&limit=50` (`46` citers with contexts, incl. Krebs–Meier `arXiv:2512.17378` *FoIKS 2026* which only uses $k=2$ $\sim_1, \sim_2$ and explicitly leaves unimodal $k=1$ `S5` untouched, plus `arXiv:2603.05055` *Modal Fragments*), and `search_web`: `0` prior resolutions of unimodal $\mathbf{S5}(k=1)$ `FSAT` or `CSAT`.
+- **Gaps / access limits disclosed:** Paywalled Elsevier *JCSS* **76**(7) VoR PDF (`doi:10.1016/j.jcss.2009.10.011`) and Springer *STACS 2006* VoR PDF were not downloaded; Semantic Scholar `ARXIV:0804.2729` was rate-limited (`429`). Primary wording and 2025–2026 follow-ups were verified directly against open `arXiv:0804.2729v1` (`modal_sat_CoRR.tex`), `arXiv:2512.17378`, `arXiv:2603.05055`, and `46/46` *JCSS* S2 citation contexts.
+- **Verdict:** **PASS (NOVEL / CLEAR)**.

@@ -1,0 +1,14 @@
+# Gate 2 Novelty Audit (`watch-6`): `targets/gwynne-1310.5746-pc-not-uck/`
+
+- **Checked at:** `2026-12-04T17:09..17:14Z` (`watch-6`, `Sweep 120`)
+- **Primary target:** Matthew Gwynne & Oliver Kullmann, *"Representing boolean functions by classes of clause-sets with good SAT-solving properties I: Hardness hierarchies, minimal premise sets, and doping"*, `arXiv:1310.5746v2` / `ECCC TR13-076` (`main.tex` §6.3 `Conjecture \ref{con:pcuc}` `L2978–2982`), proving **TRUE**: $\mathbf{PC}_k \nrightarrow \mathbf{UC}_k$ (`\Propc_k \nosim \Urefc_k`) for all $k \in \mathbb{N}_0$ ($k=0$ via $\{\{v_1,\dots,v_n\}\}$; $k \ge 1$ via single-literal guarding $\Psi_h := \{C \cup \{\neg x\} : C \in \mathrm{doping}(F^1(T_h))\}$ + unit padding to $n$ variables, dropping under $\langle x \mapsto 1 \rangle$ from $\mathbf{PC}_k$ to $\mathbf{UC}_{k-1} \subseteq \mathbf{WC}_{k-1}$ for an $\Omega(2^h/\sqrt{h}) = 2^{\Omega(n^{1/k})}$ blowup).
+- **Direct verification (`verify.py`):** Ran `PYTHONDONTWRITEBYTECODE=1 OMP_NUM_THREADS=1 .venv/bin/python -u targets/gwynne-1310.5746-pc-not-uck/verify.py` (`544`L): `ALL VERIFICATION SUITES PASS (elapsed_ms=3098)` (Suites `0–3`: AST clean, `k=0` $n=1..4$, extremal trees & guarded/padded $\Psi$, Lemma 2–3 dummy-var invariance & `|PI_0|=2^{h+1}-1`; `exit 0`, AST `floats=[] divs=[] rands=[]`).
+- **Repo & tracker sweeps:**
+  - `.venv/bin/python tools/novelty_grep.py "con:pcuc" "pc-not-uck" "TR13-076" "1310.5746" "PC_k"`: only bibliography entries for `1310.5746` in `watch/snapshots/arxiv/citing_papers.*`; `0` prior settlements of `con:pcuc`.
+  - `.venv/bin/python tools/isitsolved_watch.py query "1310.5746" "TR13-076" "pc-not-uck" "Gwynne Kullmann"`: `TR13-076`, `pc-not-uck` -> `counts={}`; `1310.5746` & `Gwynne Kullmann` returned only `IIS-C-2998` (`con:diffw2u2`, separate conjecture).
+  - `gh search code` (`"con:pcuc"`, `"TR13-076" "Gwynne"`, `"PC_k" "UC_k" "Gwynne"`, `"1310.5746" "PC_"`): all `''` (`0` matches).
+  - Zenodo API (`"1310.5746" OR "TR13-076" OR "con:pcuc"`): `1` unrelated TSP hit (`23089141`).
+- **Citation-context & literature checks (2013–Dec 2026):**
+  - OpenAlex `arXiv:1310.5746` (`7/7` citers), Semantic Scholar `ARXIV:1310.5746/citations` (`7/7` citers with contexts, incl. Beyersdorff–Kullmann *SAT 2014*, Gwynne–Kullmann `1406.7398`, `1310.7627`, `1309.3060`, `1302.4421`), Semantic Scholar `ARXIV:1406.7398/citations` (`6/6` citers with contexts, incl. `CodelAH23`, `2006.02081`, Abío et al. *CPAIOR 2016*), and `search_web` (incl. Kučera–Savický `arXiv:2001.00819` / *JAIR* **69**, 2020, which treats only $k = 1$ `PC` vs `URC` and not $k \ge 2$): `0` prior resolutions of $\mathbf{PC}_k \nrightarrow \mathbf{UC}_k$ for $k \ge 2$.
+- **Gaps / access limits disclosed:** Swansea PhD thesis `doi:10.23889/suthesis.57815` (2021, *The combinatorics of minimal unsatisfiability*) full text and offline proceedings were not downloaded beyond public metadata/abstracts.
+- **Verdict:** **PASS (NOVEL / CLEAR)**.

@@ -1,0 +1,14 @@
+# Gate 2 Novelty Audit (`watch-6`): `targets/krebs-1504.04708-ctlmc-er-and/`
+
+- **Checked at:** `2026-12-02T23:18..23:55Z` (`watch-6`, `Sweep 119`)
+- **Primary target:** Andreas Krebs, Arne Meier, & Martin Mundhenk, *"The model checking fingerprints of CTL operators"*, `arXiv:1504.04708v1` (`1504.04708.tex` §2 `Theorem \ref{ER-fingerprint}` `L6276–6293` & Conclusion `L5348`) / *TIME 2015* (`doi:10.1109/time.2015.13`) / *Acta Informatica* **56**:487–519 (2019, `doi:10.1007/s00236-018-0326-9`), settling $\mathrm{CTLMC}\{\mathrm{ER}, \land\} \in \mathrm{LOGCFL}$ (`= SAC^1`, hence $\mathrm{LOGCFL}$-complete) and its dual $\mathrm{CTLMC}\{\mathrm{AU}, \lor\}$ ($\mathrm{LOGCFL}$-complete via $\mathrm{LOGCFL} = \mathrm{coLOGCFL}$).
+- **Direct verification (`verify.py`):** Ran `PYTHONDONTWRITEBYTECODE=1 .venv/bin/python -u targets/krebs-1504.04708-ctlmc-er-and/verify.py` (`474`L): `ALL VERIFICATION SUITES PASS (elapsed_ms=467)` (Suites `0–3`: AST clean, Lemma 1–2 + $O(\log N)$ `Loc` scan, `6,153` `{\ER,\land}` checks, `400` `{\AU,\lor}` models / `1,611` checks, `600` LCG Kripke models / `3,626` checks; `exit 0`, AST `floats=[] divs=[] rands=[]`).
+- **Repo & tracker sweeps:**
+  - `.venv/bin/python tools/novelty_grep.py "1504.04708" "ctlmc-er-and" "LOGCFL" "Krebs" "CTLMC"`: only unrelated `KrebsC12Settlement` (graph coloring), `Olivier Krebs`, and `2611.30892v1` (`LogCFL = UAux`); `0` matching targets.
+  - `.venv/bin/python tools/isitsolved_watch.py query "1504.04708" "CTLMC"`: both `counts={}`.
+  - `gh search code` (`"1504.04708"`, `"CTLMC" "LOGCFL"`): both `''` (`0` matches).
+  - Zenodo API (`"1504.04708" OR "CTLMC"`): `0` hits.
+- **Citation-context, VoR & literature checks (2015–Dec 2026):**
+  - Crossref (`10.1007/s00236-018-0326-9`: `3`; `10.1109/time.2015.13`: `2`), OpenCitations (`3` + `2`), Semantic Scholar `DOI:10.1007/s00236-018-0326-9/citations` and `ARXIV:1504.04708/citations` (`4/4` citers checked: `arXiv:2603.05055` *Modal Fragments* 2026, `arXiv:2409.18667` *Synchronous Team Semantics for Temporal Logics* 2024, `arXiv:2312.09868` *Submodel Enumeration for CTL Is Hard* 2023, `arXiv:2307.10885` *Robust Alternating-Time Temporal Logic* 2023), plus `search_web` (*"The model checking fingerprints of CTL operators" "ER" OR "AU" OR "LOGCFL"*): `0` prior resolutions of $\mathrm{CTLMC}\{\mathrm{ER}, \land\}$ or $\mathrm{CTLMC}\{\mathrm{AU}, \lor\}$.
+- **Gaps / access limits disclosed:** Paywalled Springer *Acta Informatica* **56**:487–519 VoR PDF (`doi:10.1007/s00236-018-0326-9`) and IEEE *TIME 2015* PDF (`doi:10.1109/time.2015.13`, where S2 returned `404`) were not downloaded; primary wording was checked directly against open `arXiv:1504.04708v1` (`TARGET.md`, `notes/lit-check.md`), `4/4` S2 citers, and Crossref/OpenCitations metadata.
+- **Verdict:** **PASS (NOVEL / CLEAR)**.

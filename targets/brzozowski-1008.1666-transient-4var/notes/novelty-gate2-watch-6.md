@@ -1,0 +1,14 @@
+# Gate 2 Novelty Audit (`watch-6`): `targets/brzozowski-1008.1666-transient-4var/`
+
+- **Checked at:** `2026-12-04T17:18..17:22Z` (`watch-6`, `Sweep 120`)
+- **Primary target:** Janusz Brzozowski, Baiyu Li, & Yuli Ye, *"On the Complexity of the Evaluation of Transient Extensions of Boolean Functions"*, `arXiv:1008.1666v1` (`2010_DCFS_BrzozowskiLiYe.tex` §8 `L776–778`) / *DCFS 2010* (*EPTCS* **31**, `doi:10.4204/EPTCS.31.5`) / *Int. J. Found. Comput. Sci.* **23**(1):21–35 (2012, `doi:10.1142/S0129054112400023`), proving **YES**: inconvenient 4-variable Boolean functions exist (witness `0x0181` cost $1 \to 3$, cost-drop `0x0189` $2 \to 0$, refutation of `Proposition 1` equality via `0x01ad`, and full `65,536`-function / `222`-NPN-class classification: `14` degenerate / `16` inconvenient / `192` convenient).
+- **Direct verification (`verify.py`):** Ran `PYTHONDONTWRITEBYTECODE=1 OMP_NUM_THREADS=1 .venv/bin/python -u targets/brzozowski-1008.1666-transient-4var/verify.py` (`554`L): `ALL VERIFICATION SUITES PASS: BRZOZOWSKI_1008_1666_TRANSIENT_4VAR_PASS` (Suites `0–3`: AST audit clean, exact digraph $D_f(\mathbf{x})$ & walk witnesses, full `65,536` 4-var & `256` 3-var classification; `exit 0`, AST `floats=[] divs=[] rands=[]`).
+- **Repo & tracker sweeps:**
+  - `.venv/bin/python tools/novelty_grep.py "1008.1666" "transient-4var" "inconvenient" "Brzozowski"`: only unrelated `brzozowski-*` syntactic-complexity regular-language targets & Lean congruences; `0` transient-extension hits.
+  - `.venv/bin/python tools/isitsolved_watch.py query "1008.1666" "Brzozowski" "inconvenient"`: `1008.1666`, `inconvenient` -> `counts={}`; `Brzozowski` returned only `IIS-C-2752` (`1203.2873`).
+  - `gh search code` (`"1008.1666"`, `"inconvenient" "Brzozowski"`, `"2010_DCFS_BrzozowskiLiYe"`): only `arxiv_meta` `2010-08-11.json` catalog metadata & unrelated SVG coordinate `1008.1666`.
+  - Zenodo API (`"1008.1666" OR "transient extensions" "Brzozowski"`): `5` unrelated humanities/dataset hits (`0` matches).
+- **Citation-context, VoR & literature checks (2010–Dec 2026):**
+  - Crossref (`10.4204/EPTCS.31.5`: `1`; `10.1142/S0129054112400023`: `0`), OpenCitations (`1` + `0`), OpenAlex (`W2577580961`, `W1997489826`), Semantic Scholar (`ARXIV:1008.1666`: `3/3` citers — all 3 are Nicolae Galupa 2016–2017 engineering timing-analysis papers `10.1007/s00202-017-0519-1`, `10.5121/CSIT.2016.61001`, `10.19044/ESJ.2016.V12N18P35`), and `search_web` (incl. `uwaterloo.ca` thesis reference): `0` prior resolutions settling 4-variable convenient/inconvenient classification.
+- **Gaps / access limits disclosed:** Paywalled World Scientific *IJFCS* **23**(1):21–35 VoR PDF (`doi:10.1142/S0129054112400023`, where S2 returned `404`) was not downloaded; primary wording was checked against open `arXiv:1008.1666v1` (*EPTCS* **31** text, `notes/lit-check.md`), Crossref/OC/OA, and `3/3` S2 citers.
+- **Verdict:** **PASS (NOVEL / CLEAR)**.
