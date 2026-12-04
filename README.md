@@ -1,10 +1,10 @@
 # Open Math — Verified Results
 
-This repository contains **399 verified mathematical results** and their verification artifacts (exact-arithmetic Python verifiers, independent adversarial audit and novelty reports, and **64 Lean 4 formalizations**).
+This repository contains **402 verified mathematical results** and their verification artifacts (exact-arithmetic Python verifiers, independent adversarial audit and novelty reports, and **64 Lean 4 formalizations**).
 
 > **Note:** Internal auditing, exact computation, and formalization of primary-source definitions do not constitute external peer review. See [`RESULTS.md`](RESULTS.md) and each target's `AUDIT.md` for full statements, scope, novelty receipts, and caveats.
 
-## Summary of Results (399 Verified)
+## Summary of Results (402 Verified)
 
 | # | Target | Conjecture / Problem | Verdict | Independent Python Verifier | Lean 4 Formalization |
 |---|---|---|---|---|---|
@@ -400,6 +400,9 @@ This repository contains **399 verified mathematical results** and their verific
 | 390 | [`blasiak-1004.1379-projective-hadamard-scalar`](targets/blasiak-1004.1379-projective-hadamard-scalar/PROOF.md) | [targets/blasiak-1004.1379-projective-hadamard-scalar/](targets/blasiak-1004.1379-projective-hadamard-scalar/) | **Proved** (`audited`) | — | — |
 | 391 | [`brzozowski-1008.1666-transient-4var`](targets/brzozowski-1008.1666-transient-4var/PROOF.md) | [targets/brzozowski-1008.1666-transient-4var/](targets/brzozowski-1008.1666-transient-4var/) | **Proved** (`audited`) | — | — |
 | 392 | [`pauly-0910.5107-2weak`](targets/pauly-0910.5107-2weak/PROOF.md) | [targets/pauly-0910.5107-2weak/](targets/pauly-0910.5107-2weak/) | **Proved** (`audited`) | — | — |
+| 393 | [`kiefer-2012-det-nc-counterexample`](targets/kiefer-2012-det-nc-counterexample/PROOF.md) | [targets/kiefer-2012-det-nc) | **Proved** (`audited`) | — | — |
+| 394 | [`chatterjee-2009-poslimavg-sum`](targets/chatterjee-2009-poslimavg-sum/PROOF.md) | [targets/chatterjee-2009-poslimavg-sum/](targets/chatterjee-2009-poslimavg-sum/) | **No (Negative)** (`audited`) | — | — |
+| 395 | [`fominykh-1205.2174-synchrogame-budget`](targets/fominykh-1205.2174-synchrogame-budget/PROOF.md) | [targets/fominykh-1205.2174-synchrogame-budget/](targets/fominykh-1205.2174-synchrogame-budget/) | **Proved** (`audited`) | — | — |
 
 Full statements, proof summaries, novelty receipts, and caveats are recorded in [`RESULTS.md`](RESULTS.md) and each target's `TARGET.md` and `AUDIT.md`.
 
@@ -407,7 +410,7 @@ Full statements, proof summaries, novelty receipts, and caveats are recorded in 
 
 ### 1. Exact-Arithmetic Python Verifiers
 
-Every target directory includes both the finder's `verify.py` and an independent checker script under `notes/check-check-*.py` (138 of 399 independent checkers require Python 3.10+ standard library only; the remaining 64 use `sympy` and/or `mpmath`).
+Every target directory includes both the finder's `verify.py` and an independent checker script under `notes/check-check-*.py` (138 of 402 independent checkers require Python 3.10+ standard library only; the remaining 64 use `sympy` and/or `mpmath`).
 
 To run any single independent verifier:
 
@@ -415,7 +418,7 @@ To run any single independent verifier:
 python3 targets/<target-id>/notes/check-check-*.py
 ```
 
-To run all 399 independent verifiers:
+To run all 402 independent verifiers:
 
 ```bash
 for s in targets/*/notes/check-check-*.py; do
@@ -512,7 +515,7 @@ All 64 formalizations imported in [`lean/OpenMath.lean`](lean/OpenMath.lean) com
 │   ├── lean-toolchain
 │   ├── OpenMath.lean
 │   └── OpenMath/        # 64 verified Lean 4 modules
-└── targets/             # 399 verified target directories
+└── targets/             # 402 verified target directories
 ```
 
 Each target directory contains `TARGET.md`, `COUNTEREXAMPLE.md` or `PROOF.md`, `AUDIT.md`, `verify.py`, and `notes/` (independent checker script and report, audit helper/ruling notes where applicable, and Gate 2/3 novelty receipts).
