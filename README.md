@@ -1,10 +1,10 @@
 # Open Math — Verified Results
 
-This repository contains **416 verified mathematical results** and their verification artifacts (exact-arithmetic Python verifiers, independent adversarial audit and novelty reports, and **65 Lean 4 formalizations**).
+This repository contains **436 verified mathematical results** and their verification artifacts (exact-arithmetic Python verifiers, independent adversarial audit and novelty reports, and **65 Lean 4 formalizations**).
 
 > **Note:** Internal auditing, exact computation, and formalization of primary-source definitions do not constitute external peer review. See [`RESULTS.md`](RESULTS.md) and each target's `AUDIT.md` for full statements, scope, novelty receipts, and caveats.
 
-## Summary of Results (416 Verified)
+## Summary of Results (436 Verified)
 
 | # | Target | Conjecture / Problem | Verdict | Independent Python Verifier | Lean 4 Formalization |
 |---|---|---|---|---|---|
@@ -417,6 +417,26 @@ This repository contains **416 verified mathematical results** and their verific
 | 407 | [`mahajan-tr06-100-elt-rigidity`](targets/mahajan-tr06-100-elt-rigidity/PROOF.md) | [targets/mahajan-tr06-100-elt-rigidity/](targets/mahajan-tr06-100-elt-rigidity/) | **Proved** (`audited`) | — | — |
 | 408 | [`beyersdorff-1310.7627-relwidwhd`](targets/beyersdorff-1310.7627-relwidwhd/COUNTEREXAMPLE.md) | [targets/beyersdorff-1310.7627-relwidwhd/](targets/beyersdorff-1310.7627-relwidwhd/) | **False** (`audited`) | — | — |
 | 409 | [`chitnis-1105.0707-cc-parameterized`](targets/chitnis-1105.0707-cc-parameterized/PROOF.md) | [targets/chitnis-1105.0707-cc-parameterized/](targets/chitnis-1105.0707-cc-parameterized/) | **Proved** (`audited`) | — | — |
+| 410 | [`grandi-cs0308029-alcq-comp-union`](targets/grandi-cs0308029-alcq-comp-union/PROOF.md) | [targets/grandi-cs0308029-alcq-comp-union/](targets/grandi-cs0308029-alcq-comp-union/) | **Proved** (`audited`) | — | — |
+| 411 | [`brandt-1001.0529-matrix-elimination`](targets/brandt-1001.0529-matrix-elimination/PROOF.md) | [targets/brandt-1001.0529-matrix-elimination/](targets/brandt-1001.0529-matrix-elimination/) | **Proved** (`audited`) | — | — |
+| 412 | [`chen-0506059-er-qcsp-conp`](targets/chen-0506059-er-qcsp-conp/PROOF.md) | [targets/chen-0506059-er-qcsp-conp/](targets/chen-0506059-er-qcsp-conp/) | **Proved** (`audited`) | — | — |
+| 413 | [`lohrey-1102.2782-nfa-linear-order-iso`](targets/lohrey-1102.2782-nfa-linear-order-iso/PROOF.md) | [targets/lohrey-1102.2782-nfa-linear-order-iso/](targets/lohrey-1102.2782-nfa-linear-order-iso/) | **Solved** (`audited`) | — | — |
+| 414 | [`gore-1006.4793-lbikt-completeness`](targets/gore-1006.4793-lbikt-completeness/PROOF.md) | [targets/gore-1006.4793-lbikt-completeness/](targets/gore-1006.4793-lbikt-completeness/) | **Proved** (`audited`) | — | — |
+| 415 | [`brihaye-1205.6346-multiplayer-secure-eq`](targets/brihaye-1205.6346-multiplayer-secure-eq/PROOF.md) | [targets/brihaye-1205.6346-multiplayer-secure-eq/](targets/brihaye-1205.6346-multiplayer-secure-eq/) | **Proved** (`audited`) | — | — |
+| 416 | [`bullo-math0204068-quadratic-surjectivity`](targets/bullo-math0204068-quadratic-surjectivity/PROOF.md) | [targets/bullo-math0204068-quadratic-surjectivity/](targets/bullo-math0204068-quadratic-surjectivity/) | **No (Negative)** (`audited`) | — | — |
+| 417 | [`jerabek-1909.12211-monotone-cmp`](targets/jerabek-1909.12211-monotone-cmp/PROOF.md) | [targets/jerabek-1909.12211-monotone-cmp/](targets/jerabek-1909.12211-monotone-cmp/) | **Proved** (`audited`) | — | — |
+| 418 | [`beaulieu-1202.5762-weak-2-coloring`](targets/beaulieu-1202.5762-weak-2-coloring/PROOF.md) | [targets/beaulieu-1202.5762-weak-2-coloring/](targets/beaulieu-1202.5762-weak-2-coloring/) | **Proved** (`audited`) | — | — |
+| 419 | [`fominykh-1205.2174-road-coloring-game`](targets/fominykh-1205.2174-road-coloring-game/PROOF.md) | [targets/fominykh-1205.2174-road-coloring-game/](targets/fominykh-1205.2174-road-coloring-game/) | **Proved** (`audited`) | — | — |
+| 420 | [`clemente-2020-cfg-in-ufa`](targets/clemente-2020-cfg-in-ufa/PROOF.md) | [targets/clemente-2020-cfg-in-ufa/](targets/clemente-2020-cfg-in-ufa/) | **Proved** (`audited`) | — | — |
+| 421 | [`klauck-cs0208006-ma-round-hierarchy`](targets/klauck-cs0208006-ma-round-hierarchy/PROOF.md) | [targets/klauck-cs0208006-ma-round-hierarchy/](targets/klauck-cs0208006-ma-round-hierarchy/) | **Proved** (`audited`) | — | — |
+| 422 | [`dantchev-1304.4287-php-kplus1-pres1`](targets/dantchev-1304.4287-php-kplus1-pres1/PROOF.md) | [targets/dantchev-1304.4287-php-kplus1-pres1/](targets/dantchev-1304.4287-php-kplus1-pres1/) | **Proved** (`audited`) | — | — |
+| 423 | [`drucker-0808.2662-query-embedding`](targets/drucker-0808.2662-query-embedding/PROOF.md) | [targets/drucker-0808.2662-query-embedding/](targets/drucker-0808.2662-query-embedding/) | **Proved** (`audited`) | — | — |
+| 424 | [`murphy-1212.3282-uniform-or-tallynl`](targets/murphy-1212.3282-uniform-or-tallynl/PROOF.md) | [targets/murphy-1212.3282-uniform-or-tallynl/](targets/murphy-1212.3282-uniform-or-tallynl/) | **Proved** (`audited`) | — | — |
+| 425 | [`wehr-1101.2705-nondet-thrifty-bp`](targets/wehr-1101.2705-nondet-thrifty-bp/PROOF.md) | [targets/wehr-1101.2705-nondet-thrifty-bp/](targets/wehr-1101.2705-nondet-thrifty-bp/) | **Proved** (`audited`) | — | — |
+| 426 | [`jain-klauck-zhang-0908.4453-read-once-quantum-cc`](targets/jain-klauck-zhang-0908.4453-read-once-quantum-cc/PROOF.md) | [targets/jain-klauck-zhang-0908.4453-read-once-quantum-cc/](targets/jain-klauck-zhang-0908.4453-read-once-quantum-cc/) | **Proved** (`audited`) | — | — |
+| 427 | [`find-1304.0513-sum-or-gap`](targets/find-1304.0513-sum-or-gap/COUNTEREXAMPLE.md) | [targets/find-1304.0513-sum-or-gap/](targets/find-1304.0513-sum-or-gap/) | **False** (`audited`) | — | — |
+| 428 | [`lampis-1302.4266-mso-uncolored-trees`](targets/lampis-1302.4266-mso-uncolored-trees/PROOF.md) | [targets/lampis-1302.4266-mso-uncolored-trees/](targets/lampis-1302.4266-mso-uncolored-trees/) | **No (Negative)** (`audited`) | — | — |
+| 429 | [`finkel-0809.1812-regular-omega-power-sigma2`](targets/finkel-0809.1812-regular-omega-power-sigma2/PROOF.md) | [targets/finkel-0809.1812-regular-omega-power-sigma2/](targets/finkel-0809.1812-regular-omega-power-sigma2/) | **Proved** (`audited`) | — | — |
 
 Full statements, proof summaries, novelty receipts, and caveats are recorded in [`RESULTS.md`](RESULTS.md) and each target's `TARGET.md` and `AUDIT.md`.
 
@@ -424,7 +444,7 @@ Full statements, proof summaries, novelty receipts, and caveats are recorded in 
 
 ### 1. Exact-Arithmetic Python Verifiers
 
-Every target directory includes both the finder's `verify.py` and an independent checker script under `notes/check-check-*.py` (138 of 416 independent checkers require Python 3.10+ standard library only; the remaining 64 use `sympy` and/or `mpmath`).
+Every target directory includes both the finder's `verify.py` and an independent checker script under `notes/check-check-*.py` (138 of 436 independent checkers require Python 3.10+ standard library only; the remaining 64 use `sympy` and/or `mpmath`).
 
 To run any single independent verifier:
 
@@ -432,7 +452,7 @@ To run any single independent verifier:
 python3 targets/<target-id>/notes/check-check-*.py
 ```
 
-To run all 416 independent verifiers:
+To run all 436 independent verifiers:
 
 ```bash
 for s in targets/*/notes/check-check-*.py; do
@@ -530,7 +550,7 @@ All 65 formalizations imported in [`lean/OpenMath.lean`](lean/OpenMath.lean) com
 │   ├── lean-toolchain
 │   ├── OpenMath.lean
 │   └── OpenMath/        # 65 verified Lean 4 modules
-└── targets/             # 416 verified target directories
+└── targets/             # 436 verified target directories
 ```
 
 Each target directory contains `TARGET.md`, `COUNTEREXAMPLE.md` or `PROOF.md`, `AUDIT.md`, `verify.py`, and `notes/` (independent checker script and report, audit helper/ruling notes where applicable, and Gate 2/3 novelty receipts).
