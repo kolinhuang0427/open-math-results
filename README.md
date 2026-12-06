@@ -1,10 +1,10 @@
 # Open Math — Verified Results
 
-This repository contains **436 verified mathematical results** and their verification artifacts (exact-arithmetic Python verifiers, independent adversarial audit and novelty reports, and **65 Lean 4 formalizations**).
+This repository contains **449 verified mathematical results** and their verification artifacts (exact-arithmetic Python verifiers, independent adversarial audit and novelty reports, and **65 Lean 4 formalizations**).
 
 > **Note:** Internal auditing, exact computation, and formalization of primary-source definitions do not constitute external peer review. See [`RESULTS.md`](RESULTS.md) and each target's `AUDIT.md` for full statements, scope, novelty receipts, and caveats.
 
-## Summary of Results (436 Verified)
+## Summary of Results (449 Verified)
 
 | # | Target | Conjecture / Problem | Verdict | Independent Python Verifier | Lean 4 Formalization |
 |---|---|---|---|---|---|
@@ -437,6 +437,19 @@ This repository contains **436 verified mathematical results** and their verific
 | 427 | [`find-1304.0513-sum-or-gap`](targets/find-1304.0513-sum-or-gap/COUNTEREXAMPLE.md) | [targets/find-1304.0513-sum-or-gap/](targets/find-1304.0513-sum-or-gap/) | **False** (`audited`) | — | — |
 | 428 | [`lampis-1302.4266-mso-uncolored-trees`](targets/lampis-1302.4266-mso-uncolored-trees/PROOF.md) | [targets/lampis-1302.4266-mso-uncolored-trees/](targets/lampis-1302.4266-mso-uncolored-trees/) | **No (Negative)** (`audited`) | — | — |
 | 429 | [`finkel-0809.1812-regular-omega-power-sigma2`](targets/finkel-0809.1812-regular-omega-power-sigma2/PROOF.md) | [targets/finkel-0809.1812-regular-omega-power-sigma2/](targets/finkel-0809.1812-regular-omega-power-sigma2/) | **Proved** (`audited`) | — | — |
+| 430 | [`de-rugy-altherre-1210.7641-hereditary-son`](targets/de-rugy-altherre-1210.7641-hereditary-son/PROOF.md) | [targets/de-rugy-altherre-1210.7641-hereditary-son/](targets/de-rugy-altherre-1210.7641-hereditary-son/) | **Proved** (`audited`) | — | — |
+| 431 | [`corradini-1108.4466-pafas-read-expressiveness`](targets/corradini-1108.4466-pafas-read-expressiveness/PROOF.md) | [targets/corradini-1108.4466-pafas-read-expressiveness/](targets/corradini-1108.4466-pafas-read-expressiveness/) | **Proved** (`audited`) | — | — |
+| 432 | [`buresh-oppenheim-2006-gc-rank-treelike`](targets/buresh-oppenheim-2006-gc-rank-treelike/PROOF.md) | [targets/buresh-oppenheim-2006-gc-rank-treelike/](targets/buresh-oppenheim-2006-gc-rank-treelike/) | **Proved** (`audited`) | — | — |
+| 433 | [`capelli-1209.4865-tensor-addition-vp`](targets/capelli-1209.4865-tensor-addition-vp/PROOF.md) | [targets/capelli-1209.4865-tensor-addition-vp/](targets/capelli-1209.4865-tensor-addition-vp/) | **Proved** (`audited`) | — | — |
+| 434 | [`grohe-1212.6567-lrec-reachability`](targets/grohe-1212.6567-lrec-reachability/PROOF.md) | [targets/grohe-1212.6567-lrec-reachability/](targets/grohe-1212.6567-lrec-reachability/) | **Proved** (`audited`) | — | — |
+| 435 | [`krajicek-1998-rcp-vs-cp`](targets/krajicek-1998-rcp-vs-cp/PROOF.md) | [targets/krajicek-1998-rcp-vs-cp/](targets/krajicek-1998-rcp-vs-cp/) | **Proved** (`audited`) | — | — |
+| 436 | [`miltzow-1110.3211-planar-tron-ratio`](targets/miltzow-1110.3211-planar-tron-ratio/COUNTEREXAMPLE.md) | [targets/miltzow-1110.3211-planar-tron-ratio/](targets/miltzow-1110.3211-planar-tron-ratio/) | **False** (`audited`) | — | — |
+| 437 | [`ueno-0902.2146-clique-lp-formula`](targets/ueno-0902.2146-clique-lp-formula/PROOF.md) | [targets/ueno-0902.2146-clique-lp-formula/](targets/ueno-0902.2146-clique-lp-formula/) | **Proved** (`audited`) | — | — |
+| 438 | [`glasser-cs0011019-sparse-weak-reductions`](targets/glasser-cs0011019-sparse-weak-reductions/PROOF.md) | [targets/glasser-cs0011019-sparse-weak-reductions/](targets/glasser-cs0011019-sparse-weak-reductions/) | **Proved** (`audited`) | — | — |
+| 439 | [`nordstrom-1307.3913-extended-clause-space`](targets/nordstrom-1307.3913-extended-clause-space/PROOF.md) | [targets/nordstrom-1307.3913-extended-clause-space/](targets/nordstrom-1307.3913-extended-clause-space/) | **Proved** (`audited`) | — | — |
+| 440 | [`raviv-1306.3766-min-depth3-unate-arith`](targets/raviv-1306.3766-min-depth3-unate-arith/PROOF.md) | [targets/raviv-1306.3766-min-depth3-unate-arith/](targets/raviv-1306.3766-min-depth3-unate-arith/) | **Proved** (`audited`) | — | — |
+| 441 | [`austrin-2009-pairwise-density`](targets/austrin-2009-pairwise-density/PROOF.md) | [targets/austrin-2009-pairwise-density/](targets/austrin-2009-pairwise-density/) | **Proved** (`audited`) | — | — |
+| 442 | [`fortnow-2003-sharpp-pnp-oracle`](targets/fortnow-2003-sharpp-pnp-oracle/PROOF.md) | [targets/fortnow-2003-sharpp-pnp-oracle/](targets/fortnow-2003-sharpp-pnp-oracle/) | **Proved** (`audited`) | — | — |
 
 Full statements, proof summaries, novelty receipts, and caveats are recorded in [`RESULTS.md`](RESULTS.md) and each target's `TARGET.md` and `AUDIT.md`.
 
@@ -444,7 +457,7 @@ Full statements, proof summaries, novelty receipts, and caveats are recorded in 
 
 ### 1. Exact-Arithmetic Python Verifiers
 
-Every target directory includes both the finder's `verify.py` and an independent checker script under `notes/check-check-*.py` (138 of 436 independent checkers require Python 3.10+ standard library only; the remaining 64 use `sympy` and/or `mpmath`).
+Every target directory includes both the finder's `verify.py` and an independent checker script under `notes/check-check-*.py` (138 of 449 independent checkers require Python 3.10+ standard library only; the remaining 64 use `sympy` and/or `mpmath`).
 
 To run any single independent verifier:
 
@@ -452,7 +465,7 @@ To run any single independent verifier:
 python3 targets/<target-id>/notes/check-check-*.py
 ```
 
-To run all 436 independent verifiers:
+To run all 449 independent verifiers:
 
 ```bash
 for s in targets/*/notes/check-check-*.py; do
@@ -550,7 +563,7 @@ All 65 formalizations imported in [`lean/OpenMath.lean`](lean/OpenMath.lean) com
 │   ├── lean-toolchain
 │   ├── OpenMath.lean
 │   └── OpenMath/        # 65 verified Lean 4 modules
-└── targets/             # 436 verified target directories
+└── targets/             # 449 verified target directories
 ```
 
 Each target directory contains `TARGET.md`, `COUNTEREXAMPLE.md` or `PROOF.md`, `AUDIT.md`, `verify.py`, and `notes/` (independent checker script and report, audit helper/ruling notes where applicable, and Gate 2/3 novelty receipts).
