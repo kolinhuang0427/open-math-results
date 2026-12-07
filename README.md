@@ -1,10 +1,10 @@
 # Open Math — Verified Results
 
-This repository contains **449 verified mathematical results** and their verification artifacts (exact-arithmetic Python verifiers, independent adversarial audit and novelty reports, and **65 Lean 4 formalizations**).
+This repository contains **473 verified mathematical results** and their verification artifacts (exact-arithmetic Python verifiers, independent adversarial audit and novelty reports, and **65 Lean 4 formalizations**).
 
 > **Note:** Internal auditing, exact computation, and formalization of primary-source definitions do not constitute external peer review. See [`RESULTS.md`](RESULTS.md) and each target's `AUDIT.md` for full statements, scope, novelty receipts, and caveats.
 
-## Summary of Results (449 Verified)
+## Summary of Results (473 Verified)
 
 | # | Target | Conjecture / Problem | Verdict | Independent Python Verifier | Lean 4 Formalization |
 |---|---|---|---|---|---|
@@ -450,6 +450,30 @@ This repository contains **449 verified mathematical results** and their verific
 | 440 | [`raviv-1306.3766-min-depth3-unate-arith`](targets/raviv-1306.3766-min-depth3-unate-arith/PROOF.md) | [targets/raviv-1306.3766-min-depth3-unate-arith/](targets/raviv-1306.3766-min-depth3-unate-arith/) | **Proved** (`audited`) | — | — |
 | 441 | [`austrin-2009-pairwise-density`](targets/austrin-2009-pairwise-density/PROOF.md) | [targets/austrin-2009-pairwise-density/](targets/austrin-2009-pairwise-density/) | **Proved** (`audited`) | — | — |
 | 442 | [`fortnow-2003-sharpp-pnp-oracle`](targets/fortnow-2003-sharpp-pnp-oracle/PROOF.md) | [targets/fortnow-2003-sharpp-pnp-oracle/](targets/fortnow-2003-sharpp-pnp-oracle/) | **Proved** (`audited`) | — | — |
+| 443 | [`hemaspaandra-cs0602001-3sat-sld`](targets/hemaspaandra-cs0602001-3sat-sld/PROOF.md) | [targets/hemaspaandra-cs0602001-3sat-sld/](targets/hemaspaandra-cs0602001-3sat-sld/) | **Proved** (`audited`) | — | — |
+| 444 | [`hrubes-tzameret-2009-pi-proofs-lb`](targets/hrubes-tzameret-2009-pi-proofs-lb/PROOF.md) | [targets/hrubes-tzameret-2009-pi-proofs-lb/](targets/hrubes-tzameret-2009-pi-proofs-lb/) | **Proved** (`audited`) | — | — |
+| 445 | [`fortnow-1998-bpp-bqp-owf-oracle`](targets/fortnow-1998-bpp-bqp-owf-oracle/PROOF.md) | [targets/fortnow-1998-bpp-bqp-owf-oracle/](targets/fortnow-1998-bpp-bqp-owf-oracle/) | **Proved** (`audited`) | — | — |
+| 446 | [`jukna-tr97-023-decision-tree-weight`](targets/jukna-tr97-023-decision-tree-weight/PROOF.md) | [targets/jukna-tr97-023-decision-tree-weight/](targets/jukna-tr97-023-decision-tree-weight/) | **Proved** (`audited`) | — | — |
+| 447 | [`gruner-1106.1236-unlabeled-reachability`](targets/gruner-1106.1236-unlabeled-reachability/PROOF.md) | [targets/gruner-1106.1236-unlabeled-reachability/](targets/gruner-1106.1236-unlabeled-reachability/) | **Solved** (`audited`) | — | — |
+| 448 | [`klauck-cs0208006-am-vs-ma`](targets/klauck-cs0208006-am-vs-ma/PROOF.md) | [targets/klauck-cs0208006-am-vs-ma/](targets/klauck-cs0208006-am-vs-ma/) | **Proved** (`audited`) | — | — |
+| 449 | [`aaronson-2005-bshouty-min-circuit-ratio`](targets/aaronson-2005-bshouty-min-circuit-ratio/PROOF.md) | [targets/aaronson-2005-bshouty-min-circuit-ratio/](targets/aaronson-2005-bshouty-min-circuit-ratio/) | **No (Negative)** (`audited`) | — | — |
+| 450 | [`hast-2005-4ary-approx-resistance`](targets/hast-2005-4ary-approx-resistance/PROOF.md) | [targets/hast-2005-4ary-approx-resistance/](targets/hast-2005-4ary-approx-resistance/) | **Proved** (`audited`) | — | — |
+| 451 | [`raz-0708.1529-fmc3-interp`](targets/raz-0708.1529-fmc3-interp/PROOF.md) | [targets/raz-0708.1529-fmc3-interp/](targets/raz-0708.1529-fmc3-interp/) | **Proved** (`audited`) | — | — |
+| 452 | [`dkn-0911.3389-kwise-deg2-ptf`](targets/dkn-0911.3389-kwise-deg2-ptf/PROOF.md) | [targets/dkn-0911.3389-kwise-deg2-ptf/](targets/dkn-0911.3389-kwise-deg2-ptf/) | **Proved** (`audited`) | — | — |
+| 453 | [`moreira-1997-amc-vs-slp`](targets/moreira-1997-amc-vs-slp/PROOF.md) | [targets/moreira-1997-amc-vs-slp/](targets/moreira-1997-amc-vs-slp/) | **Proved** (`audited`) | — | — |
+| 454 | [`pitassi-santhanam-2010-effective-psim`](targets/pitassi-santhanam-2010-effective-psim/PROOF.md) | [targets/pitassi-santhanam-2010-effective-psim/](targets/pitassi-santhanam-2010-effective-psim/) | **Proved** (`audited`) | — | — |
+| 455 | [`muller-1101.3970-dense-3cnf-weaker-tc0`](targets/muller-1101.3970-dense-3cnf-weaker-tc0/PROOF.md) | [targets/muller-1101.3970-dense-3cnf-weaker-tc0/](targets/muller-1101.3970-dense-3cnf-weaker-tc0/) | **Proved** (`audited`) | — | — |
+| 456 | [`beals-1998-d-vs-bs-cubic`](targets/beals-1998-d-vs-bs-cubic/PROOF.md) | [targets/beals-1998-d-vs-bs-cubic/](targets/beals-1998-d-vs-bs-cubic/) | **Proved** (`audited`) | — | — |
+| 457 | [`atkinson-1980-max-rank-4x4x4-c`](targets/atkinson-1980-max-rank-4x4x4-c/PROOF.md) | [targets/atkinson-1980-max-rank-4x4x4-c/](targets/atkinson-1980-max-rank-4x4x4-c/) | **Proved** (`audited`) | — | — |
+| 458 | [`jukna-1004.5236-depth2-linear-operators`](targets/jukna-1004.5236-depth2-linear-operators/PROOF.md) | [targets/jukna-1004.5236-depth2-linear-operators/](targets/jukna-1004.5236-depth2-linear-operators/) | **Proved** (`audited`) | — | — |
+| 459 | [`raz-mckenzie-1999-const-gadget-lifting`](targets/raz-mckenzie-1999-const-gadget-lifting/PROOF.md) | [targets/raz-mckenzie-1999-const-gadget-lifting/](targets/raz-mckenzie-1999-const-gadget-lifting/) | **Proved** (`audited`) | — | — |
+| 460 | [`creignou-1997-surjective-csp-dichotomy`](targets/creignou-1997-surjective-csp-dichotomy/PROOF.md) | [targets/creignou-1997-surjective-csp-dichotomy/](targets/creignou-1997-surjective-csp-dichotomy/) | **Proved** (`audited`) | — | — |
+| 461 | [`shmalo-2610.16069-sec9.2`](targets/shmalo-2610.16069-sec9.2/PROOF.md) | [targets/shmalo-2610.16069-sec9.2/](targets/shmalo-2610.16069-sec9.2/) | **Proved** (`audited`) | — | — |
+| 462 | [`shpilka-2010-sum-rof-reconstruction`](targets/shpilka-2010-sum-rof-reconstruction/PROOF.md) | [targets/shpilka-2010-sum-rof-reconstruction/](targets/shpilka-2010-sum-rof-reconstruction/) | **Proved** (`audited`) | — | — |
+| 463 | [`glasser-tr04-011-leaf-u-sf-half`](targets/glasser-tr04-011-leaf-u-sf-half/PROOF.md) | [targets/glasser-tr04-011-leaf-u-sf-half/](targets/glasser-tr04-011-leaf-u-sf-half/) | **Proved** (`audited`) | — | — |
+| 464 | [`cook-coullard-turan-1987-unary-cp-vs-cp`](targets/cook-coullard-turan-1987-unary-cp-vs-cp/PROOF.md) | [targets/cook-coullard-turan-1987-unary-cp-vs-cp/](targets/cook-coullard-turan-1987-unary-cp-vs-cp/) | **Proved** (`audited`) | — | — |
+| 465 | [`kaltofen-1987-vp-factors-char-p`](targets/kaltofen-1987-vp-factors-char-p/PROOF.md) | [targets/kaltofen-1987-vp-factors-char-p/](targets/kaltofen-1987-vp-factors-char-p/) | **Proved** (`audited`) | — | — |
+| 466 | [`luks-1982-bounded-degree-gi-nc`](targets/luks-1982-bounded-degree-gi-nc/PROOF.md) | [targets/luks-1982-bounded-degree-gi-nc/](targets/luks-1982-bounded-degree-gi-nc/) | **Proved** (`audited`) | — | — |
 
 Full statements, proof summaries, novelty receipts, and caveats are recorded in [`RESULTS.md`](RESULTS.md) and each target's `TARGET.md` and `AUDIT.md`.
 
@@ -457,7 +481,7 @@ Full statements, proof summaries, novelty receipts, and caveats are recorded in 
 
 ### 1. Exact-Arithmetic Python Verifiers
 
-Every target directory includes both the finder's `verify.py` and an independent checker script under `notes/check-check-*.py` (138 of 449 independent checkers require Python 3.10+ standard library only; the remaining 64 use `sympy` and/or `mpmath`).
+Every target directory includes both the finder's `verify.py` and an independent checker script under `notes/check-check-*.py` (138 of 473 independent checkers require Python 3.10+ standard library only; the remaining 64 use `sympy` and/or `mpmath`).
 
 To run any single independent verifier:
 
@@ -465,7 +489,7 @@ To run any single independent verifier:
 python3 targets/<target-id>/notes/check-check-*.py
 ```
 
-To run all 449 independent verifiers:
+To run all 473 independent verifiers:
 
 ```bash
 for s in targets/*/notes/check-check-*.py; do
@@ -563,7 +587,7 @@ All 65 formalizations imported in [`lean/OpenMath.lean`](lean/OpenMath.lean) com
 │   ├── lean-toolchain
 │   ├── OpenMath.lean
 │   └── OpenMath/        # 65 verified Lean 4 modules
-└── targets/             # 449 verified target directories
+└── targets/             # 473 verified target directories
 ```
 
 Each target directory contains `TARGET.md`, `COUNTEREXAMPLE.md` or `PROOF.md`, `AUDIT.md`, `verify.py`, and `notes/` (independent checker script and report, audit helper/ruling notes where applicable, and Gate 2/3 novelty receipts).
