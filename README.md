@@ -1,10 +1,10 @@
 # Open Math — Verified Results
 
-This repository contains **473 verified mathematical results** and their verification artifacts (exact-arithmetic Python verifiers, independent adversarial audit and novelty reports, and **65 Lean 4 formalizations**).
+This repository contains **474 verified mathematical results** and their verification artifacts (exact-arithmetic Python verifiers, independent adversarial audit and novelty reports, and **65 Lean 4 formalizations**).
 
 > **Note:** Internal auditing, exact computation, and formalization of primary-source definitions do not constitute external peer review. See [`RESULTS.md`](RESULTS.md) and each target's `AUDIT.md` for full statements, scope, novelty receipts, and caveats.
 
-## Summary of Results (473 Verified)
+## Summary of Results (474 Verified)
 
 | # | Target | Conjecture / Problem | Verdict | Independent Python Verifier | Lean 4 Formalization |
 |---|---|---|---|---|---|
@@ -474,6 +474,7 @@ This repository contains **473 verified mathematical results** and their verific
 | 464 | [`cook-coullard-turan-1987-unary-cp-vs-cp`](targets/cook-coullard-turan-1987-unary-cp-vs-cp/PROOF.md) | [targets/cook-coullard-turan-1987-unary-cp-vs-cp/](targets/cook-coullard-turan-1987-unary-cp-vs-cp/) | **Proved** (`audited`) | — | — |
 | 465 | [`kaltofen-1987-vp-factors-char-p`](targets/kaltofen-1987-vp-factors-char-p/PROOF.md) | [targets/kaltofen-1987-vp-factors-char-p/](targets/kaltofen-1987-vp-factors-char-p/) | **Proved** (`audited`) | — | — |
 | 466 | [`luks-1982-bounded-degree-gi-nc`](targets/luks-1982-bounded-degree-gi-nc/PROOF.md) | [targets/luks-1982-bounded-degree-gi-nc/](targets/luks-1982-bounded-degree-gi-nc/) | **Proved** (`audited`) | — | — |
+| 467 | [`chandra-1983-nof-exact-n`](targets/chandra-1983-nof-exact-n/PROOF.md) | [targets/chandra-1983-nof-exact-n/](targets/chandra-1983-nof-exact-n/) | **Proved** (`audited`) | — | — |
 
 Full statements, proof summaries, novelty receipts, and caveats are recorded in [`RESULTS.md`](RESULTS.md) and each target's `TARGET.md` and `AUDIT.md`.
 
@@ -481,7 +482,7 @@ Full statements, proof summaries, novelty receipts, and caveats are recorded in 
 
 ### 1. Exact-Arithmetic Python Verifiers
 
-Every target directory includes both the finder's `verify.py` and an independent checker script under `notes/check-check-*.py` (138 of 473 independent checkers require Python 3.10+ standard library only; the remaining 64 use `sympy` and/or `mpmath`).
+Every target directory includes both the finder's `verify.py` and an independent checker script under `notes/check-check-*.py` (138 of 474 independent checkers require Python 3.10+ standard library only; the remaining 64 use `sympy` and/or `mpmath`).
 
 To run any single independent verifier:
 
@@ -489,7 +490,7 @@ To run any single independent verifier:
 python3 targets/<target-id>/notes/check-check-*.py
 ```
 
-To run all 473 independent verifiers:
+To run all 474 independent verifiers:
 
 ```bash
 for s in targets/*/notes/check-check-*.py; do
@@ -587,7 +588,7 @@ All 65 formalizations imported in [`lean/OpenMath.lean`](lean/OpenMath.lean) com
 │   ├── lean-toolchain
 │   ├── OpenMath.lean
 │   └── OpenMath/        # 65 verified Lean 4 modules
-└── targets/             # 473 verified target directories
+└── targets/             # 474 verified target directories
 ```
 
 Each target directory contains `TARGET.md`, `COUNTEREXAMPLE.md` or `PROOF.md`, `AUDIT.md`, `verify.py`, and `notes/` (independent checker script and report, audit helper/ruling notes where applicable, and Gate 2/3 novelty receipts).
