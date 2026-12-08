@@ -1,10 +1,10 @@
 # Open Math — Verified Results
 
-This repository contains **480 verified mathematical results** and their verification artifacts (exact-arithmetic Python verifiers, independent adversarial audit and novelty reports, and **65 Lean 4 formalizations**).
+This repository contains **482 verified mathematical results** and their verification artifacts (exact-arithmetic Python verifiers, independent adversarial audit and novelty reports, and **65 Lean 4 formalizations**).
 
 > **Note:** Internal auditing, exact computation, and formalization of primary-source definitions do not constitute external peer review. See [`RESULTS.md`](RESULTS.md) and each target's `AUDIT.md` for full statements, scope, novelty receipts, and caveats.
 
-## Summary of Results (480 Verified)
+## Summary of Results (482 Verified)
 
 | # | Target | Conjecture / Problem | Verdict | Independent Python Verifier | Lean 4 Formalization |
 |---|---|---|---|---|---|
@@ -481,6 +481,8 @@ This repository contains **480 verified mathematical results** and their verific
 | 471 | [`hansen-tr13-021-ptf-degree`](targets/hansen-tr13-021-ptf-degree/PROOF.md) | [targets/hansen-tr13-021-ptf-degree/](targets/hansen-tr13-021-ptf-degree/) | **Proved** (`audited`) | — | — |
 | 472 | [`borodin-1983-width3-bp-majority`](targets/borodin-1983-width3-bp-majority/PROOF.md) | [targets/borodin-1983-width3-bp-majority/](targets/borodin-1983-width3-bp-majority/) | **Proved** (`audited`) | — | — |
 | 473 | [`karchmer-1993-span-program-lower-bound`](targets/karchmer-1993-span-program-lower-bound/PROOF.md) | [targets/karchmer-1993-span-program-lower-bound/](targets/karchmer-1993-span-program-lower-bound/) | **Proved** (`audited`) | — | — |
+| 474 | [`burgisser-2004-bvp-vs-vp`](targets/burgisser-2004-bvp-vs-vp/COUNTEREXAMPLE.md) | [targets/burgisser-2004-bvp-vs-vp/](targets/burgisser-2004-bvp-vs-vp/) | **False** (`audited`) | — | — |
+| 475 | [`nisan-1992-width3-robp-opt-prg`](targets/nisan-1992-width3-robp-opt-prg/PROOF.md) | [targets/nisan-1992-width3-robp-opt-prg/](targets/nisan-1992-width3-robp-opt-prg/) | **Proved** (`audited`) | — | — |
 
 Full statements, proof summaries, novelty receipts, and caveats are recorded in [`RESULTS.md`](RESULTS.md) and each target's `TARGET.md` and `AUDIT.md`.
 
@@ -488,7 +490,7 @@ Full statements, proof summaries, novelty receipts, and caveats are recorded in 
 
 ### 1. Exact-Arithmetic Python Verifiers
 
-Every target directory includes both the finder's `verify.py` and an independent checker script under `notes/check-check-*.py` (138 of 480 independent checkers require Python 3.10+ standard library only; the remaining 64 use `sympy` and/or `mpmath`).
+Every target directory includes both the finder's `verify.py` and an independent checker script under `notes/check-check-*.py` (138 of 482 independent checkers require Python 3.10+ standard library only; the remaining 64 use `sympy` and/or `mpmath`).
 
 To run any single independent verifier:
 
@@ -496,7 +498,7 @@ To run any single independent verifier:
 python3 targets/<target-id>/notes/check-check-*.py
 ```
 
-To run all 480 independent verifiers:
+To run all 482 independent verifiers:
 
 ```bash
 for s in targets/*/notes/check-check-*.py; do
@@ -594,7 +596,7 @@ All 65 formalizations imported in [`lean/OpenMath.lean`](lean/OpenMath.lean) com
 │   ├── lean-toolchain
 │   ├── OpenMath.lean
 │   └── OpenMath/        # 65 verified Lean 4 modules
-└── targets/             # 480 verified target directories
+└── targets/             # 482 verified target directories
 ```
 
 Each target directory contains `TARGET.md`, `COUNTEREXAMPLE.md` or `PROOF.md`, `AUDIT.md`, `verify.py`, and `notes/` (independent checker script and report, audit helper/ruling notes where applicable, and Gate 2/3 novelty receipts).
