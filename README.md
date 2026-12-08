@@ -1,10 +1,10 @@
 # Open Math — Verified Results
 
-This repository contains **476 verified mathematical results** and their verification artifacts (exact-arithmetic Python verifiers, independent adversarial audit and novelty reports, and **65 Lean 4 formalizations**).
+This repository contains **479 verified mathematical results** and their verification artifacts (exact-arithmetic Python verifiers, independent adversarial audit and novelty reports, and **65 Lean 4 formalizations**).
 
 > **Note:** Internal auditing, exact computation, and formalization of primary-source definitions do not constitute external peer review. See [`RESULTS.md`](RESULTS.md) and each target's `AUDIT.md` for full statements, scope, novelty receipts, and caveats.
 
-## Summary of Results (476 Verified)
+## Summary of Results (479 Verified)
 
 | # | Target | Conjecture / Problem | Verdict | Independent Python Verifier | Lean 4 Formalization |
 |---|---|---|---|---|---|
@@ -477,6 +477,9 @@ This repository contains **476 verified mathematical results** and their verific
 | 467 | [`chandra-1983-nof-exact-n`](targets/chandra-1983-nof-exact-n/PROOF.md) | [targets/chandra-1983-nof-exact-n/](targets/chandra-1983-nof-exact-n/) | **Proved** (`audited`) | — | — |
 | 468 | [`allender-2002-pspace-rks`](targets/allender-2002-pspace-rks/PROOF.md) | [targets/allender-2002-pspace-rks/](targets/allender-2002-pspace-rks/) | **Proved** (`audited`) | — | — |
 | 469 | [`doron-goldreich-tr26-094-wprg-deweight`](targets/doron-goldreich-tr26-094-wprg-deweight/PROOF.md) | [targets/doron-goldreich-tr26-094-wprg-deweight/](targets/doron-goldreich-tr26-094-wprg-deweight/) | **Proved** (`audited`) | — | — |
+| 470 | [`aaronson-1212.0025-gurvits-complex-derand`](targets/aaronson-1212.0025-gurvits-complex-derand/PROOF.md) | [targets/aaronson-1212.0025-gurvits-complex-derand/](targets/aaronson-1212.0025-gurvits-complex-derand/) | **Proved** (`audited`) | — | — |
+| 471 | [`hansen-tr13-021-ptf-degree`](targets/hansen-tr13-021-ptf-degree/PROOF.md) | [targets/hansen-tr13-021-ptf-degree/](targets/hansen-tr13-021-ptf-degree/) | **Proved** (`audited`) | — | — |
+| 472 | [`borodin-1983-width3-bp-majority`](targets/borodin-1983-width3-bp-majority/PROOF.md) | [targets/borodin-1983-width3-bp-majority/](targets/borodin-1983-width3-bp-majority/) | **Proved** (`audited`) | — | — |
 
 Full statements, proof summaries, novelty receipts, and caveats are recorded in [`RESULTS.md`](RESULTS.md) and each target's `TARGET.md` and `AUDIT.md`.
 
@@ -484,7 +487,7 @@ Full statements, proof summaries, novelty receipts, and caveats are recorded in 
 
 ### 1. Exact-Arithmetic Python Verifiers
 
-Every target directory includes both the finder's `verify.py` and an independent checker script under `notes/check-check-*.py` (138 of 476 independent checkers require Python 3.10+ standard library only; the remaining 64 use `sympy` and/or `mpmath`).
+Every target directory includes both the finder's `verify.py` and an independent checker script under `notes/check-check-*.py` (138 of 479 independent checkers require Python 3.10+ standard library only; the remaining 64 use `sympy` and/or `mpmath`).
 
 To run any single independent verifier:
 
@@ -492,7 +495,7 @@ To run any single independent verifier:
 python3 targets/<target-id>/notes/check-check-*.py
 ```
 
-To run all 476 independent verifiers:
+To run all 479 independent verifiers:
 
 ```bash
 for s in targets/*/notes/check-check-*.py; do
@@ -590,7 +593,7 @@ All 65 formalizations imported in [`lean/OpenMath.lean`](lean/OpenMath.lean) com
 │   ├── lean-toolchain
 │   ├── OpenMath.lean
 │   └── OpenMath/        # 65 verified Lean 4 modules
-└── targets/             # 476 verified target directories
+└── targets/             # 479 verified target directories
 ```
 
 Each target directory contains `TARGET.md`, `COUNTEREXAMPLE.md` or `PROOF.md`, `AUDIT.md`, `verify.py`, and `notes/` (independent checker script and report, audit helper/ruling notes where applicable, and Gate 2/3 novelty receipts).
