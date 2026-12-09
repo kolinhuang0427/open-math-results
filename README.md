@@ -1,10 +1,10 @@
 # Open Math — Verified Results
 
-This repository contains **493 verified mathematical results** and their verification artifacts (exact-arithmetic Python verifiers, independent adversarial audit and novelty reports, and **65 Lean 4 formalizations**).
+This repository contains **496 verified mathematical results** and their verification artifacts (exact-arithmetic Python verifiers, independent adversarial audit and novelty reports, and **65 Lean 4 formalizations**).
 
 > **Note:** Internal auditing, exact computation, and formalization of primary-source definitions do not constitute external peer review. See [`RESULTS.md`](RESULTS.md) and each target's `AUDIT.md` for full statements, scope, novelty receipts, and caveats.
 
-## Summary of Results (493 Verified)
+## Summary of Results (496 Verified)
 
 | # | Target | Conjecture / Problem | Verdict | Independent Python Verifier | Lean 4 Formalization |
 |---|---|---|---|---|---|
@@ -494,6 +494,9 @@ This repository contains **493 verified mathematical results** and their verific
 | 484 | [`atserias-1409.2731-narrow-proofs-exponent`](targets/atserias-1409.2731-narrow-proofs-exponent/PROOF.md) | [targets/atserias-1409.2731-narrow-proofs-exponent/](targets/atserias-1409.2731-narrow-proofs-exponent/) | **Proved** (`audited`) | — | — |
 | 485 | [`miksa-1505.01358-pc-bis07-indset`](targets/miksa-1505.01358-pc-bis07-indset/PROOF.md) | [targets/miksa-1505.01358-pc-bis07-indset/](targets/miksa-1505.01358-pc-bis07-indset/) | **Proved** (`audited`) | — | — |
 | 486 | [`landsberg-1508.05788-equivariant-det-perm`](targets/landsberg-1508.05788-equivariant-det-perm/PROOF.md) | [targets/landsberg-1508.05788-equivariant-det-perm/](targets/landsberg-1508.05788-equivariant-det-perm/) | **Proved** (`audited`) | — | — |
+| 487 | [`szegedy-1506.06456-gks-zero-prefix`](targets/szegedy-1506.06456-gks-zero-prefix/PROOF.md) | [targets/szegedy-1506.06456-gks-zero-prefix/](targets/szegedy-1506.06456-gks-zero-prefix/) | **Proved** (`audited`) | — | — |
+| 488 | [`aravind-1508.06511-snd-readk-det`](targets/aravind-1508.06511-snd-readk-det/PROOF.md) | [targets/aravind-1508.06511-snd-readk-det/](targets/aravind-1508.06511-snd-readk-det/) | **No (Negative)** (`audited`) | — | — |
+| 489 | [`oliveira-1411.7492-regular-multilinear-hs`](targets/oliveira-1411.7492-regular-multilinear-hs/PROOF.md) | [targets/oliveira-1411.7492-regular-multilinear-hs/](targets/oliveira-1411.7492-regular-multilinear-hs/) | **Proved** (`audited`) | — | — |
 
 Full statements, proof summaries, novelty receipts, and caveats are recorded in [`RESULTS.md`](RESULTS.md) and each target's `TARGET.md` and `AUDIT.md`.
 
@@ -501,7 +504,7 @@ Full statements, proof summaries, novelty receipts, and caveats are recorded in 
 
 ### 1. Exact-Arithmetic Python Verifiers
 
-Every target directory includes both the finder's `verify.py` and an independent checker script under `notes/check-check-*.py` (138 of 493 independent checkers require Python 3.10+ standard library only; the remaining 64 use `sympy` and/or `mpmath`).
+Every target directory includes both the finder's `verify.py` and an independent checker script under `notes/check-check-*.py` (138 of 496 independent checkers require Python 3.10+ standard library only; the remaining 64 use `sympy` and/or `mpmath`).
 
 To run any single independent verifier:
 
@@ -509,7 +512,7 @@ To run any single independent verifier:
 python3 targets/<target-id>/notes/check-check-*.py
 ```
 
-To run all 493 independent verifiers:
+To run all 496 independent verifiers:
 
 ```bash
 for s in targets/*/notes/check-check-*.py; do
@@ -607,7 +610,7 @@ All 65 formalizations imported in [`lean/OpenMath.lean`](lean/OpenMath.lean) com
 │   ├── lean-toolchain
 │   ├── OpenMath.lean
 │   └── OpenMath/        # 65 verified Lean 4 modules
-└── targets/             # 493 verified target directories
+└── targets/             # 496 verified target directories
 ```
 
 Each target directory contains `TARGET.md`, `COUNTEREXAMPLE.md` or `PROOF.md`, `AUDIT.md`, `verify.py`, and `notes/` (independent checker script and report, audit helper/ruling notes where applicable, and Gate 2/3 novelty receipts).
