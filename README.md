@@ -1,10 +1,10 @@
 # Open Math — Verified Results
 
-This repository contains **487 verified mathematical results** and their verification artifacts (exact-arithmetic Python verifiers, independent adversarial audit and novelty reports, and **65 Lean 4 formalizations**).
+This repository contains **493 verified mathematical results** and their verification artifacts (exact-arithmetic Python verifiers, independent adversarial audit and novelty reports, and **65 Lean 4 formalizations**).
 
 > **Note:** Internal auditing, exact computation, and formalization of primary-source definitions do not constitute external peer review. See [`RESULTS.md`](RESULTS.md) and each target's `AUDIT.md` for full statements, scope, novelty receipts, and caveats.
 
-## Summary of Results (487 Verified)
+## Summary of Results (493 Verified)
 
 | # | Target | Conjecture / Problem | Verdict | Independent Python Verifier | Lean 4 Formalization |
 |---|---|---|---|---|---|
@@ -488,6 +488,12 @@ This repository contains **487 verified mathematical results** and their verific
 | 478 | [`mulmuley-2001-gct-multiplicity-obstructions`](targets/mulmuley-2001-gct-multiplicity-obstructions/PROOF.md) | [targets/mulmuley-2001-gct-multiplicity-obstructions/](targets/mulmuley-2001-gct-multiplicity-obstructions/) | **Proved** (`audited`) | — | — |
 | 479 | [`karchmer-1995-krw-composition`](targets/karchmer-1995-krw-composition/PROOF.md) | [targets/karchmer-1995-krw-composition/](targets/karchmer-1995-krw-composition/) | **Proved** (`audited`) | — | — |
 | 480 | [`dinur-2002-2col-3uniform-hypergraph`](targets/dinur-2002-2col-3uniform-hypergraph/PROOF.md) | [targets/dinur-2002-2col-3uniform-hypergraph/](targets/dinur-2002-2col-3uniform-hypergraph/) | **Proved** (`audited`) | — | — |
+| 481 | [`itsykson-1412.1124-planar-general-res`](targets/itsykson-1412.1124-planar-general-res/PROOF.md) | [targets/itsykson-1412.1124-planar-general-res/](targets/itsykson-1412.1124-planar-general-res/) | **Proved** (`audited`) | — | — |
+| 482 | [`trevisan-2003-uniform-hardness-amplification`](targets/trevisan-2003-uniform-hardness-amplification/PROOF.md) | [targets/trevisan-2003-uniform-hardness-amplification/](targets/trevisan-2003-uniform-hardness-amplification/) | **Proved** (`audited`) | — | — |
+| 483 | [`agrawal-1406.7535-base-sets-distance`](targets/agrawal-1406.7535-base-sets-distance/PROOF.md) | [targets/agrawal-1406.7535-base-sets-distance/](targets/agrawal-1406.7535-base-sets-distance/) | **Proved** (`audited`) | — | — |
+| 484 | [`atserias-1409.2731-narrow-proofs-exponent`](targets/atserias-1409.2731-narrow-proofs-exponent/PROOF.md) | [targets/atserias-1409.2731-narrow-proofs-exponent/](targets/atserias-1409.2731-narrow-proofs-exponent/) | **Proved** (`audited`) | — | — |
+| 485 | [`miksa-1505.01358-pc-bis07-indset`](targets/miksa-1505.01358-pc-bis07-indset/PROOF.md) | [targets/miksa-1505.01358-pc-bis07-indset/](targets/miksa-1505.01358-pc-bis07-indset/) | **Proved** (`audited`) | — | — |
+| 486 | [`landsberg-1508.05788-equivariant-det-perm`](targets/landsberg-1508.05788-equivariant-det-perm/PROOF.md) | [targets/landsberg-1508.05788-equivariant-det-perm/](targets/landsberg-1508.05788-equivariant-det-perm/) | **Proved** (`audited`) | — | — |
 
 Full statements, proof summaries, novelty receipts, and caveats are recorded in [`RESULTS.md`](RESULTS.md) and each target's `TARGET.md` and `AUDIT.md`.
 
@@ -495,7 +501,7 @@ Full statements, proof summaries, novelty receipts, and caveats are recorded in 
 
 ### 1. Exact-Arithmetic Python Verifiers
 
-Every target directory includes both the finder's `verify.py` and an independent checker script under `notes/check-check-*.py` (138 of 487 independent checkers require Python 3.10+ standard library only; the remaining 64 use `sympy` and/or `mpmath`).
+Every target directory includes both the finder's `verify.py` and an independent checker script under `notes/check-check-*.py` (138 of 493 independent checkers require Python 3.10+ standard library only; the remaining 64 use `sympy` and/or `mpmath`).
 
 To run any single independent verifier:
 
@@ -503,7 +509,7 @@ To run any single independent verifier:
 python3 targets/<target-id>/notes/check-check-*.py
 ```
 
-To run all 487 independent verifiers:
+To run all 493 independent verifiers:
 
 ```bash
 for s in targets/*/notes/check-check-*.py; do
@@ -601,7 +607,7 @@ All 65 formalizations imported in [`lean/OpenMath.lean`](lean/OpenMath.lean) com
 │   ├── lean-toolchain
 │   ├── OpenMath.lean
 │   └── OpenMath/        # 65 verified Lean 4 modules
-└── targets/             # 487 verified target directories
+└── targets/             # 493 verified target directories
 ```
 
 Each target directory contains `TARGET.md`, `COUNTEREXAMPLE.md` or `PROOF.md`, `AUDIT.md`, `verify.py`, and `notes/` (independent checker script and report, audit helper/ruling notes where applicable, and Gate 2/3 novelty receipts).
