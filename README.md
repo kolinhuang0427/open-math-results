@@ -1,10 +1,10 @@
 # Open Math — Verified Results
 
-This repository contains **496 verified mathematical results** and their verification artifacts (exact-arithmetic Python verifiers, independent adversarial audit and novelty reports, and **65 Lean 4 formalizations**).
+This repository contains **533 verified mathematical results** and their verification artifacts (exact-arithmetic Python verifiers, independent adversarial audit and novelty reports, and **65 Lean 4 formalizations**).
 
 > **Note:** Internal auditing, exact computation, and formalization of primary-source definitions do not constitute external peer review. See [`RESULTS.md`](RESULTS.md) and each target's `AUDIT.md` for full statements, scope, novelty receipts, and caveats.
 
-## Summary of Results (496 Verified)
+## Summary of Results (533 Verified)
 
 | # | Target | Conjecture / Problem | Verdict | Independent Python Verifier | Lean 4 Formalization |
 |---|---|---|---|---|---|
@@ -497,6 +497,43 @@ This repository contains **496 verified mathematical results** and their verific
 | 487 | [`szegedy-1506.06456-gks-zero-prefix`](targets/szegedy-1506.06456-gks-zero-prefix/PROOF.md) | [targets/szegedy-1506.06456-gks-zero-prefix/](targets/szegedy-1506.06456-gks-zero-prefix/) | **Proved** (`audited`) | — | — |
 | 488 | [`aravind-1508.06511-snd-readk-det`](targets/aravind-1508.06511-snd-readk-det/PROOF.md) | [targets/aravind-1508.06511-snd-readk-det/](targets/aravind-1508.06511-snd-readk-det/) | **No (Negative)** (`audited`) | — | — |
 | 489 | [`oliveira-1411.7492-regular-multilinear-hs`](targets/oliveira-1411.7492-regular-multilinear-hs/PROOF.md) | [targets/oliveira-1411.7492-regular-multilinear-hs/](targets/oliveira-1411.7492-regular-multilinear-hs/) | **Proved** (`audited`) | — | — |
+| 490 | [`aaronson-2015-qe-cheat-sheet`](targets/aaronson-2015-qe-cheat-sheet/PROOF.md) | [targets/aaronson-2015-qe-cheat-sheet/](targets/aaronson-2015-qe-cheat-sheet/) | **Proved** (`audited`) | — | — |
+| 491 | [`arvind-1511.02308-narrow-smabp-per`](targets/arvind-1511.02308-narrow-smabp-per/PROOF.md) | [targets/arvind-1511.02308-narrow-smabp-per/](targets/arvind-1511.02308-narrow-smabp-per/) | **Proved** (`audited`) | — | — |
+| 492 | [`reshef-1003.4029-sublog-obfs-extractor`](targets/reshef-1003.4029-sublog-obfs-extractor/PROOF.md) | [targets/reshef-1003.4029-sublog-obfs-extractor/](targets/reshef-1003.4029-sublog-obfs-extractor/) | **Proved** (`audited`) | — | — |
+| 493 | [`arvind-1508.00395-id-vnpnc-abp-complete`](targets/arvind-1508.00395-id-vnpnc-abp-complete/PROOF.md) | [targets/arvind-1508.00395-id-vnpnc-abp-complete/](targets/arvind-1508.00395-id-vnpnc-abp-complete/) | **Proved** (`audited`) | — | — |
+| 494 | [`grochow-1605.02815-boundaries-vp-vnp`](targets/grochow-1605.02815-boundaries-vp-vnp/PROOF.md) | [targets/grochow-1605.02815-boundaries-vp-vnp/](targets/grochow-1605.02815-boundaries-vp-vnp/) | **Proved** (`audited`) | — | — |
+| 495 | [`etscheid-2014-maxcut-1flip-smoothed`](targets/etscheid-2014-maxcut-1flip-smoothed/PROOF.md) | [targets/etscheid-2014-maxcut-1flip-smoothed/](targets/etscheid-2014-maxcut-1flip-smoothed/) | **Proved** (`audited`) | — | — |
+| 496 | [`odonnell-1312.2143-pdt-composition`](targets/odonnell-1312.2143-pdt-composition/PROOF.md) | [targets/odonnell-1312.2143-pdt-composition/](targets/odonnell-1312.2143-pdt-composition/) | **Proved** (`audited`) | — | — |
+| 497 | [`segerlind-cs0701054-obdd-random-3cnf`](targets/segerlind-cs0701054-obdd-random-3cnf/PROOF.md) | [targets/segerlind-cs0701054-obdd-random-3cnf/](targets/segerlind-cs0701054-obdd-random-3cnf/) | **Proved** (`audited`) | — | — |
+| 498 | [`scheder-0708.2336-explicit-linear-kcnf`](targets/scheder-0708.2336-explicit-linear-kcnf/PROOF.md) | [targets/scheder-0708.2336-explicit-linear-kcnf/](targets/scheder-0708.2336-explicit-linear-kcnf/) | **Proved** (`audited`) | — | — |
+| 499 | [`dvir-2016-explicit-low-rigidity-codes`](targets/dvir-2016-explicit-low-rigidity-codes/PROOF.md) | [targets/dvir-2016-explicit-low-rigidity-codes/](targets/dvir-2016-explicit-low-rigidity-codes/) | **Proved** (`audited`) | — | — |
+| 500 | [`zhang-0603034-qls-grid4-gap`](targets/zhang-0603034-qls-grid4-gap/PROOF.md) | [targets/zhang-0603034-qls-grid4-gap/](targets/zhang-0603034-qls-grid4-gap/) | **Proved** (`audited`) | — | — |
+| 501 | [`ambainis-0903.1291-nand-zero-error`](targets/ambainis-0903.1291-nand-zero-error/PROOF.md) | [targets/ambainis-0903.1291-nand-zero-error/](targets/ambainis-0903.1291-nand-zero-error/) | **Proved** (`audited`) | — | — |
+| 502 | [`odonnell-cs0508071-osss-real-efron-stein`](targets/odonnell-cs0508071-osss-real-efron-stein/PROOF.md) | [targets/odonnell-cs0508071-osss-real-efron-stein/](targets/odonnell-cs0508071-osss-real-efron-stein/) | **Proved** (`audited`) | — | — |
+| 503 | [`ben-eliezer-0911.3473-poly-regularization`](targets/ben-eliezer-0911.3473-poly-regularization/PROOF.md) | [targets/ben-eliezer-0911.3473-poly-regularization/](targets/ben-eliezer-0911.3473-poly-regularization/) | **Proved** (`audited`) | — | — |
+| 504 | [`moore-0906.1702-barvinok-sdet-conc`](targets/moore-0906.1702-barvinok-sdet-conc/PROOF.md) | [targets/moore-0906.1702-barvinok-sdet-conc/](targets/moore-0906.1702-barvinok-sdet-conc/) | **Proved** (`audited`) | — | — |
+| 505 | [`barak-0911.5526-strong-subsampling-sdp`](targets/barak-0911.5526-strong-subsampling-sdp/PROOF.md) | [targets/barak-0911.5526-strong-subsampling-sdp/](targets/barak-0911.5526-strong-subsampling-sdp/) | **Proved** (`audited`) | — | — |
+| 506 | [`soltys-1102.1208-median-syncbit`](targets/soltys-1102.1208-median-syncbit/PROOF.md) | [targets/soltys-1102.1208-median-syncbit/](targets/soltys-1102.1208-median-syncbit/) | **Proved** (`audited`) | — | — |
+| 507 | [`zhang-1004.0436-xor-n1-parity-cert`](targets/zhang-1004.0436-xor-n1-parity-cert/PROOF.md) | [targets/zhang-1004.0436-xor-n1-parity-cert/](targets/zhang-1004.0436-xor-n1-parity-cert/) | **Proved** (`audited`) | — | — |
+| 508 | [`barak-1009.4375-design-matrix-q-indep`](targets/barak-1009.4375-design-matrix-q-indep/PROOF.md) | [targets/barak-1009.4375-design-matrix-q-indep/](targets/barak-1009.4375-design-matrix-q-indep/) | **Proved** (`audited`) | — | — |
+| 509 | [`fefferman-1007.0305-nw-maj-fools-ac0`](targets/fefferman-1007.0305-nw-maj-fools-ac0/PROOF.md) | [targets/fefferman-1007.0305-nw-maj-fools-ac0/](targets/fefferman-1007.0305-nw-maj-fools-ac0/) | **Proved** (`audited`) | — | — |
+| 510 | [`dantchev-1204.2983-php-knk-pres1`](targets/dantchev-1204.2983-php-knk-pres1/PROOF.md) | [targets/dantchev-1204.2983-php-knk-pres1/](targets/dantchev-1204.2983-php-knk-pres1/) | **Proved** (`audited`) | — | — |
+| 511 | [`bogdanov-1011.0531-bipartiteness-subgraph`](targets/bogdanov-1011.0531-bipartiteness-subgraph/PROOF.md) | [targets/bogdanov-1011.0531-bipartiteness-subgraph/](targets/bogdanov-1011.0531-bipartiteness-subgraph/) | **Proved** (`audited`) | — | — |
+| 512 | [`aaronson-0510230-qrac-witness-lb`](targets/aaronson-0510230-qrac-witness-lb/PROOF.md) | [targets/aaronson-0510230-qrac-witness-lb/](targets/aaronson-0510230-qrac-witness-lb/) | **Proved** (`audited`) | — | — |
+| 513 | [`sauerhoff-tr97-030-rp-bp1-hierarchy`](targets/sauerhoff-tr97-030-rp-bp1-hierarchy/PROOF.md) | [targets/sauerhoff-tr97-030-rp-bp1-hierarchy/](targets/sauerhoff-tr97-030-rp-bp1-hierarchy/) | **Proved** (`audited`) | — | — |
+| 514 | [`gutoski-cs0412102-qrg-error-reduction`](targets/gutoski-cs0412102-qrg-error-reduction/PROOF.md) | [targets/gutoski-cs0412102-qrg-error-reduction/](targets/gutoski-cs0412102-qrg-error-reduction/) | **Proved** (`audited`) | — | — |
+| 515 | [`ajpu-tr01-056-reg-res-opt`](targets/ajpu-tr01-056-reg-res-opt/PROOF.md) | [targets/ajpu-tr01-056-reg-res-opt/](targets/ajpu-tr01-056-reg-res-opt/) | **Proved** (`audited`) | — | — |
+| 516 | [`gkrw-0511013-mixed-state-dp`](targets/gkrw-0511013-mixed-state-dp/PROOF.md) | [targets/gkrw-0511013-mixed-state-dp/](targets/gkrw-0511013-mixed-state-dp/) | **Proved** (`audited`) | — | — |
+| 517 | [`ambainis-0305179-mod-elem-dist`](targets/ambainis-0305179-mod-elem-dist/PROOF.md) | [targets/ambainis-0305179-mod-elem-dist/](targets/ambainis-0305179-mod-elem-dist/) | **Proved** (`audited`) | — | — |
+| 518 | [`ambainis-watrous-9911009-2qcfa-langs`](targets/ambainis-watrous-9911009-2qcfa-langs/PROOF.md) | [targets/ambainis-watrous-9911009-2qcfa-langs/](targets/ambainis-watrous-9911009-2qcfa-langs/) | **Proved** (`audited`) | — | — |
+| 519 | [`legall-0511025-weak-nondet-cc`](targets/legall-0511025-weak-nondet-cc/PROOF.md) | [targets/legall-0511025-weak-nondet-cc/](targets/legall-0511025-weak-nondet-cc/) | **Proved** (`audited`) | — | — |
+| 520 | [`gkw-0411051-block-ip-qsmp`](targets/gkw-0411051-block-ip-qsmp/PROOF.md) | [targets/gkw-0411051-block-ip-qsmp/](targets/gkw-0411051-block-ip-qsmp/) | **Proved** (`audited`) | — | — |
+| 521 | [`kuivinen-0606057-maxones-is12-is10`](targets/kuivinen-0606057-maxones-is12-is10/PROOF.md) | [targets/kuivinen-0606057-maxones-is12-is10/](targets/kuivinen-0606057-maxones-is12-is10/) | **Proved** (`audited`) | — | — |
+| 522 | [`kauers-1212.5324-sos-hypercube-isoperimetry`](targets/kauers-1212.5324-sos-hypercube-isoperimetry/PROOF.md) | [targets/kauers-1212.5324-sos-hypercube-isoperimetry/](targets/kauers-1212.5324-sos-hypercube-isoperimetry/) | **Proved** (`audited`) | — | — |
+| 523 | [`cmr-1304.5010-mz-vs-irrep-bias`](targets/cmr-1304.5010-mz-vs-irrep-bias/PROOF.md) | [targets/cmr-1304.5010-mz-vs-irrep-bias/](targets/cmr-1304.5010-mz-vs-irrep-bias/) | **Solved** (`audited`) | — | — |
+| 524 | [`bauwens-1311.2092-k-of-c-given-x-k`](targets/bauwens-1311.2092-k-of-c-given-x-k/PROOF.md) | [targets/bauwens-1311.2092-k-of-c-given-x-k/](targets/bauwens-1311.2092-k-of-c-given-x-k/) | **Proved** (`audited`) | — | — |
+| 525 | [`golovkins-cs0209018-pradh-qramdh`](targets/golovkins-cs0209018-pradh-qramdh/PROOF.md) | [targets/golovkins-cs0209018-pradh-qramdh/](targets/golovkins-cs0209018-pradh-qramdh/) | **Proved** (`audited`) | — | — |
+| 526 | [`kumar-saraf-1311.6716-spsp2-vs-depth3`](targets/kumar-saraf-1311.6716-spsp2-vs-depth3/PROOF.md) | [targets/kumar-saraf-1311.6716-spsp2-vs-depth3/](targets/kumar-saraf-1311.6716-spsp2-vs-depth3/) | **Proved** (`audited`) | — | — |
 
 Full statements, proof summaries, novelty receipts, and caveats are recorded in [`RESULTS.md`](RESULTS.md) and each target's `TARGET.md` and `AUDIT.md`.
 
@@ -504,7 +541,7 @@ Full statements, proof summaries, novelty receipts, and caveats are recorded in 
 
 ### 1. Exact-Arithmetic Python Verifiers
 
-Every target directory includes both the finder's `verify.py` and an independent checker script under `notes/check-check-*.py` (138 of 496 independent checkers require Python 3.10+ standard library only; the remaining 64 use `sympy` and/or `mpmath`).
+Every target directory includes both the finder's `verify.py` and an independent checker script under `notes/check-check-*.py` (138 of 533 independent checkers require Python 3.10+ standard library only; the remaining 64 use `sympy` and/or `mpmath`).
 
 To run any single independent verifier:
 
@@ -512,7 +549,7 @@ To run any single independent verifier:
 python3 targets/<target-id>/notes/check-check-*.py
 ```
 
-To run all 496 independent verifiers:
+To run all 533 independent verifiers:
 
 ```bash
 for s in targets/*/notes/check-check-*.py; do
@@ -610,7 +647,7 @@ All 65 formalizations imported in [`lean/OpenMath.lean`](lean/OpenMath.lean) com
 │   ├── lean-toolchain
 │   ├── OpenMath.lean
 │   └── OpenMath/        # 65 verified Lean 4 modules
-└── targets/             # 496 verified target directories
+└── targets/             # 533 verified target directories
 ```
 
 Each target directory contains `TARGET.md`, `COUNTEREXAMPLE.md` or `PROOF.md`, `AUDIT.md`, `verify.py`, and `notes/` (independent checker script and report, audit helper/ruling notes where applicable, and Gate 2/3 novelty receipts).
