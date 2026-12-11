@@ -1,0 +1,32 @@
+# Audit Record — `targets/rtvv-tr97-054-am-vs-nd-dt`
+
+- **Target:** Ran Raz, Gábor Tardos, Oleg Verbitsky, and Nikolai Vereshchagin, *"Arthur–Merlin Games in Boolean Decision Trees"*, `ECCC TR97-054` (1997), §6 p. 28; *CCC 1998*, pp. 58–67 (`DOI:10.1109/ccc.1998.694591`); *J. Comput. Syst. Sci.* **59**(2):346–372 (1999), `DOI:10.1006/jcss.1999.1654`.
+- **Verdict:** **PASS (Gate 1 + Gate 2/2.5 + Gate 3 + Strictly Blind Pro Gate 4 + Coordinator Gate 5)**
+- **Label:** `written proof, internally audited`
+
+## 1. Blind Pro Adversarial Audit (Gate 4 — `audit-170`, `#2725`)
+- **Strictly blind review (zero `notes/*` access):** Verified exact verbatim match against `tools/.arxiv_cache/eccc/tr97-054.pdf` (pp. 5–10, 12–28) — confirming the primary-source `ma_{0,\varepsilon}` convention (p. 8: perfect completeness on $1$-inputs, soundness $< \varepsilon$ on $0$-inputs) — and audited all six theorems and supporting lemmas (`Lemma 1.1`, `Claim 1.2`, `Corollary 1.3`, `Theorems 1–6`, `Lemmas 4.1–4.2`) line by line:
+  1. **Theorem 1 (Disproof of Q1, bounded-witness Q1, and Q2):** Verified carry-save NAND circuit $C_{m,z}$ ($s(m) \le 9m - L - 7 < 9m$), exact $3$-CNF $\Phi_r$ ($3ms+2 < 3n$ clauses) for $V_r = \{u_T : r \notin T\}$, $\mathrm{nd}(F_{q,z}) \ge z+1$ ($\forall z \ge 1$, exact $z+1$ for $z \ge 3$, hence $> \sqrt{n}/(3q)$), $\mathrm{am}_{0,\varepsilon}^{(\lceil \log_2(3n) \rceil)}(F_{q,z}) \le 3$, and $\mathrm{ma}_{0,\varepsilon}^{(\lceil \log_2(3mn) \rceil)}(F_{q,z}) \le 4$ for every $\varepsilon > 1/q$.
+  2. **Theorem 2 (Sharp Depth-2 One-Sided AM Collapse):** Verified $\mathrm{am}_{0,\varepsilon}(f) \le 2 \implies \mathrm{nd}(f) \le \lceil 2/(1-\varepsilon) \rceil - 1$ via $2$-CNF closure under ternary majority and $s$-shadow induction, plus exact tightness on $\mathrm{AND}_d$ for all $\varepsilon \in (0,1)$.
+  3. **Theorem 3 (Q3(a) Exact Threshold $\varepsilon^* = 1/3$ for $\mathrm{ma}_{0,\varepsilon} \le 2$):** Verified Transversal Intersection Lemma (Lemma 4.1), Centered Johnson Bound (Lemma 4.2), all four probabilistic events for the two-part $(1/2, 1/3)$-biased random code, and minimax analysis ($1/3$, $4/13$, $3/11$).
+  4. **Theorems 4 & 5 (Q3(b) Universal Strictness & RTVV's $F_{\mathrm{unif}}$):** Verified $\mathrm{err}_d(f) < \mathrm{err}_1(f)^d \iff \mathrm{nd}(f) \ge 2 \iff \mathrm{err}_1(f) > 0$, exact quantitative gap $e_1^2 - e_2 \ge \frac{e_2^2(1-e_1)^2}{n e_1^2(1-e_2)}$ (tight on $\mathrm{AND}_n$), and $\mathrm{err}_1(F_{\mathrm{unif}}) = 2/3 \pm o(1)$, $\mathrm{err}_2(F_{\mathrm{unif}}) = 2/5 \pm o(1)$ (asymptotic constant gap $2/45$).
+  5. **Theorem 6 ($\mathrm{am}_\varepsilon(F) = \Omega_{\alpha,\varepsilon}(\sqrt{n}/\log n)$):** Verified primary statements of Gopalan–Meka–Reingold (CCC 2012 / *Comput. Complex.* 2013 / `arXiv:1205.3534`, `ECCC TR12-060` Rev. 2 Thm. 1.2) and Bazzi (*SIAM J. Comput.* 2009) / Razborov (*ACM TOCT* 2009) / Tal (CCC 2017) combined with `TR97-054` Lemma 3.4.
+- **Verdict:** **PASS** (`0` blocking defects). All minor non-blocking editorial nits flagged by `audit-170` (`PROOF.md` L36/L61/L265/L338/L366/L376–379/L399/L417, plus `TARGET.md` L37 `ma_{0,\varepsilon}` wording) were cleanly applied prior to Gate 5.
+
+## 2. Independent Gate 1 Verification (`check-112`, `#2776`)
+- Verified verbatim primary-source fidelity against `tools/.arxiv_cache/eccc/tr97-054.pdf` (pp. 1, 6–9, 13–17, 22–28) and Crossref metadata for `10.1109/ccc.1998.694591` and `10.1006/jcss.1999.1654`.
+- Built independent from-scratch pure-stdlib exact verifier [`notes/check-125-verify.py`](notes/check-125-verify.py) (Lemma 1.1 on all $2^m$ inputs $m=2..9$ plus $m=10$ & gate bound $m=2..150$; `F_{q,z}` across 8 parameter pairs up to $n = 1104$ with exact DPLL `V_r`, depth-$\le 4$ trees, witness counts, and $C_1(1^n) = z+1$; Theorem 2 exact 2-CNF dual LP on ALL 272 Boolean functions on $n=2,3$ + $\mathrm{AND}_d$ $d=2..12$; Lemma 4.1 on 1,084 cases $m=1..4$ + ALL 65,536 $m=5$; Lemma 4.2 exact `Fraction`; Theorem 4 exhaustive across ALL 65,536 $n=4$ functions via 402 NP classes + $n=5,6,7$ codes; Theorem 5 & 6 exact rational/integer inequalities). Result: **PASS** (`0` AST violations on both scripts).
+- All minor non-blocking prose/citation nits flagged by `check-112` were applied alongside `audit-170`'s polishes prior to Gate 5.
+
+## 3. Novelty Receipts (Gates 2, 2.5, 3 — `watch-r`)
+- Gate 2 (`notes/novelty-gate2.md`), Gate 2.5 (`notes/novelty-gate2.5.md`), Gate 3 (`notes/novelty-gate3.md`, `2026-12-11T04:12Z`), and pre-push freshness refresh (`2026-12-11T05:16Z`, `#2778`): **PASS — NOVEL / OPEN**. All OpenCitations v2 citers resolved (`RTVV98_CCC`: `2/2`; `RTVV99_JCSS`: `4/4`; `Santha89`: `17/17`), plus Crossref, arXiv, ECCC through Dec 2026 (`TR26-359`), `viXra`, and 2025/2026 synonym sweeps clear; `0` collisions.
+
+## 4. Coordinator Gate 5 Re-Verification (`2026-12-11T05:21Z`–`05:27Z`)
+- `.venv/bin/python -B -W error -u targets/rtvv-tr97-054-am-vs-nd-dt/verify.py`: exit `0`, `ALL CHECKS PASSED (EXACT, PURE-STDLIB)`, `AST_ERRS: []`.
+- `.venv/bin/python -B -W error -u targets/rtvv-tr97-054-am-vs-nd-dt/notes/check-125-verify.py`: exit `0`, `GATE 1 INDEPENDENT VERIFIER: ALL CHECKS PASSED (EXACT, PURE-STDLIB, 0 AST VIOLATIONS)`, `AST_ERRS: []`.
+- Directory hygiene verified (`find`): strictly the 8 canonical files (`TARGET.md`, `PROOF.md`, `verify.py`, `AUDIT.md`, `notes/check-125-verify.py`, `notes/novelty-gate2.md`, `notes/novelty-gate2.5.md`, `notes/novelty-gate3.md`), zero `__pycache__`/`.pyc`/`.pdf`/`.tex`.
+
+## 5. What Is Not Established
+- Internal adversarial audit and finite exact verification are not external peer review or a Lean 4 formalization.
+- **Theorem 6 black-box citations & remaining tightness:** Theorem 6 invokes published DNF sparsification (Gopalan–Meka–Reingold CCC 2012 / *CC* 2013, and in the remark Alweiss–Lovett–Wu–Zhang 2021 / Rao 2020) and $k$-wise independence fooling of DNFs (Bazzi 2009 / Razborov 2009 / Tal 2017) without re-proving them from scratch; whether $\mathrm{am}_\varepsilon(F)$ for $\alpha n$-uniform codes can be pushed further from $\Omega_{\alpha,\varepsilon}(\sqrt{n}/\log n)$ (or $\Omega(\sqrt{n}/\log\log n)$) all the way to $\Omega(n)$ remains open.
+- **Theorem 1 $\mathrm{nd}$ exactness at $z = 1, 2$:** Theorem 1 proves $\mathrm{nd}(F_{q,z}) \ge z+1$ for all $z \ge 1$ and exact equality $\mathrm{nd}(F_{q,z}) = z+1$ for all $z \ge 3$ (at $z=1,2$, some $1$-inputs with $y \ne 1^m$ can have $1$-certificate complexity up to $4 > z+1$, which does not affect any of the resolutions).

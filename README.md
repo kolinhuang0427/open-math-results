@@ -1,10 +1,10 @@
 # Open Math — Verified Results
 
-This repository contains **553 verified mathematical results** and their verification artifacts (exact-arithmetic Python verifiers, independent adversarial audit and novelty reports, and **65 Lean 4 formalizations**).
+This repository contains **556 verified mathematical results** and their verification artifacts (exact-arithmetic Python verifiers, independent adversarial audit and novelty reports, and **65 Lean 4 formalizations**).
 
 > **Note:** Internal auditing, exact computation, and formalization of primary-source definitions do not constitute external peer review. See [`RESULTS.md`](RESULTS.md) and each target's `AUDIT.md` for full statements, scope, novelty receipts, and caveats.
 
-## Summary of Results (553 Verified)
+## Summary of Results (556 Verified)
 
 | # | Target | Conjecture / Problem | Verdict | Independent Python Verifier | Lean 4 Formalization |
 |---|---|---|---|---|---|
@@ -554,6 +554,9 @@ This repository contains **553 verified mathematical results** and their verific
 | 544 | [`ambainis-cs0411076-ham-exact-cc`](targets/ambainis-cs0411076-ham-exact-cc/PROOF.md) | [targets/ambainis-cs0411076-ham-exact-cc/](targets/ambainis-cs0411076-ham-exact-cc/) | **Proved** (`audited`) | — | — |
 | 545 | [`hoyer-spalek-0208043-exact-or-linsize`](targets/hoyer-spalek-0208043-exact-or-linsize/PROOF.md) | [targets/hoyer-spalek-0208043-exact-or-linsize/](targets/hoyer-spalek-0208043-exact-or-linsize/) | **Proved** (`audited`) | — | — |
 | 546 | [`sz-tr96-036-complete-subfunc-phi`](targets/sz-tr96-036-complete-subfunc-phi/PROOF.md) | [targets/sz-tr96-036-complete-subfunc-phi/](targets/sz-tr96-036-complete-subfunc-phi/) | **Proved** (`audited`) | — | — |
+| 547 | [`rtvv-tr97-054-am-vs-nd-dt`](targets/rtvv-tr97-054-am-vs-nd-dt/PROOF.md) | [targets/rtvv-tr97-054-am-vs-nd-dt/](targets/rtvv-tr97-054-am-vs-nd-dt/) | **Proved** (`audited`) | — | — |
+| 548 | [`agrawal-tr97-060-bp-obdd-sat-gap`](targets/agrawal-tr97-060-bp-obdd-sat-gap/PROOF.md) | [targets/agrawal-tr97-060-bp-obdd-sat-gap/](targets/agrawal-tr97-060-bp-obdd-sat-gap/) | **Proved** (`audited`) | — | — |
+| 549 | [`thathachar-tr98-002-read-k-bp-error-bound`](targets/thathachar-tr98-002-read-k-bp-error-bound/PROOF.md) | [targets/thathachar-tr98-002-read-k-bp-error-bound/](targets/thathachar-tr98-002-read-k-bp-error-bound/) | **Proved** (`audited`) | — | — |
 
 Full statements, proof summaries, novelty receipts, and caveats are recorded in [`RESULTS.md`](RESULTS.md) and each target's `TARGET.md` and `AUDIT.md`.
 
@@ -561,7 +564,7 @@ Full statements, proof summaries, novelty receipts, and caveats are recorded in 
 
 ### 1. Exact-Arithmetic Python Verifiers
 
-Every target directory includes both the finder's `verify.py` and an independent checker script under `notes/check-check-*.py` (138 of 553 independent checkers require Python 3.10+ standard library only; the remaining 64 use `sympy` and/or `mpmath`).
+Every target directory includes both the finder's `verify.py` and an independent checker script under `notes/check-check-*.py` (138 of 556 independent checkers require Python 3.10+ standard library only; the remaining 64 use `sympy` and/or `mpmath`).
 
 To run any single independent verifier:
 
@@ -569,7 +572,7 @@ To run any single independent verifier:
 python3 targets/<target-id>/notes/check-check-*.py
 ```
 
-To run all 553 independent verifiers:
+To run all 556 independent verifiers:
 
 ```bash
 for s in targets/*/notes/check-check-*.py; do
@@ -667,7 +670,7 @@ All 65 formalizations imported in [`lean/OpenMath.lean`](lean/OpenMath.lean) com
 │   ├── lean-toolchain
 │   ├── OpenMath.lean
 │   └── OpenMath/        # 65 verified Lean 4 modules
-└── targets/             # 553 verified target directories
+└── targets/             # 556 verified target directories
 ```
 
 Each target directory contains `TARGET.md`, `COUNTEREXAMPLE.md` or `PROOF.md`, `AUDIT.md`, `verify.py`, and `notes/` (independent checker script and report, audit helper/ruling notes where applicable, and Gate 2/3 novelty receipts).
