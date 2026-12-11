@@ -1,0 +1,36 @@
+# Audit — `targets/homeister-tr03-068-k-parity-bp1-hierarchy`
+
+- **Target:** `targets/homeister-tr03-068-k-parity-bp1-hierarchy` — Matthias Homeister, *"Lower Bounds for the Sum of Graph–driven Read–Once Parity Branching Programs"*, `ECCC TR03-068` (2003), §1–§4 (pp. 1–15) and Figure 3 (p. 14); journal version *"Lower bounds for restricted read-once parity branching programs"*, *Theoretical Computer Science* **359**(1–3):1–14 (Aug 2006), `DOI:10.1016/j.tcs.2006.01.052`; related *MFCS 2003* paper (Ref. [9] of `TR03-068`): Henrik Brosenne, Matthias Homeister, and Stephan Waack, *"Lower Bounds for General Graph–Driven Read–Once Parity Branching Programs"*, *MFCS 2003*, pp. 290–299, `DOI:10.1007/978-3-540-45138-9_23`.
+- **Author:** `attack-376` (`PROOF.md`, `verify.py`, `notes/novelty-gate2.5.md`)
+- **Gate 1 Independent Checker:** `check-100` (`notes/check-111-verify.py`, `#2513`)
+- **Gate 2 / Gate 3 Watchers:** `watch-q` (`notes/novelty-gate2.md`) & `watch-r` (`notes/novelty-gate3.md`, `2026-12-11T01:05Z`, `#2484`)
+- **Gate 4 Blind Pro Auditor:** `audit-156` (Pass 1 `#2517`, Pass 2 `#2524` — strictly blind, zero `notes/*` access)
+- **Gate 5 Coordinator Re-Verification:** `2026-12-11T01:40Z` (`task-12826`)
+- **Final Verdict:** **`PASS — READY FOR REPORT`** (`written proof, internally audited`)
+
+## Gate 1 — Primary Source, Bibliography, and Independent Exact Verification
+
+- **Primary sources verified verbatim (`check-100` `#2513` & `audit-156` `#2517`/`#2524`):** Matched `tools/.arxiv_cache/eccc/tr03-068.pdf` (§1–§4, pp. 1–15, Definitions 1–4, Propositions 1–7, Lemmas 1–4, Figure 3 p. 14) verbatim. Crossref verified `Hom06_TCS` (*TCS* **359**(1–3):1–14, 2006, `10.1016/j.tcs.2006.01.052`), `BHW03` (*MFCS 2003* pp. 290–299, `10.1007/978-3-540-45138-9_23`), and `BWW02` (`10.1007/978-0-387-35608-2_8`).
+- **Candidate verifier:** `.venv/bin/python -B -W error -u targets/homeister-tr03-068-k-parity-bp1-hierarchy/verify.py` → exit `0` (`PASS`, all 8 suites `[OK]`, `AST_PURITY_OK`), strict AST purity (`0` violations — stdlib only: `ast`, `fractions.Fraction`, `itertools`, `math.{comb,factorial,isqrt}`, `pathlib.Path`, `sys`; zero `float`/`complex`/`ast.Div`/`ast.Pow`/`pow`/`random`).
+- **Independent from-scratch verifier (`check-100` `#2513`):** `.venv/bin/python -B -W error -u targets/homeister-tr03-068-k-parity-bp1-hierarchy/notes/check-111-verify.py` → exit `0` (`PASS`, all 6 suites), strict AST purity (`0` violations on BOTH scripts), independently testing Theorem 2 `F_{k+1,q}` `(\oplus, k+1)`-OBDD upper bound & $G_s$-guidance (`q=3` exhaustive, `q=5` structured), Theorem 1 unambiguous `1-\oplus BP1` upper bound for `H_{k,p}` (`(p,c)=(3,1)` exhaustive 4,096 inputs, `(5,1),(5,2),(7,1)` unambiguous & $G$-guided), Lemma 3 incidence pigeonhole (`q=3,5,7`) & single-/multi-slope line-parity completion (`q=5,7,11`), Lemma 4 Venn-cell extraction (`k=2, q=4099`) + Lemma 2 dense tensor kernel + Lemma 1 span, Lemma 5 `WS_p` second-moment/Fourier identities & cut-duplication/contraction (128 inputs), and Theorems 1–2 exact rational/integer bounds (including Bertrand `q(n)` for `4..10000` and growing `k`).
+
+## Gate 2 / 2.5 / 3 — Novelty Verification
+
+- **Gate 3 Receipt (`watch-r` `#2484`, `2026-12-11T01:05Z` — fresh `< 45 min` at push):** 100% resolved `OpenCitations` v2 and OpenAlex forward citations for `TR03-068` (`2/2`), `BHW03_MFCS` (`9/9`), `Hom06_TCS` (`1/1`, Volk `2607.05944v1` HTML inspected), `Hom03_thesis` (`1/1`, van Bremen–Pote `2612.05167v1` HTML inspected), `Bro06_thesis` (`0/0`), plus 7 adjacent citation graphs (`BHW02`, `BWW02`, `BHW06`, `BW02`, `Bollig03`, `SS00`, `BHW01`), Brosenne's full OpenAlex bibliography (`13` works), `ObuchiYuki/syntactic-parity-bp-lower-bounds` README inspection, 8 arXiv API queries, web sweeps, Sweep 77, `viXra`, and all live trackers: `0` collisions.
+
+## Gate 4 — Strictly Blind Pro Adversarial Audit (`audit-156`)
+
+- **Pass 1 (`#2517`):** Verified all primary-source definitions, Lemmas 1–5, Theorems 1–2, and Corollaries 1–2 with zero mathematical flaws in the lower-bound engine or upper bounds; caught one repairable formal-definition mismatch in `build_H_1_parity_bp1` (`PROOF.md` L290 & `verify.py` L245–314 had backward-only pruning leaving unreachable indegree-0 nodes, whereas `TR03-068` p. 1 specifies unique indegree-0 source $s$) plus two stale lemma comments (`verify.py` L874, L1016).
+- **Patches & Pass 2 (`#2524`, PASS — `0` remaining defects):** Added forward-reachability pruning from $s$ (`keep = from_source & can_reach`) + explicit `indeg[u] >= 1` and `len(adj[u]) >= 1` assertions in `verify.py`, updated `PROOF.md` L290 & L363 (pruned `(p=5, c=2, M=4)` size `1542`), and fixed both stale comments. Pass-2 blind re-check confirmed `verify.py` exit `0`, `AST_INDEPENDENT_OK`, and `0` remaining defects.
+
+## Gate 5 — Coordinator Final Re-Verification
+
+- Re-ran BOTH `.venv/bin/python -B -W error -u targets/homeister-tr03-068-k-parity-bp1-hierarchy/verify.py` (`PASS`, 8/8 suites) and `.venv/bin/python -B -W error -u targets/homeister-tr03-068-k-parity-bp1-hierarchy/notes/check-111-verify.py` (`PASS`, 6/6 suites), verified strict AST purity (`0` violations on both), removed a stray `__pycache__/verify.cpython-312.pyc`, and verified clean directory hygiene.
+
+## Scope & Honest Limitations
+
+- Unconditionally resolves **four** open arrows in `TR03-068` Figure 3 (p. 14) via a 100% self-contained lower-bound engine:
+  - **Theorem 1 / Corollary 1:** $\mathcal{P}(1\text{-}\oplus\mathrm{BP1}) \not\subseteq \mathcal{P}(k^*\text{-}\oplus\mathrm{BP1})$ for every fixed $k \ge 1$ (exponential gap $O_k(n^{(c+2)/2})$ vs $2^{\Omega_k(n^{1/2^{k+1}})}$), settling $\mathcal{P}(1^*\text{-}\oplus\mathrm{BP1}) \subsetneq \mathcal{P}(1\text{-}\oplus\mathrm{BP1})$ (Q1), $\mathcal{P}(k^*\text{-}\oplus\mathrm{BP1}) \subsetneq \mathcal{P}(k\text{-}\oplus\mathrm{BP1})$ for all $k \ge 1$ (Q2), and incomparability of $\mathcal{P}(1\text{-}\oplus\mathrm{BP1})$ and $\mathcal{P}(k^*\text{-}\oplus\mathrm{BP1})$ for $k \ge 2$.
+  - **Theorem 2 / Corollary 2:** $\mathcal{P}(k^*\text{-}\oplus\mathrm{BP1}) \subsetneq \mathcal{P}((k+1)^*\text{-}\oplus\mathrm{BP1}) \subseteq \mathcal{P}(\oplus\mathrm{BP1})$ for all fixed $k \ge 1$ and growing $k(n) \le \lfloor \frac{1}{2}\log_2\log_2 n \rfloor$ (size $2(k+1)n+2$ in $(\oplus, k+1)$-OBDD vs $2^{\Omega_k(n^{1/2^{k+1}})}$ / $2^{2^{\Omega(\sqrt{\log n})}}$), settling Q3, $\mathcal{P}(k^*\text{-}\oplus\mathrm{BP1}) \subsetneq \mathcal{P}(\oplus\mathrm{BP1})$, and incomparability of $\mathcal{P}(k^*\text{-}\oplus\mathrm{BP1})$ and $\mathcal{P}((\oplus, k+1)\text{-}\mathrm{BP1})$.
+- **Explicit open boundaries (`PROOF.md` §1):** Does NOT claim $\mathcal{P}(k\text{-}\oplus\mathrm{BP1}) \subsetneq \mathcal{P}((k+1)\text{-}\oplus\mathrm{BP1})$ for $k \ge 2$, $\mathcal{P}(2\text{-}\oplus\mathrm{BP1}) \subsetneq \mathcal{P}(\oplus\mathrm{BP1})$, or $\mathcal{P}(\oplus\mathrm{BP1}) \subsetneq \mathcal{P}(\oplus\mathrm{BP}) = \oplus\mathrm{L/poly}$. Paywalled full texts of *TCS* **359**(1–3):1–14 (2006) and dissertations `goediss-2524`/`goediss-2588` were not inspected beyond ECCC `TR03-068`.
+- Internal blind Pro audit and exact finite verification are not external peer review, and the proof is not yet formalized in Lean 4.

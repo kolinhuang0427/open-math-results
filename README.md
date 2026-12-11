@@ -1,10 +1,10 @@
 # Open Math — Verified Results
 
-This repository contains **536 verified mathematical results** and their verification artifacts (exact-arithmetic Python verifiers, independent adversarial audit and novelty reports, and **65 Lean 4 formalizations**).
+This repository contains **542 verified mathematical results** and their verification artifacts (exact-arithmetic Python verifiers, independent adversarial audit and novelty reports, and **65 Lean 4 formalizations**).
 
 > **Note:** Internal auditing, exact computation, and formalization of primary-source definitions do not constitute external peer review. See [`RESULTS.md`](RESULTS.md) and each target's `AUDIT.md` for full statements, scope, novelty receipts, and caveats.
 
-## Summary of Results (536 Verified)
+## Summary of Results (542 Verified)
 
 | # | Target | Conjecture / Problem | Verdict | Independent Python Verifier | Lean 4 Formalization |
 |---|---|---|---|---|---|
@@ -537,6 +537,12 @@ This repository contains **536 verified mathematical results** and their verific
 | 527 | [`hutter-cs0407057-d-ratio-ml`](targets/hutter-cs0407057-d-ratio-ml/PROOF.md) | [targets/hutter-cs0407057-d-ratio-ml/](targets/hutter-cs0407057-d-ratio-ml/) | **Proved** (`audited`) | — | — |
 | 528 | [`yamasaki-cs0110005-simple-2q1ca`](targets/yamasaki-cs0110005-simple-2q1ca/PROOF.md) | [targets/yamasaki-cs0110005-simple-2q1ca/](targets/yamasaki-cs0110005-simple-2q1ca/) | **Proved** (`audited`) | — | — |
 | 529 | [`bollig-tr00-048-guess-verify-bp1`](targets/bollig-tr00-048-guess-verify-bp1/PROOF.md) | [targets/bollig-tr00-048-guess-verify-bp1/](targets/bollig-tr00-048-guess-verify-bp1/) | **Proved** (`audited`) | — | — |
+| 530 | [`gal-koucky-mckenzie-tr05-136-incremental-bp-gen`](targets/gal-koucky-mckenzie-tr05-136-incremental-bp-gen/PROOF.md) | [targets/gal-koucky-mckenzie-tr05-136-incremental-bp-gen/](targets/gal-koucky-mckenzie-tr05-136-incremental-bp-gen/) | **Proved** (`audited`) | — | — |
+| 531 | [`hromkovic-tr00-076-k-ambig-nfa-gap`](targets/hromkovic-tr00-076-k-ambig-nfa-gap/PROOF.md) | [targets/hromkovic-tr00-076-k-ambig-nfa-gap/](targets/hromkovic-tr00-076-k-ambig-nfa-gap/) | **Proved** (`audited`) | — | — |
+| 532 | [`homeister-tr03-068-k-parity-bp1-hierarchy`](targets/homeister-tr03-068-k-parity-bp1-hierarchy/PROOF.md) | [targets/homeister-tr03-068-k-parity-bp1-hierarchy/](targets/homeister-tr03-068-k-parity-bp1-hierarchy/) | **Proved** (`audited`) | — | — |
+| 533 | [`allender-tr04-044-dtt-rc-decidable`](targets/allender-tr04-044-dtt-rc-decidable/PROOF.md) | [targets/allender-tr04-044-dtt-rc-decidable/](targets/allender-tr04-044-dtt-rc-decidable/) | **Proved** (`audited`) | — | — |
+| 534 | [`beame-segerlind-tr05-053-semantic-lsk-oracle`](targets/beame-segerlind-tr05-053-semantic-lsk-oracle/PROOF.md) | [targets/beame-segerlind-tr05-053-semantic-lsk-oracle/](targets/beame-segerlind-tr05-053-semantic-lsk-oracle/) | **Proved** (`audited`) | — | — |
+| 535 | [`nishimura-0410040-qip-1qfa-hierarchy`](targets/nishimura-0410040-qip-1qfa-hierarchy/PROOF.md) | [targets/nishimura-0410040-qip-1qfa-hierarchy/](targets/nishimura-0410040-qip-1qfa-hierarchy/) | **Proved** (`audited`) | — | — |
 
 Full statements, proof summaries, novelty receipts, and caveats are recorded in [`RESULTS.md`](RESULTS.md) and each target's `TARGET.md` and `AUDIT.md`.
 
@@ -544,7 +550,7 @@ Full statements, proof summaries, novelty receipts, and caveats are recorded in 
 
 ### 1. Exact-Arithmetic Python Verifiers
 
-Every target directory includes both the finder's `verify.py` and an independent checker script under `notes/check-check-*.py` (138 of 536 independent checkers require Python 3.10+ standard library only; the remaining 64 use `sympy` and/or `mpmath`).
+Every target directory includes both the finder's `verify.py` and an independent checker script under `notes/check-check-*.py` (138 of 542 independent checkers require Python 3.10+ standard library only; the remaining 64 use `sympy` and/or `mpmath`).
 
 To run any single independent verifier:
 
@@ -552,7 +558,7 @@ To run any single independent verifier:
 python3 targets/<target-id>/notes/check-check-*.py
 ```
 
-To run all 536 independent verifiers:
+To run all 542 independent verifiers:
 
 ```bash
 for s in targets/*/notes/check-check-*.py; do
@@ -650,7 +656,7 @@ All 65 formalizations imported in [`lean/OpenMath.lean`](lean/OpenMath.lean) com
 │   ├── lean-toolchain
 │   ├── OpenMath.lean
 │   └── OpenMath/        # 65 verified Lean 4 modules
-└── targets/             # 536 verified target directories
+└── targets/             # 542 verified target directories
 ```
 
 Each target directory contains `TARGET.md`, `COUNTEREXAMPLE.md` or `PROOF.md`, `AUDIT.md`, `verify.py`, and `notes/` (independent checker script and report, audit helper/ruling notes where applicable, and Gate 2/3 novelty receipts).
