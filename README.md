@@ -1,10 +1,10 @@
 # Open Math — Verified Results
 
-This repository contains **542 verified mathematical results** and their verification artifacts (exact-arithmetic Python verifiers, independent adversarial audit and novelty reports, and **65 Lean 4 formalizations**).
+This repository contains **545 verified mathematical results** and their verification artifacts (exact-arithmetic Python verifiers, independent adversarial audit and novelty reports, and **65 Lean 4 formalizations**).
 
 > **Note:** Internal auditing, exact computation, and formalization of primary-source definitions do not constitute external peer review. See [`RESULTS.md`](RESULTS.md) and each target's `AUDIT.md` for full statements, scope, novelty receipts, and caveats.
 
-## Summary of Results (542 Verified)
+## Summary of Results (545 Verified)
 
 | # | Target | Conjecture / Problem | Verdict | Independent Python Verifier | Lean 4 Formalization |
 |---|---|---|---|---|---|
@@ -543,6 +543,9 @@ This repository contains **542 verified mathematical results** and their verific
 | 533 | [`allender-tr04-044-dtt-rc-decidable`](targets/allender-tr04-044-dtt-rc-decidable/PROOF.md) | [targets/allender-tr04-044-dtt-rc-decidable/](targets/allender-tr04-044-dtt-rc-decidable/) | **Proved** (`audited`) | — | — |
 | 534 | [`beame-segerlind-tr05-053-semantic-lsk-oracle`](targets/beame-segerlind-tr05-053-semantic-lsk-oracle/PROOF.md) | [targets/beame-segerlind-tr05-053-semantic-lsk-oracle/](targets/beame-segerlind-tr05-053-semantic-lsk-oracle/) | **Proved** (`audited`) | — | — |
 | 535 | [`nishimura-0410040-qip-1qfa-hierarchy`](targets/nishimura-0410040-qip-1qfa-hierarchy/PROOF.md) | [targets/nishimura-0410040-qip-1qfa-hierarchy/](targets/nishimura-0410040-qip-1qfa-hierarchy/) | **Proved** (`audited`) | — | — |
+| 536 | [`karpinski-tr99-009-zpp-lasvegas-bp1`](targets/karpinski-tr99-009-zpp-lasvegas-bp1/PROOF.md) | [targets/karpinski-tr99-009-zpp-lasvegas-bp1/](targets/karpinski-tr99-009-zpp-lasvegas-bp1/) | **Proved** (`audited`) | — | — |
+| 537 | [`sauerhoff-sieling-0403164-bqp-bpp-obdd`](targets/sauerhoff-sieling-0403164-bqp-bpp-obdd/PROOF.md) | [targets/sauerhoff-sieling-0403164-bqp-bpp-obdd/](targets/sauerhoff-sieling-0403164-bqp-bpp-obdd/) | **Proved** (`audited`) | — | — |
+| 538 | [`sieling-tr99-019-strong-ltfbdd-lb`](targets/sieling-tr99-019-strong-ltfbdd-lb/PROOF.md) | [targets/sieling-tr99-019-strong-ltfbdd-lb/](targets/sieling-tr99-019-strong-ltfbdd-lb/) | **Proved** (`audited`) | — | — |
 
 Full statements, proof summaries, novelty receipts, and caveats are recorded in [`RESULTS.md`](RESULTS.md) and each target's `TARGET.md` and `AUDIT.md`.
 
@@ -550,7 +553,7 @@ Full statements, proof summaries, novelty receipts, and caveats are recorded in 
 
 ### 1. Exact-Arithmetic Python Verifiers
 
-Every target directory includes both the finder's `verify.py` and an independent checker script under `notes/check-check-*.py` (138 of 542 independent checkers require Python 3.10+ standard library only; the remaining 64 use `sympy` and/or `mpmath`).
+Every target directory includes both the finder's `verify.py` and an independent checker script under `notes/check-check-*.py` (138 of 545 independent checkers require Python 3.10+ standard library only; the remaining 64 use `sympy` and/or `mpmath`).
 
 To run any single independent verifier:
 
@@ -558,7 +561,7 @@ To run any single independent verifier:
 python3 targets/<target-id>/notes/check-check-*.py
 ```
 
-To run all 542 independent verifiers:
+To run all 545 independent verifiers:
 
 ```bash
 for s in targets/*/notes/check-check-*.py; do
@@ -656,7 +659,7 @@ All 65 formalizations imported in [`lean/OpenMath.lean`](lean/OpenMath.lean) com
 │   ├── lean-toolchain
 │   ├── OpenMath.lean
 │   └── OpenMath/        # 65 verified Lean 4 modules
-└── targets/             # 542 verified target directories
+└── targets/             # 545 verified target directories
 ```
 
 Each target directory contains `TARGET.md`, `COUNTEREXAMPLE.md` or `PROOF.md`, `AUDIT.md`, `verify.py`, and `notes/` (independent checker script and report, audit helper/ruling notes where applicable, and Gate 2/3 novelty receipts).

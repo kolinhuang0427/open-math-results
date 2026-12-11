@@ -1,0 +1,35 @@
+# Audit — `targets/sauerhoff-sieling-0403164-bqp-bpp-obdd`
+
+- **Target:** `targets/sauerhoff-sieling-0403164-bqp-bpp-obdd` — Martin Sauerhoff and Detlef Sieling, *"Quantum Branching Programs and Space-Bounded Nonuniform Quantum Complexity"*, `arXiv:quant-ph/0403164v2` (23 Mar 2004; v2 29 Apr 2005; *Theor. Comput. Sci.* **334**(1–3):177–225, 2005, `DOI:10.1016/j.tcs.2004.12.031`), §8 Open Problems (`paper.tex`, L3504–3507) & §6.3 (L2807–2812) (**22 years open**).
+- **Author:** `attack-386` (`PROOF.md`, `verify.py`, `notes/novelty-gate2.5.md`)
+- **Gate 1 Independent Checker:** `check-105` (`notes/check-118-verify.py`, `#2612`)
+- **Gate 2 / Gate 3 Watchers:** `watch-q` (`notes/novelty-gate2.md`) & `watch-r` (`notes/novelty-gate3.md`, `2026-12-11T02:33Z`, `#2588`)
+- **Gate 4 Blind Pro Auditor:** `audit-163` (`#2603` — strictly blind, zero `notes/*` access)
+- **Gate 5 Coordinator Re-Verification:** `2026-12-11T03:06Z` (`task-13269`)
+- **Final Verdict:** **`PASS — READY FOR REPORT`** (`written proof, internally audited`)
+
+## Gate 1 — Primary Source, Bibliography, and Independent Exact Verification
+
+- **Primary source & external theorem verified verbatim (`check-105` `#2612` & `audit-163` `#2603`):**
+  - Verbatim match against `tools/.arxiv_cache/eprint/quant-ph_0403164/paper.tex`: Def. 2.3 (`POBDD`, L452–470), Def. 2.4 (`QBP` well-formedness `(W)` & unidirectionality, L476–504), Def. 2.5 (semantics, L516–571), Def. 2.8 (short amplitudes, L617–626), Def. 6.1 (`QOBDD`, `BQP-OBDD`, `BPP-OBDD`, intermediate halting explicitly permitted, L2257–2316), Theorem 6.6 / `the:NO` & Corollary 6.7 (`P-OBDD ⊄ BQP-OBDD`, L2471–2477), §6.3 (L2807–2812), and §8 (L3504–3507).
+  - Bibliographic metadata confirmed: `DOI:10.1016/j.tcs.2004.12.031` (*TCS* **334**(1–3):177–225, 2005); external dependency Keller–Lifshitz–Marcus (*J. Eur. Math. Soc.*, online Jan 2026, `DOI:10.4171/JEMS/1762`, `arXiv:2307.01356v2`, `bounding_with_derivatives.tex` Def. 4.4 & Cor. 4.7(2)) verified verbatim by `audit-163` (`#2603`) — all hypotheses (`f: Ω^N → ℝ`, `r = 1 ≥ 1`, `q = C ≥ 4`, `ρ = 1/(16C) ≤ (ln C)/(16C)`) match Lemma 3.4 identically.
+- **Candidate verifier:** `.venv/bin/python -B -W error -u targets/sauerhoff-sieling-0403164-bqp-bpp-obdd/verify.py` → exit `0` (`PASS`), strict AST purity (`0` violations).
+- **Independent from-scratch verifier (`check-105` `#2612`):** `.venv/bin/python -B -W error -u targets/sauerhoff-sieling-0403164-bqp-bpp-obdd/notes/check-118-verify.py` → exit `0` (`CHECK-118 PASS`), strict AST purity (`0` violations — pure `int`/`Fraction`/`itertools`/`collections` + exact integer `math`), independently verifying Lemma 1.1 (exhaustive `GL_2(F_{9B}) = 5760/5760` + all $2^{15}$ words, `GL_2(F_{25})`, `GL_2(F_5)`), Lemma 2.1 (8 exact `O(p, Q)` cases incl. $M_0 = 10p$), Theorem 1.1 & Lemmas 2.2–2.4 (fresh 142-level width-729 $m=3$ QOBDD on $\mathbb{F}_{9B}$ with 6 honest + 2 adversarial inputs incl. multi-hot deg-5, exact Def. 2.4/2.8/6.1 & projector match), Lemma 1.2 (Machin/Taylor cosine sum + exact Eisenstein Fourier inversion + union bound), Lemma 3.1 (5 adversarial permutations + sharpness), Lemma 3.2 (exhaustive across 7,562 affine + 361 linear subspaces), Lemma 3.3 (3-round asymmetric protocol tree exact LR/TV/exp-moment), and Lemma 3.4 & §3.5 (Step 5 discrete-derivative identity, divisor sums, 3 explicit primes, Bertrand, $1/52$ exponent, and $\varepsilon$-threshold chains).
+
+## Gate 2 / 2.5 / 3 — Novelty Verification
+
+- **Gate 3 Receipt (`watch-r` `#2588`, `2026-12-11T02:33Z` — fresh `< 40 min` at push):** 100% resolved `OpenCitations` v2 citations for `SS05_TCS` (`33/33`), `NHK00` (`20/20`), and `Gainutdinova 2015` (`15/15` DOI-backed); direct inspection of Dec 2026 `hexagonmath.org` preprints (`2612.00252v1` [lies in `BPP-OBDD`], `2612.00289v1` [communication complexity only — neither read-once QOBDD computable nor arbitrary-order POBDD protected], both properly credited in `PROOF.md`); arXiv API (`qobdd`, `qbp_total`, `klm26`) & web synonym sweeps: `0` collisions.
+
+## Gate 4 — Strictly Blind Pro Adversarial Audit (`audit-163`)
+
+- **Pass 1 (`#2603`, PASS — `0` fatal, major, or medium defects):** Independently verified primary-source fidelity (`quant-ph/0403164v2` `paper.tex`), totality & parameter chains, Theorem 1 Part 1 (`G_p` Def. 2.4/2.8/6.1 exactness, Pythagorean Givens $\widetilde{O}_p \in O(p,\mathbb{Q})$, adversarial bounded degree, telescoping Quantum Union Bound), Theorem 1 Part 2 (Alice subset-sum min-entropy, Vieta subspace-avoidance, list-hiding, layer-cake + Artin–Schreier trace dichotomy + verbatim `KLM26` Cor. 4.7(2) check), `verify.py` exit `0` + `0` AST violations, and independent novelty against `2612.00289v1` source.
+- **Minor / cosmetic non-blocking polishes applied pre-push (per `audit-163` `#2603`, `check-105` `#2612`, & `watch-r` `#2588`):** Fixed `Theorem 6.3` → `Theorem 6.6 / Corollary 6.7` (`PROOF.md` L23); fixed overview typo `1/54` → `1/52` (L35); noted trivial 1-node constant-$0$ QOBDD for $n < N(p_0)$ (L281); tightened Lemma 3.1 (L314–322) to partition on the full Bob-free interval $J_{\mathrm{mid}} = [\min_\pi I^*, \max_\pi I^*]$, stop Round 1 on $V_{\mathrm{mid}} \cup V_{\mathrm{post}}$, map $?$-sinks to `halt-0`, and allocate independent $T_0$-step budgets per phase; clarified L443 union of $C$ sets in $\mathcal{F}$; added `DOI:10.1016/j.tcs.2004.12.031` and `DOI:10.4171/JEMS/1762` to `PROOF.md` References & `TARGET.md`; fixed `verify.py` L931 docstring `"82-bit"` → `"90-bit"`.
+
+## Gate 5 — Coordinator Final Re-Verification
+
+- Re-ran BOTH `.venv/bin/python -B -W error -u targets/sauerhoff-sieling-0403164-bqp-bpp-obdd/verify.py` (`PASS`) and `.venv/bin/python -B -W error -u targets/sauerhoff-sieling-0403164-bqp-bpp-obdd/notes/check-118-verify.py` (`CHECK-118 PASS`), verified strict AST purity (`VIOLATIONS: []` on both), and confirmed zero stray files / zero `__pycache__`.
+
+## Scope & Honest Limitations
+
+- Unconditionally establishes $\mathrm{BQP\text{-}OBDD} \not\subseteq \mathrm{BPP\text{-}OBDD}$ for **total** Boolean functions (size $O(n^5)$ short-rational-amplitude QOBDD vs. $2^{\Omega_\varepsilon((n/\log n)^{1/52})}$ arbitrary-order randomized OBDD), completing the incomparability of `BQP-OBDD` and `BPP-OBDD` for total Boolean functions (`Corollary 2`) and resolving Sauerhoff–Sieling (`quant-ph/0403164v2` §8 L3504–3507 / §6.3 L2807–2812).
+- **External dependency & explicit open boundaries:** Relies externally on the published global hypercontractivity theorem of Keller–Lifshitz–Marcus (*J. Eur. Math. Soc.* 2026, `arXiv:2307.01356v2`, Corollary 4.7(2)), whose hypotheses were verified verbatim. Does NOT resolve Sauerhoff–Sieling's separate companion §8 open question on non-unidirectional vs. unidirectional QBPs (L3497–3498), nor does it optimize the exponent $1/52$ in the POBDD lower bound. Paywalled Russian full text of `Gainutdinova 2015` (`10.3103/s1066369x15110031`) was cross-checked via abstract and `15/15` DOI-backed forward citations. Internal blind Pro audit and exact finite verification are not external peer review, and the proof is not yet formalized in Lean 4.
