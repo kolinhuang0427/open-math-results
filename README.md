@@ -1,10 +1,10 @@
 # Open Math — Verified Results
 
-This repository contains **912 verified mathematical results** and their verification artifacts (exact-arithmetic Python verifiers, independent adversarial audit and novelty reports, and **100 Lean 4 formalizations**).
+This repository contains **924 verified mathematical results** and their verification artifacts (exact-arithmetic Python verifiers, independent adversarial audit and novelty reports, and **100 Lean 4 formalizations**).
 
 > **Note:** Internal auditing, exact computation, and formalization of primary-source definitions do not constitute external peer review. See [`RESULTS.md`](RESULTS.md) and each target's `AUDIT.md` for full statements, scope, novelty receipts, and caveats.
 
-## Summary of Results (912 Verified)
+## Summary of Results (924 Verified)
 
 | # | Target | Conjecture / Problem | Verdict | Independent Python Verifier | Lean 4 Formalization |
 |---|---|---|---|---|---|
@@ -913,6 +913,18 @@ This repository contains **912 verified mathematical results** and their verific
 | 903 | [`devos-debaerdemacker-1401.7883-unitary-sinkhorn-landscape`](targets/devos-debaerdemacker-1401.7883-unitary-sinkhorn-landscape/PROOF.md) | [targets/devos-debaerdemacker-1401.7883-unitary-sinkhorn-landscape/](targets/devos-debaerdemacker-1401.7883-unitary-sinkhorn-landscape/) | **Proved** (`audited`) | — | — |
 | 904 | [`pighizzini-1507.08582-2la-dpda-double-exp`](targets/pighizzini-1507.08582-2la-dpda-double-exp/PROOF.md) | [targets/pighizzini-1507.08582-2la-dpda-double-exp/](targets/pighizzini-1507.08582-2la-dpda-double-exp/) | **Proved** (`audited`) | — | — |
 | 905 | [`yamakami-1007.3021-1plin-regrn-cfl-1cequallin`](targets/yamakami-1007.3021-1plin-regrn-cfl-1cequallin/PROOF.md) | [targets/yamakami-1007.3021-1plin-regrn-cfl-1cequallin/](targets/yamakami-1007.3021-1plin-regrn-cfl-1cequallin/) | **Proved** (`audited`) | — | — |
+| 906 | [`nishimura-1401.2929-qip-1qfa-cprover`](targets/nishimura-1401.2929-qip-1qfa-cprover/PROOF.md) | [targets/nishimura-1401.2929-qip-1qfa-cprover/](targets/nishimura-1401.2929-qip-1qfa-cprover/) | **Proved** (`audited`) | — | — |
+| 907 | [`dkb-cs0404021-linear-ca-universal`](targets/dkb-cs0404021-linear-ca-universal/PROOF.md) | [targets/dkb-cs0404021-linear-ca-universal/](targets/dkb-cs0404021-linear-ca-universal/) | **Proved** (`audited`) | — | — |
+| 908 | [`yamakami-0902.2774-cfl2-pseudorandom`](targets/yamakami-0902.2774-cfl2-pseudorandom/PROOF.md) | [targets/yamakami-0902.2774-cfl2-pseudorandom/](targets/yamakami-0902.2774-cfl2-pseudorandom/) | **No (Negative)** (`audited`) | — | — |
+| 909 | [`yamakami-1007.3021-1cequallin-regrn`](targets/yamakami-1007.3021-1cequallin-regrn/PROOF.md) | [targets/yamakami-1007.3021-1cequallin-regrn/](targets/yamakami-1007.3021-1cequallin-regrn/) | **Proved** (`audited`) | — | — |
+| 910 | [`parnas-1706.06900-augmentation-single-vec`](targets/parnas-1706.06900-augmentation-single-vec/PROOF.md) | [targets/parnas-1706.06900-augmentation-single-vec/](targets/parnas-1706.06900-augmentation-single-vec/) | **False** (`audited`) | — | — |
+| 911 | [`dkb-cs0404021-intermediate-degree`](targets/dkb-cs0404021-intermediate-degree/PROOF.md) | [targets/dkb-cs0404021-intermediate-degree/](targets/dkb-cs0404021-intermediate-degree/) | **Proved** (`audited`) | — | — |
+| 912 | [`porta-mana-1105.3238-conj2-fewer-extreme`](targets/porta-mana-1105.3238-conj2-fewer-extreme/PROOF.md) | [targets/porta-mana-1105.3238-conj2-fewer-extreme/](targets/porta-mana-1105.3238-conj2-fewer-extreme/) | **Proved** (`audited`) | — | — |
+| 913 | [`yamakami-1303.1717-cflh-random-generic-oracle`](targets/yamakami-1303.1717-cflh-random-generic-oracle/PROOF.md) | [targets/yamakami-1303.1717-cflh-random-generic-oracle/](targets/yamakami-1303.1717-cflh-random-generic-oracle/) | **Proved** (`audited`) | — | — |
+| 914 | [`jafargholi-2013-5xor-subcubic`](targets/jafargholi-2013-5xor-subcubic/PROOF.md) | [targets/jafargholi-2013-5xor-subcubic/](targets/jafargholi-2013-5xor-subcubic/) | **Proved** (`audited`) | — | — |
+| 915 | [`majdoddin-2610.17420-3sum-bounded-exp`](targets/majdoddin-2610.17420-3sum-bounded-exp/PROOF.md) | [targets/majdoddin-2610.17420-3sum-bounded-exp/](targets/majdoddin-2610.17420-3sum-bounded-exp/) | **Proved** (`audited`) | — | — |
+| 916 | [`fhh-1308.0544-weighted-borda-ccav-mf`](targets/fhh-1308.0544-weighted-borda-ccav-mf/PROOF.md) | [targets/fhh-1308.0544-weighted-borda-ccav-mf/](targets/fhh-1308.0544-weighted-borda-ccav-mf/) | **Proved** (`audited`) | — | — |
+| 917 | [`bcs-1310.2017-halfspace-bilipschitz-transitive`](targets/bcs-1310.2017-halfspace-bilipschitz-transitive/PROOF.md) | [targets/bcs-1310.2017-halfspace-bilipschitz-transitive/](targets/bcs-1310.2017-halfspace-bilipschitz-transitive/) | **Proved** (`audited`) | — | — |
 
 Full statements, proof summaries, novelty receipts, and caveats are recorded in [`RESULTS.md`](RESULTS.md) and each target's `TARGET.md` and `AUDIT.md`.
 
@@ -920,7 +932,7 @@ Full statements, proof summaries, novelty receipts, and caveats are recorded in 
 
 ### 1. Exact-Arithmetic Python Verifiers
 
-Every target directory includes both the finder's `verify.py` and an independent checker script under `notes/check-check-*.py` (407 of 912 independent checkers require Python 3.10+ standard library only; the remaining 118 use `sympy` and/or `mpmath`).
+Every target directory includes both the finder's `verify.py` and an independent checker script under `notes/check-check-*.py` (407 of 924 independent checkers require Python 3.10+ standard library only; the remaining 118 use `sympy` and/or `mpmath`).
 
 To run any single independent verifier:
 
@@ -928,7 +940,7 @@ To run any single independent verifier:
 python3 targets/<target-id>/notes/check-check-*.py
 ```
 
-To run all 912 independent verifiers:
+To run all 924 independent verifiers:
 
 ```bash
 for s in targets/*/notes/check-check-*.py; do
@@ -1061,7 +1073,7 @@ All 100 formalizations imported in [`lean/OpenMath.lean`](lean/OpenMath.lean) co
 │   ├── lean-toolchain
 │   ├── OpenMath.lean
 │   └── OpenMath/        # 100 verified Lean 4 modules
-└── targets/             # 912 verified target directories
+└── targets/             # 924 verified target directories
 ```
 
 Each target directory contains `TARGET.md`, `COUNTEREXAMPLE.md` or `PROOF.md`, `AUDIT.md`, `verify.py`, and `notes/` (independent checker script and report, audit helper/ruling notes where applicable, and Gate 2/3 novelty receipts).
