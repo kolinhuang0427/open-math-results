@@ -1,10 +1,10 @@
 # Open Math — Verified Results
 
-This repository contains **924 verified mathematical results** and their verification artifacts (exact-arithmetic Python verifiers, independent adversarial audit and novelty reports, and **100 Lean 4 formalizations**).
+This repository contains **934 verified mathematical results** and their verification artifacts (exact-arithmetic Python verifiers, independent adversarial audit and novelty reports, and **100 Lean 4 formalizations**).
 
 > **Note:** Internal auditing, exact computation, and formalization of primary-source definitions do not constitute external peer review. See [`RESULTS.md`](RESULTS.md) and each target's `AUDIT.md` for full statements, scope, novelty receipts, and caveats.
 
-## Summary of Results (924 Verified)
+## Summary of Results (934 Verified)
 
 | # | Target | Conjecture / Problem | Verdict | Independent Python Verifier | Lean 4 Formalization |
 |---|---|---|---|---|---|
@@ -925,6 +925,16 @@ This repository contains **924 verified mathematical results** and their verific
 | 915 | [`majdoddin-2610.17420-3sum-bounded-exp`](targets/majdoddin-2610.17420-3sum-bounded-exp/PROOF.md) | [targets/majdoddin-2610.17420-3sum-bounded-exp/](targets/majdoddin-2610.17420-3sum-bounded-exp/) | **Proved** (`audited`) | — | — |
 | 916 | [`fhh-1308.0544-weighted-borda-ccav-mf`](targets/fhh-1308.0544-weighted-borda-ccav-mf/PROOF.md) | [targets/fhh-1308.0544-weighted-borda-ccav-mf/](targets/fhh-1308.0544-weighted-borda-ccav-mf/) | **Proved** (`audited`) | — | — |
 | 917 | [`bcs-1310.2017-halfspace-bilipschitz-transitive`](targets/bcs-1310.2017-halfspace-bilipschitz-transitive/PROOF.md) | [targets/bcs-1310.2017-halfspace-bilipschitz-transitive/](targets/bcs-1310.2017-halfspace-bilipschitz-transitive/) | **Proved** (`audited`) | — | — |
+| 918 | [`ehh-1410.2652-weakcondorcet-ccrepc-te`](targets/ehh-1410.2652-weakcondorcet-ccrepc-te/PROOF.md) | [targets/ehh-1410.2652-weakcondorcet-ccrepc-te/](targets/ehh-1410.2652-weakcondorcet-ccrepc-te/) | **Proved** (`audited`) | — | — |
+| 919 | [`klappenecker-sarvepalli-0703213-subsystem-singleton`](targets/klappenecker-sarvepalli-0703213-subsystem-singleton/PROOF.md) | [targets/klappenecker-sarvepalli-0703213-subsystem-singleton/](targets/klappenecker-sarvepalli-0703213-subsystem-singleton/) | **Proved** (`audited`) | — | — |
+| 920 | [`befgmr-0906.4431-vb-am-plp-budget`](targets/befgmr-0906.4431-vb-am-plp-budget/PROOF.md) | [targets/befgmr-0906.4431-vb-am-plp-budget/](targets/befgmr-0906.4431-vb-am-plp-budget/) | **Proved** (`audited`) | — | — |
+| 921 | [`golumbic-trenk-2004-unit-proper-tolerance-recog`](targets/golumbic-trenk-2004-unit-proper-tolerance-recog/PROOF.md) | [targets/golumbic-trenk-2004-unit-proper-tolerance-recog/](targets/golumbic-trenk-2004-unit-proper-tolerance-recog/) | **Proved** (`audited`) | — | — |
+| 922 | [`befgmr-0906.4431-mb-plp-wiw-bpi`](targets/befgmr-0906.4431-mb-plp-wiw-bpi/PROOF.md) | [targets/befgmr-0906.4431-mb-plp-wiw-bpi/](targets/befgmr-0906.4431-mb-plp-wiw-bpi/) | **Proved** (`audited`) | — | — |
+| 923 | [`brzozowski-1207.1982-quinary-star-int`](targets/brzozowski-1207.1982-quinary-star-int/PROOF.md) | [targets/brzozowski-1207.1982-quinary-star-int/](targets/brzozowski-1207.1982-quinary-star-int/) | **Proved** (`audited`) | — | — |
+| 924 | [`arvind-1301.0379-kbase-w1-hard`](targets/arvind-1301.0379-kbase-w1-hard/PROOF.md) | [targets/arvind-1301.0379-kbase-w1-hard/](targets/arvind-1301.0379-kbase-w1-hard/) | **Proved** (`audited`) | — | — |
+| 925 | [`ssw-2003-q11-cipp-reed-solomon`](targets/ssw-2003-q11-cipp-reed-solomon/PROOF.md) | [targets/ssw-2003-q11-cipp-reed-solomon/](targets/ssw-2003-q11-cipp-reed-solomon/) | **No (Negative)** (`audited`) | — | — |
+| 926 | [`vlassis-jungers-1310.1930-continuous-switched-stab`](targets/vlassis-jungers-1310.1930-continuous-switched-stab/PROOF.md) | [targets/vlassis-jungers-1310.1930-continuous-switched-stab/](targets/vlassis-jungers-1310.1930-continuous-switched-stab/) | **Proved** (`audited`) | — | — |
+| 927 | [`tsaban-cs0207027-rnd3-fast-forward`](targets/tsaban-cs0207027-rnd3-fast-forward/PROOF.md) | [targets/tsaban-cs0207027-rnd3-fast-forward/](targets/tsaban-cs0207027-rnd3-fast-forward/) | **Proved** (`audited`) | — | — |
 
 Full statements, proof summaries, novelty receipts, and caveats are recorded in [`RESULTS.md`](RESULTS.md) and each target's `TARGET.md` and `AUDIT.md`.
 
@@ -932,7 +942,7 @@ Full statements, proof summaries, novelty receipts, and caveats are recorded in 
 
 ### 1. Exact-Arithmetic Python Verifiers
 
-Every target directory includes both the finder's `verify.py` and an independent checker script under `notes/check-check-*.py` (407 of 924 independent checkers require Python 3.10+ standard library only; the remaining 118 use `sympy` and/or `mpmath`).
+Every target directory includes both the finder's `verify.py` and an independent checker script under `notes/check-check-*.py` (407 of 934 independent checkers require Python 3.10+ standard library only; the remaining 118 use `sympy` and/or `mpmath`).
 
 To run any single independent verifier:
 
@@ -940,7 +950,7 @@ To run any single independent verifier:
 python3 targets/<target-id>/notes/check-check-*.py
 ```
 
-To run all 924 independent verifiers:
+To run all 934 independent verifiers:
 
 ```bash
 for s in targets/*/notes/check-check-*.py; do
@@ -1073,7 +1083,7 @@ All 100 formalizations imported in [`lean/OpenMath.lean`](lean/OpenMath.lean) co
 │   ├── lean-toolchain
 │   ├── OpenMath.lean
 │   └── OpenMath/        # 100 verified Lean 4 modules
-└── targets/             # 924 verified target directories
+└── targets/             # 934 verified target directories
 ```
 
 Each target directory contains `TARGET.md`, `COUNTEREXAMPLE.md` or `PROOF.md`, `AUDIT.md`, `verify.py`, and `notes/` (independent checker script and report, audit helper/ruling notes where applicable, and Gate 2/3 novelty receipts).
