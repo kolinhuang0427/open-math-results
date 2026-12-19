@@ -1,10 +1,10 @@
 # Open Math — Verified Results
 
-This repository contains **895 verified mathematical results** and their verification artifacts (exact-arithmetic Python verifiers, independent adversarial audit and novelty reports, and **100 Lean 4 formalizations**).
+This repository contains **904 verified mathematical results** and their verification artifacts (exact-arithmetic Python verifiers, independent adversarial audit and novelty reports, and **100 Lean 4 formalizations**).
 
 > **Note:** Internal auditing, exact computation, and formalization of primary-source definitions do not constitute external peer review. See [`RESULTS.md`](RESULTS.md) and each target's `AUDIT.md` for full statements, scope, novelty receipts, and caveats.
 
-## Summary of Results (895 Verified)
+## Summary of Results (904 Verified)
 
 | # | Target | Conjecture / Problem | Verdict | Independent Python Verifier | Lean 4 Formalization |
 |---|---|---|---|---|---|
@@ -896,6 +896,15 @@ This repository contains **895 verified mathematical results** and their verific
 | 886 | [`beyersdorff-1405.1565-otab-le-ntab`](targets/beyersdorff-1405.1565-otab-le-ntab/PROOF.md) | [targets/beyersdorff-1405.1565-otab-le-ntab/](targets/beyersdorff-1405.1565-otab-le-ntab/) | **Proved** (`audited`) | — | — |
 | 887 | [`vontobel-1107.4196-bethe-perm-kernel`](targets/vontobel-1107.4196-bethe-perm-kernel/PROOF.md) | [targets/vontobel-1107.4196-bethe-perm-kernel/](targets/vontobel-1107.4196-bethe-perm-kernel/) | **Proved** (`audited`) | — | — |
 | 888 | [`mcquillan-1301.2880-windable-matchings-circuit`](targets/mcquillan-1301.2880-windable-matchings-circuit/PROOF.md) | [targets/mcquillan-1301.2880-windable-matchings-circuit/](targets/mcquillan-1301.2880-windable-matchings-circuit/) | **Proved** (`audited`) | — | — |
+| 889 | [`viterbi-1967-bounded-weight-subcubic`](targets/viterbi-1967-bounded-weight-subcubic/PROOF.md) | [targets/viterbi-1967-bounded-weight-subcubic/](targets/viterbi-1967-bounded-weight-subcubic/) | **Proved** (`audited`) | — | — |
+| 890 | [`schridde-1205.4124-bdc-dji-conjecture`](targets/schridde-1205.4124-bdc-dji-conjecture/PROOF.md) | [targets/schridde-1205.4124-bdc-dji-conjecture/](targets/schridde-1205.4124-bdc-dji-conjecture/) | **Proved** (`audited`) | — | — |
+| 891 | [`arvind-vijayaraghavan-tr08-052-orbit-gapl`](targets/arvind-vijayaraghavan-tr08-052-orbit-gapl/PROOF.md) | [targets/arvind-vijayaraghavan-tr08-052-orbit-gapl/](targets/arvind-vijayaraghavan-tr08-052-orbit-gapl/) | **Proved** (`audited`) | — | — |
+| 892 | [`hims-tr10-193-automatizable-correct-proof`](targets/hims-tr10-193-automatizable-correct-proof/PROOF.md) | [targets/hims-tr10-193-automatizable-correct-proof/](targets/hims-tr10-193-automatizable-correct-proof/) | **Proved** (`audited`) | — | — |
+| 893 | [`backurs-indyk-2016-word-break`](targets/backurs-indyk-2016-word-break/PROOF.md) | [targets/backurs-indyk-2016-word-break/](targets/backurs-indyk-2016-word-break/) | **Proved** (`audited`) | — | — |
+| 894 | [`bgry-1405.2892-binary-alphabet-realtime-ntm`](targets/bgry-1405.2892-binary-alphabet-realtime-ntm/PROOF.md) | [targets/bgry-1405.2892-binary-alphabet-realtime-ntm/](targets/bgry-1405.2892-binary-alphabet-realtime-ntm/) | **Proved** (`audited`) | — | — |
+| 895 | [`anderson-1409.8320-transversal-hierarchy`](targets/anderson-1409.8320-transversal-hierarchy/PROOF.md) | [targets/anderson-1409.8320-transversal-hierarchy/](targets/anderson-1409.8320-transversal-hierarchy/) | **Proved** (`audited`) | — | — |
+| 896 | [`limaye-tr06-009-cylindrical-verify-l`](targets/limaye-tr06-009-cylindrical-verify-l/PROOF.md) | [targets/limaye-tr06-009-cylindrical-verify-l/](targets/limaye-tr06-009-cylindrical-verify-l/) | **Proved** (`audited`) | — | — |
+| 897 | [`lingas-persson-2305.07364-semidisjoint-bilinear-omega-p`](targets/lingas-persson-2305.07364-semidisjoint-bilinear-omega-p/PROOF.md) | [targets/lingas-persson-2305.07364-semidisjoint-bilinear-omega-p/](targets/lingas-persson-2305.07364-semidisjoint-bilinear-omega-p/) | **Proved** (`audited`) | — | — |
 
 Full statements, proof summaries, novelty receipts, and caveats are recorded in [`RESULTS.md`](RESULTS.md) and each target's `TARGET.md` and `AUDIT.md`.
 
@@ -903,7 +912,7 @@ Full statements, proof summaries, novelty receipts, and caveats are recorded in 
 
 ### 1. Exact-Arithmetic Python Verifiers
 
-Every target directory includes both the finder's `verify.py` and an independent checker script under `notes/check-check-*.py` (407 of 895 independent checkers require Python 3.10+ standard library only; the remaining 118 use `sympy` and/or `mpmath`).
+Every target directory includes both the finder's `verify.py` and an independent checker script under `notes/check-check-*.py` (407 of 904 independent checkers require Python 3.10+ standard library only; the remaining 118 use `sympy` and/or `mpmath`).
 
 To run any single independent verifier:
 
@@ -911,7 +920,7 @@ To run any single independent verifier:
 python3 targets/<target-id>/notes/check-check-*.py
 ```
 
-To run all 895 independent verifiers:
+To run all 904 independent verifiers:
 
 ```bash
 for s in targets/*/notes/check-check-*.py; do
@@ -1044,7 +1053,7 @@ All 100 formalizations imported in [`lean/OpenMath.lean`](lean/OpenMath.lean) co
 │   ├── lean-toolchain
 │   ├── OpenMath.lean
 │   └── OpenMath/        # 100 verified Lean 4 modules
-└── targets/             # 895 verified target directories
+└── targets/             # 904 verified target directories
 ```
 
 Each target directory contains `TARGET.md`, `COUNTEREXAMPLE.md` or `PROOF.md`, `AUDIT.md`, `verify.py`, and `notes/` (independent checker script and report, audit helper/ruling notes where applicable, and Gate 2/3 novelty receipts).

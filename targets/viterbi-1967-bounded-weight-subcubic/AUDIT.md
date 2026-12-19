@@ -1,0 +1,25 @@
+# Blind Adversarial Audit — `targets/viterbi-1967-bounded-weight-subcubic`
+
+- **Auditor:** `audit-1` (Pro, blind — read only `TARGET.md`, `PROOF.md`, `verify.py`, `notes/check-2-report.md`, `notes/novelty-gate2-watch-4.md`, and primary sources `1607.04229v2`, `2311.10204.src`, `2612.28350.src`, `2307.07970`; did not read `notes/scout-*`, `notes/viterbi-lit-*`, `notes/triage-*`, `notes/attack-*`, or `notes/probe_*`).
+- **Verdict:** **`PASS`** (Round 2 verified; all 4 Round 1 hygiene repairs cleanly applied and verified alongside exact zero-float `verify.py`).
+
+## Round 1 Audit Summary (Core Proof Verified 100% Sound)
+
+1. **Primary-source & `CHARTER.md` L15 match:** **PASS.** Verified directly against `1607.04229v2` (`preliminaries.tex` Def. 2, `introduction.tex` Thm 3, `algorithm.tex` Thms 4–5), `2311.10204.src` (`final-theoretics.tex` §1.1 L206–221 & §9 L923–924), `2612.28350.src` (Boolean NFA only), and `2307.07970` ($\omega \le 2.371552 < 2.3716$). Settles all three problems completely and unconditionally across arbitrary $(n, \ell)$ without overclaiming sparse $m\ell$ or exact general-weight Viterbi.
+2. **Mathematical soundness (Lemmas 2.1–2.3, 3.1–3.4, Theorems 1–3):** **100% SOUND.**
+   - **Lemma 2.1 (Blocking):** Exact with $\lceil N_i/L \rceil \le 2 N_i/L$ and $L^2 \le L^{3-\gamma}$ for $\gamma \in (0, 1]$.
+   - **Lemma 2.2 (Boolean-by-Real Bucket Product):** Exact even under arbitrary real ties, negative weights, and $+\infty$, and $O(Q_1 n k)$ subsumed by $O(Q_1 \mathrm{MM}(n, n, k))$.
+   - **Lemma 2.3 (Tie-Safe Quantile Slice Partition):** Exact $m \le 2Q_2 - 1$ proof via disjoint size-$\ge(s_2+1)$ pairs + heavy tie-slices ($P(s_2+1) \le n < Q_2(s_2+1) \implies P \le Q_2 - 1$).
+   - **Section 3 (Theorem 1):** Verified all parameter inequalities ($0 < \alpha < \eta < \rho < \gamma/2 \le 1/2 < 1$), Lemma 3.1 hitting-set bound (including $K > n$ and $+\infty$), Lemma 3.2 batched backward traversal (explicit zero-padding $k_{s,a} \to r\ell \ge \lambda$, $W_a = 0$ edge case, exact indexing of $B(u, s_j)$), Lemma 3.3 block heavy estimates, Lemma 3.4 Phase A ($n t \le n c t / t^\gamma$ for all $\gamma \le 1$) and Phase B1/B2 exactness (including $+\infty$ in $B_{i,1}$) + injective strict-improver charging $(u, p, j) \mapsto (u, v)$ with zero $W$ factor, exact 4-way bottleneck exponent balance $-\varepsilon^*(\gamma, \delta)$, zero-log $(\max, \times)$ HMM isomorphism, and global $O(n^2 \ell)$ worst-case cap via dovetailing.
+   - **Section 4 (Theorem 2):** Verified exact bottleneck $M_{\mathrm{bot}}$ sandwich $M_{\mathrm{bot}} \le \mathrm{OPT} \le (2\ell+1)M_{\mathrm{bot}}$, $O(\log(n\ell))$ binary search over $W=1$ reachability, convexity bound $1 + \xi/2 \ge 2^{\xi/2} \implies K \le \lceil \frac{2}{\xi}\log_2(\frac{2\ell(2\ell+1)}{\xi})\rceil = O(\frac{\log(n\ell)}{\xi})$ (using $\xi \ge \lambda^{-\varepsilon_0}$), geometric rounding of $A$ only leaving $B, \pi_0$ untouched, zero aspect-ratio and zero $|\Sigma|$ dependence, and additive $\xi M \ell$-approximation.
+   - **Section 5 (Theorem 3):** Verified node-labeled reduction ($W = 1$, $\ell' = \ell - 1$, $\min\{n, \ell-1\} \ge \lambda/2$, zero $|\Sigma|$ factor) and multi-labeled/edge-labeled reduction ($W \le 2$, symbol-dependent $A^{(a)}$).
+
+## Round 2 Re-Audit Verification (All 4 Repairs Verified)
+
+1. **`PROOF.md` L216 (Per-layer fallback cap):** Updated to $O(n^2 + \frac{n^2 c}{r}\log(n\ell))$ matching the `scans > n K` abort threshold at L233, with global dovetailing (§3.1/§3.6) capping total worst-case runtime unconditionally at $O(n^2 \ell)$. **Verified.**
+2. **`PROOF.md` L63–65 & L347 (Theorem 3(2) input-reading term):** Consistently adds $+ O(|\delta|\log\ell)$ deterministic input-reading time (sorted $\Sigma_{\mathrm{obs}}$ binary search; $O(|\delta|)$ via direct indexing when $|\Sigma| \le |\delta|$ or randomized hashing) in both the theorem statement and proof. **Verified.**
+3. **`PROOF.md` L42 & `TARGET.md` L46 (`BT17` Thm 3 vs Thm 5 regimes):** Accurately distinguishes strict speedup improvement to $\lambda^{\varepsilon_0 - o(1)} = 2^{\omega(\sqrt{\log n})}$ across `BT17` Thm 5 ($\ell = 2^{\omega(\sqrt{\log n})}$) from truly polynomial speedup $n^{\Omega(1)}$ across `BT17` Thm 3 ($\ell = n^{\Theta(1)}$). **Verified.**
+4. **Minor cleanups (`TARGET.md` L2; `PROOF.md` L137, L330–331):** `§6` → `§9` fixed; redundant `Q_2 < 1` clause removed; Theorem 2(2) grid rounding explicitly done via $O(\log(1/\xi))$ binary search over the precomputed $W_{\mathrm{step}} + 1$ grid points (avoiding any real-RAM ceiling primitive, with $O(n^2 \log(1/\xi)) = \tilde{O}(n^2\ell/\lambda)$ absorbed). **Verified.**
+5. **Re-run computational check:** `.venv/bin/python -B -W error -u targets/viterbi-1967-bounded-weight-subcubic/verify.py` exited `0`, printing `PASS` across all 5 suites; external AST check confirmed `[] [] []` (`0` float/complex literals, `0` `/` operators, `0` `float()`/`complex()` calls).
+
+**Final Verdict: `PASS`** — Ready for Gate 3 independent pre-publication novelty check (watcher other than `watch-4`, which performed Gate 2).
