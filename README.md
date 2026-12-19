@@ -1,10 +1,10 @@
 # Open Math — Verified Results
 
-This repository contains **890 verified mathematical results** and their verification artifacts (exact-arithmetic Python verifiers, independent adversarial audit and novelty reports, and **100 Lean 4 formalizations**).
+This repository contains **895 verified mathematical results** and their verification artifacts (exact-arithmetic Python verifiers, independent adversarial audit and novelty reports, and **100 Lean 4 formalizations**).
 
 > **Note:** Internal auditing, exact computation, and formalization of primary-source definitions do not constitute external peer review. See [`RESULTS.md`](RESULTS.md) and each target's `AUDIT.md` for full statements, scope, novelty receipts, and caveats.
 
-## Summary of Results (890 Verified)
+## Summary of Results (895 Verified)
 
 | # | Target | Conjecture / Problem | Verdict | Independent Python Verifier | Lean 4 Formalization |
 |---|---|---|---|---|---|
@@ -891,6 +891,11 @@ This repository contains **890 verified mathematical results** and their verific
 | 881 | [`mouawad-1405.2447-octr-planar`](targets/mouawad-1405.2447-octr-planar/PROOF.md) | [targets/mouawad-1405.2447-octr-planar/](targets/mouawad-1405.2447-octr-planar/) | **Proved** (`audited`) | — | — |
 | 882 | [`beyersdorff-1405.1565-otab-circ-ntab`](targets/beyersdorff-1405.1565-otab-circ-ntab/PROOF.md) | [targets/beyersdorff-1405.1565-otab-circ-ntab/](targets/beyersdorff-1405.1565-otab-circ-ntab/) | **Proved** (`audited`) | — | — |
 | 883 | [`takahashi-tani-1112.6063-exact-threshold-nlogn`](targets/takahashi-tani-1112.6063-exact-threshold-nlogn/PROOF.md) | [targets/takahashi-tani-1112.6063-exact-threshold-nlogn/](targets/takahashi-tani-1112.6063-exact-threshold-nlogn/) | **Proved** (`audited`) | — | — |
+| 884 | [`pighizzini-0905.1271-unary-weak-measure`](targets/pighizzini-0905.1271-unary-weak-measure/PROOF.md) | [targets/pighizzini-0905.1271-unary-weak-measure/](targets/pighizzini-0905.1271-unary-weak-measure/) | **Proved** (`audited`) | — | — |
+| 885 | [`hhr-1203.0411-plurality-partition`](targets/hhr-1203.0411-plurality-partition/PROOF.md) | [targets/hhr-1203.0411-plurality-partition/](targets/hhr-1203.0411-plurality-partition/) | **Proved** (`audited`) | — | — |
+| 886 | [`beyersdorff-1405.1565-otab-le-ntab`](targets/beyersdorff-1405.1565-otab-le-ntab/PROOF.md) | [targets/beyersdorff-1405.1565-otab-le-ntab/](targets/beyersdorff-1405.1565-otab-le-ntab/) | **Proved** (`audited`) | — | — |
+| 887 | [`vontobel-1107.4196-bethe-perm-kernel`](targets/vontobel-1107.4196-bethe-perm-kernel/PROOF.md) | [targets/vontobel-1107.4196-bethe-perm-kernel/](targets/vontobel-1107.4196-bethe-perm-kernel/) | **Proved** (`audited`) | — | — |
+| 888 | [`mcquillan-1301.2880-windable-matchings-circuit`](targets/mcquillan-1301.2880-windable-matchings-circuit/PROOF.md) | [targets/mcquillan-1301.2880-windable-matchings-circuit/](targets/mcquillan-1301.2880-windable-matchings-circuit/) | **Proved** (`audited`) | — | — |
 
 Full statements, proof summaries, novelty receipts, and caveats are recorded in [`RESULTS.md`](RESULTS.md) and each target's `TARGET.md` and `AUDIT.md`.
 
@@ -898,7 +903,7 @@ Full statements, proof summaries, novelty receipts, and caveats are recorded in 
 
 ### 1. Exact-Arithmetic Python Verifiers
 
-Every target directory includes both the finder's `verify.py` and an independent checker script under `notes/check-check-*.py` (407 of 890 independent checkers require Python 3.10+ standard library only; the remaining 118 use `sympy` and/or `mpmath`).
+Every target directory includes both the finder's `verify.py` and an independent checker script under `notes/check-check-*.py` (407 of 895 independent checkers require Python 3.10+ standard library only; the remaining 118 use `sympy` and/or `mpmath`).
 
 To run any single independent verifier:
 
@@ -906,7 +911,7 @@ To run any single independent verifier:
 python3 targets/<target-id>/notes/check-check-*.py
 ```
 
-To run all 890 independent verifiers:
+To run all 895 independent verifiers:
 
 ```bash
 for s in targets/*/notes/check-check-*.py; do
@@ -1039,7 +1044,7 @@ All 100 formalizations imported in [`lean/OpenMath.lean`](lean/OpenMath.lean) co
 │   ├── lean-toolchain
 │   ├── OpenMath.lean
 │   └── OpenMath/        # 100 verified Lean 4 modules
-└── targets/             # 890 verified target directories
+└── targets/             # 895 verified target directories
 ```
 
 Each target directory contains `TARGET.md`, `COUNTEREXAMPLE.md` or `PROOF.md`, `AUDIT.md`, `verify.py`, and `notes/` (independent checker script and report, audit helper/ruling notes where applicable, and Gate 2/3 novelty receipts).
