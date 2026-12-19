@@ -1,10 +1,10 @@
 # Open Math — Verified Results
 
-This repository contains **934 verified mathematical results** and their verification artifacts (exact-arithmetic Python verifiers, independent adversarial audit and novelty reports, and **100 Lean 4 formalizations**).
+This repository contains **940 verified mathematical results** and their verification artifacts (exact-arithmetic Python verifiers, independent adversarial audit and novelty reports, and **100 Lean 4 formalizations**).
 
 > **Note:** Internal auditing, exact computation, and formalization of primary-source definitions do not constitute external peer review. See [`RESULTS.md`](RESULTS.md) and each target's `AUDIT.md` for full statements, scope, novelty receipts, and caveats.
 
-## Summary of Results (934 Verified)
+## Summary of Results (940 Verified)
 
 | # | Target | Conjecture / Problem | Verdict | Independent Python Verifier | Lean 4 Formalization |
 |---|---|---|---|---|---|
@@ -935,6 +935,12 @@ This repository contains **934 verified mathematical results** and their verific
 | 925 | [`ssw-2003-q11-cipp-reed-solomon`](targets/ssw-2003-q11-cipp-reed-solomon/PROOF.md) | [targets/ssw-2003-q11-cipp-reed-solomon/](targets/ssw-2003-q11-cipp-reed-solomon/) | **No (Negative)** (`audited`) | — | — |
 | 926 | [`vlassis-jungers-1310.1930-continuous-switched-stab`](targets/vlassis-jungers-1310.1930-continuous-switched-stab/PROOF.md) | [targets/vlassis-jungers-1310.1930-continuous-switched-stab/](targets/vlassis-jungers-1310.1930-continuous-switched-stab/) | **Proved** (`audited`) | — | — |
 | 927 | [`tsaban-cs0207027-rnd3-fast-forward`](targets/tsaban-cs0207027-rnd3-fast-forward/PROOF.md) | [targets/tsaban-cs0207027-rnd3-fast-forward/](targets/tsaban-cs0207027-rnd3-fast-forward/) | **Proved** (`audited`) | — | — |
+| 928 | [`van-bevern-1211.1299-ghtw-w1-hard`](targets/van-bevern-1211.1299-ghtw-w1-hard/PROOF.md) | [targets/van-bevern-1211.1299-ghtw-w1-hard/](targets/van-bevern-1211.1299-ghtw-w1-hard/) | **Proved** (`audited`) | — | — |
+| 929 | [`hstv-1305.6074-rsrl-closure`](targets/hstv-1305.6074-rsrl-closure/PROOF.md) | [targets/hstv-1305.6074-rsrl-closure/](targets/hstv-1305.6074-rsrl-closure/) | **Proved** (`audited`) | — | — |
+| 930 | [`gelle-ivan-1506.03843-conj-a-tlaf`](targets/gelle-ivan-1506.03843-conj-a-tlaf/PROOF.md) | [targets/gelle-ivan-1506.03843-conj-a-tlaf/](targets/gelle-ivan-1506.03843-conj-a-tlaf/) | **Proved** (`audited`) | — | — |
+| 931 | [`woeginger-1212.2236-scse-delta2p`](targets/woeginger-1212.2236-scse-delta2p/PROOF.md) | [targets/woeginger-1212.2236-scse-delta2p/](targets/woeginger-1212.2236-scse-delta2p/) | **Proved** (`audited`) | — | — |
+| 932 | [`borchert-rampersad-1509.05396-tribonacci-pp`](targets/borchert-rampersad-1509.05396-tribonacci-pp/PROOF.md) | [targets/borchert-rampersad-1509.05396-tribonacci-pp/](targets/borchert-rampersad-1509.05396-tribonacci-pp/) | **Proved** (`audited`) | — | — |
+| 933 | [`clote-krajicek-1993-p37-quinsey-ph-2color`](targets/clote-krajicek-1993-p37-quinsey-ph-2color/PROOF.md) | [targets/clote-krajicek-1993-p37-quinsey-ph-2color/](targets/clote-krajicek-1993-p37-quinsey-ph-2color/) | **Proved** (`audited`) | — | — |
 
 Full statements, proof summaries, novelty receipts, and caveats are recorded in [`RESULTS.md`](RESULTS.md) and each target's `TARGET.md` and `AUDIT.md`.
 
@@ -942,7 +948,7 @@ Full statements, proof summaries, novelty receipts, and caveats are recorded in 
 
 ### 1. Exact-Arithmetic Python Verifiers
 
-Every target directory includes both the finder's `verify.py` and an independent checker script under `notes/check-check-*.py` (407 of 934 independent checkers require Python 3.10+ standard library only; the remaining 118 use `sympy` and/or `mpmath`).
+Every target directory includes both the finder's `verify.py` and an independent checker script under `notes/check-check-*.py` (407 of 940 independent checkers require Python 3.10+ standard library only; the remaining 118 use `sympy` and/or `mpmath`).
 
 To run any single independent verifier:
 
@@ -950,7 +956,7 @@ To run any single independent verifier:
 python3 targets/<target-id>/notes/check-check-*.py
 ```
 
-To run all 934 independent verifiers:
+To run all 940 independent verifiers:
 
 ```bash
 for s in targets/*/notes/check-check-*.py; do
@@ -1083,7 +1089,7 @@ All 100 formalizations imported in [`lean/OpenMath.lean`](lean/OpenMath.lean) co
 │   ├── lean-toolchain
 │   ├── OpenMath.lean
 │   └── OpenMath/        # 100 verified Lean 4 modules
-└── targets/             # 934 verified target directories
+└── targets/             # 940 verified target directories
 ```
 
 Each target directory contains `TARGET.md`, `COUNTEREXAMPLE.md` or `PROOF.md`, `AUDIT.md`, `verify.py`, and `notes/` (independent checker script and report, audit helper/ruling notes where applicable, and Gate 2/3 novelty receipts).
