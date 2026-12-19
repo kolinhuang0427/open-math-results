@@ -1,10 +1,10 @@
 # Open Math — Verified Results
 
-This repository contains **887 verified mathematical results** and their verification artifacts (exact-arithmetic Python verifiers, independent adversarial audit and novelty reports, and **100 Lean 4 formalizations**).
+This repository contains **891 verified mathematical results** and their verification artifacts (exact-arithmetic Python verifiers, independent adversarial audit and novelty reports, and **100 Lean 4 formalizations**).
 
 > **Note:** Internal auditing, exact computation, and formalization of primary-source definitions do not constitute external peer review. See [`RESULTS.md`](RESULTS.md) and each target's `AUDIT.md` for full statements, scope, novelty receipts, and caveats.
 
-## Summary of Results (887 Verified)
+## Summary of Results (891 Verified)
 
 | # | Target | Conjecture / Problem | Verdict | Independent Python Verifier | Lean 4 Formalization |
 |---|---|---|---|---|---|
@@ -888,6 +888,10 @@ This repository contains **887 verified mathematical results** and their verific
 | 878 | [`forbes-2013-nc-abp-pit-char-p`](targets/forbes-2013-nc-abp-pit-char-p/PROOF.md) | [targets/forbes-2013-nc-abp-pit-char-p/](targets/forbes-2013-nc-abp-pit-char-p/) | **Proved** (`audited`) | [`check3_2_indep_verify.py`](targets/forbes-2013-nc-abp-pit-char-p/notes/check3_2_indep_verify.py) (`sympy`) | — |
 | 879 | [`phcom-o4-minimum-block-encoder`](targets/phcom-o4-minimum-block-encoder/PROOF.md) | [targets/phcom-o4-minimum-block-encoder/](targets/phcom-o4-minimum-block-encoder/) | **Proved** (`audited`) | [`check3_1_indep_verify.py`](targets/phcom-o4-minimum-block-encoder/notes/check3_1_indep_verify.py) (stdlib) | — |
 | 880 | [`hhr-1202.6655-fullprofile`](targets/hhr-1202.6655-fullprofile/PROOF.md) | [targets/hhr-1202.6655-fullprofile/](targets/hhr-1202.6655-fullprofile/) | **Proved** (`audited`) | — | — |
+| 881 | [`krs-1504.01339-prt0-vs-r0`](targets/krs-1504.01339-prt0-vs-r0/PROOF.md) | [targets/krs-1504.01339-prt0-vs-r0/](targets/krs-1504.01339-prt0-vs-r0/) | **Proved** (`audited`) | — | — |
+| 882 | [`mouawad-1405.2447-octr-planar`](targets/mouawad-1405.2447-octr-planar/PROOF.md) | [targets/mouawad-1405.2447-octr-planar/](targets/mouawad-1405.2447-octr-planar/) | **Proved** (`audited`) | — | — |
+| 883 | [`beyersdorff-1405.1565-otab-circ-ntab`](targets/beyersdorff-1405.1565-otab-circ-ntab/PROOF.md) | [targets/beyersdorff-1405.1565-otab-circ-ntab/](targets/beyersdorff-1405.1565-otab-circ-ntab/) | **Proved** (`audited`) | — | — |
+| 884 | [`takahashi-tani-1112.6063-exact-threshold-nlogn`](targets/takahashi-tani-1112.6063-exact-threshold-nlogn/PROOF.md) | [targets/takahashi-tani-1112.6063-exact-threshold-nlogn/](targets/takahashi-tani-1112.6063-exact-threshold-nlogn/) | **Proved** (`audited`) | — | — |
 
 Full statements, proof summaries, novelty receipts, and caveats are recorded in [`RESULTS.md`](RESULTS.md) and each target's `TARGET.md` and `AUDIT.md`.
 
@@ -895,7 +899,7 @@ Full statements, proof summaries, novelty receipts, and caveats are recorded in 
 
 ### 1. Exact-Arithmetic Python Verifiers
 
-Every target directory includes both the finder's `verify.py` and an independent checker script under `notes/check-check-*.py` (408 of 887 independent checkers require Python 3.10+ standard library only; the remaining 118 use `sympy` and/or `mpmath`).
+Every target directory includes both the finder's `verify.py` and an independent checker script under `notes/check-check-*.py` (408 of 891 independent checkers require Python 3.10+ standard library only; the remaining 118 use `sympy` and/or `mpmath`).
 
 To run any single independent verifier:
 
@@ -903,7 +907,7 @@ To run any single independent verifier:
 python3 targets/<target-id>/notes/check-check-*.py
 ```
 
-To run all 887 independent verifiers:
+To run all 891 independent verifiers:
 
 ```bash
 for s in targets/*/notes/check-check-*.py; do
@@ -1036,7 +1040,7 @@ All 100 formalizations imported in [`lean/OpenMath.lean`](lean/OpenMath.lean) co
 │   ├── lean-toolchain
 │   ├── OpenMath.lean
 │   └── OpenMath/        # 100 verified Lean 4 modules
-└── targets/             # 887 verified target directories
+└── targets/             # 891 verified target directories
 ```
 
 Each target directory contains `TARGET.md`, `COUNTEREXAMPLE.md` or `PROOF.md`, `AUDIT.md`, `verify.py`, and `notes/` (independent checker script and report, audit helper/ruling notes where applicable, and Gate 2/3 novelty receipts).
