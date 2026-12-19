@@ -427,7 +427,6 @@ None of these labels constitutes peer review, and each entry states what is not 
   - **Related-work scope (`AUDIT.md` §4):** `the-omega-institute/trureturing#29156` and MathOverflow threads `504910`/`505968` and `506710`/`506732` address Kurkov's Jan 2026 column transforms (`A391910`) only, while MO `492030`/`492359` addressed only the signed-sum conjectures, not the May 2025 row generating function.
   - Formalized in Lean 4 and internally audited; not external peer review.
 
-
 ---
 
 ### `oeis-A394511` — Counterexample Refuting Exley's 2026 Truncated-Square (`4.8.8`) Enclosing Shell Conjecture
@@ -12511,24 +12510,6 @@ None of these labels constitutes peer review, and each entry states what is not 
   - **General classification & $\mathsf{P} \neq \mathsf{NP}$ (`AUDIT.md` §5):** Refutes $(P, a)\text{-}\mathsf{SkewCC} \subseteq \mathsf{P}$ modulo $\mathsf{P} \neq \mathsf{NP}$ via the explicit 70-element poset $P^*$; does **not** classify $(P, a)\text{-}\mathsf{SkewCC}$ for every individual finite bounded poset $P$ and element $a \in P$, and does not prove $\mathsf{P} \neq \mathsf{NP}$ unconditionally.
   - **Peer review, formalization, & harmless nit (`AUDIT.md` §§4–5):** Internal blind Pro audit and exact finite verification are not external peer review, and the proof is not formalized in Lean 4; `PROOF.md` L102 prose commentary misplaces $n_{b0p}, n_{b1p}$ relative to `T1` (the actual poset definition and all 65 identities are exact).
   - **Honest Gate 3 coverage gaps (`notes/novelty-gate3.md`):** OpenAlex returned HTTP `429`; paywalled `10.1016/j.ic.2018.02.002` VoR PDF (checked via `arXiv:1503.00275v2`) and unindexed private preprints.
-
----
-
-### [targets/kullmann-1604.01288-basicn/](targets/kullmann-1604.01288-basicn/) — **[RETRACTED — PREDATED BY EXTERNAL PRIOR ART]**
-
-> **RETRACTED (`2026-12-17`, `status: resolved-elsewhere`; see [`CONTESTED.md`](targets/kullmann-1604.01288-basicn/CONTESTED.md)):** Novelty claim is **retracted**. An external Lean 4 proof in `cslib-community/cslib-frontier` PR `#15919` (commit `ca2cf13f00bb`, Samuel Schlesinger, Apache 2.0, merged **`2026-12-12T14:15:42Z`** — **2 days BEFORE** our `2026-12-14T18:38Z` report) proves the strictly stronger exact bound `5 * Fintype.card ι + 5 ≤ 4 * P.card` (`n ≤ 4k - 5`, `SubcubePartition/VariableBound.lean`, `IsPartition.variable_bound`) and exact maximum `4k - 5` for all `k ≥ 2` (`Sharpness.lean`, `isGreatest_nonsingular_dimension`, `0 sorry`). Our [`lean/OpenMath/Kullmann160401288Basicn.lean`](lean/OpenMath/Kullmann160401288Basicn.lean) (`5k - 6`) remains archived as an independent verified formalization only and is **not** counted as a novel result.
-
-- **Summary:** Oliver Kullmann and Xishun Zhao (`arXiv:1604.01288v1`, Apr 2016, §1 `con:basicn`; `arXiv:1408.0629v5`, Jan 2017, §15.4 `con:finhit`; originally Conjecture 25 of Kullmann–Zhao 2011, **10–15 yrs open**) conjectured that for every deficiency $k \in \mathbb{N}$, $\mathrm{maxnhitdef}(k) < +\infty$ — equivalently, there are only finitely many isomorphism types of nonsingular unsatisfiable hitting clause-sets $\mathcal{U}\mathrm{HIT}'_{\delta=k}$. Our independent proof showed $\mathrm{maxnhitdef}(1) = 0$ and $\mathrm{maxnhitdef}(k) \le 5k - 6 < +\infty$ for every integer $k \ge 2$, but was predated by 2 days by the strictly stronger `4k - 5` Lean 4 proof in `cslib-community/cslib-frontier#15919` (`2026-12-12T14:15:42Z`).
-- **Exact statement & source:**
-  - Sources: Oliver Kullmann and Xishun Zhao, *"Unsatisfiable hitting clause-sets with three more clauses than variables"*, [`arXiv:1604.01288v1`](https://arxiv.org/abs/1604.01288) (2016-04-05; `main.tex` §1 `L1867–1875`, `def:maxvarhitdef`, `con:basicn`); *"Bounds for variables with few occurrences in conjunctive normal forms"*, [`arXiv:1408.0629v5`](https://arxiv.org/abs/1408.0629) (2017-01-20; `main.tex` §15.4 `L4738–4740`, `con:finhit`, `lem:conjimplcomp`).
-  - Verbatim (`1604.01288v1`, `con:basicn` L1873–1875; `1408.0629v5`, `con:finhit` L4738–4740): *"For every $k \in \mathbb{N}$ we have $\mathrm{maxnhitdef}(k) < +\infty$."* / *"For every deficiency $k \in \mathbb{N}$ there are only finitely many isomorphism types of nonsingular unsatisfiable hitting clause-sets, or equivalently, the number of variables of elements of $\mathcal{U}\mathrm{HIT}'_{\delta=k}$ is bounded."*
-- **Label:** `resolved-elsewhere` *(retracted novelty; independent `Lean-checked` formalization archived only — not counted as a novel result)* (Lean 4 module [`lean/OpenMath/Kullmann160401288Basicn.lean`](lean/OpenMath/Kullmann160401288Basicn.lean), `1,190` lines, imported at [`lean/OpenMath.lean#L89`](lean/OpenMath.lean#L89), `lake build OpenMath.Kullmann160401288Basicn` exit `0`, `23/23` declarations strictly `[propext, Classical.choice, Quot.sound]`, Lean fidelity audit [`notes/lean-audit.md`](targets/kullmann-1604.01288-basicn/notes/lean-audit.md); prior report proof [`PROOF.md`](targets/kullmann-1604.01288-basicn/PROOF.md), [`AUDIT.md`](targets/kullmann-1604.01288-basicn/AUDIT.md)).
-- **Verification command:** `cd lean && lake build OpenMath.Kullmann160401288Basicn` (and Python: `.venv/bin/python -B -W error -u targets/kullmann-1604.01288-basicn/verify.py` and `.venv/bin/python -B -W error -u targets/kullmann-1604.01288-basicn/notes/chk-2-verify.py`)
-- **Latest novelty receipt:** **CONTESTED / FAIL (predated)** — `2026-12-17T06:58:00Z`, `c-wch-1` `#819` ([`targets/kullmann-1604.01288-basicn/CONTESTED.md`](targets/kullmann-1604.01288-basicn/CONTESTED.md)): missed in earlier `2026-12-14T18:38Z` Gate 3 check because `cslib-community/cslib-frontier#15919` does not mention `"1604.01288"` or `"1408.0629"`.
-- **What is not established:**
-  - **Exact constant $4k - 5$ & Lean scope (`AUDIT.md` §3, `notes/lean-audit.md` §3):** Proves the linear upper bound $\mathrm{maxnhitdef}(k) \le 5k - 6$ (settling `con:basicn` and `con:finhit`), **not** the stronger exact conjecture `con:concfinhitstr` / `con:uppboundfinhit` ($\mathrm{maxnhitdef}(k) = 4k - 5$). In Lean, the external `lem:conjimplcomp` computability corollary (`k ↦ minnonmerh(k)`) and explicit `2^{3^{N_k}}` cardinality bound are not separately stated (finiteness follows from `Σ n : Fin (N_k + 1), Finset (Clause (Fin n.val))`).
-  - **Peer review (`AUDIT.md` §3):** Internal blind Pro audit, Lean check, and exact finite computation are not external peer review.
-  - **Honest Gate 3 coverage gaps (`notes/novelty-gate3.md`):** OpenAlex returned HTTP `429`; paywalled/unindexed full texts and private preprints.
 
 ---
 
