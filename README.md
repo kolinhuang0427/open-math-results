@@ -1,10 +1,10 @@
 # Open Math — Verified Results
 
-This repository contains **956 verified mathematical results** and their verification artifacts (exact-arithmetic Python verifiers, independent adversarial audit and novelty reports, and **100 Lean 4 formalizations**).
+This repository contains **957 verified mathematical results** and their verification artifacts (exact-arithmetic Python verifiers, independent adversarial audit and novelty reports, and **100 Lean 4 formalizations**).
 
 > **Note:** Internal auditing, exact computation, and formalization of primary-source definitions do not constitute external peer review. See [`RESULTS.md`](RESULTS.md) and each target's `AUDIT.md` for full statements, scope, novelty receipts, and caveats.
 
-## Summary of Results (956 Verified)
+## Summary of Results (957 Verified)
 
 | # | Target | Conjecture / Problem | Verdict | Independent Python Verifier | Lean 4 Formalization |
 |---|---|---|---|---|---|
@@ -957,6 +957,7 @@ This repository contains **956 verified mathematical results** and their verific
 | 947 | [`berstel-1102.0947-splicing-inclusion-subset`](targets/berstel-1102.0947-splicing-inclusion-subset/PROOF.md) | [targets/berstel-1102.0947-splicing-inclusion-subset/](targets/berstel-1102.0947-splicing-inclusion-subset/) | **Proved** (`audited`) | — | — |
 | 948 | [`cervelle-formenti-cs0411007-2d-sand-surjectivity`](targets/cervelle-formenti-cs0411007-2d-sand-surjectivity/PROOF.md) | [targets/cervelle-formenti-cs0411007-2d-sand-surjectivity/](targets/cervelle-formenti-cs0411007-2d-sand-surjectivity/) | **Proved** (`audited`) | — | — |
 | 949 | [`cusick-1007.1938-cubic-mrs-affine`](targets/cusick-1007.1938-cubic-mrs-affine/PROOF.md) | [targets/cusick-1007.1938-cubic-mrs-affine/](targets/cusick-1007.1938-cubic-mrs-affine/) | **Proved** (`audited`) | — | — |
+| 950 | [`bogart-1111.3880-hom-polytopes-simple`](targets/bogart-1111.3880-hom-polytopes-simple/PROOF.md) | [targets/bogart-1111.3880-hom-polytopes-simple/](targets/bogart-1111.3880-hom-polytopes-simple/) | **Proved** (`audited`) | — | — |
 
 Full statements, proof summaries, novelty receipts, and caveats are recorded in [`RESULTS.md`](RESULTS.md) and each target's `TARGET.md` and `AUDIT.md`.
 
@@ -964,7 +965,7 @@ Full statements, proof summaries, novelty receipts, and caveats are recorded in 
 
 ### 1. Exact-Arithmetic Python Verifiers
 
-Every target directory includes both the finder's `verify.py` and an independent checker script under `notes/check-check-*.py` (407 of 956 independent checkers require Python 3.10+ standard library only; the remaining 118 use `sympy` and/or `mpmath`).
+Every target directory includes both the finder's `verify.py` and an independent checker script under `notes/check-check-*.py` (407 of 957 independent checkers require Python 3.10+ standard library only; the remaining 118 use `sympy` and/or `mpmath`).
 
 To run any single independent verifier:
 
@@ -972,7 +973,7 @@ To run any single independent verifier:
 python3 targets/<target-id>/notes/check-check-*.py
 ```
 
-To run all 956 independent verifiers:
+To run all 957 independent verifiers:
 
 ```bash
 for s in targets/*/notes/check-check-*.py; do
@@ -1105,7 +1106,7 @@ All 100 formalizations imported in [`lean/OpenMath.lean`](lean/OpenMath.lean) co
 │   ├── lean-toolchain
 │   ├── OpenMath.lean
 │   └── OpenMath/        # 100 verified Lean 4 modules
-└── targets/             # 956 verified target directories
+└── targets/             # 957 verified target directories
 ```
 
 Each target directory contains `TARGET.md`, `COUNTEREXAMPLE.md` or `PROOF.md`, `AUDIT.md`, `verify.py`, and `notes/` (independent checker script and report, audit helper/ruling notes where applicable, and Gate 2/3 novelty receipts).
