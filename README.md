@@ -1,10 +1,10 @@
 # Open Math — Verified Results
 
-This repository contains **1010 verified mathematical results** and their verification artifacts (exact-arithmetic Python verifiers, independent adversarial audit and novelty reports, and **100 Lean 4 formalizations**).
+This repository contains **1011 verified mathematical results** and their verification artifacts (exact-arithmetic Python verifiers, independent adversarial audit and novelty reports, and **100 Lean 4 formalizations**).
 
 > **Note:** Internal auditing, exact computation, and formalization of primary-source definitions do not constitute external peer review. See [`RESULTS.md`](RESULTS.md) and each target's `AUDIT.md` for full statements, scope, novelty receipts, and caveats.
 
-## Summary of Results (1010 Verified)
+## Summary of Results (1011 Verified)
 
 | # | Target | Conjecture / Problem | Verdict | Independent Python Verifier | Lean 4 Formalization |
 |---|---|---|---|---|---|
@@ -1011,6 +1011,7 @@ This repository contains **1010 verified mathematical results** and their verifi
 | 1001 | [`chen-0806.3392-conj8-matching-inf-q-log-convex`](targets/chen-0806.3392-conj8-matching-inf-q-log-convex/PROOF.md) | [targets/chen-0806.3392-conj8-matching-inf-q-log-convex/](targets/chen-0806.3392-conj8-matching-inf-q-log-convex/) | **Proved** (`audited`) | — | — |
 | 1002 | [`guo-zeng-0909.0307-conj76`](targets/guo-zeng-0909.0307-conj76/PROOF.md) | [targets/guo-zeng-0909.0307-conj76/](targets/guo-zeng-0909.0307-conj76/) | **Proved** (`audited`) | — | — |
 | 1003 | [`agnarsson-0809.2236-edge-relabel-privileged`](targets/agnarsson-0809.2236-edge-relabel-privileged/PROOF.md) | [targets/agnarsson-0809.2236-edge-relabel-privileged/](targets/agnarsson-0809.2236-edge-relabel-privileged/) | **Proved** (`audited`) | — | — |
+| 1004 | [`thiery-0912.2619-forest-tree-incidence-rank`](targets/thiery-0912.2619-forest-tree-incidence-rank/PROOF.md) | [targets/thiery-0912.2619-forest-tree-incidence-rank/](targets/thiery-0912.2619-forest-tree-incidence-rank/) | **Proved** (`audited`) | — | — |
 
 Full statements, proof summaries, novelty receipts, and caveats are recorded in [`RESULTS.md`](RESULTS.md) and each target's `TARGET.md` and `AUDIT.md`.
 
@@ -1018,7 +1019,7 @@ Full statements, proof summaries, novelty receipts, and caveats are recorded in 
 
 ### 1. Exact-Arithmetic Python Verifiers
 
-Every target directory includes both the finder's `verify.py` and an independent checker script under `notes/check-check-*.py` (407 of 1010 independent checkers require Python 3.10+ standard library only; the remaining 118 use `sympy` and/or `mpmath`).
+Every target directory includes both the finder's `verify.py` and an independent checker script under `notes/check-check-*.py` (407 of 1011 independent checkers require Python 3.10+ standard library only; the remaining 118 use `sympy` and/or `mpmath`).
 
 To run any single independent verifier:
 
@@ -1026,7 +1027,7 @@ To run any single independent verifier:
 python3 targets/<target-id>/notes/check-check-*.py
 ```
 
-To run all 1010 independent verifiers:
+To run all 1011 independent verifiers:
 
 ```bash
 for s in targets/*/notes/check-check-*.py; do
@@ -1159,7 +1160,7 @@ All 100 formalizations imported in [`lean/OpenMath.lean`](lean/OpenMath.lean) co
 │   ├── lean-toolchain
 │   ├── OpenMath.lean
 │   └── OpenMath/        # 100 verified Lean 4 modules
-└── targets/             # 1010 verified target directories
+└── targets/             # 1011 verified target directories
 ```
 
 Each target directory contains `TARGET.md`, `COUNTEREXAMPLE.md` or `PROOF.md`, `AUDIT.md`, `verify.py`, and `notes/` (independent checker script and report, audit helper/ruling notes where applicable, and Gate 2/3 novelty receipts).
