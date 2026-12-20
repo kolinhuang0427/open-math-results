@@ -1,10 +1,10 @@
 # Open Math — Verified Results
 
-This repository contains **1030 verified mathematical results** and their verification artifacts (exact-arithmetic Python verifiers, independent adversarial audit and novelty reports, and **100 Lean 4 formalizations**).
+This repository contains **1033 verified mathematical results** and their verification artifacts (exact-arithmetic Python verifiers, independent adversarial audit and novelty reports, and **100 Lean 4 formalizations**).
 
 > **Note:** Internal auditing, exact computation, and formalization of primary-source definitions do not constitute external peer review. See [`RESULTS.md`](RESULTS.md) and each target's `AUDIT.md` for full statements, scope, novelty receipts, and caveats.
 
-## Summary of Results (1030 Verified)
+## Summary of Results (1033 Verified)
 
 | # | Target | Conjecture / Problem | Verdict | Independent Python Verifier | Lean 4 Formalization |
 |---|---|---|---|---|---|
@@ -1031,6 +1031,9 @@ This repository contains **1030 verified mathematical results** and their verifi
 | 1021 | [`horvath-1012.0023-krated-pumping`](targets/horvath-1012.0023-krated-pumping/COUNTEREXAMPLE.md) | [targets/horvath-1012.0023-krated-pumping/](targets/horvath-1012.0023-krated-pumping/) | **False** (`audited`) | — | — |
 | 1022 | [`li-1412.8746-ncips-frege-poly`](targets/li-1412.8746-ncips-frege-poly/PROOF.md) | [targets/li-1412.8746-ncips-frege-poly/](targets/li-1412.8746-ncips-frege-poly/) | **Proved** (`audited`) | — | — |
 | 1023 | [`beyersdorff-1310.7627-relssts`](targets/beyersdorff-1310.7627-relssts/PROOF.md) | [targets/beyersdorff-1310.7627-relssts/](targets/beyersdorff-1310.7627-relssts/) | **No (Negative)** (`audited`) | — | — |
+| 1024 | [`belkhir-0710.2419-games-mucalc-strict`](targets/belkhir-0710.2419-games-mucalc-strict/PROOF.md) | [targets/belkhir-0710.2419-games-mucalc-strict/](targets/belkhir-0710.2419-games-mucalc-strict/) | **Proved** (`audited`) | — | — |
+| 1025 | [`beyersdorff-1310.7627-ephprmbl2`](targets/beyersdorff-1310.7627-ephprmbl2/COUNTEREXAMPLE.md) | [targets/beyersdorff-1310.7627-ephprmbl2/](targets/beyersdorff-1310.7627-ephprmbl2/) | **False** (`audited`) | — | — |
+| 1026 | [`beyersdorff-1310.7627-whd2ss`](targets/beyersdorff-1310.7627-whd2ss/PROOF.md) | [targets/beyersdorff-1310.7627-whd2ss/](targets/beyersdorff-1310.7627-whd2ss/) | **Proved** (`audited`) | — | — |
 
 Full statements, proof summaries, novelty receipts, and caveats are recorded in [`RESULTS.md`](RESULTS.md) and each target's `TARGET.md` and `AUDIT.md`.
 
@@ -1038,7 +1041,7 @@ Full statements, proof summaries, novelty receipts, and caveats are recorded in 
 
 ### 1. Exact-Arithmetic Python Verifiers
 
-Every target directory includes both the finder's `verify.py` and an independent checker script under `notes/check-check-*.py` (407 of 1030 independent checkers require Python 3.10+ standard library only; the remaining 118 use `sympy` and/or `mpmath`).
+Every target directory includes both the finder's `verify.py` and an independent checker script under `notes/check-check-*.py` (407 of 1033 independent checkers require Python 3.10+ standard library only; the remaining 118 use `sympy` and/or `mpmath`).
 
 To run any single independent verifier:
 
@@ -1046,7 +1049,7 @@ To run any single independent verifier:
 python3 targets/<target-id>/notes/check-check-*.py
 ```
 
-To run all 1030 independent verifiers:
+To run all 1033 independent verifiers:
 
 ```bash
 for s in targets/*/notes/check-check-*.py; do
@@ -1179,7 +1182,7 @@ All 100 formalizations imported in [`lean/OpenMath.lean`](lean/OpenMath.lean) co
 │   ├── lean-toolchain
 │   ├── OpenMath.lean
 │   └── OpenMath/        # 100 verified Lean 4 modules
-└── targets/             # 1030 verified target directories
+└── targets/             # 1033 verified target directories
 ```
 
 Each target directory contains `TARGET.md`, `COUNTEREXAMPLE.md` or `PROOF.md`, `AUDIT.md`, `verify.py`, and `notes/` (independent checker script and report, audit helper/ruling notes where applicable, and Gate 2/3 novelty receipts).
