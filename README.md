@@ -1,10 +1,10 @@
 # Open Math — Verified Results
 
-This repository contains **957 verified mathematical results** and their verification artifacts (exact-arithmetic Python verifiers, independent adversarial audit and novelty reports, and **100 Lean 4 formalizations**).
+This repository contains **961 verified mathematical results** and their verification artifacts (exact-arithmetic Python verifiers, independent adversarial audit and novelty reports, and **100 Lean 4 formalizations**).
 
 > **Note:** Internal auditing, exact computation, and formalization of primary-source definitions do not constitute external peer review. See [`RESULTS.md`](RESULTS.md) and each target's `AUDIT.md` for full statements, scope, novelty receipts, and caveats.
 
-## Summary of Results (957 Verified)
+## Summary of Results (961 Verified)
 
 | # | Target | Conjecture / Problem | Verdict | Independent Python Verifier | Lean 4 Formalization |
 |---|---|---|---|---|---|
@@ -958,6 +958,10 @@ This repository contains **957 verified mathematical results** and their verific
 | 948 | [`cervelle-formenti-cs0411007-2d-sand-surjectivity`](targets/cervelle-formenti-cs0411007-2d-sand-surjectivity/PROOF.md) | [targets/cervelle-formenti-cs0411007-2d-sand-surjectivity/](targets/cervelle-formenti-cs0411007-2d-sand-surjectivity/) | **Proved** (`audited`) | — | — |
 | 949 | [`cusick-1007.1938-cubic-mrs-affine`](targets/cusick-1007.1938-cubic-mrs-affine/PROOF.md) | [targets/cusick-1007.1938-cubic-mrs-affine/](targets/cusick-1007.1938-cubic-mrs-affine/) | **Proved** (`audited`) | — | — |
 | 950 | [`bogart-1111.3880-hom-polytopes-simple`](targets/bogart-1111.3880-hom-polytopes-simple/PROOF.md) | [targets/bogart-1111.3880-hom-polytopes-simple/](targets/bogart-1111.3880-hom-polytopes-simple/) | **Proved** (`audited`) | — | — |
+| 951 | [`grudka-1210.8317-cpp-uncertainty`](targets/grudka-1210.8317-cpp-uncertainty/PROOF.md) | [targets/grudka-1210.8317-cpp-uncertainty/](targets/grudka-1210.8317-cpp-uncertainty/) | **Proved** (`audited`) | — | — |
+| 952 | [`clement-1308.3281-even-hyperbanana-nullity`](targets/clement-1308.3281-even-hyperbanana-nullity/PROOF.md) | [targets/clement-1308.3281-even-hyperbanana-nullity/](targets/clement-1308.3281-even-hyperbanana-nullity/) | **Proved** (`audited`) | — | — |
+| 953 | [`beck-1211.2039-interval-pyramid-volume`](targets/beck-1211.2039-interval-pyramid-volume/PROOF.md) | [targets/beck-1211.2039-interval-pyramid-volume/](targets/beck-1211.2039-interval-pyramid-volume/) | **Proved** (`audited`) | — | — |
+| 954 | [`yakaryilmaz-1102.3093-lgt-1qfa`](targets/yakaryilmaz-1102.3093-lgt-1qfa/PROOF.md) | [targets/yakaryilmaz-1102.3093-lgt-1qfa/](targets/yakaryilmaz-1102.3093-lgt-1qfa/) | **Proved** (`audited`) | — | — |
 
 Full statements, proof summaries, novelty receipts, and caveats are recorded in [`RESULTS.md`](RESULTS.md) and each target's `TARGET.md` and `AUDIT.md`.
 
@@ -965,7 +969,7 @@ Full statements, proof summaries, novelty receipts, and caveats are recorded in 
 
 ### 1. Exact-Arithmetic Python Verifiers
 
-Every target directory includes both the finder's `verify.py` and an independent checker script under `notes/check-check-*.py` (407 of 957 independent checkers require Python 3.10+ standard library only; the remaining 118 use `sympy` and/or `mpmath`).
+Every target directory includes both the finder's `verify.py` and an independent checker script under `notes/check-check-*.py` (407 of 961 independent checkers require Python 3.10+ standard library only; the remaining 118 use `sympy` and/or `mpmath`).
 
 To run any single independent verifier:
 
@@ -973,7 +977,7 @@ To run any single independent verifier:
 python3 targets/<target-id>/notes/check-check-*.py
 ```
 
-To run all 957 independent verifiers:
+To run all 961 independent verifiers:
 
 ```bash
 for s in targets/*/notes/check-check-*.py; do
@@ -1106,7 +1110,7 @@ All 100 formalizations imported in [`lean/OpenMath.lean`](lean/OpenMath.lean) co
 │   ├── lean-toolchain
 │   ├── OpenMath.lean
 │   └── OpenMath/        # 100 verified Lean 4 modules
-└── targets/             # 957 verified target directories
+└── targets/             # 961 verified target directories
 ```
 
 Each target directory contains `TARGET.md`, `COUNTEREXAMPLE.md` or `PROOF.md`, `AUDIT.md`, `verify.py`, and `notes/` (independent checker script and report, audit helper/ruling notes where applicable, and Gate 2/3 novelty receipts).
