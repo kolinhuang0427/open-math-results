@@ -1,10 +1,10 @@
 # Open Math — Verified Results
 
-This repository contains **1017 verified mathematical results** and their verification artifacts (exact-arithmetic Python verifiers, independent adversarial audit and novelty reports, and **100 Lean 4 formalizations**).
+This repository contains **1021 verified mathematical results** and their verification artifacts (exact-arithmetic Python verifiers, independent adversarial audit and novelty reports, and **100 Lean 4 formalizations**).
 
 > **Note:** Internal auditing, exact computation, and formalization of primary-source definitions do not constitute external peer review. See [`RESULTS.md`](RESULTS.md) and each target's `AUDIT.md` for full statements, scope, novelty receipts, and caveats.
 
-## Summary of Results (1017 Verified)
+## Summary of Results (1021 Verified)
 
 | # | Target | Conjecture / Problem | Verdict | Independent Python Verifier | Lean 4 Formalization |
 |---|---|---|---|---|---|
@@ -1018,6 +1018,10 @@ This repository contains **1017 verified mathematical results** and their verifi
 | 1008 | [`cjm-1405.5603-prefix-closed-binary-cat`](targets/cjm-1405.5603-prefix-closed-binary-cat/PROOF.md) | [targets/cjm-1405.5603-prefix-closed-binary-cat/](targets/cjm-1405.5603-prefix-closed-binary-cat/) | **Proved** (`audited`) | — | — |
 | 1009 | [`navarro-2000-s2g-edit-distance`](targets/navarro-2000-s2g-edit-distance/PROOF.md) | [targets/navarro-2000-s2g-edit-distance/](targets/navarro-2000-s2g-edit-distance/) | **Proved** (`audited`) | — | — |
 | 1010 | [`bs-1412.8363-circular-reset-poly`](targets/bs-1412.8363-circular-reset-poly/PROOF.md) | [targets/bs-1412.8363-circular-reset-poly/](targets/bs-1412.8363-circular-reset-poly/) | **Proved** (`audited`) | — | — |
+| 1011 | [`cicalese-1412.2559-veccon-r3`](targets/cicalese-1412.2559-veccon-r3/PROOF.md) | [targets/cicalese-1412.2559-veccon-r3/](targets/cicalese-1412.2559-veccon-r3/) | **Proved** (`audited`) | — | — |
+| 1012 | [`rabin-scott-1959-multitape-nfa`](targets/rabin-scott-1959-multitape-nfa/PROOF.md) | [targets/rabin-scott-1959-multitape-nfa/](targets/rabin-scott-1959-multitape-nfa/) | **Proved** (`audited`) | — | — |
+| 1013 | [`borges-bonet-1401.8046-gen-medina`](targets/borges-bonet-1401.8046-gen-medina/COUNTEREXAMPLE.md) | [targets/borges-bonet-1401.8046-gen-medina/](targets/borges-bonet-1401.8046-gen-medina/) | **False** (`audited`) | — | — |
+| 1014 | [`alur-1111.0670-incscale-mincost`](targets/alur-1111.0670-incscale-mincost/PROOF.md) | [targets/alur-1111.0670-incscale-mincost/](targets/alur-1111.0670-incscale-mincost/) | **Proved** (`audited`) | — | — |
 
 Full statements, proof summaries, novelty receipts, and caveats are recorded in [`RESULTS.md`](RESULTS.md) and each target's `TARGET.md` and `AUDIT.md`.
 
@@ -1025,7 +1029,7 @@ Full statements, proof summaries, novelty receipts, and caveats are recorded in 
 
 ### 1. Exact-Arithmetic Python Verifiers
 
-Every target directory includes both the finder's `verify.py` and an independent checker script under `notes/check-check-*.py` (407 of 1017 independent checkers require Python 3.10+ standard library only; the remaining 118 use `sympy` and/or `mpmath`).
+Every target directory includes both the finder's `verify.py` and an independent checker script under `notes/check-check-*.py` (407 of 1021 independent checkers require Python 3.10+ standard library only; the remaining 118 use `sympy` and/or `mpmath`).
 
 To run any single independent verifier:
 
@@ -1033,7 +1037,7 @@ To run any single independent verifier:
 python3 targets/<target-id>/notes/check-check-*.py
 ```
 
-To run all 1017 independent verifiers:
+To run all 1021 independent verifiers:
 
 ```bash
 for s in targets/*/notes/check-check-*.py; do
@@ -1166,7 +1170,7 @@ All 100 formalizations imported in [`lean/OpenMath.lean`](lean/OpenMath.lean) co
 │   ├── lean-toolchain
 │   ├── OpenMath.lean
 │   └── OpenMath/        # 100 verified Lean 4 modules
-└── targets/             # 1017 verified target directories
+└── targets/             # 1021 verified target directories
 ```
 
 Each target directory contains `TARGET.md`, `COUNTEREXAMPLE.md` or `PROOF.md`, `AUDIT.md`, `verify.py`, and `notes/` (independent checker script and report, audit helper/ruling notes where applicable, and Gate 2/3 novelty receipts).
