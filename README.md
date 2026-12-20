@@ -1,10 +1,10 @@
 # Open Math — Verified Results
 
-This repository contains **942 verified mathematical results** and their verification artifacts (exact-arithmetic Python verifiers, independent adversarial audit and novelty reports, and **100 Lean 4 formalizations**).
+This repository contains **944 verified mathematical results** and their verification artifacts (exact-arithmetic Python verifiers, independent adversarial audit and novelty reports, and **100 Lean 4 formalizations**).
 
 > **Note:** Internal auditing, exact computation, and formalization of primary-source definitions do not constitute external peer review. See [`RESULTS.md`](RESULTS.md) and each target's `AUDIT.md` for full statements, scope, novelty receipts, and caveats.
 
-## Summary of Results (942 Verified)
+## Summary of Results (944 Verified)
 
 | # | Target | Conjecture / Problem | Verdict | Independent Python Verifier | Lean 4 Formalization |
 |---|---|---|---|---|---|
@@ -943,6 +943,8 @@ This repository contains **942 verified mathematical results** and their verific
 | 933 | [`clote-krajicek-1993-p37-quinsey-ph-2color`](targets/clote-krajicek-1993-p37-quinsey-ph-2color/PROOF.md) | [targets/clote-krajicek-1993-p37-quinsey-ph-2color/](targets/clote-krajicek-1993-p37-quinsey-ph-2color/) | **Proved** (`audited`) | — | — |
 | 934 | [`gairing-savani-1509.05322-4is`](targets/gairing-savani-1509.05322-4is/PROOF.md) | [targets/gairing-savani-1509.05322-4is/](targets/gairing-savani-1509.05322-4is/) | **Proved** (`audited`) | — | — |
 | 935 | [`yang-guo-1304.3145-ubm-sp-t3`](targets/yang-guo-1304.3145-ubm-sp-t3/PROOF.md) | [targets/yang-guo-1304.3145-ubm-sp-t3/](targets/yang-guo-1304.3145-ubm-sp-t3/) | **Proved** (`audited`) | — | — |
+| 936 | [`zakrzewski-cs0701022-strictly-definable-lambda`](targets/zakrzewski-cs0701022-strictly-definable-lambda/PROOF.md) | [targets/zakrzewski-cs0701022-strictly-definable-lambda/](targets/zakrzewski-cs0701022-strictly-definable-lambda/) | **Proved** (`audited`) | — | — |
+| 937 | [`say-yakaryilmaz-1411.7647-2pfa-uncomputable`](targets/say-yakaryilmaz-1411.7647-2pfa-uncomputable/PROOF.md) | [targets/say-yakaryilmaz-1411.7647-2pfa-uncomputable/](targets/say-yakaryilmaz-1411.7647-2pfa-uncomputable/) | **No (Negative)** (`audited`) | — | — |
 
 Full statements, proof summaries, novelty receipts, and caveats are recorded in [`RESULTS.md`](RESULTS.md) and each target's `TARGET.md` and `AUDIT.md`.
 
@@ -950,7 +952,7 @@ Full statements, proof summaries, novelty receipts, and caveats are recorded in 
 
 ### 1. Exact-Arithmetic Python Verifiers
 
-Every target directory includes both the finder's `verify.py` and an independent checker script under `notes/check-check-*.py` (407 of 942 independent checkers require Python 3.10+ standard library only; the remaining 118 use `sympy` and/or `mpmath`).
+Every target directory includes both the finder's `verify.py` and an independent checker script under `notes/check-check-*.py` (407 of 944 independent checkers require Python 3.10+ standard library only; the remaining 118 use `sympy` and/or `mpmath`).
 
 To run any single independent verifier:
 
@@ -958,7 +960,7 @@ To run any single independent verifier:
 python3 targets/<target-id>/notes/check-check-*.py
 ```
 
-To run all 942 independent verifiers:
+To run all 944 independent verifiers:
 
 ```bash
 for s in targets/*/notes/check-check-*.py; do
@@ -1091,7 +1093,7 @@ All 100 formalizations imported in [`lean/OpenMath.lean`](lean/OpenMath.lean) co
 │   ├── lean-toolchain
 │   ├── OpenMath.lean
 │   └── OpenMath/        # 100 verified Lean 4 modules
-└── targets/             # 942 verified target directories
+└── targets/             # 944 verified target directories
 ```
 
 Each target directory contains `TARGET.md`, `COUNTEREXAMPLE.md` or `PROOF.md`, `AUDIT.md`, `verify.py`, and `notes/` (independent checker script and report, audit helper/ruling notes where applicable, and Gate 2/3 novelty receipts).
