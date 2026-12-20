@@ -1,10 +1,10 @@
 # Open Math — Verified Results
 
-This repository contains **1011 verified mathematical results** and their verification artifacts (exact-arithmetic Python verifiers, independent adversarial audit and novelty reports, and **100 Lean 4 formalizations**).
+This repository contains **1017 verified mathematical results** and their verification artifacts (exact-arithmetic Python verifiers, independent adversarial audit and novelty reports, and **100 Lean 4 formalizations**).
 
 > **Note:** Internal auditing, exact computation, and formalization of primary-source definitions do not constitute external peer review. See [`RESULTS.md`](RESULTS.md) and each target's `AUDIT.md` for full statements, scope, novelty receipts, and caveats.
 
-## Summary of Results (1011 Verified)
+## Summary of Results (1017 Verified)
 
 | # | Target | Conjecture / Problem | Verdict | Independent Python Verifier | Lean 4 Formalization |
 |---|---|---|---|---|---|
@@ -1012,6 +1012,12 @@ This repository contains **1011 verified mathematical results** and their verifi
 | 1002 | [`guo-zeng-0909.0307-conj76`](targets/guo-zeng-0909.0307-conj76/PROOF.md) | [targets/guo-zeng-0909.0307-conj76/](targets/guo-zeng-0909.0307-conj76/) | **Proved** (`audited`) | — | — |
 | 1003 | [`agnarsson-0809.2236-edge-relabel-privileged`](targets/agnarsson-0809.2236-edge-relabel-privileged/PROOF.md) | [targets/agnarsson-0809.2236-edge-relabel-privileged/](targets/agnarsson-0809.2236-edge-relabel-privileged/) | **Proved** (`audited`) | — | — |
 | 1004 | [`thiery-0912.2619-forest-tree-incidence-rank`](targets/thiery-0912.2619-forest-tree-incidence-rank/PROOF.md) | [targets/thiery-0912.2619-forest-tree-incidence-rank/](targets/thiery-0912.2619-forest-tree-incidence-rank/) | **Proved** (`audited`) | — | — |
+| 1005 | [`werner-math0512131-logconcavity-d7`](targets/werner-math0512131-logconcavity-d7/PROOF.md) | [targets/werner-math0512131-logconcavity-d7/](targets/werner-math0512131-logconcavity-d7/) | **Proved** (`audited`) | — | — |
+| 1006 | [`brzozowski-0808.1928-subword-convex-witness`](targets/brzozowski-0808.1928-subword-convex-witness/PROOF.md) | [targets/brzozowski-0808.1928-subword-convex-witness/](targets/brzozowski-0808.1928-subword-convex-witness/) | **No (Negative)** (`audited`) | — | — |
+| 1007 | [`bg-1105.1325-canonical-tester-poly`](targets/bg-1105.1325-canonical-tester-poly/PROOF.md) | [targets/bg-1105.1325-canonical-tester-poly/](targets/bg-1105.1325-canonical-tester-poly/) | **Proved** (`audited`) | — | — |
+| 1008 | [`cjm-1405.5603-prefix-closed-binary-cat`](targets/cjm-1405.5603-prefix-closed-binary-cat/PROOF.md) | [targets/cjm-1405.5603-prefix-closed-binary-cat/](targets/cjm-1405.5603-prefix-closed-binary-cat/) | **Proved** (`audited`) | — | — |
+| 1009 | [`navarro-2000-s2g-edit-distance`](targets/navarro-2000-s2g-edit-distance/PROOF.md) | [targets/navarro-2000-s2g-edit-distance/](targets/navarro-2000-s2g-edit-distance/) | **Proved** (`audited`) | — | — |
+| 1010 | [`bs-1412.8363-circular-reset-poly`](targets/bs-1412.8363-circular-reset-poly/PROOF.md) | [targets/bs-1412.8363-circular-reset-poly/](targets/bs-1412.8363-circular-reset-poly/) | **Proved** (`audited`) | — | — |
 
 Full statements, proof summaries, novelty receipts, and caveats are recorded in [`RESULTS.md`](RESULTS.md) and each target's `TARGET.md` and `AUDIT.md`.
 
@@ -1019,7 +1025,7 @@ Full statements, proof summaries, novelty receipts, and caveats are recorded in 
 
 ### 1. Exact-Arithmetic Python Verifiers
 
-Every target directory includes both the finder's `verify.py` and an independent checker script under `notes/check-check-*.py` (407 of 1011 independent checkers require Python 3.10+ standard library only; the remaining 118 use `sympy` and/or `mpmath`).
+Every target directory includes both the finder's `verify.py` and an independent checker script under `notes/check-check-*.py` (407 of 1017 independent checkers require Python 3.10+ standard library only; the remaining 118 use `sympy` and/or `mpmath`).
 
 To run any single independent verifier:
 
@@ -1027,7 +1033,7 @@ To run any single independent verifier:
 python3 targets/<target-id>/notes/check-check-*.py
 ```
 
-To run all 1011 independent verifiers:
+To run all 1017 independent verifiers:
 
 ```bash
 for s in targets/*/notes/check-check-*.py; do
@@ -1160,7 +1166,7 @@ All 100 formalizations imported in [`lean/OpenMath.lean`](lean/OpenMath.lean) co
 │   ├── lean-toolchain
 │   ├── OpenMath.lean
 │   └── OpenMath/        # 100 verified Lean 4 modules
-└── targets/             # 1011 verified target directories
+└── targets/             # 1017 verified target directories
 ```
 
 Each target directory contains `TARGET.md`, `COUNTEREXAMPLE.md` or `PROOF.md`, `AUDIT.md`, `verify.py`, and `notes/` (independent checker script and report, audit helper/ruling notes where applicable, and Gate 2/3 novelty receipts).
