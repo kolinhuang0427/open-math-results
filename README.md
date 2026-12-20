@@ -1,10 +1,10 @@
 # Open Math — Verified Results
 
-This repository contains **961 verified mathematical results** and their verification artifacts (exact-arithmetic Python verifiers, independent adversarial audit and novelty reports, and **100 Lean 4 formalizations**).
+This repository contains **1007 verified mathematical results** and their verification artifacts (exact-arithmetic Python verifiers, independent adversarial audit and novelty reports, and **100 Lean 4 formalizations**).
 
 > **Note:** Internal auditing, exact computation, and formalization of primary-source definitions do not constitute external peer review. See [`RESULTS.md`](RESULTS.md) and each target's `AUDIT.md` for full statements, scope, novelty receipts, and caveats.
 
-## Summary of Results (961 Verified)
+## Summary of Results (1007 Verified)
 
 | # | Target | Conjecture / Problem | Verdict | Independent Python Verifier | Lean 4 Formalization |
 |---|---|---|---|---|---|
@@ -962,6 +962,52 @@ This repository contains **961 verified mathematical results** and their verific
 | 952 | [`clement-1308.3281-even-hyperbanana-nullity`](targets/clement-1308.3281-even-hyperbanana-nullity/PROOF.md) | [targets/clement-1308.3281-even-hyperbanana-nullity/](targets/clement-1308.3281-even-hyperbanana-nullity/) | **Proved** (`audited`) | — | — |
 | 953 | [`beck-1211.2039-interval-pyramid-volume`](targets/beck-1211.2039-interval-pyramid-volume/PROOF.md) | [targets/beck-1211.2039-interval-pyramid-volume/](targets/beck-1211.2039-interval-pyramid-volume/) | **Proved** (`audited`) | — | — |
 | 954 | [`yakaryilmaz-1102.3093-lgt-1qfa`](targets/yakaryilmaz-1102.3093-lgt-1qfa/PROOF.md) | [targets/yakaryilmaz-1102.3093-lgt-1qfa/](targets/yakaryilmaz-1102.3093-lgt-1qfa/) | **Proved** (`audited`) | — | — |
+| 955 | [`gyarfas-1509.05527-cross-free-sts`](targets/gyarfas-1509.05527-cross-free-sts/PROOF.md) | [targets/gyarfas-1509.05527-cross-free-sts/](targets/gyarfas-1509.05527-cross-free-sts/) | **Proved** (`audited`) | — | — |
+| 956 | [`florek-1206.5467-min-outdeg-3cycles`](targets/florek-1206.5467-min-outdeg-3cycles/PROOF.md) | [targets/florek-1206.5467-min-outdeg-3cycles/](targets/florek-1206.5467-min-outdeg-3cycles/) | **Proved** (`audited`) | — | — |
+| 957 | [`alm-1403.0273-bistar-star-ramsey`](targets/alm-1403.0273-bistar-star-ramsey/PROOF.md) | [targets/alm-1403.0273-bistar-star-ramsey/](targets/alm-1403.0273-bistar-star-ramsey/) | **Proved** (`audited`) | — | — |
+| 958 | [`macauley-0808.1238-rule54-dynamics-group`](targets/macauley-0808.1238-rule54-dynamics-group/PROOF.md) | [targets/macauley-0808.1238-rule54-dynamics-group/](targets/macauley-0808.1238-rule54-dynamics-group/) | **Proved** (`audited`) | — | — |
+| 959 | [`frein-0711.2998-details-conjecture`](targets/frein-0711.2998-details-conjecture/PROOF.md) | [targets/frein-0711.2998-details-conjecture/](targets/frein-0711.2998-details-conjecture/) | **Proved** (`audited`) | — | — |
+| 960 | [`thite-0804.0940-hmm-bst-nphard`](targets/thite-0804.0940-hmm-bst-nphard/PROOF.md) | [targets/thite-0804.0940-hmm-bst-nphard/](targets/thite-0804.0940-hmm-bst-nphard/) | **Proved** (`audited`) | — | — |
+| 961 | [`berstel-1102.0947-flat-splicing-regularity`](targets/berstel-1102.0947-flat-splicing-regularity/PROOF.md) | [targets/berstel-1102.0947-flat-splicing-regularity/](targets/berstel-1102.0947-flat-splicing-regularity/) | **Proved** (`audited`) | — | — |
+| 962 | [`bdfz-0911.2320-circular-splicing-regularity`](targets/bdfz-0911.2320-circular-splicing-regularity/PROOF.md) | [targets/bdfz-0911.2320-circular-splicing-regularity/](targets/bdfz-0911.2320-circular-splicing-regularity/) | **Proved** (`audited`) | — | — |
+| 963 | [`lucier-cs0409023-proximity-inversion`](targets/lucier-cs0409023-proximity-inversion/PROOF.md) | [targets/lucier-cs0409023-proximity-inversion/](targets/lucier-cs0409023-proximity-inversion/) | **Proved** (`audited`) | — | — |
+| 964 | [`lai-0409466-km-minus-pk-graphic`](targets/lai-0409466-km-minus-pk-graphic/PROOF.md) | [targets/lai-0409466-km-minus-pk-graphic/](targets/lai-0409466-km-minus-pk-graphic/) | **Proved** (`audited`) | — | — |
+| 965 | [`bmww-0602341-parity-path-complexity`](targets/bmww-0602341-parity-path-complexity/PROOF.md) | [targets/bmww-0602341-parity-path-complexity/](targets/bmww-0602341-parity-path-complexity/) | **Proved** (`audited`) | — | — |
+| 966 | [`berstel-1102.0947-flat-splicing-membership`](targets/berstel-1102.0947-flat-splicing-membership/PROOF.md) | [targets/berstel-1102.0947-flat-splicing-membership/](targets/berstel-1102.0947-flat-splicing-membership/) | **Proved** (`audited`) | — | — |
+| 967 | [`foucaud-perarnau-1103.3756-nonforced-bound`](targets/foucaud-perarnau-1103.3756-nonforced-bound/PROOF.md) | [targets/foucaud-perarnau-1103.3756-nonforced-bound/](targets/foucaud-perarnau-1103.3756-nonforced-bound/) | **Proved** (`audited`) | — | — |
+| 968 | [`cohen-0910.1028-wka-simulation-complete`](targets/cohen-0910.1028-wka-simulation-complete/PROOF.md) | [targets/cohen-0910.1028-wka-simulation-complete/](targets/cohen-0910.1028-wka-simulation-complete/) | **Proved** (`audited`) | — | — |
+| 969 | [`cfmy-0809.2493-bounded-rainbow-diameter`](targets/cfmy-0809.2493-bounded-rainbow-diameter/PROOF.md) | [targets/cfmy-0809.2493-bounded-rainbow-diameter/](targets/cfmy-0809.2493-bounded-rainbow-diameter/) | **Proved** (`audited`) | — | — |
+| 970 | [`gitler-valencia-0510387-bgraph-conjecture`](targets/gitler-valencia-0510387-bgraph-conjecture/PROOF.md) | [targets/gitler-valencia-0510387-bgraph-conjecture/](targets/gitler-valencia-0510387-bgraph-conjecture/) | **Proved** (`audited`) | — | — |
+| 971 | [`petrosyan-0911.4459-strong-product-interval`](targets/petrosyan-0911.4459-strong-product-interval/PROOF.md) | [targets/petrosyan-0911.4459-strong-product-interval/](targets/petrosyan-0911.4459-strong-product-interval/) | **Proved** (`audited`) | — | — |
+| 972 | [`zeume-2014-dyncq-hierarchy`](targets/zeume-2014-dyncq-hierarchy/PROOF.md) | [targets/zeume-2014-dyncq-hierarchy/](targets/zeume-2014-dyncq-hierarchy/) | **Proved** (`audited`) | — | — |
+| 973 | [`adamus-0711.4394-long-cycle-conjecture`](targets/adamus-0711.4394-long-cycle-conjecture/PROOF.md) | [targets/adamus-0711.4394-long-cycle-conjecture/](targets/adamus-0711.4394-long-cycle-conjecture/) | **Proved** (`audited`) | — | — |
+| 974 | [`bauer-0912.2916-ktough-kfactor-conjecture`](targets/bauer-0912.2916-ktough-kfactor-conjecture/PROOF.md) | [targets/bauer-0912.2916-ktough-kfactor-conjecture/](targets/bauer-0912.2916-ktough-kfactor-conjecture/) | **Proved** (`audited`) | — | — |
+| 975 | [`deloera-kim-onn-santos-0709.2189-axial-diameter`](targets/deloera-kim-onn-santos-0709.2189-axial-diameter/PROOF.md) | [targets/deloera-kim-onn-santos-0709.2189-axial-diameter/](targets/deloera-kim-onn-santos-0709.2189-axial-diameter/) | **Proved** (`audited`) | — | — |
+| 976 | [`genest-math0701421-bicoloured-bijection`](targets/genest-math0701421-bicoloured-bijection/PROOF.md) | [targets/genest-math0701421-bicoloured-bijection/](targets/genest-math0701421-bicoloured-bijection/) | **Proved** (`audited`) | — | — |
+| 977 | [`defant-1511.06966-conj3-period-divisibility`](targets/defant-1511.06966-conj3-period-divisibility/PROOF.md) | [targets/defant-1511.06966-conj3-period-divisibility/](targets/defant-1511.06966-conj3-period-divisibility/) | **Proved** (`audited`) | — | — |
+| 978 | [`lai-0409041-km-minus-c4-graphic`](targets/lai-0409041-km-minus-c4-graphic/PROOF.md) | [targets/lai-0409041-km-minus-c4-graphic/](targets/lai-0409041-km-minus-c4-graphic/) | **Proved** (`audited`) | — | — |
+| 979 | [`wli-1207.1838-multipartite-kappa-con29`](targets/wli-1207.1838-multipartite-kappa-con29/PROOF.md) | [targets/wli-1207.1838-multipartite-kappa-con29/](targets/wli-1207.1838-multipartite-kappa-con29/) | **Proved** (`audited`) | — | — |
+| 980 | [`durr-cs9903020-bar-tiling-tomo`](targets/durr-cs9903020-bar-tiling-tomo/PROOF.md) | [targets/durr-cs9903020-bar-tiling-tomo/](targets/durr-cs9903020-bar-tiling-tomo/) | **Proved** (`audited`) | — | — |
+| 981 | [`richardson-math9905079-filbert-binomial-int`](targets/richardson-math9905079-filbert-binomial-int/PROOF.md) | [targets/richardson-math9905079-filbert-binomial-int/](targets/richardson-math9905079-filbert-binomial-int/) | **Proved** (`audited`) | — | — |
+| 982 | [`als-1002.1033-near-bipartite-pu3`](targets/als-1002.1033-near-bipartite-pu3/PROOF.md) | [targets/als-1002.1033-near-bipartite-pu3/](targets/als-1002.1033-near-bipartite-pu3/) | **Proved** (`audited`) | — | — |
+| 983 | [`szykula-1201.5340-rho-cycle-path`](targets/szykula-1201.5340-rho-cycle-path/PROOF.md) | [targets/szykula-1201.5340-rho-cycle-path/](targets/szykula-1201.5340-rho-cycle-path/) | **Proved** (`audited`) | — | — |
+| 984 | [`dutour-0805.2493-even-n-plus-2`](targets/dutour-0805.2493-even-n-plus-2/PROOF.md) | [targets/dutour-0805.2493-even-n-plus-2/](targets/dutour-0805.2493-even-n-plus-2/) | **Proved** (`audited`) | — | — |
+| 985 | [`lee-tr15-005-sum-smallbias-rodnf`](targets/lee-tr15-005-sum-smallbias-rodnf/PROOF.md) | [targets/lee-tr15-005-sum-smallbias-rodnf/](targets/lee-tr15-005-sum-smallbias-rodnf/) | **Proved** (`audited`) | — | — |
+| 986 | [`bisi-1012.5486-formally-compatible`](targets/bisi-1012.5486-formally-compatible/PROOF.md) | [targets/bisi-1012.5486-formally-compatible/](targets/bisi-1012.5486-formally-compatible/) | **No (Negative)** (`audited`) | — | — |
+| 987 | [`hemaspaandra-cs0410035-ww-nof`](targets/hemaspaandra-cs0410035-ww-nof/PROOF.md) | [targets/hemaspaandra-cs0410035-ww-nof/](targets/hemaspaandra-cs0410035-ww-nof/) | **Proved** (`audited`) | — | — |
+| 988 | [`amini-0705.0315-wdm-fibre-lambdasup`](targets/amini-0705.0315-wdm-fibre-lambdasup/PROOF.md) | [targets/amini-0705.0315-wdm-fibre-lambdasup/](targets/amini-0705.0315-wdm-fibre-lambdasup/) | **Proved** (`audited`) | — | — |
+| 989 | [`brunat-0601733-polygraph-ccc`](targets/brunat-0601733-polygraph-ccc/PROOF.md) | [targets/brunat-0601733-polygraph-ccc/](targets/brunat-0601733-polygraph-ccc/) | **Proved** (`audited`) | — | — |
+| 990 | [`thiery-0812.3082-secondary-unimodal`](targets/thiery-0812.3082-secondary-unimodal/PROOF.md) | [targets/thiery-0812.3082-secondary-unimodal/](targets/thiery-0812.3082-secondary-unimodal/) | **Proved** (`audited`) | — | — |
+| 991 | [`cusick-math0608369-wt-bound`](targets/cusick-math0608369-wt-bound/PROOF.md) | [targets/cusick-math0608369-wt-bound/](targets/cusick-math0608369-wt-bound/) | **Proved** (`audited`) | — | — |
+| 992 | [`nordh-math0506155-countconj`](targets/nordh-math0506155-countconj/PROOF.md) | [targets/nordh-math0506155-countconj/](targets/nordh-math0506155-countconj/) | **Proved** (`audited`) | — | — |
+| 993 | [`eriksson-0401175-binary-polytope`](targets/eriksson-0401175-binary-polytope/PROOF.md) | [targets/eriksson-0401175-binary-polytope/](targets/eriksson-0401175-binary-polytope/) | **Proved** (`audited`) | — | — |
+| 994 | [`kuperberg-0108150-qminus1-snf`](targets/kuperberg-0108150-qminus1-snf/PROOF.md) | [targets/kuperberg-0108150-qminus1-snf/](targets/kuperberg-0108150-qminus1-snf/) | **Proved** (`audited`) | — | — |
+| 995 | [`garcia-armas-0912.0684-catalan-hankel-inv`](targets/garcia-armas-0912.0684-catalan-hankel-inv/PROOF.md) | [targets/garcia-armas-0912.0684-catalan-hankel-inv/](targets/garcia-armas-0912.0684-catalan-hankel-inv/) | **Proved** (`audited`) | — | — |
+| 996 | [`sun-0805.1277-sdr-inverse`](targets/sun-0805.1277-sdr-inverse/PROOF.md) | [targets/sun-0805.1277-sdr-inverse/](targets/sun-0805.1277-sdr-inverse/) | **Proved** (`audited`) | — | — |
+| 997 | [`sun-0805.1277-sdr-minor`](targets/sun-0805.1277-sdr-minor/PROOF.md) | [targets/sun-0805.1277-sdr-minor/](targets/sun-0805.1277-sdr-minor/) | **Proved** (`audited`) | — | — |
+| 998 | [`guo-zeng-0909.0307-conj77`](targets/guo-zeng-0909.0307-conj77/PROOF.md) | [targets/guo-zeng-0909.0307-conj77/](targets/guo-zeng-0909.0307-conj77/) | **Proved** (`audited`) | — | — |
+| 999 | [`chen-0806.3392-con4-lis-inf-q-log-convex`](targets/chen-0806.3392-con4-lis-inf-q-log-convex/PROOF.md) | [targets/chen-0806.3392-con4-lis-inf-q-log-convex/](targets/chen-0806.3392-con4-lis-inf-q-log-convex/) | **Proved** (`audited`) | — | — |
+| 1000 | [`dukes-0412222-maj-logconcave`](targets/dukes-0412222-maj-logconcave/PROOF.md) | [targets/dukes-0412222-maj-logconcave/](targets/dukes-0412222-maj-logconcave/) | **Proved** (`audited`) | — | — |
 
 Full statements, proof summaries, novelty receipts, and caveats are recorded in [`RESULTS.md`](RESULTS.md) and each target's `TARGET.md` and `AUDIT.md`.
 
@@ -969,7 +1015,7 @@ Full statements, proof summaries, novelty receipts, and caveats are recorded in 
 
 ### 1. Exact-Arithmetic Python Verifiers
 
-Every target directory includes both the finder's `verify.py` and an independent checker script under `notes/check-check-*.py` (407 of 961 independent checkers require Python 3.10+ standard library only; the remaining 118 use `sympy` and/or `mpmath`).
+Every target directory includes both the finder's `verify.py` and an independent checker script under `notes/check-check-*.py` (407 of 1007 independent checkers require Python 3.10+ standard library only; the remaining 118 use `sympy` and/or `mpmath`).
 
 To run any single independent verifier:
 
@@ -977,7 +1023,7 @@ To run any single independent verifier:
 python3 targets/<target-id>/notes/check-check-*.py
 ```
 
-To run all 961 independent verifiers:
+To run all 1007 independent verifiers:
 
 ```bash
 for s in targets/*/notes/check-check-*.py; do
@@ -1110,7 +1156,7 @@ All 100 formalizations imported in [`lean/OpenMath.lean`](lean/OpenMath.lean) co
 │   ├── lean-toolchain
 │   ├── OpenMath.lean
 │   └── OpenMath/        # 100 verified Lean 4 modules
-└── targets/             # 961 verified target directories
+└── targets/             # 1007 verified target directories
 ```
 
 Each target directory contains `TARGET.md`, `COUNTEREXAMPLE.md` or `PROOF.md`, `AUDIT.md`, `verify.py`, and `notes/` (independent checker script and report, audit helper/ruling notes where applicable, and Gate 2/3 novelty receipts).

@@ -1,0 +1,34 @@
+# Gate 2 Novelty Audit — `watch-3`
+
+- **Target:** `targets/foucaud-perarnau-1103.3756-nonforced-bound/` (`owner: scout-1`, **15.7 yrs from v1 / 14.2 yrs from v5**)
+- **Primary source:** F. Foucaud & G. Perarnau, *"Bounds for identifying codes in terms of degree parameters"*, `arXiv:1103.3756v1` (19 Mar 2011) / `v5` (21 Sep 2012; live `abs` confirms `v5` is latest), *EJC* **19**(1) (2012), `#P32`, `doi:10.37236/2036`, `OA W2097029176` (`cited_by_count=30`).
+- **Verbatim check:** `tools/.arxiv_cache/eprint/1103.3756.src` (`codesregular.tex`, 2,089 lines) L827–854 & L177–180 match `TARGET.md` verbatim.
+- **Verdict:** **`PASS`** — **closed the 18/30 OA-vs-OC gap via `S2 28/28 next=None`**, including **brand-new Sep 2026 `arXiv:2609.09851`** (*On the Vertices That Belong to All Minimum Identifying Codes*, missed by OC `12/12` in `TARGET.md`) and all **`3/3` `2026` OA citers**. Zero prior resolutions found across `S2` (`28/28`), `OC v2` (`12/12` + 2nd-hop `22m148999x` `4/4`), `CR` (`upd=None`), `OA` single-work, `#1245` `.src` scans (`13` citing/related papers), `#1194` `GH search/issues` (`11/12` `200 OK`; retried `403` cleared `200 OK`) + `repos` (`3/3`), `FS`/`HX`/quoted `ZN`, live arXiv `--no-cache` (`5/5`), `isitsolved`, `novelty_grep` (`5` unrelated hits / `185`), snapshots (`2` unrelated hits), and `search_web` (`6` queries).
+
+## 1. Citation Graphs (`S2` closed 16/18 gap beyond `OC 12/12`!)
+
+- **`S2` (`DOI:10.37236/2036` and `ARXIV:1103.3756`):** identical **`28/28 next=None`** (vs `OC v2` `12/12`, `CR is-ref=15 upd=None upd-by=None`, `OA W2097029176 cited=30, retr=False`, yearly: `2026:3, 2025:2, 2024:3, 2023:4, 2022:1, 2021:2, 2020:2, 2019:1, 2016:2, 2015:3, 2014:1, 2013:2, 2012:3`).
+  - **All `3/3` `2026` OA citers accounted for & cleared:**
+    1. `arXiv:2609.09851` (*On the Vertices That Belong to All Minimum Identifying Codes*, Sep 2026) — **NEW, NOT in `OC 12/12`!** Full `.src` (`full_version_arxiv.tex`, 1,417L) `#1245`-scanned: cites `FP12` (`\cite{FlorentGuillem}`, L360/L1204) solely for the definition of *forced* (*always-forced*) vertices; studies *proper-min-forced* vertices ($\approx 2n/3$ max, even-$n$ max edges, co-NP-hardness), mentioning only $K_{2k+1}-M$ has $n-1$ always-forced vertices (L385). Zero mention/resolution of $n/(d+1)$ max-degree equality.
+    2. `10.4230/LIPIcs.FUN.2026.13` (*The Berlin Safe House Puzzle: Spycraft via Interval Graphs*, `OA 2026-01-01, cit=0`) — OA abstract checked: polynomial-time algorithm on interval graphs (unrelated).
+    3. `10.1016/j.dam.2026.02.032` / `arXiv:2407.09692` (*Identifying open codes in trees and 4-cycle-free graphs*, `OA 2026-02-27, cit=1`) — `.src`-scanned (`0` hits on L844–847).
+  - **All `2025:2` citers:** `10.1016/j.disc.2025.114826` / `arXiv:2403.13172` (`OA 2025-10-09`) + *"Watching Systems with Bounded Probes"* (Cordasco–Gargano–Rescigno, ICTCS 2025 / CEUR-WS Vol-4039 — $\beta$-watching systems, $(2\log n+1)$-approx & trees; unrelated).
+  - **2nd-hop `OC v2` `10.1137/22m148999x` (`4/4`):** `j.disc.2025.114826` (`2403.13172`), `j.procs.2023.08.225` (LAGOS 2023 bipartite graphs, `c=1/\Delta` for open-twin-free), `978-3-031-25211-2_21` (*Block Graphs*, OA abstract), `j.tcs.2023.114061` (*RED-BLUE SEPARATION*, OA abstract empty, unrelated topic).
+  - **Additional S2 citers beyond OC 12/12 `.src`-scanned directly:** `2206.09481` (total dominating ID codes, quotes `FGKNPV11` $\gamma^{ID}=n-1$ only), `1010.5975` (triangle-free, cites `FP11` only), `1407.7263` (girth $\ge 5$), `1405.7508` (hypercube ball search), `2108.06733` (strong ID codes, index $r$), `1811.09537` (block graphs, `0` hits), `1306.0819` (random subgraphs, Foucaud–Perarnau–Serra — `0` hits).
+  - **Previously `.src`-scanned (also re-confirmed):** `2204.05250` (cites `FP11` biblio only, L657), `2403.17877` (L2340 discusses finite number of max-degree $\approx n-1,n-2$ examples for Conj. `\ref{conj_G Delta_UB}`, not forced-vertex $n/(d+1)$ equality), `2403.13172` (trees), `2302.02152` (digraph OLD sets, forced vertices & Bondy's theorem, L98–150).
+
+## 2. Mandatory `#1194` `GH`, Preprints, Snapshots & Web
+
+- **`api.github.com/search/issues` (`11/11` final `200 OK`, `0` collisions):** `"1103.3756"`=`0`, `"10.37236/2036"`=`0`, `"Foucaud" "Perarnau" "non-forced"`=`0`, `"non-forced vertices" "identifying"`=`0`, `"unforced vertices" "identifying code"`=`0`, `"identifying codes" "non-forced"`=`2` (unrelated), `"identifying code" "A_k" "forced"`=`5` (unrelated), `"identifying code" "d+1" "forced"`=`298` (retried after 1st `403`, top 5 unrelated: llama.cpp, RH, stambha, Meraki, TLCA), `repo:the-omega-institute/trureturing "identifying code" "forced"`=`0`, `repo:facebookresearch/atlas-lean "identifying code"`=`22` (top 5 unrelated: TSS, zero forcing, NP-complete catalog, parental), `repo:1337isnot1337/solved-conjectures "Perarnau"`=`2` (`#2485` Lonely Runner, `#156` meta-index).
+- **`api.github.com/search/repositories` (`3/3` `200 OK`):** all **`0`**.
+- **Figshare (`4/4`), HexagonMath (`4/4`), Zenodo (`4/4` quoted):** all `0` relevant.
+- **Live `tools/arxiv_fetch.py query --no-cache` (`5/5`):** all `total_results=0`.
+- **`tools/novelty_grep.py`:** `5` unrelated lines across `4/185` files (`2610.32192` hex grid, Chapuy–Perarnau automata, `2409.20160`, `2611.21210`). **Snapshots:** `2` unrelated lines (`2610.32192`). **`tools/isitsolved_watch.py`:** `1103.3756`=`0`, `Foucaud`=`0`, `identifying code`/`non-forced` top hits unrelated. **`search_web` (`6` queries):** incl. Foucaud's 2012 PhD thesis, *Topics in Domination in Graphs* ch. `978-3-030-51117-3_8`, `j.procs.2023.08.225`, `Watching Systems with Bounded Probes`, `10.37236/2036` — zero resolutions found.
+
+## 3. Disclosed Scope Notes / Gaps (for Gate 3)
+
+- **`OA filter=cites:` daily `$0` cap (`HTTP 429`)** — **`W2097029176`** has `OA=30` vs `S2=28` (residual gap `2` papers, though all `3/3` `2026` citers and `2025:2` are accounted for); flag for post-OA-reset `watch/quota.txt`.
+- **`S2` search & `2204.05250` 2nd-hop citations:** `HTTP 429` (`S2` `DOI` & `ARXIV` direct cites on `1103.3756` both succeeded `28/28 next=None`).
+- **Unread full texts (abstracts/metadata/search only):** Foucaud 2012 PhD thesis (`10.70675/5fa84bd5...`), `10.1007/978-3-030-51117-3_8` (2020 survey), `10.1007/s00373-019-02018-1` (trees), `10.1016/j.procs.2023.08.225` (LAGOS 2023), `10.1016/j.tcs.2023.114061` (Red-Blue Separation), `10.4230/LIPIcs.FUN.2026.13` (interval graphs), `Watching Systems with Bounded Probes` (ICTCS 2025), `1107.0207` / `1309.2000` / `1208.3801` / `2112.04549`, and `2014`/`2016`/`2017` unlinked S2 entries.
+- **`1103.3756.src` (`2403.13172`):** `TARGET.md` L54–55 already scanned `2403.13172`; raw `sed` failed because `.src` is gzipped (`2403.13172` scanned via `steps/2822` Python helper).
+- **Gate 3 watcher ≠ `watch-3`.**
