@@ -1,10 +1,10 @@
 # Open Math — Verified Results
 
-This repository contains **1035 verified mathematical results** and their verification artifacts (exact-arithmetic Python verifiers, independent adversarial audit and novelty reports, and **100 Lean 4 formalizations**).
+This repository contains **1038 verified mathematical results** and their verification artifacts (exact-arithmetic Python verifiers, independent adversarial audit and novelty reports, and **100 Lean 4 formalizations**).
 
 > **Note:** Internal auditing, exact computation, and formalization of primary-source definitions do not constitute external peer review. See [`RESULTS.md`](RESULTS.md) and each target's `AUDIT.md` for full statements, scope, novelty receipts, and caveats.
 
-## Summary of Results (1035 Verified)
+## Summary of Results (1038 Verified)
 
 | # | Target | Conjecture / Problem | Verdict | Independent Python Verifier | Lean 4 Formalization |
 |---|---|---|---|---|---|
@@ -1036,6 +1036,9 @@ This repository contains **1035 verified mathematical results** and their verifi
 | 1026 | [`beyersdorff-1310.7627-whd2ss`](targets/beyersdorff-1310.7627-whd2ss/PROOF.md) | [targets/beyersdorff-1310.7627-whd2ss/](targets/beyersdorff-1310.7627-whd2ss/) | **Proved** (`audited`) | — | — |
 | 1027 | [`piao-salomaa-1008.1657-wdta-horiz-tight`](targets/piao-salomaa-1008.1657-wdta-horiz-tight/PROOF.md) | [targets/piao-salomaa-1008.1657-wdta-horiz-tight/](targets/piao-salomaa-1008.1657-wdta-horiz-tight/) | **No (Negative)** (`audited`) | — | — |
 | 1028 | [`cicalese-1412.2559-veccon-r-eq-d`](targets/cicalese-1412.2559-veccon-r-eq-d/PROOF.md) | [targets/cicalese-1412.2559-veccon-r-eq-d/](targets/cicalese-1412.2559-veccon-r-eq-d/) | **Proved** (`audited`) | — | — |
+| 1029 | [`gwynne-1302.4421-sepsharp`](targets/gwynne-1302.4421-sepsharp/PROOF.md) | [targets/gwynne-1302.4421-sepsharp/](targets/gwynne-1302.4421-sepsharp/) | **Proved** (`audited`) | — | — |
+| 1030 | [`calude-1008.1667-minimal-desc-state-tie`](targets/calude-1008.1667-minimal-desc-state-tie/PROOF.md) | [targets/calude-1008.1667-minimal-desc-state-tie/](targets/calude-1008.1667-minimal-desc-state-tie/) | **Proved** (`audited`) | — | — |
+| 1031 | [`sankaran-1205.1358-esta2-los-tarski`](targets/sankaran-1205.1358-esta2-los-tarski/PROOF.md) | [targets/sankaran-1205.1358-esta2-los-tarski/](targets/sankaran-1205.1358-esta2-los-tarski/) | **Proved** (`audited`) | — | — |
 
 Full statements, proof summaries, novelty receipts, and caveats are recorded in [`RESULTS.md`](RESULTS.md) and each target's `TARGET.md` and `AUDIT.md`.
 
@@ -1043,7 +1046,7 @@ Full statements, proof summaries, novelty receipts, and caveats are recorded in 
 
 ### 1. Exact-Arithmetic Python Verifiers
 
-Every target directory includes both the finder's `verify.py` and an independent checker script under `notes/check-check-*.py` (407 of 1035 independent checkers require Python 3.10+ standard library only; the remaining 118 use `sympy` and/or `mpmath`).
+Every target directory includes both the finder's `verify.py` and an independent checker script under `notes/check-check-*.py` (407 of 1038 independent checkers require Python 3.10+ standard library only; the remaining 118 use `sympy` and/or `mpmath`).
 
 To run any single independent verifier:
 
@@ -1051,7 +1054,7 @@ To run any single independent verifier:
 python3 targets/<target-id>/notes/check-check-*.py
 ```
 
-To run all 1035 independent verifiers:
+To run all 1038 independent verifiers:
 
 ```bash
 for s in targets/*/notes/check-check-*.py; do
@@ -1184,7 +1187,7 @@ All 100 formalizations imported in [`lean/OpenMath.lean`](lean/OpenMath.lean) co
 │   ├── lean-toolchain
 │   ├── OpenMath.lean
 │   └── OpenMath/        # 100 verified Lean 4 modules
-└── targets/             # 1035 verified target directories
+└── targets/             # 1038 verified target directories
 ```
 
 Each target directory contains `TARGET.md`, `COUNTEREXAMPLE.md` or `PROOF.md`, `AUDIT.md`, `verify.py`, and `notes/` (independent checker script and report, audit helper/ruling notes where applicable, and Gate 2/3 novelty receipts).
