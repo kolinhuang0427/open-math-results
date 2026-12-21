@@ -1,10 +1,10 @@
 # Open Math — Verified Results
 
-This repository contains **1039 verified mathematical results** and their verification artifacts (exact-arithmetic Python verifiers, independent adversarial audit and novelty reports, and **100 Lean 4 formalizations**).
+This repository contains **1041 verified mathematical results** and their verification artifacts (exact-arithmetic Python verifiers, independent adversarial audit and novelty reports, and **100 Lean 4 formalizations**).
 
 > **Note:** Internal auditing, exact computation, and formalization of primary-source definitions do not constitute external peer review. See [`RESULTS.md`](RESULTS.md) and each target's `AUDIT.md` for full statements, scope, novelty receipts, and caveats.
 
-## Summary of Results (1039 Verified)
+## Summary of Results (1041 Verified)
 
 | # | Target | Conjecture / Problem | Verdict | Independent Python Verifier | Lean 4 Formalization |
 |---|---|---|---|---|---|
@@ -1040,6 +1040,8 @@ This repository contains **1039 verified mathematical results** and their verifi
 | 1030 | [`calude-1008.1667-minimal-desc-state-tie`](targets/calude-1008.1667-minimal-desc-state-tie/PROOF.md) | [targets/calude-1008.1667-minimal-desc-state-tie/](targets/calude-1008.1667-minimal-desc-state-tie/) | **Proved** (`audited`) | — | — |
 | 1031 | [`sankaran-1205.1358-esta2-los-tarski`](targets/sankaran-1205.1358-esta2-los-tarski/PROOF.md) | [targets/sankaran-1205.1358-esta2-los-tarski/](targets/sankaran-1205.1358-esta2-los-tarski/) | **Proved** (`audited`) | — | — |
 | 1032 | [`calude-1008.1667-power-state-drop`](targets/calude-1008.1667-power-state-drop/PROOF.md) | [targets/calude-1008.1667-power-state-drop/](targets/calude-1008.1667-power-state-drop/) | **False** (`audited`) | — | — |
+| 1033 | [`li-1312.6242-main-open-pc-q`](targets/li-1312.6242-main-open-pc-q/COUNTEREXAMPLE.md) | [targets/li-1312.6242-main-open-pc-q/](targets/li-1312.6242-main-open-pc-q/) | **False** (`audited`) | — | — |
+| 1034 | [`mueller-1108.0556-maximality`](targets/mueller-1108.0556-maximality/PROOF.md) | [targets/mueller-1108.0556-maximality/](targets/mueller-1108.0556-maximality/) | **Proved** (`audited`) | — | — |
 
 Full statements, proof summaries, novelty receipts, and caveats are recorded in [`RESULTS.md`](RESULTS.md) and each target's `TARGET.md` and `AUDIT.md`.
 
@@ -1047,7 +1049,7 @@ Full statements, proof summaries, novelty receipts, and caveats are recorded in 
 
 ### 1. Exact-Arithmetic Python Verifiers
 
-Every target directory includes both the finder's `verify.py` and an independent checker script under `notes/check-check-*.py` (407 of 1039 independent checkers require Python 3.10+ standard library only; the remaining 118 use `sympy` and/or `mpmath`).
+Every target directory includes both the finder's `verify.py` and an independent checker script under `notes/check-check-*.py` (407 of 1041 independent checkers require Python 3.10+ standard library only; the remaining 118 use `sympy` and/or `mpmath`).
 
 To run any single independent verifier:
 
@@ -1055,7 +1057,7 @@ To run any single independent verifier:
 python3 targets/<target-id>/notes/check-check-*.py
 ```
 
-To run all 1039 independent verifiers:
+To run all 1041 independent verifiers:
 
 ```bash
 for s in targets/*/notes/check-check-*.py; do
@@ -1188,7 +1190,7 @@ All 100 formalizations imported in [`lean/OpenMath.lean`](lean/OpenMath.lean) co
 │   ├── lean-toolchain
 │   ├── OpenMath.lean
 │   └── OpenMath/        # 100 verified Lean 4 modules
-└── targets/             # 1039 verified target directories
+└── targets/             # 1041 verified target directories
 ```
 
 Each target directory contains `TARGET.md`, `COUNTEREXAMPLE.md` or `PROOF.md`, `AUDIT.md`, `verify.py`, and `notes/` (independent checker script and report, audit helper/ruling notes where applicable, and Gate 2/3 novelty receipts).
