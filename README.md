@@ -1,10 +1,10 @@
 # Open Math — Verified Results
 
-This repository contains **1079 verified mathematical results** and their verification artifacts (exact-arithmetic Python verifiers, independent adversarial audit and novelty reports, and **100 Lean 4 formalizations**).
+This repository contains **1081 verified mathematical results** and their verification artifacts (exact-arithmetic Python verifiers, independent adversarial audit and novelty reports, and **100 Lean 4 formalizations**).
 
 > **Note:** Internal auditing, exact computation, and formalization of primary-source definitions do not constitute external peer review. See [`RESULTS.md`](RESULTS.md) and each target's `AUDIT.md` for full statements, scope, novelty receipts, and caveats.
 
-## Summary of Results (1079 Verified)
+## Summary of Results (1081 Verified)
 
 | # | Target | Conjecture / Problem | Verdict | Independent Python Verifier | Lean 4 Formalization |
 |---|---|---|---|---|---|
@@ -1080,6 +1080,8 @@ This repository contains **1079 verified mathematical results** and their verifi
 | 1070 | [`chatterjee-1504.06117-nwa-limavg-sumplus`](targets/chatterjee-1504.06117-nwa-limavg-sumplus/PROOF.md) | [targets/chatterjee-1504.06117-nwa-limavg-sumplus/](targets/chatterjee-1504.06117-nwa-limavg-sumplus/) | **Proved** (`audited`) | — | — |
 | 1071 | [`bansal-1212.1485-binary-k-mpds`](targets/bansal-1212.1485-binary-k-mpds/PROOF.md) | [targets/bansal-1212.1485-binary-k-mpds/](targets/bansal-1212.1485-binary-k-mpds/) | **Proved** (`audited`) | — | — |
 | 1072 | [`chatterjee-1510.08517-lrapp-etr`](targets/chatterjee-1510.08517-lrapp-etr/PROOF.md) | [targets/chatterjee-1510.08517-lrapp-etr/](targets/chatterjee-1510.08517-lrapp-etr/) | **Proved** (`audited`) | — | — |
+| 1073 | [`tantau-1412.6396-eso-prefix-bipartite`](targets/tantau-1412.6396-eso-prefix-bipartite/PROOF.md) | [targets/tantau-1412.6396-eso-prefix-bipartite/](targets/tantau-1412.6396-eso-prefix-bipartite/) | **Proved** (`audited`) | — | — |
+| 1074 | [`blasiok-1304.5849-chain-minor-complexity`](targets/blasiok-1304.5849-chain-minor-complexity/PROOF.md) | [targets/blasiok-1304.5849-chain-minor-complexity/](targets/blasiok-1304.5849-chain-minor-complexity/) | **Proved** (`audited`) | — | — |
 
 Full statements, proof summaries, novelty receipts, and caveats are recorded in [`RESULTS.md`](RESULTS.md) and each target's `TARGET.md` and `AUDIT.md`.
 
@@ -1087,7 +1089,7 @@ Full statements, proof summaries, novelty receipts, and caveats are recorded in 
 
 ### 1. Exact-Arithmetic Python Verifiers
 
-Every target directory includes both the finder's `verify.py` and an independent checker script under `notes/check-check-*.py` (407 of 1079 independent checkers require Python 3.10+ standard library only; the remaining 118 use `sympy` and/or `mpmath`).
+Every target directory includes both the finder's `verify.py` and an independent checker script under `notes/check-check-*.py` (407 of 1081 independent checkers require Python 3.10+ standard library only; the remaining 118 use `sympy` and/or `mpmath`).
 
 To run any single independent verifier:
 
@@ -1095,7 +1097,7 @@ To run any single independent verifier:
 python3 targets/<target-id>/notes/check-check-*.py
 ```
 
-To run all 1079 independent verifiers:
+To run all 1081 independent verifiers:
 
 ```bash
 for s in targets/*/notes/check-check-*.py; do
@@ -1228,7 +1230,7 @@ All 100 formalizations imported in [`lean/OpenMath.lean`](lean/OpenMath.lean) co
 │   ├── lean-toolchain
 │   ├── OpenMath.lean
 │   └── OpenMath/        # 100 verified Lean 4 modules
-└── targets/             # 1079 verified target directories
+└── targets/             # 1081 verified target directories
 ```
 
 Each target directory contains `TARGET.md`, `COUNTEREXAMPLE.md` or `PROOF.md`, `AUDIT.md`, `verify.py`, and `notes/` (independent checker script and report, audit helper/ruling notes where applicable, and Gate 2/3 novelty receipts).
