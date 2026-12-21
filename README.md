@@ -1,10 +1,10 @@
 # Open Math — Verified Results
 
-This repository contains **1084 verified mathematical results** and their verification artifacts (exact-arithmetic Python verifiers, independent adversarial audit and novelty reports, and **100 Lean 4 formalizations**).
+This repository contains **1088 verified mathematical results** and their verification artifacts (exact-arithmetic Python verifiers, independent adversarial audit and novelty reports, and **100 Lean 4 formalizations**).
 
 > **Note:** Internal auditing, exact computation, and formalization of primary-source definitions do not constitute external peer review. See [`RESULTS.md`](RESULTS.md) and each target's `AUDIT.md` for full statements, scope, novelty receipts, and caveats.
 
-## Summary of Results (1084 Verified)
+## Summary of Results (1088 Verified)
 
 | # | Target | Conjecture / Problem | Verdict | Independent Python Verifier | Lean 4 Formalization |
 |---|---|---|---|---|---|
@@ -1085,6 +1085,10 @@ This repository contains **1084 verified mathematical results** and their verifi
 | 1075 | [`dellamonica-1307.4479-prbatl-const-rm`](targets/dellamonica-1307.4479-prbatl-const-rm/PROOF.md) | [targets/dellamonica-1307.4479-prbatl-const-rm/](targets/dellamonica-1307.4479-prbatl-const-rm/) | **Proved** (`audited`) | — | — |
 | 1076 | [`doyen-fsttcs2014.121-locsync-subset-expspace`](targets/doyen-fsttcs2014.121-locsync-subset-expspace/PROOF.md) | [targets/doyen-fsttcs2014.121-locsync-subset-expspace/](targets/doyen-fsttcs2014.121-locsync-subset-expspace/) | **Proved** (`audited`) | — | — |
 | 1077 | [`vester-1409.5681-ocp-ctls-expspace`](targets/vester-1409.5681-ocp-ctls-expspace/PROOF.md) | [targets/vester-1409.5681-ocp-ctls-expspace/](targets/vester-1409.5681-ocp-ctls-expspace/) | **Proved** (`audited`) | — | — |
+| 1078 | [`bozzelli-1106.1239-pmc-ef-decidable`](targets/bozzelli-1106.1239-pmc-ef-decidable/PROOF.md) | [targets/bozzelli-1106.1239-pmc-ef-decidable/](targets/bozzelli-1106.1239-pmc-ef-decidable/) | **Proved** (`audited`) | — | — |
+| 1079 | [`chistikov-1510.05460-oca-pumping-constant`](targets/chistikov-1510.05460-oca-pumping-constant/PROOF.md) | [targets/chistikov-1510.05460-oca-pumping-constant/](targets/chistikov-1510.05460-oca-pumping-constant/) | **No (Negative)** (`audited`) | — | — |
+| 1080 | [`alur-2016-mdpao-decidability`](targets/alur-2016-mdpao-decidability/COUNTEREXAMPLE.md) | [targets/alur-2016-mdpao-decidability/](targets/alur-2016-mdpao-decidability/) | **False** (`audited`) | — | — |
+| 1081 | [`mayr-1307.4207-gcs-ef-complexity`](targets/mayr-1307.4207-gcs-ef-complexity/PROOF.md) | [targets/mayr-1307.4207-gcs-ef-complexity/](targets/mayr-1307.4207-gcs-ef-complexity/) | **Proved** (`audited`) | — | — |
 
 Full statements, proof summaries, novelty receipts, and caveats are recorded in [`RESULTS.md`](RESULTS.md) and each target's `TARGET.md` and `AUDIT.md`.
 
@@ -1092,7 +1096,7 @@ Full statements, proof summaries, novelty receipts, and caveats are recorded in 
 
 ### 1. Exact-Arithmetic Python Verifiers
 
-Every target directory includes both the finder's `verify.py` and an independent checker script under `notes/check-check-*.py` (407 of 1084 independent checkers require Python 3.10+ standard library only; the remaining 118 use `sympy` and/or `mpmath`).
+Every target directory includes both the finder's `verify.py` and an independent checker script under `notes/check-check-*.py` (407 of 1088 independent checkers require Python 3.10+ standard library only; the remaining 118 use `sympy` and/or `mpmath`).
 
 To run any single independent verifier:
 
@@ -1100,7 +1104,7 @@ To run any single independent verifier:
 python3 targets/<target-id>/notes/check-check-*.py
 ```
 
-To run all 1084 independent verifiers:
+To run all 1088 independent verifiers:
 
 ```bash
 for s in targets/*/notes/check-check-*.py; do
@@ -1233,7 +1237,7 @@ All 100 formalizations imported in [`lean/OpenMath.lean`](lean/OpenMath.lean) co
 │   ├── lean-toolchain
 │   ├── OpenMath.lean
 │   └── OpenMath/        # 100 verified Lean 4 modules
-└── targets/             # 1084 verified target directories
+└── targets/             # 1088 verified target directories
 ```
 
 Each target directory contains `TARGET.md`, `COUNTEREXAMPLE.md` or `PROOF.md`, `AUDIT.md`, `verify.py`, and `notes/` (independent checker script and report, audit helper/ruling notes where applicable, and Gate 2/3 novelty receipts).
