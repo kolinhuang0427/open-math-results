@@ -1,10 +1,10 @@
 # Open Math — Verified Results
 
-This repository contains **1072 verified mathematical results** and their verification artifacts (exact-arithmetic Python verifiers, independent adversarial audit and novelty reports, and **100 Lean 4 formalizations**).
+This repository contains **1075 verified mathematical results** and their verification artifacts (exact-arithmetic Python verifiers, independent adversarial audit and novelty reports, and **100 Lean 4 formalizations**).
 
 > **Note:** Internal auditing, exact computation, and formalization of primary-source definitions do not constitute external peer review. See [`RESULTS.md`](RESULTS.md) and each target's `AUDIT.md` for full statements, scope, novelty receipts, and caveats.
 
-## Summary of Results (1072 Verified)
+## Summary of Results (1075 Verified)
 
 | # | Target | Conjecture / Problem | Verdict | Independent Python Verifier | Lean 4 Formalization |
 |---|---|---|---|---|---|
@@ -1073,6 +1073,9 @@ This repository contains **1072 verified mathematical results** and their verifi
 | 1063 | [`schalekamp-1212.1754-split-setup-3m`](targets/schalekamp-1212.1754-split-setup-3m/PROOF.md) | [targets/schalekamp-1212.1754-split-setup-3m/](targets/schalekamp-1212.1754-split-setup-3m/) | **Proved** (`audited`) | — | — |
 | 1064 | [`ganty-1405.3069-flat-oct-np`](targets/ganty-1405.3069-flat-oct-np/PROOF.md) | [targets/ganty-1405.3069-flat-oct-np/](targets/ganty-1405.3069-flat-oct-np/) | **Proved** (`audited`) | — | — |
 | 1065 | [`wu-1402.6067-c2rrdpq-containment`](targets/wu-1402.6067-c2rrdpq-containment/PROOF.md) | [targets/wu-1402.6067-c2rrdpq-containment/](targets/wu-1402.6067-c2rrdpq-containment/) | **Proved** (`audited`) | — | — |
+| 1066 | [`blasius-1405.2300-kandinsky-branchwidth`](targets/blasius-1405.2300-kandinsky-branchwidth/PROOF.md) | [targets/blasius-1405.2300-kandinsky-branchwidth/](targets/blasius-1405.2300-kandinsky-branchwidth/) | **Proved** (`audited`) | — | — |
+| 1067 | [`emamjomeh-1503.00805-tssa-ph`](targets/emamjomeh-1503.00805-tssa-ph/PROOF.md) | [targets/emamjomeh-1503.00805-tssa-ph/](targets/emamjomeh-1503.00805-tssa-ph/) | **Proved** (`audited`) | — | — |
+| 1068 | [`huth-1307.4466-rabin-index-np`](targets/huth-1307.4466-rabin-index-np/PROOF.md) | [targets/huth-1307.4466-rabin-index-np/](targets/huth-1307.4466-rabin-index-np/) | **Proved** (`audited`) | — | — |
 
 Full statements, proof summaries, novelty receipts, and caveats are recorded in [`RESULTS.md`](RESULTS.md) and each target's `TARGET.md` and `AUDIT.md`.
 
@@ -1080,7 +1083,7 @@ Full statements, proof summaries, novelty receipts, and caveats are recorded in 
 
 ### 1. Exact-Arithmetic Python Verifiers
 
-Every target directory includes both the finder's `verify.py` and an independent checker script under `notes/check-check-*.py` (407 of 1072 independent checkers require Python 3.10+ standard library only; the remaining 118 use `sympy` and/or `mpmath`).
+Every target directory includes both the finder's `verify.py` and an independent checker script under `notes/check-check-*.py` (407 of 1075 independent checkers require Python 3.10+ standard library only; the remaining 118 use `sympy` and/or `mpmath`).
 
 To run any single independent verifier:
 
@@ -1088,7 +1091,7 @@ To run any single independent verifier:
 python3 targets/<target-id>/notes/check-check-*.py
 ```
 
-To run all 1072 independent verifiers:
+To run all 1075 independent verifiers:
 
 ```bash
 for s in targets/*/notes/check-check-*.py; do
@@ -1221,7 +1224,7 @@ All 100 formalizations imported in [`lean/OpenMath.lean`](lean/OpenMath.lean) co
 │   ├── lean-toolchain
 │   ├── OpenMath.lean
 │   └── OpenMath/        # 100 verified Lean 4 modules
-└── targets/             # 1072 verified target directories
+└── targets/             # 1075 verified target directories
 ```
 
 Each target directory contains `TARGET.md`, `COUNTEREXAMPLE.md` or `PROOF.md`, `AUDIT.md`, `verify.py`, and `notes/` (independent checker script and report, audit helper/ruling notes where applicable, and Gate 2/3 novelty receipts).
