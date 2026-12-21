@@ -1,10 +1,10 @@
 # Open Math — Verified Results
 
-This repository contains **1076 verified mathematical results** and their verification artifacts (exact-arithmetic Python verifiers, independent adversarial audit and novelty reports, and **100 Lean 4 formalizations**).
+This repository contains **1077 verified mathematical results** and their verification artifacts (exact-arithmetic Python verifiers, independent adversarial audit and novelty reports, and **100 Lean 4 formalizations**).
 
 > **Note:** Internal auditing, exact computation, and formalization of primary-source definitions do not constitute external peer review. See [`RESULTS.md`](RESULTS.md) and each target's `AUDIT.md` for full statements, scope, novelty receipts, and caveats.
 
-## Summary of Results (1076 Verified)
+## Summary of Results (1077 Verified)
 
 | # | Target | Conjecture / Problem | Verdict | Independent Python Verifier | Lean 4 Formalization |
 |---|---|---|---|---|---|
@@ -1077,6 +1077,7 @@ This repository contains **1076 verified mathematical results** and their verifi
 | 1067 | [`emamjomeh-1503.00805-tssa-ph`](targets/emamjomeh-1503.00805-tssa-ph/PROOF.md) | [targets/emamjomeh-1503.00805-tssa-ph/](targets/emamjomeh-1503.00805-tssa-ph/) | **Proved** (`audited`) | — | — |
 | 1068 | [`huth-1307.4466-rabin-index-np`](targets/huth-1307.4466-rabin-index-np/PROOF.md) | [targets/huth-1307.4466-rabin-index-np/](targets/huth-1307.4466-rabin-index-np/) | **Proved** (`audited`) | — | — |
 | 1069 | [`goller-0912.4117-ocp-ef-data-pnp`](targets/goller-0912.4117-ocp-ef-data-pnp/PROOF.md) | [targets/goller-0912.4117-ocp-ef-data-pnp/](targets/goller-0912.4117-ocp-ef-data-pnp/) | **Proved** (`audited`) | — | — |
+| 1070 | [`chatterjee-1504.06117-nwa-limavg-sumplus`](targets/chatterjee-1504.06117-nwa-limavg-sumplus/PROOF.md) | [targets/chatterjee-1504.06117-nwa-limavg-sumplus/](targets/chatterjee-1504.06117-nwa-limavg-sumplus/) | **Proved** (`audited`) | — | — |
 
 Full statements, proof summaries, novelty receipts, and caveats are recorded in [`RESULTS.md`](RESULTS.md) and each target's `TARGET.md` and `AUDIT.md`.
 
@@ -1084,7 +1085,7 @@ Full statements, proof summaries, novelty receipts, and caveats are recorded in 
 
 ### 1. Exact-Arithmetic Python Verifiers
 
-Every target directory includes both the finder's `verify.py` and an independent checker script under `notes/check-check-*.py` (407 of 1076 independent checkers require Python 3.10+ standard library only; the remaining 118 use `sympy` and/or `mpmath`).
+Every target directory includes both the finder's `verify.py` and an independent checker script under `notes/check-check-*.py` (407 of 1077 independent checkers require Python 3.10+ standard library only; the remaining 118 use `sympy` and/or `mpmath`).
 
 To run any single independent verifier:
 
@@ -1092,7 +1093,7 @@ To run any single independent verifier:
 python3 targets/<target-id>/notes/check-check-*.py
 ```
 
-To run all 1076 independent verifiers:
+To run all 1077 independent verifiers:
 
 ```bash
 for s in targets/*/notes/check-check-*.py; do
@@ -1225,7 +1226,7 @@ All 100 formalizations imported in [`lean/OpenMath.lean`](lean/OpenMath.lean) co
 │   ├── lean-toolchain
 │   ├── OpenMath.lean
 │   └── OpenMath/        # 100 verified Lean 4 modules
-└── targets/             # 1076 verified target directories
+└── targets/             # 1077 verified target directories
 ```
 
 Each target directory contains `TARGET.md`, `COUNTEREXAMPLE.md` or `PROOF.md`, `AUDIT.md`, `verify.py`, and `notes/` (independent checker script and report, audit helper/ruling notes where applicable, and Gate 2/3 novelty receipts).
