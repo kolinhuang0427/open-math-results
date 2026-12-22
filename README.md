@@ -1,10 +1,10 @@
 # Open Math — Verified Results
 
-This repository contains **1101 verified mathematical results** and their verification artifacts (exact-arithmetic Python verifiers, independent adversarial audit and novelty reports, and **100 Lean 4 formalizations**).
+This repository contains **1104 verified mathematical results** and their verification artifacts (exact-arithmetic Python verifiers, independent adversarial audit and novelty reports, and **100 Lean 4 formalizations**).
 
 > **Note:** Internal auditing, exact computation, and formalization of primary-source definitions do not constitute external peer review. See [`RESULTS.md`](RESULTS.md) and each target's `AUDIT.md` for full statements, scope, novelty receipts, and caveats.
 
-## Summary of Results (1101 Verified)
+## Summary of Results (1104 Verified)
 
 | # | Target | Conjecture / Problem | Verdict | Independent Python Verifier | Lean 4 Formalization |
 |---|---|---|---|---|---|
@@ -1102,6 +1102,9 @@ This repository contains **1101 verified mathematical results** and their verifi
 | 1092 | [`esparza-1703.05137-negot-ce-vweak-ac2`](targets/esparza-1703.05137-negot-ce-vweak-ac2/PROOF.md) | [targets/esparza-1703.05137-negot-ce-vweak-ac2/](targets/esparza-1703.05137-negot-ce-vweak-ac2/) | **Proved** (`audited`) | — | — |
 | 1093 | [`hella-1609.06951-val-minc`](targets/hella-1609.06951-val-minc/PROOF.md) | [targets/hella-1609.06951-val-minc/](targets/hella-1609.06951-val-minc/) | **Proved** (`audited`) | — | — |
 | 1094 | [`krishna-1311.3826-wsha-ctl`](targets/krishna-1311.3826-wsha-ctl/PROOF.md) | [targets/krishna-1311.3826-wsha-ctl/](targets/krishna-1311.3826-wsha-ctl/) | **Proved** (`audited`) | — | — |
+| 1095 | [`rudolph-1412.4485-gbts-recognizable`](targets/rudolph-1412.4485-gbts-recognizable/PROOF.md) | [targets/rudolph-1412.4485-gbts-recognizable/](targets/rudolph-1412.4485-gbts-recognizable/) | **Proved** (`audited`) | — | — |
+| 1096 | [`krebs-1505.01964-teamctl-ef-undef`](targets/krebs-1505.01964-teamctl-ef-undef/PROOF.md) | [targets/krebs-1505.01964-teamctl-ef-undef/](targets/krebs-1505.01964-teamctl-ef-undef/) | **Proved** (`audited`) | — | — |
+| 1097 | [`haddad-1104.0291-pi2-reach-expspace`](targets/haddad-1104.0291-pi2-reach-expspace/PROOF.md) | [targets/haddad-1104.0291-pi2-reach-expspace/](targets/haddad-1104.0291-pi2-reach-expspace/) | **Proved** (`audited`) | — | — |
 
 Full statements, proof summaries, novelty receipts, and caveats are recorded in [`RESULTS.md`](RESULTS.md) and each target's `TARGET.md` and `AUDIT.md`.
 
@@ -1109,7 +1112,7 @@ Full statements, proof summaries, novelty receipts, and caveats are recorded in 
 
 ### 1. Exact-Arithmetic Python Verifiers
 
-Every target directory includes both the finder's `verify.py` and an independent checker script under `notes/check-check-*.py` (407 of 1101 independent checkers require Python 3.10+ standard library only; the remaining 118 use `sympy` and/or `mpmath`).
+Every target directory includes both the finder's `verify.py` and an independent checker script under `notes/check-check-*.py` (407 of 1104 independent checkers require Python 3.10+ standard library only; the remaining 118 use `sympy` and/or `mpmath`).
 
 To run any single independent verifier:
 
@@ -1117,7 +1120,7 @@ To run any single independent verifier:
 python3 targets/<target-id>/notes/check-check-*.py
 ```
 
-To run all 1101 independent verifiers:
+To run all 1104 independent verifiers:
 
 ```bash
 for s in targets/*/notes/check-check-*.py; do
@@ -1250,7 +1253,7 @@ All 100 formalizations imported in [`lean/OpenMath.lean`](lean/OpenMath.lean) co
 │   ├── lean-toolchain
 │   ├── OpenMath.lean
 │   └── OpenMath/        # 100 verified Lean 4 modules
-└── targets/             # 1101 verified target directories
+└── targets/             # 1104 verified target directories
 ```
 
 Each target directory contains `TARGET.md`, `COUNTEREXAMPLE.md` or `PROOF.md`, `AUDIT.md`, `verify.py`, and `notes/` (independent checker script and report, audit helper/ruling notes where applicable, and Gate 2/3 novelty receipts).
