@@ -1,10 +1,10 @@
 # Open Math — Verified Results
 
-This repository contains **1108 verified mathematical results** and their verification artifacts (exact-arithmetic Python verifiers, independent adversarial audit and novelty reports, and **100 Lean 4 formalizations**).
+This repository contains **1110 verified mathematical results** and their verification artifacts (exact-arithmetic Python verifiers, independent adversarial audit and novelty reports, and **100 Lean 4 formalizations**).
 
 > **Note:** Internal auditing, exact computation, and formalization of primary-source definitions do not constitute external peer review. See [`RESULTS.md`](RESULTS.md) and each target's `AUDIT.md` for full statements, scope, novelty receipts, and caveats.
 
-## Summary of Results (1108 Verified)
+## Summary of Results (1110 Verified)
 
 | # | Target | Conjecture / Problem | Verdict | Independent Python Verifier | Lean 4 Formalization |
 |---|---|---|---|---|---|
@@ -1109,6 +1109,8 @@ This repository contains **1108 verified mathematical results** and their verifi
 | 1099 | [`pachl-cs0306121-rational-cfsm-deadlock`](targets/pachl-cs0306121-rational-cfsm-deadlock/PROOF.md) | [targets/pachl-cs0306121-rational-cfsm-deadlock/](targets/pachl-cs0306121-rational-cfsm-deadlock/) | **Proved** (`audited`) | — | — |
 | 1100 | [`haase-1501.06729-sp20-manyone`](targets/haase-1501.06729-sp20-manyone/PROOF.md) | [targets/haase-1501.06729-sp20-manyone/](targets/haase-1501.06729-sp20-manyone/) | **Proved** (`audited`) | — | — |
 | 1101 | [`fy79-contrajunctive-complexity`](targets/fy79-contrajunctive-complexity/PROOF.md) | [targets/fy79-contrajunctive-complexity/](targets/fy79-contrajunctive-complexity/) | **Proved** (`audited`) | — | — |
+| 1102 | [`lutz-cs0605064-rcc5-non-re`](targets/lutz-cs0605064-rcc5-non-re/PROOF.md) | [targets/lutz-cs0605064-rcc5-non-re/](targets/lutz-cs0605064-rcc5-non-re/) | **Proved** (`audited`) | — | — |
+| 1103 | [`grandi-cs0308029-alcn-comp-inv`](targets/grandi-cs0308029-alcn-comp-inv/PROOF.md) | [targets/grandi-cs0308029-alcn-comp-inv/](targets/grandi-cs0308029-alcn-comp-inv/) | **Proved** (`audited`) | — | — |
 
 Full statements, proof summaries, novelty receipts, and caveats are recorded in [`RESULTS.md`](RESULTS.md) and each target's `TARGET.md` and `AUDIT.md`.
 
@@ -1116,7 +1118,7 @@ Full statements, proof summaries, novelty receipts, and caveats are recorded in 
 
 ### 1. Exact-Arithmetic Python Verifiers
 
-Every target directory includes both the finder's `verify.py` and an independent checker script under `notes/check-check-*.py` (407 of 1108 independent checkers require Python 3.10+ standard library only; the remaining 118 use `sympy` and/or `mpmath`).
+Every target directory includes both the finder's `verify.py` and an independent checker script under `notes/check-check-*.py` (407 of 1110 independent checkers require Python 3.10+ standard library only; the remaining 118 use `sympy` and/or `mpmath`).
 
 To run any single independent verifier:
 
@@ -1124,7 +1126,7 @@ To run any single independent verifier:
 python3 targets/<target-id>/notes/check-check-*.py
 ```
 
-To run all 1108 independent verifiers:
+To run all 1110 independent verifiers:
 
 ```bash
 for s in targets/*/notes/check-check-*.py; do
@@ -1257,7 +1259,7 @@ All 100 formalizations imported in [`lean/OpenMath.lean`](lean/OpenMath.lean) co
 │   ├── lean-toolchain
 │   ├── OpenMath.lean
 │   └── OpenMath/        # 100 verified Lean 4 modules
-└── targets/             # 1108 verified target directories
+└── targets/             # 1110 verified target directories
 ```
 
 Each target directory contains `TARGET.md`, `COUNTEREXAMPLE.md` or `PROOF.md`, `AUDIT.md`, `verify.py`, and `notes/` (independent checker script and report, audit helper/ruling notes where applicable, and Gate 2/3 novelty receipts).
