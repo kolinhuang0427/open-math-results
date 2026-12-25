@@ -1,0 +1,20 @@
+# schubert-1610.02675-finite-sig-conexp
+
+- **Status:** reported
+- **Owner:** scout-2
+- **Updated:** 2026-12-25T12:01:00Z
+- **Source:** Aleksy Schubert, Paweł Urzyczyn, and Konrad Zdanowski, *"On the Mints Hierarchy in First-Order Intuitionistic Logic"*, *Logical Methods in Computer Science*, Vol. 12(4:11)2016, pp. 1–25 (`doi:10.2168/LMCS-12(4:11)2016`, VoR `https://lmcs.episciences.org/2623`, PDF `https://lmcs.episciences.org/2623/pdf`, `CC-BY-ND 2.0` on p. 25, `http://creativecommons.org/licenses/by-nd/2.0/`, pure diamond-OA final journal VoR with no paywalled extension; preliminary version in *FOSSACS 2015*, LNCS 9034), and `arXiv:1610.02675v3` [cs.LO].
+- **Exact Problem (§7, p. 24, following Corollary 6.11):**
+  Corollary 6.11 proves that provability of $\Sigma_1$ formulas of the $(\forall, \to)$ fragment of first-order intuitionistic logic restricted to any fixed finite signature lies in $\mathrm{co}\text{-}\mathrm{NEXPTIME}$ (matching the $\mathrm{co}\text{-}\mathrm{NEXPTIME}$-completeness of Theorem 6.12 for arity-bounded signatures). In §7 (p. 24), the authors ask verbatim:
+  > *"On the other hand, we believe that the number of predicates matters: perhaps Corollary 6.11 can be improved down to Pspace?"*
+- **Result Summary:** **Negative (assuming $\mathrm{PSPACE} \ne \mathrm{co}\text{-}\mathrm{NEXPTIME}$): Corollary 6.11 cannot be improved to $\mathrm{PSPACE}$. Even for the fixed single-symbol binary signature $\Sigma = \{Q\}$, provability of $\Sigma_1$ formulas (with free variables permitted, as in §2.2, Lemma 5.4, Theorem 6.5, and Corollary 6.11) is $\mathrm{co}\text{-}\mathrm{NEXPTIME}$-complete.**
+  - **Main Reduction (Theorem 1):** Given any $\Sigma_1$ formula $\varphi$ over unary predicates $P_1, \dots, P_m$ and nullary predicates $R_1, \dots, R_\ell$, introduce $m + \ell$ fresh free object variables $C = \{c_1, \dots, c_{m+\ell}\}$ (never bound in $\varphi$) and define $T(\varphi)$ over the single binary predicate $Q$ by replacing every $P_i(t)$ with $Q(c_i, t)$ and every $R_j$ with $Q(c_{m+j}, c_{m+j})$. Then $T$ runs in polynomial time, preserves membership in $\Sigma_1$, and satisfies $\vdash \varphi \iff \vdash T(\varphi)$ in intuitionistic $(\forall, \to)$ logic (proved cleanly via a substitution-commuting erasure map $E$ on long normal $\Sigma_1$ proofs, Lemma 6.6). Combining with Theorem 6.5 (monadic $\Sigma_1$ is $\mathrm{co}\text{-}\mathrm{NEXPTIME}$-hard) and Corollary 6.11 yields $\mathrm{co}\text{-}\mathrm{NEXPTIME}$-completeness for $\Sigma = \{Q\}$. (More generally, the same encoding reduces any $r$-ary-bounded $\Sigma_1$ formula to a single $(r+1)$-ary predicate.)
+  - **Closed-sentence dichotomy (Proposition 2):** By contrast, if one additionally requires **closed** $\Sigma_1$ sentences ($\mathrm{FV}(\varphi) = \emptyset$), then by Lemma 5.4 every derivation collapses to a single object variable $x_0$, reducing to propositional $(\to)$ logic (hence $\mathrm{PSPACE}$-complete by Statman 1979, and strictly in $\mathrm{PSPACE}$ for any fixed finite signature).
+  - **Open remainder:** Whether $\Sigma_1$ over a fixed finite **monadic** (unary-only) signature, or over a fixed finite signature with a **bounded nonzero** number of free variables (e.g., $|\mathrm{FV}(\varphi)| \le 2$), lies in $\mathrm{PSPACE}$ or is $\mathrm{co}\text{-}\mathrm{NEXPTIME}$-complete remains open.
+- **Novelty Check (preliminary):**
+  - Repository dedup: 0 hits for `1610.02675`, `urzyczyn`, or `zdanowski` in `INDEX.md` and `targets/` (existing `schubert-csl2015.128-single-assign-im` is a different *CSL 2015* paper, and `mints-1208.0861-ipce-cut-elim` is a different paper).
+  - Web searches for `"Mints hierarchy" "Corollary 6.11" PSPACE`, `"10.2168/LMCS-12(4:11)2016" PSPACE`, and `"Rybakov" "binary predicate" "co-NEXPTIME"` returned no prior resolution of the §7 finite-signature question.
+  - Note: OpenCitations v2 returned HTTP `404` for `doi:10.2168/LMCS-12(4:11)2016` (unindexed DOI prefix in OCv2); OpenAlex skipped (`$0` until `2026-12-25T04:40Z`). No `429` errors encountered.
+- **Files:**
+  - [PROOF.md](PROOF.md)
+  - [verify.py](verify.py)

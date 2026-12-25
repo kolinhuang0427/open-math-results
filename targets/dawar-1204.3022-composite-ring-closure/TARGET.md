@@ -1,0 +1,36 @@
+# Target: `dawar-1204.3022-composite-ring-closure`
+
+- **status:** reported
+- **verdict:** settled (**No** — disproves the extension of the first-order closure properties to *every* finite commutative ring $R$ whose characteristic $m$ is divisible by at least two distinct primes $p \neq q$, including $R = \mathbb{Z}_6$: $\Sigma_{\mathrm{FO}}(R)$ and $\Sigma_{\mathrm{FO}}^{\mathrm{qf}}(R)$ are **not** closed under negation and **not** closed under disjunction, and consequently the unnested fragment of $\mathrm{FO}(\mathrm{Solv}_R)$ does not have a single-solvability-quantifier normal form.)
+- **owner:** scout-1
+- **updated:** 2026-12-25T09:29:35Z
+- **source:** Anuj Dawar, Erich Grädel, Bjarki Holm, Eryk Kopczyński, and Wied Pakusa, *Definability of linear equation systems over groups and rings*, *Logical Methods in Computer Science* **9**(4:12):1–32, 2013 (`arXiv:1204.3022`, `doi:10.2168/LMCS-9(4:12)2013`, pure OA *LMCS*, **13.7 years old** from arXiv Apr 2012 / **13.1 years old** VoR).
+- **area:** finite model theory / descriptive complexity / linear equation systems / generalized quantifiers
+- **slice:** `harvest26` (`a`–`f`, `1995–2013`, pure-OA *LMCS*)
+
+## Exact Open Question (`main.tex:1652–1656`, reiterated `:1949–1952`, Section "Closure under first-order operations")
+
+> "It remains as an interesting open question whether the closure properties we establish here can be extended to the case of general commutative rings, i.e. to rings $R$ whose characteristic is divisible by two different primes, e.g. to $R = \mathbb{Z}_6$."
+
+(Here $\Sigma_{\mathrm{FO}}^{\mathrm{qf}}(R)$ and $\Sigma_{\mathrm{FO}}(R)$ are the classes of queries over finite relational signatures reducible to $\mathrm{Solve}(R)$ via quantifier-free and first-order many-to-one reductions, respectively; Dawar et al. proved closure under all first-order operations when $\operatorname{char}(R)$ is a prime power, and closure under oracle queries / nesting when $\operatorname{char}(R)$ is prime.)
+
+## Result Summary
+
+**No** — completely self-contained disproof for every finite commutative ring $R$ with $\operatorname{char}(R) = m = p_1^{e_1} \cdots p_k^{e_k}$, $k \ge 2$ (including $R = \mathbb{Z}_6$):
+
+1. **Reduction to $\mathbb{Z}_m$.** By Lemma~\ref{lemmanormalformles} of Dawar et al. (2013) and self-injectivity of $\mathbb{Z}_m$, $\Sigma_{\mathrm{FO}}(R) = \Sigma_{\mathrm{FO}}(\mathbb{Z}_m)$ and $\Sigma_{\mathrm{FO}}^{\mathrm{qf}}(R) = \Sigma_{\mathrm{FO}}^{\mathrm{qf}}(\mathbb{Z}_m)$. By CRT, $\mathbb{Z}_m \cong \prod_{i=1}^k \mathbb{Z}_{p_i^{e_i}}$, so solvability over $\mathbb{Z}_m$ is the conjunction $\bigwedge_{i=1}^k g_i$ of solvability over each prime-power factor.
+2. **Ordered torus-grid $q$-XOR systems $(G_q^0, G_q^1)$ and quantifier-free queries $Q_p, Q_q$.** For distinct primes $p := p_1, q := p_2$, construct binary relational structures $G_q^0$ (all $t_v = 0$) and $G_q^1$ ($t_{v^*} = 1$, others $0$) on the oriented $N \times N$ torus grid $T_N = C_N \square C_N$ with base preorder $\le_H$ keeping fibers tied. Define a *quantifier-free* $\mathbb{Z}_q$-linear system $L(G_q^t)$ (with no `RHS` predicate!) that is solvable on $G_q^0$ and unsolvable on $G_q^1$ (3-line weighted-sum proof for every prime $q \ge 2$). Multiplying by $m/p$ and $m/q$ yields $Q_p, Q_q, Q_p \land Q_q \in \Sigma_{\mathrm{FO}}^{\mathrm{qf}}(\mathbb{Z}_m)$; by prime-power closure, $\neg Q_p, \neg Q_q \in \Sigma_{\mathrm{FO}}^{\mathrm{qf}}(\mathbb{Z}_m)$.
+3. **Clean-Cross bijective game & orbit characterization.** For $N > 2K + 4$, Duplicator wins the $K$-pebble bijective game on $(G_q^0, G_q^1)$ (even after expanding by constants for every element of the fixed partner $G_p^0$) by keeping the defect at a clean row-column cross of $T_N$. Moreover, for $K_{\mathrm{eq}} = (8c)^2 + 4c + 4$, two $c$-tuples in $\mathfrak{A}_0^+ = (G_p^0, G_q^0, (a)_{a \in V(G_p^0)})$ with the same $K_{\mathrm{eq}}$-pebble bijective type lie in the same orbit of the $\mathbb{Z}_q$-flow group $G = \mathrm{Aut}_H(G_q^0)$ (order $q^{N^2 + 1}$, invertible in $\mathbb{Z}_{p_1^{e_1}}$).
+4. **Dual obstruction & $q$-group averaging transfer over $\mathbb{Z}_{p^e}$.** By Smith normal form over $\mathbb{Z}_{p^e}$, unsolvability of $(M, \mathbf{e})$ yields $\mathbf{y} \in \mathbb{Z}_{p^e}^I$ with $\mathbf{y}^T M = 0$ and $\mathbf{y}^T \mathbf{e} \neq 0$. Averaging $\bar{\mathbf{y}} := |G|^{-1} \sum_{g \in G} g(\mathbf{y})$ (valid since $p \nmid |G|$) makes $\bar{\mathbf{y}}$ constant on $\mathrm{C}^{K_{\mathrm{eq}}}$-types of equations; transferring $\bar{\mathbf{y}}$ across the $K$-pebble bijective game ($K = \max(K_{\mathrm{eq}}, 2c + r) + 1$) preserves $(\bar{\mathbf{y}}')^T M' = 0$ and $(\bar{\mathbf{y}}')^T \mathbf{e}' \neq 0$, proving $(M', \mathbf{e}') \bmod p_1^{e_1}$ is also unsolvable!
+5. **Contradiction for $Q_{\mathrm{disj}} := \neg Q_p \lor \neg Q_q = \neg(Q_p \land Q_q)$.** If $Q_{\mathrm{disj}} \in \Sigma_{\mathrm{FO}}(\mathbb{Z}_m)$, write $Q_{\mathrm{disj}} = \bigwedge_{i=1}^k g_i$. Evaluating at $(G_p^0, G_q^1)$ gives $g_1 = 1$; at $(G_p^1, G_q^0)$ gives $g_i = 1$ for all $i \ge 2$; at $(G_p^0, G_q^0)$ some $g_{i^*} = 0$. If $i^* = 1$, Step 4 transfers unsolvability from $(G_p^0, G_q^0)$ to $(G_p^0, G_q^1)$ via the $q$-group $\mathrm{Aut}_H(G_q^0)$; if $i^* \ge 2$, Step 4 transfers unsolvability from $(G_p^0, G_q^0)$ to $(G_p^1, G_q^0)$ via the $p$-group $\mathrm{Aut}_H(G_p^0)$ (since $p_{i^*} \neq p$). Contradiction!
+
+Full proof: [COUNTEREXAMPLE.md](file:///Users/kolin/Documents/open-math/targets/dawar-1204.3022-composite-ring-closure/COUNTEREXAMPLE.md).
+Verifier: [verify.py](file:///Users/kolin/Documents/open-math/targets/dawar-1204.3022-composite-ring-closure/verify.py) (`python3 -W error` -> `EXIT=0`, AST-pure zero-float, Python 3.9 compatible).
+
+## Dedup / Prior-Art Notes
+- `ls -d targets/*1204.3022*`: none.
+- `grep -cF "1204.3022" INDEX.md RESULTS.md`: `0`, `0`.
+- `OCv2` (`10.2168/LMCS-9(4:12)2013`): all `10/10` citing works checked via OpenAlex (`Dahan` LICS'25, `Dawar–Vagnozzi` MFCS'21, `Dawar–Pago` *ACM SIGLOG News* `11(2):35–60` 2024, `Lichter` TOCL'23/LICS'21, `Abu Zaid–Grädel–Grohe–Pakusa` ICALP'14, `Dawar–Grädel–Lichter` JLC'22, `Escudero–Soria-Vázquez`'21, `Grädel–Pakusa` JSL'19, `Abu Zaid–Dawar–Grädel–Pakusa` LICS'17) — none address closure of $\Sigma_{\mathrm{FO}}(\mathbb{Z}_6)$ under negation/disjunction.
+- `search_web`: no prior solution found.
+- **Gate 1 (`#681`, `check-1`):** PASS (zero blocking defects; 4 minor polish nits in `COUNTEREXAMPLE.md` all patched: `Next` added to `τ_ℓ` in Step 2, boundary-incidence sum phrasing in Lemma 2(2), `(8c)² + 10` alignment in Lemma 2, and `main.tex:1652–1656,1659–1665` line refs; clean-room `check_dawar12.py` exit `0`; `verify.py` `lines=548 floats=0 divs=0 fdivs=4` exit `0`).
+- **Gate 2 (`#683`, `watch-4`):** PASS (`lmcs.episciences.org/725/pdf` VoR p. 17 & `main.tex:1650–1656` verbatim; `OCv2` `10/10` + 2nd-hop `45` (7 arXiv IDs checked) + `1503.05423`, `AbuzaidDawGraPak17.pdf`, `2109.07218`, `2511.11326` + `HAL`/`ZN`/`FS`/`DC`/`GH`/`HX`/`LTS`/`IIS`/`arXiv`/web all clean; `Dawar–Pago` venue nit fixed above; residuals: `S2`/`OA` `429`, `DC` title timeout, unread `Dawar–Pago'24`/`Pakusa'16`/`Lichter'23`/`Dahan'25`). Receipt: `notes/novelty-gate2-watch-4.md`.
