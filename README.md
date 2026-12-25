@@ -1,10 +1,10 @@
 # Open Math — Verified Results
 
-This repository contains **1296 verified mathematical results** and their verification artifacts (exact-arithmetic Python verifiers, independent adversarial audit and novelty reports, and **100 Lean 4 formalizations**).
+This repository contains **1301 verified mathematical results** and their verification artifacts (exact-arithmetic Python verifiers, independent adversarial audit and novelty reports, and **100 Lean 4 formalizations**).
 
 > **Note:** Internal auditing, exact computation, and formalization of primary-source definitions do not constitute external peer review. See [`RESULTS.md`](RESULTS.md) and each target's `AUDIT.md` for full statements, scope, novelty receipts, and caveats.
 
-## Summary of Results (1296 Verified)
+## Summary of Results (1301 Verified)
 
 | # | Target | Conjecture / Problem | Verdict | Independent Python Verifier | Lean 4 Formalization |
 |---|---|---|---|---|---|
@@ -1297,6 +1297,11 @@ This repository contains **1296 verified mathematical results** and their verifi
 | 1287 | [`clark-ejc1536-gamma-15-6`](targets/clark-ejc1536-gamma-15-6/PROOF.md) | [targets/clark-ejc1536-gamma-15-6/](targets/clark-ejc1536-gamma-15-6/) | **Proved** (`audited`) | — | — |
 | 1288 | [`cabello-ejc536-dbea-diam-k`](targets/cabello-ejc536-dbea-diam-k/PROOF.md) | [targets/cabello-ejc536-dbea-diam-k/](targets/cabello-ejc536-dbea-diam-k/) | **Proved** (`audited`) | — | — |
 | 1289 | [`bouchet-ejc1492-linear-tight-2matroid`](targets/bouchet-ejc1492-linear-tight-2matroid/PROOF.md) | [targets/bouchet-ejc1492-linear-tight-2matroid/](targets/bouchet-ejc1492-linear-tight-2matroid/) | **Proved** (`audited`) | — | — |
+| 1290 | [`becker-1708.06459-conj1`](targets/becker-1708.06459-conj1/PROOF.md) | [targets/becker-1708.06459-conj1/](targets/becker-1708.06459-conj1/) | **Proved** (`audited`) | — | — |
+| 1291 | [`gerbner-ejc7073-prop16-trace-monotone`](targets/gerbner-ejc7073-prop16-trace-monotone/COUNTEREXAMPLE.md) | [targets/gerbner-ejc7073-prop16-trace-monotone/](targets/gerbner-ejc7073-prop16-trace-monotone/) | **False** (`audited`) | — | — |
+| 1292 | [`scobee-ejc1455-3conn-dyadic-order`](targets/scobee-ejc1455-3conn-dyadic-order/COUNTEREXAMPLE.md) | [targets/scobee-ejc1455-3conn-dyadic-order/](targets/scobee-ejc1455-3conn-dyadic-order/) | **False** (`audited`) | — | — |
+| 1293 | [`kushik-1504.02444-shortest-homing-mem`](targets/kushik-1504.02444-shortest-homing-mem/COUNTEREXAMPLE.md) | [targets/kushik-1504.02444-shortest-homing-mem/](targets/kushik-1504.02444-shortest-homing-mem/) | **False** (`audited`) | — | — |
+| 1294 | [`van-bussel-ejc1621-vrg-not-graceful`](targets/van-bussel-ejc1621-vrg-not-graceful/COUNTEREXAMPLE.md) | [targets/van-bussel-ejc1621-vrg-not-graceful/](targets/van-bussel-ejc1621-vrg-not-graceful/) | **False** (`audited`) | — | — |
 
 Full statements, proof summaries, novelty receipts, and caveats are recorded in [`RESULTS.md`](RESULTS.md) and each target's `TARGET.md` and `AUDIT.md`.
 
@@ -1304,7 +1309,7 @@ Full statements, proof summaries, novelty receipts, and caveats are recorded in 
 
 ### 1. Exact-Arithmetic Python Verifiers
 
-Every target directory includes both the finder's `verify.py` and an independent checker script under `notes/check-check-*.py` (407 of 1296 independent checkers require Python 3.10+ standard library only; the remaining 118 use `sympy` and/or `mpmath`).
+Every target directory includes both the finder's `verify.py` and an independent checker script under `notes/check-check-*.py` (407 of 1301 independent checkers require Python 3.10+ standard library only; the remaining 118 use `sympy` and/or `mpmath`).
 
 To run any single independent verifier:
 
@@ -1312,7 +1317,7 @@ To run any single independent verifier:
 python3 targets/<target-id>/notes/check-check-*.py
 ```
 
-To run all 1296 independent verifiers:
+To run all 1301 independent verifiers:
 
 ```bash
 for s in targets/*/notes/check-check-*.py; do
@@ -1445,7 +1450,7 @@ All 100 formalizations imported in [`lean/OpenMath.lean`](lean/OpenMath.lean) co
 │   ├── lean-toolchain
 │   ├── OpenMath.lean
 │   └── OpenMath/        # 100 verified Lean 4 modules
-└── targets/             # 1296 verified target directories
+└── targets/             # 1301 verified target directories
 ```
 
 Each target directory contains `TARGET.md`, `COUNTEREXAMPLE.md` or `PROOF.md`, `AUDIT.md`, `verify.py`, and `notes/` (independent checker script and report, audit helper/ruling notes where applicable, and Gate 2/3 novelty receipts).
