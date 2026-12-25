@@ -1,10 +1,10 @@
 # Open Math — Verified Results
 
-This repository contains **1301 verified mathematical results** and their verification artifacts (exact-arithmetic Python verifiers, independent adversarial audit and novelty reports, and **100 Lean 4 formalizations**).
+This repository contains **1306 verified mathematical results** and their verification artifacts (exact-arithmetic Python verifiers, independent adversarial audit and novelty reports, and **100 Lean 4 formalizations**).
 
 > **Note:** Internal auditing, exact computation, and formalization of primary-source definitions do not constitute external peer review. See [`RESULTS.md`](RESULTS.md) and each target's `AUDIT.md` for full statements, scope, novelty receipts, and caveats.
 
-## Summary of Results (1301 Verified)
+## Summary of Results (1306 Verified)
 
 | # | Target | Conjecture / Problem | Verdict | Independent Python Verifier | Lean 4 Formalization |
 |---|---|---|---|---|---|
@@ -1302,6 +1302,11 @@ This repository contains **1301 verified mathematical results** and their verifi
 | 1292 | [`scobee-ejc1455-3conn-dyadic-order`](targets/scobee-ejc1455-3conn-dyadic-order/COUNTEREXAMPLE.md) | [targets/scobee-ejc1455-3conn-dyadic-order/](targets/scobee-ejc1455-3conn-dyadic-order/) | **False** (`audited`) | — | — |
 | 1293 | [`kushik-1504.02444-shortest-homing-mem`](targets/kushik-1504.02444-shortest-homing-mem/COUNTEREXAMPLE.md) | [targets/kushik-1504.02444-shortest-homing-mem/](targets/kushik-1504.02444-shortest-homing-mem/) | **False** (`audited`) | — | — |
 | 1294 | [`van-bussel-ejc1621-vrg-not-graceful`](targets/van-bussel-ejc1621-vrg-not-graceful/COUNTEREXAMPLE.md) | [targets/van-bussel-ejc1621-vrg-not-graceful/](targets/van-bussel-ejc1621-vrg-not-graceful/) | **False** (`audited`) | — | — |
+| 1295 | [`karhumaki-dmtcs517-prim-not-min-tiler`](targets/karhumaki-dmtcs517-prim-not-min-tiler/COUNTEREXAMPLE.md) | [targets/karhumaki-dmtcs517-prim-not-min-tiler/](targets/karhumaki-dmtcs517-prim-not-min-tiler/) | **False** (`audited`) | — | — |
+| 1296 | [`fernandez-duque-lmcs4702-q12-4-itl-inclusions`](targets/fernandez-duque-lmcs4702-q12-4-itl-inclusions/PROOF.md) | [targets/fernandez-duque-lmcs4702-q12-4-itl-inclusions/](targets/fernandez-duque-lmcs4702-q12-4-itl-inclusions/) | **Proved** (`audited`) | — | — |
+| 1297 | [`deligkas-mfcs2018.44-dminor-no-wqo`](targets/deligkas-mfcs2018.44-dminor-no-wqo/COUNTEREXAMPLE.md) | [targets/deligkas-mfcs2018.44-dminor-no-wqo/](targets/deligkas-mfcs2018.44-dminor-no-wqo/) | **False** (`audited`) | — | — |
+| 1298 | [`pachter-ejc1314-conj5-holey-stepdiag`](targets/pachter-ejc1314-conj5-holey-stepdiag/COUNTEREXAMPLE.md) | [targets/pachter-ejc1314-conj5-holey-stepdiag/](targets/pachter-ejc1314-conj5-holey-stepdiag/) | **False** (`audited`) | — | — |
+| 1299 | [`luccio-fun2016.23-tree-fermat`](targets/luccio-fun2016.23-tree-fermat/PROOF.md) | [targets/luccio-fun2016.23-tree-fermat/](targets/luccio-fun2016.23-tree-fermat/) | **No (Negative)** (`audited`) | — | — |
 
 Full statements, proof summaries, novelty receipts, and caveats are recorded in [`RESULTS.md`](RESULTS.md) and each target's `TARGET.md` and `AUDIT.md`.
 
@@ -1309,7 +1314,7 @@ Full statements, proof summaries, novelty receipts, and caveats are recorded in 
 
 ### 1. Exact-Arithmetic Python Verifiers
 
-Every target directory includes both the finder's `verify.py` and an independent checker script under `notes/check-check-*.py` (407 of 1301 independent checkers require Python 3.10+ standard library only; the remaining 118 use `sympy` and/or `mpmath`).
+Every target directory includes both the finder's `verify.py` and an independent checker script under `notes/check-check-*.py` (407 of 1306 independent checkers require Python 3.10+ standard library only; the remaining 118 use `sympy` and/or `mpmath`).
 
 To run any single independent verifier:
 
@@ -1317,7 +1322,7 @@ To run any single independent verifier:
 python3 targets/<target-id>/notes/check-check-*.py
 ```
 
-To run all 1301 independent verifiers:
+To run all 1306 independent verifiers:
 
 ```bash
 for s in targets/*/notes/check-check-*.py; do
@@ -1450,7 +1455,7 @@ All 100 formalizations imported in [`lean/OpenMath.lean`](lean/OpenMath.lean) co
 │   ├── lean-toolchain
 │   ├── OpenMath.lean
 │   └── OpenMath/        # 100 verified Lean 4 modules
-└── targets/             # 1301 verified target directories
+└── targets/             # 1306 verified target directories
 ```
 
 Each target directory contains `TARGET.md`, `COUNTEREXAMPLE.md` or `PROOF.md`, `AUDIT.md`, `verify.py`, and `notes/` (independent checker script and report, audit helper/ruling notes where applicable, and Gate 2/3 novelty receipts).
