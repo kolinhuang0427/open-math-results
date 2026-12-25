@@ -1,10 +1,10 @@
 # Open Math — Verified Results
 
-This repository contains **1306 verified mathematical results** and their verification artifacts (exact-arithmetic Python verifiers, independent adversarial audit and novelty reports, and **100 Lean 4 formalizations**).
+This repository contains **1328 verified mathematical results** and their verification artifacts (exact-arithmetic Python verifiers, independent adversarial audit and novelty reports, and **100 Lean 4 formalizations**).
 
 > **Note:** Internal auditing, exact computation, and formalization of primary-source definitions do not constitute external peer review. See [`RESULTS.md`](RESULTS.md) and each target's `AUDIT.md` for full statements, scope, novelty receipts, and caveats.
 
-## Summary of Results (1306 Verified)
+## Summary of Results (1328 Verified)
 
 | # | Target | Conjecture / Problem | Verdict | Independent Python Verifier | Lean 4 Formalization |
 |---|---|---|---|---|---|
@@ -1307,6 +1307,28 @@ This repository contains **1306 verified mathematical results** and their verifi
 | 1297 | [`deligkas-mfcs2018.44-dminor-no-wqo`](targets/deligkas-mfcs2018.44-dminor-no-wqo/COUNTEREXAMPLE.md) | [targets/deligkas-mfcs2018.44-dminor-no-wqo/](targets/deligkas-mfcs2018.44-dminor-no-wqo/) | **False** (`audited`) | — | — |
 | 1298 | [`pachter-ejc1314-conj5-holey-stepdiag`](targets/pachter-ejc1314-conj5-holey-stepdiag/COUNTEREXAMPLE.md) | [targets/pachter-ejc1314-conj5-holey-stepdiag/](targets/pachter-ejc1314-conj5-holey-stepdiag/) | **False** (`audited`) | — | — |
 | 1299 | [`luccio-fun2016.23-tree-fermat`](targets/luccio-fun2016.23-tree-fermat/PROOF.md) | [targets/luccio-fun2016.23-tree-fermat/](targets/luccio-fun2016.23-tree-fermat/) | **No (Negative)** (`audited`) | — | — |
+| 1300 | [`pistore-vardi-jair1909-aeltl-2exptime`](targets/pistore-vardi-jair1909-aeltl-2exptime/PROOF.md) | [targets/pistore-vardi-jair1909-aeltl-2exptime/](targets/pistore-vardi-jair1909-aeltl-2exptime/) | **Proved** (`audited`) | — | — |
+| 1301 | [`gogic-jair380-horn-update-exp`](targets/gogic-jair380-horn-update-exp/COUNTEREXAMPLE.md) | [targets/gogic-jair380-horn-update-exp/](targets/gogic-jair380-horn-update-exp/) | **False** (`audited`) | — | — |
+| 1302 | [`hebrard-jair3197-softalldiff-bc-nlogn`](targets/hebrard-jair3197-softalldiff-bc-nlogn/PROOF.md) | [targets/hebrard-jair3197-softalldiff-bc-nlogn/](targets/hebrard-jair3197-softalldiff-bc-nlogn/) | **Proved** (`audited`) | — | — |
+| 1303 | [`cooper-jair3598-crossfree-size2-poly`](targets/cooper-jair3598-crossfree-size2-poly/PROOF.md) | [targets/cooper-jair3598-crossfree-size2-poly/](targets/cooper-jair3598-crossfree-size2-poly/) | **Proved** (`audited`) | — | — |
+| 1304 | [`worman-dmtcs388-3color-twinless-tiling`](targets/worman-dmtcs388-3color-twinless-tiling/PROOF.md) | [targets/worman-dmtcs388-3color-twinless-tiling/](targets/worman-dmtcs388-3color-twinless-tiling/) | **Proved** (`audited`) | — | — |
+| 1305 | [`eriksson-linusson-ejc1200-conj3-12-vexillary-corners`](targets/eriksson-linusson-ejc1200-conj3-12-vexillary-corners/PROOF.md) | [targets/eriksson-linusson-ejc1200-conj3-12-vexillary-corners/](targets/eriksson-linusson-ejc1200-conj3-12-vexillary-corners/) | **No (Negative)** (`audited`) | — | — |
+| 1306 | [`wong-jair2472-se-consequence-arity`](targets/wong-jair2472-se-consequence-arity/PROOF.md) | [targets/wong-jair2472-se-consequence-arity/](targets/wong-jair2472-se-consequence-arity/) | **No (Negative)** (`audited`) | — | — |
+| 1307 | [`bachrach-jair3841-cg-nucleolus-nphard`](targets/bachrach-jair3841-cg-nucleolus-nphard/PROOF.md) | [targets/bachrach-jair3841-cg-nucleolus-nphard/](targets/bachrach-jair3841-cg-nucleolus-nphard/) | **Proved** (`audited`) | — | — |
+| 1308 | [`bougeret-dmtcs1331-bmva-no-poly-kernel`](targets/bougeret-dmtcs1331-bmva-no-poly-kernel/PROOF.md) | [targets/bougeret-dmtcs1331-bmva-no-poly-kernel/](targets/bougeret-dmtcs1331-bmva-no-poly-kernel/) | **Proved** (`audited`) | — | — |
+| 1309 | [`baudon-dmtcs20-2-7-q4-1-outsum-total`](targets/baudon-dmtcs20-2-7-q4-1-outsum-total/PROOF.md) | [targets/baudon-dmtcs20-2-7-q4-1-outsum-total/](targets/baudon-dmtcs20-2-7-q4-1-outsum-total/) | **Proved** (`audited`) | — | — |
+| 1310 | [`dujmovic-dmtcs550-m3-equals-3`](targets/dujmovic-dmtcs550-m3-equals-3/PROOF.md) | [targets/dujmovic-dmtcs550-m3-equals-3/](targets/dujmovic-dmtcs550-m3-equals-3/) | **Proved** (`audited`) | — | — |
+| 1311 | [`milson-ejc1498-conj6-1-simplex-distinct`](targets/milson-ejc1498-conj6-1-simplex-distinct/PROOF.md) | [targets/milson-ejc1498-conj6-1-simplex-distinct/](targets/milson-ejc1498-conj6-1-simplex-distinct/) | **Proved** (`audited`) | — | — |
+| 1312 | [`axenovich-ejc736-arrow-lambda-orders`](targets/axenovich-ejc736-arrow-lambda-orders/PROOF.md) | [targets/axenovich-ejc736-arrow-lambda-orders/](targets/axenovich-ejc736-arrow-lambda-orders/) | **Proved** (`audited`) | — | — |
+| 1313 | [`glebova-dmtcs623-kdim5-chordal-npcomplete`](targets/glebova-dmtcs623-kdim5-chordal-npcomplete/PROOF.md) | [targets/glebova-dmtcs623-kdim5-chordal-npcomplete/](targets/glebova-dmtcs623-kdim5-chordal-npcomplete/) | **Proved** (`audited`) | — | — |
+| 1314 | [`angel-dmtcs4256-pvc-pure-quadratic-kernel`](targets/angel-dmtcs4256-pvc-pure-quadratic-kernel/PROOF.md) | [targets/angel-dmtcs4256-pvc-pure-quadratic-kernel/](targets/angel-dmtcs4256-pvc-pure-quadratic-kernel/) | **Proved** (`audited`) | — | — |
+| 1315 | [`clifford-stanley-ejc1820-conj6-1-2bottom-schur`](targets/clifford-stanley-ejc1820-conj6-1-2bottom-schur/PROOF.md) | [targets/clifford-stanley-ejc1820-conj6-1-2bottom-schur/](targets/clifford-stanley-ejc1820-conj6-1-2bottom-schur/) | **No (Negative)** (`audited`) | — | — |
+| 1316 | [`adler-ejc1300-rem1-22-inescapable`](targets/adler-ejc1300-rem1-22-inescapable/COUNTEREXAMPLE.md) | [targets/adler-ejc1300-rem1-22-inescapable/](targets/adler-ejc1300-rem1-22-inescapable/) | **False** (`audited`) | — | — |
+| 1317 | [`barat-hajnal-ejc1578-prob13-k2s-arcwidth`](targets/barat-hajnal-ejc1578-prob13-k2s-arcwidth/PROOF.md) | [targets/barat-hajnal-ejc1578-prob13-k2s-arcwidth/](targets/barat-hajnal-ejc1578-prob13-k2s-arcwidth/) | **No (Negative)** (`audited`) | — | — |
+| 1318 | [`moss-dmtcs280-p292-unary-gen-q`](targets/moss-dmtcs280-p292-unary-gen-q/PROOF.md) | [targets/moss-dmtcs280-p292-unary-gen-q/](targets/moss-dmtcs280-p292-unary-gen-q/) | **No (Negative)** (`audited`) | — | — |
+| 1319 | [`eguia-dmtcs626-dom-arboricity-bound`](targets/eguia-dmtcs626-dom-arboricity-bound/PROOF.md) | [targets/eguia-dmtcs626-dom-arboricity-bound/](targets/eguia-dmtcs626-dom-arboricity-bound/) | **Proved** (`audited`) | — | — |
+| 1320 | [`hoshino-jair3388-bttp-n3-max-trips`](targets/hoshino-jair3388-bttp-n3-max-trips/PROOF.md) | [targets/hoshino-jair3388-bttp-n3-max-trips/](targets/hoshino-jair3388-bttp-n3-max-trips/) | **Proved** (`audited`) | — | — |
+| 1321 | [`adamus-dmtcs459-conjb-balanced-bipartite`](targets/adamus-dmtcs459-conjb-balanced-bipartite/COUNTEREXAMPLE.md) | [targets/adamus-dmtcs459-conjb-balanced-bipartite/](targets/adamus-dmtcs459-conjb-balanced-bipartite/) | **False** (`audited`) | — | — |
 
 Full statements, proof summaries, novelty receipts, and caveats are recorded in [`RESULTS.md`](RESULTS.md) and each target's `TARGET.md` and `AUDIT.md`.
 
@@ -1314,7 +1336,7 @@ Full statements, proof summaries, novelty receipts, and caveats are recorded in 
 
 ### 1. Exact-Arithmetic Python Verifiers
 
-Every target directory includes both the finder's `verify.py` and an independent checker script under `notes/check-check-*.py` (407 of 1306 independent checkers require Python 3.10+ standard library only; the remaining 118 use `sympy` and/or `mpmath`).
+Every target directory includes both the finder's `verify.py` and an independent checker script under `notes/check-check-*.py` (407 of 1328 independent checkers require Python 3.10+ standard library only; the remaining 118 use `sympy` and/or `mpmath`).
 
 To run any single independent verifier:
 
@@ -1322,7 +1344,7 @@ To run any single independent verifier:
 python3 targets/<target-id>/notes/check-check-*.py
 ```
 
-To run all 1306 independent verifiers:
+To run all 1328 independent verifiers:
 
 ```bash
 for s in targets/*/notes/check-check-*.py; do
@@ -1455,7 +1477,7 @@ All 100 formalizations imported in [`lean/OpenMath.lean`](lean/OpenMath.lean) co
 │   ├── lean-toolchain
 │   ├── OpenMath.lean
 │   └── OpenMath/        # 100 verified Lean 4 modules
-└── targets/             # 1306 verified target directories
+└── targets/             # 1328 verified target directories
 ```
 
 Each target directory contains `TARGET.md`, `COUNTEREXAMPLE.md` or `PROOF.md`, `AUDIT.md`, `verify.py`, and `notes/` (independent checker script and report, audit helper/ruling notes where applicable, and Gate 2/3 novelty receipts).
