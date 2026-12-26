@@ -1,10 +1,10 @@
 # Open Math — Verified Results
 
-This repository contains **1397 verified mathematical results** and their verification artifacts (exact-arithmetic Python verifiers, independent adversarial audit and novelty reports, and **100 Lean 4 formalizations**).
+This repository contains **1401 verified mathematical results** and their verification artifacts (exact-arithmetic Python verifiers, independent adversarial audit and novelty reports, and **100 Lean 4 formalizations**).
 
 > **Note:** Internal auditing, exact computation, and formalization of primary-source definitions do not constitute external peer review. See [`RESULTS.md`](RESULTS.md) and each target's `AUDIT.md` for full statements, scope, novelty receipts, and caveats.
 
-## Summary of Results (1397 Verified)
+## Summary of Results (1401 Verified)
 
 | # | Target | Conjecture / Problem | Verdict | Independent Python Verifier | Lean 4 Formalization |
 |---|---|---|---|---|---|
@@ -1398,6 +1398,10 @@ This repository contains **1397 verified mathematical results** and their verifi
 | 1388 | [`liberatore-jair4608-revision-history`](targets/liberatore-jair4608-revision-history/COUNTEREXAMPLE.md) | [targets/liberatore-jair4608-revision-history/](targets/liberatore-jair4608-revision-history/) | **False** (`audited`) | — | — |
 | 1389 | [`guo-jair3810-groves-continuous-undom`](targets/guo-jair3810-groves-continuous-undom/COUNTEREXAMPLE.md) | [targets/guo-jair3810-groves-continuous-undom/](targets/guo-jair3810-groves-continuous-undom/) | **False** (`audited`) | — | — |
 | 1390 | [`elkind-jair3468-borda-odd-cloning`](targets/elkind-jair3468-borda-odd-cloning/PROOF.md) | [targets/elkind-jair3468-borda-odd-cloning/](targets/elkind-jair3468-borda-odd-cloning/) | **Proved** (`audited`) | — | — |
+| 1391 | [`bensasson-viderman-toc2009.v005a012-weakly-smooth`](targets/bensasson-viderman-toc2009.v005a012-weakly-smooth/PROOF.md) | [targets/bensasson-viderman-toc2009.v005a012-weakly-smooth/](targets/bensasson-viderman-toc2009.v005a012-weakly-smooth/) | **Proved** (`audited`) | — | — |
+| 1392 | [`bell-dmtcs566-unary-mso-01-law`](targets/bell-dmtcs566-unary-mso-01-law/PROOF.md) | [targets/bell-dmtcs566-unary-mso-01-law/](targets/bell-dmtcs566-unary-mso-01-law/) | **Proved** (`audited`) | — | — |
+| 1393 | [`eickmeyer-lmcs2011-bpfo-words`](targets/eickmeyer-lmcs2011-bpfo-words/PROOF.md) | [targets/eickmeyer-lmcs2011-bpfo-words/](targets/eickmeyer-lmcs2011-bpfo-words/) | **No (Negative)** (`audited`) | — | — |
+| 1394 | [`horvath-dmtcs536-s3-commutator`](targets/horvath-dmtcs536-s3-commutator/PROOF.md) | [targets/horvath-dmtcs536-s3-commutator/](targets/horvath-dmtcs536-s3-commutator/) | **Proved** (`audited`) | — | — |
 
 Full statements, proof summaries, novelty receipts, and caveats are recorded in [`RESULTS.md`](RESULTS.md) and each target's `TARGET.md` and `AUDIT.md`.
 
@@ -1405,7 +1409,7 @@ Full statements, proof summaries, novelty receipts, and caveats are recorded in 
 
 ### 1. Exact-Arithmetic Python Verifiers
 
-Every target directory includes both the finder's `verify.py` and an independent checker script under `notes/check-check-*.py` (407 of 1397 independent checkers require Python 3.10+ standard library only; the remaining 118 use `sympy` and/or `mpmath`).
+Every target directory includes both the finder's `verify.py` and an independent checker script under `notes/check-check-*.py` (407 of 1401 independent checkers require Python 3.10+ standard library only; the remaining 118 use `sympy` and/or `mpmath`).
 
 To run any single independent verifier:
 
@@ -1413,7 +1417,7 @@ To run any single independent verifier:
 python3 targets/<target-id>/notes/check-check-*.py
 ```
 
-To run all 1397 independent verifiers:
+To run all 1401 independent verifiers:
 
 ```bash
 for s in targets/*/notes/check-check-*.py; do
@@ -1546,7 +1550,7 @@ All 100 formalizations imported in [`lean/OpenMath.lean`](lean/OpenMath.lean) co
 │   ├── lean-toolchain
 │   ├── OpenMath.lean
 │   └── OpenMath/        # 100 verified Lean 4 modules
-└── targets/             # 1397 verified target directories
+└── targets/             # 1401 verified target directories
 ```
 
 Each target directory contains `TARGET.md`, `COUNTEREXAMPLE.md` or `PROOF.md`, `AUDIT.md`, `verify.py`, and `notes/` (independent checker script and report, audit helper/ruling notes where applicable, and Gate 2/3 novelty receipts).
