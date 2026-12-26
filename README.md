@@ -1,10 +1,10 @@
 # Open Math — Verified Results
 
-This repository contains **1429 verified mathematical results** and their verification artifacts (exact-arithmetic Python verifiers, independent adversarial audit and novelty reports, and **100 Lean 4 formalizations**).
+This repository contains **1434 verified mathematical results** and their verification artifacts (exact-arithmetic Python verifiers, independent adversarial audit and novelty reports, and **100 Lean 4 formalizations**).
 
 > **Note:** Internal auditing, exact computation, and formalization of primary-source definitions do not constitute external peer review. See [`RESULTS.md`](RESULTS.md) and each target's `AUDIT.md` for full statements, scope, novelty receipts, and caveats.
 
-## Summary of Results (1429 Verified)
+## Summary of Results (1434 Verified)
 
 | # | Target | Conjecture / Problem | Verdict | Independent Python Verifier | Lean 4 Formalization |
 |---|---|---|---|---|---|
@@ -1430,6 +1430,11 @@ This repository contains **1429 verified mathematical results** and their verifi
 | 1420 | [`maua-jair4355-ihmm-strong-inf`](targets/maua-jair4355-ihmm-strong-inf/PROOF.md) | [targets/maua-jair4355-ihmm-strong-inf/](targets/maua-jair4355-ihmm-strong-inf/) | **Proved** (`audited`) | — | — |
 | 1421 | [`barrett-dmtcs2294-sgee-sigma2p`](targets/barrett-dmtcs2294-sgee-sigma2p/PROOF.md) | [targets/barrett-dmtcs2294-sgee-sigma2p/](targets/barrett-dmtcs2294-sgee-sigma2p/) | **Proved** (`audited`) | — | — |
 | 1422 | [`backstrom-jonsson-jair3534-macro-vs-crar`](targets/backstrom-jonsson-jair3534-macro-vs-crar/PROOF.md) | [targets/backstrom-jonsson-jair3534-macro-vs-crar/](targets/backstrom-jonsson-jair3534-macro-vs-crar/) | **Proved** (`audited`) | — | — |
+| 1423 | [`vorel-roman-dmtcs2103-srcw-nonbinary-ava`](targets/vorel-roman-dmtcs2103-srcw-nonbinary-ava/PROOF.md) | [targets/vorel-roman-dmtcs2103-srcw-nonbinary-ava/](targets/vorel-roman-dmtcs2103-srcw-nonbinary-ava/) | **Proved** (`audited`) | — | — |
+| 1424 | [`chatterjee-doyen-henzinger-lmcs2010-nlimavg-iso-cut`](targets/chatterjee-doyen-henzinger-lmcs2010-nlimavg-iso-cut/PROOF.md) | [targets/chatterjee-doyen-henzinger-lmcs2010-nlimavg-iso-cut/](targets/chatterjee-doyen-henzinger-lmcs2010-nlimavg-iso-cut/) | **Proved** (`audited`) | — | — |
+| 1425 | [`defossez-dmtcs3427-sterboul-conp`](targets/defossez-dmtcs3427-sterboul-conp/PROOF.md) | [targets/defossez-dmtcs3427-sterboul-conp/](targets/defossez-dmtcs3427-sterboul-conp/) | **Proved** (`audited`) | — | — |
+| 1426 | [`figueira-jair4658-vertical-xpath-conj43`](targets/figueira-jair4658-vertical-xpath-conj43/PROOF.md) | [targets/figueira-jair4658-vertical-xpath-conj43/](targets/figueira-jair4658-vertical-xpath-conj43/) | **Proved** (`audited`) | — | — |
+| 1427 | [`bruhn-cerny-hall-kolman-sgall-toc2008.v004a001-h-disconn-cut`](targets/bruhn-cerny-hall-kolman-sgall-toc2008.v004a001-h-disconn-cut/PROOF.md) | [targets/bruhn-cerny-hall-kolman-sgall-toc2008.v004a001-h-disconn-cut/](targets/bruhn-cerny-hall-kolman-sgall-toc2008.v004a001-h-disconn-cut/) | **Proved** (`audited`) | — | — |
 
 Full statements, proof summaries, novelty receipts, and caveats are recorded in [`RESULTS.md`](RESULTS.md) and each target's `TARGET.md` and `AUDIT.md`.
 
@@ -1437,7 +1442,7 @@ Full statements, proof summaries, novelty receipts, and caveats are recorded in 
 
 ### 1. Exact-Arithmetic Python Verifiers
 
-Every target directory includes both the finder's `verify.py` and an independent checker script under `notes/check-check-*.py` (407 of 1429 independent checkers require Python 3.10+ standard library only; the remaining 118 use `sympy` and/or `mpmath`).
+Every target directory includes both the finder's `verify.py` and an independent checker script under `notes/check-check-*.py` (407 of 1434 independent checkers require Python 3.10+ standard library only; the remaining 118 use `sympy` and/or `mpmath`).
 
 To run any single independent verifier:
 
@@ -1445,7 +1450,7 @@ To run any single independent verifier:
 python3 targets/<target-id>/notes/check-check-*.py
 ```
 
-To run all 1429 independent verifiers:
+To run all 1434 independent verifiers:
 
 ```bash
 for s in targets/*/notes/check-check-*.py; do
@@ -1578,7 +1583,7 @@ All 100 formalizations imported in [`lean/OpenMath.lean`](lean/OpenMath.lean) co
 │   ├── lean-toolchain
 │   ├── OpenMath.lean
 │   └── OpenMath/        # 100 verified Lean 4 modules
-└── targets/             # 1429 verified target directories
+└── targets/             # 1434 verified target directories
 ```
 
 Each target directory contains `TARGET.md`, `COUNTEREXAMPLE.md` or `PROOF.md`, `AUDIT.md`, `verify.py`, and `notes/` (independent checker script and report, audit helper/ruling notes where applicable, and Gate 2/3 novelty receipts).
