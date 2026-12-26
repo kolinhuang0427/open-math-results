@@ -1,10 +1,10 @@
 # Open Math — Verified Results
 
-This repository contains **1344 verified mathematical results** and their verification artifacts (exact-arithmetic Python verifiers, independent adversarial audit and novelty reports, and **100 Lean 4 formalizations**).
+This repository contains **1350 verified mathematical results** and their verification artifacts (exact-arithmetic Python verifiers, independent adversarial audit and novelty reports, and **100 Lean 4 formalizations**).
 
 > **Note:** Internal auditing, exact computation, and formalization of primary-source definitions do not constitute external peer review. See [`RESULTS.md`](RESULTS.md) and each target's `AUDIT.md` for full statements, scope, novelty receipts, and caveats.
 
-## Summary of Results (1344 Verified)
+## Summary of Results (1350 Verified)
 
 | # | Target | Conjecture / Problem | Verdict | Independent Python Verifier | Lean 4 Formalization |
 |---|---|---|---|---|---|
@@ -1345,6 +1345,12 @@ This repository contains **1344 verified mathematical results** and their verifi
 | 1335 | [`bodirsky-hils-jair3747-ei-not-horn-horn`](targets/bodirsky-hils-jair3747-ei-not-horn-horn/PROOF.md) | [targets/bodirsky-hils-jair3747-ei-not-horn-horn/](targets/bodirsky-hils-jair3747-ei-not-horn-horn/) | **Solved** (`audited`) | — | — |
 | 1336 | [`szymanska-dmtcs596-strong-3graph-k5-dichotomy`](targets/szymanska-dmtcs596-strong-3graph-k5-dichotomy/PROOF.md) | [targets/szymanska-dmtcs596-strong-3graph-k5-dichotomy/](targets/szymanska-dmtcs596-strong-3graph-k5-dichotomy/) | **Proved** (`audited`) | — | — |
 | 1337 | [`gravier-dmtcs1253-xi-k-ell-gt-1`](targets/gravier-dmtcs1253-xi-k-ell-gt-1/PROOF.md) | [targets/gravier-dmtcs1253-xi-k-ell-gt-1/](targets/gravier-dmtcs1253-xi-k-ell-gt-1/) | **Proved** (`audited`) | — | — |
+| 1338 | [`li-wu-dmtcs2082-conj86-g2-ham-thickness`](targets/li-wu-dmtcs2082-conj86-g2-ham-thickness/COUNTEREXAMPLE.md) | [targets/li-wu-dmtcs2082-conj86-g2-ham-thickness/](targets/li-wu-dmtcs2082-conj86-g2-ham-thickness/) | **False** (`audited`) | — | — |
+| 1339 | [`durand-dmtcs2301-surj-nca-k2-c3`](targets/durand-dmtcs2301-surj-nca-k2-c3/PROOF.md) | [targets/durand-dmtcs2301-surj-nca-k2-c3/](targets/durand-dmtcs2301-surj-nca-k2-c3/) | **Proved** (`audited`) | — | — |
+| 1340 | [`radenne-dmtcs2287-mon-all-no-perfect`](targets/radenne-dmtcs2287-mon-all-no-perfect/COUNTEREXAMPLE.md) | [targets/radenne-dmtcs2287-mon-all-no-perfect/](targets/radenne-dmtcs2287-mon-all-no-perfect/) | **False** (`audited`) | — | — |
+| 1341 | [`zanuttini-jair1170-affine-relevance-poly`](targets/zanuttini-jair1170-affine-relevance-poly/PROOF.md) | [targets/zanuttini-jair1170-affine-relevance-poly/](targets/zanuttini-jair1170-affine-relevance-poly/) | **Proved** (`audited`) | — | — |
+| 1342 | [`su-jair2750-epistemic-realization-pspace`](targets/su-jair2750-epistemic-realization-pspace/PROOF.md) | [targets/su-jair2750-epistemic-realization-pspace/](targets/su-jair2750-epistemic-realization-pspace/) | **Proved** (`audited`) | — | — |
+| 1343 | [`feigenbaum-cjtcs1999-5-obdd-var-order`](targets/feigenbaum-cjtcs1999-5-obdd-var-order/PROOF.md) | [targets/feigenbaum-cjtcs1999-5-obdd-var-order/](targets/feigenbaum-cjtcs1999-5-obdd-var-order/) | **Proved** (`audited`) | — | — |
 
 Full statements, proof summaries, novelty receipts, and caveats are recorded in [`RESULTS.md`](RESULTS.md) and each target's `TARGET.md` and `AUDIT.md`.
 
@@ -1352,7 +1358,7 @@ Full statements, proof summaries, novelty receipts, and caveats are recorded in 
 
 ### 1. Exact-Arithmetic Python Verifiers
 
-Every target directory includes both the finder's `verify.py` and an independent checker script under `notes/check-check-*.py` (407 of 1344 independent checkers require Python 3.10+ standard library only; the remaining 118 use `sympy` and/or `mpmath`).
+Every target directory includes both the finder's `verify.py` and an independent checker script under `notes/check-check-*.py` (407 of 1350 independent checkers require Python 3.10+ standard library only; the remaining 118 use `sympy` and/or `mpmath`).
 
 To run any single independent verifier:
 
@@ -1360,7 +1366,7 @@ To run any single independent verifier:
 python3 targets/<target-id>/notes/check-check-*.py
 ```
 
-To run all 1344 independent verifiers:
+To run all 1350 independent verifiers:
 
 ```bash
 for s in targets/*/notes/check-check-*.py; do
@@ -1493,7 +1499,7 @@ All 100 formalizations imported in [`lean/OpenMath.lean`](lean/OpenMath.lean) co
 │   ├── lean-toolchain
 │   ├── OpenMath.lean
 │   └── OpenMath/        # 100 verified Lean 4 modules
-└── targets/             # 1344 verified target directories
+└── targets/             # 1350 verified target directories
 ```
 
 Each target directory contains `TARGET.md`, `COUNTEREXAMPLE.md` or `PROOF.md`, `AUDIT.md`, `verify.py`, and `notes/` (independent checker script and report, audit helper/ruling notes where applicable, and Gate 2/3 novelty receipts).
