@@ -1,10 +1,10 @@
 # Open Math — Verified Results
 
-This repository contains **1361 verified mathematical results** and their verification artifacts (exact-arithmetic Python verifiers, independent adversarial audit and novelty reports, and **100 Lean 4 formalizations**).
+This repository contains **1364 verified mathematical results** and their verification artifacts (exact-arithmetic Python verifiers, independent adversarial audit and novelty reports, and **100 Lean 4 formalizations**).
 
 > **Note:** Internal auditing, exact computation, and formalization of primary-source definitions do not constitute external peer review. See [`RESULTS.md`](RESULTS.md) and each target's `AUDIT.md` for full statements, scope, novelty receipts, and caveats.
 
-## Summary of Results (1361 Verified)
+## Summary of Results (1364 Verified)
 
 | # | Target | Conjecture / Problem | Verdict | Independent Python Verifier | Lean 4 Formalization |
 |---|---|---|---|---|---|
@@ -1362,6 +1362,9 @@ This repository contains **1361 verified mathematical results** and their verifi
 | 1352 | [`klein-zimmermann-lmcs12_3_4-linear-const-lookahead`](targets/klein-zimmermann-lmcs12_3_4-linear-const-lookahead/PROOF.md) | [targets/klein-zimmermann-lmcs12_3_4-linear-const-lookahead/](targets/klein-zimmermann-lmcs12_3_4-linear-const-lookahead/) | **Proved** (`audited`) | — | — |
 | 1353 | [`baget-mugnier-jair918-sgcd-theta2p`](targets/baget-mugnier-jair918-sgcd-theta2p/PROOF.md) | [targets/baget-mugnier-jair918-sgcd-theta2p/](targets/baget-mugnier-jair918-sgcd-theta2p/) | **Proved** (`audited`) | — | — |
 | 1354 | [`goldsmith-jair2627-gcp-dominating-conp`](targets/goldsmith-jair2627-gcp-dominating-conp/PROOF.md) | [targets/goldsmith-jair2627-gcp-dominating-conp/](targets/goldsmith-jair2627-gcp-dominating-conp/) | **Proved** (`audited`) | — | — |
+| 1355 | [`bartnicki-ejc796-hypergraph-prod-chig`](targets/bartnicki-ejc796-hypergraph-prod-chig/COUNTEREXAMPLE.md) | [targets/bartnicki-ejc796-hypergraph-prod-chig/](targets/bartnicki-ejc796-hypergraph-prod-chig/) | **False** (`audited`) | — | — |
+| 1356 | [`kahrs-1006.2944-itrs-modularity`](targets/kahrs-1006.2944-itrs-modularity/PROOF.md) | [targets/kahrs-1006.2944-itrs-modularity/](targets/kahrs-1006.2944-itrs-modularity/) | **Proved** (`audited`) | — | — |
+| 1357 | [`rabinovich-0811.2198-uniform-definability`](targets/rabinovich-0811.2198-uniform-definability/PROOF.md) | [targets/rabinovich-0811.2198-uniform-definability/](targets/rabinovich-0811.2198-uniform-definability/) | **Proved** (`audited`) | — | — |
 
 Full statements, proof summaries, novelty receipts, and caveats are recorded in [`RESULTS.md`](RESULTS.md) and each target's `TARGET.md` and `AUDIT.md`.
 
@@ -1369,7 +1372,7 @@ Full statements, proof summaries, novelty receipts, and caveats are recorded in 
 
 ### 1. Exact-Arithmetic Python Verifiers
 
-Every target directory includes both the finder's `verify.py` and an independent checker script under `notes/check-check-*.py` (407 of 1361 independent checkers require Python 3.10+ standard library only; the remaining 118 use `sympy` and/or `mpmath`).
+Every target directory includes both the finder's `verify.py` and an independent checker script under `notes/check-check-*.py` (407 of 1364 independent checkers require Python 3.10+ standard library only; the remaining 118 use `sympy` and/or `mpmath`).
 
 To run any single independent verifier:
 
@@ -1377,7 +1380,7 @@ To run any single independent verifier:
 python3 targets/<target-id>/notes/check-check-*.py
 ```
 
-To run all 1361 independent verifiers:
+To run all 1364 independent verifiers:
 
 ```bash
 for s in targets/*/notes/check-check-*.py; do
@@ -1510,7 +1513,7 @@ All 100 formalizations imported in [`lean/OpenMath.lean`](lean/OpenMath.lean) co
 │   ├── lean-toolchain
 │   ├── OpenMath.lean
 │   └── OpenMath/        # 100 verified Lean 4 modules
-└── targets/             # 1361 verified target directories
+└── targets/             # 1364 verified target directories
 ```
 
 Each target directory contains `TARGET.md`, `COUNTEREXAMPLE.md` or `PROOF.md`, `AUDIT.md`, `verify.py`, and `notes/` (independent checker script and report, audit helper/ruling notes where applicable, and Gate 2/3 novelty receipts).
