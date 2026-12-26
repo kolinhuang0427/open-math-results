@@ -1,10 +1,10 @@
 # Open Math — Verified Results
 
-This repository contains **1401 verified mathematical results** and their verification artifacts (exact-arithmetic Python verifiers, independent adversarial audit and novelty reports, and **100 Lean 4 formalizations**).
+This repository contains **1409 verified mathematical results** and their verification artifacts (exact-arithmetic Python verifiers, independent adversarial audit and novelty reports, and **100 Lean 4 formalizations**).
 
 > **Note:** Internal auditing, exact computation, and formalization of primary-source definitions do not constitute external peer review. See [`RESULTS.md`](RESULTS.md) and each target's `AUDIT.md` for full statements, scope, novelty receipts, and caveats.
 
-## Summary of Results (1401 Verified)
+## Summary of Results (1409 Verified)
 
 | # | Target | Conjecture / Problem | Verdict | Independent Python Verifier | Lean 4 Formalization |
 |---|---|---|---|---|---|
@@ -1402,6 +1402,14 @@ This repository contains **1401 verified mathematical results** and their verifi
 | 1392 | [`bell-dmtcs566-unary-mso-01-law`](targets/bell-dmtcs566-unary-mso-01-law/PROOF.md) | [targets/bell-dmtcs566-unary-mso-01-law/](targets/bell-dmtcs566-unary-mso-01-law/) | **Proved** (`audited`) | — | — |
 | 1393 | [`eickmeyer-lmcs2011-bpfo-words`](targets/eickmeyer-lmcs2011-bpfo-words/PROOF.md) | [targets/eickmeyer-lmcs2011-bpfo-words/](targets/eickmeyer-lmcs2011-bpfo-words/) | **No (Negative)** (`audited`) | — | — |
 | 1394 | [`horvath-dmtcs536-s3-commutator`](targets/horvath-dmtcs536-s3-commutator/PROOF.md) | [targets/horvath-dmtcs536-s3-commutator/](targets/horvath-dmtcs536-s3-commutator/) | **Proved** (`audited`) | — | — |
+| 1395 | [`montanaro-cjtcs2012.008-dt-half-depth`](targets/montanaro-cjtcs2012.008-dt-half-depth/PROOF.md) | [targets/montanaro-cjtcs2012.008-dt-half-depth/](targets/montanaro-cjtcs2012.008-dt-half-depth/) | **Proved** (`audited`) | — | — |
+| 1396 | [`say-lmcs2014-nl-lintime-2nfa`](targets/say-lmcs2014-nl-lintime-2nfa/PROOF.md) | [targets/say-lmcs2014-nl-lintime-2nfa/](targets/say-lmcs2014-nl-lintime-2nfa/) | **Proved** (`audited`) | — | — |
+| 1397 | [`laurent-lmcs2010-fo-so-type-iso`](targets/laurent-lmcs2010-fo-so-type-iso/PROOF.md) | [targets/laurent-lmcs2010-fo-so-type-iso/](targets/laurent-lmcs2010-fo-so-type-iso/) | **Proved** (`audited`) | — | — |
+| 1398 | [`chakraborty-fischer-matsliah-toc2014.v010a019-msg-recon-ldc`](targets/chakraborty-fischer-matsliah-toc2014.v010a019-msg-recon-ldc/COUNTEREXAMPLE.md) | [targets/chakraborty-fischer-matsliah-toc2014.v010a019-msg-recon-ldc/](targets/chakraborty-fischer-matsliah-toc2014.v010a019-msg-recon-ldc/) | **False** (`audited`) | — | — |
+| 1399 | [`anshelevich-toc2008.v004a004-approx-ne-gap`](targets/anshelevich-toc2008.v004a004-approx-ne-gap/COUNTEREXAMPLE.md) | [targets/anshelevich-toc2008.v004a004-approx-ne-gap/](targets/anshelevich-toc2008.v004a004-approx-ne-gap/) | **False** (`audited`) | — | — |
+| 1400 | [`wilken-lmcs2012-howard-vec-effective-cmp`](targets/wilken-lmcs2012-howard-vec-effective-cmp/PROOF.md) | [targets/wilken-lmcs2012-howard-vec-effective-cmp/](targets/wilken-lmcs2012-howard-vec-effective-cmp/) | **Proved** (`audited`) | — | — |
+| 1401 | [`domshlak-jair4145-rb-internal-black`](targets/domshlak-jair4145-rb-internal-black/PROOF.md) | [targets/domshlak-jair4145-rb-internal-black/](targets/domshlak-jair4145-rb-internal-black/) | **Proved** (`audited`) | — | — |
+| 1402 | [`burckel-dmtcs638-insitu-deg-k`](targets/burckel-dmtcs638-insitu-deg-k/COUNTEREXAMPLE.md) | [targets/burckel-dmtcs638-insitu-deg-k/](targets/burckel-dmtcs638-insitu-deg-k/) | **False** (`audited`) | — | — |
 
 Full statements, proof summaries, novelty receipts, and caveats are recorded in [`RESULTS.md`](RESULTS.md) and each target's `TARGET.md` and `AUDIT.md`.
 
@@ -1409,7 +1417,7 @@ Full statements, proof summaries, novelty receipts, and caveats are recorded in 
 
 ### 1. Exact-Arithmetic Python Verifiers
 
-Every target directory includes both the finder's `verify.py` and an independent checker script under `notes/check-check-*.py` (407 of 1401 independent checkers require Python 3.10+ standard library only; the remaining 118 use `sympy` and/or `mpmath`).
+Every target directory includes both the finder's `verify.py` and an independent checker script under `notes/check-check-*.py` (407 of 1409 independent checkers require Python 3.10+ standard library only; the remaining 118 use `sympy` and/or `mpmath`).
 
 To run any single independent verifier:
 
@@ -1417,7 +1425,7 @@ To run any single independent verifier:
 python3 targets/<target-id>/notes/check-check-*.py
 ```
 
-To run all 1401 independent verifiers:
+To run all 1409 independent verifiers:
 
 ```bash
 for s in targets/*/notes/check-check-*.py; do
@@ -1550,7 +1558,7 @@ All 100 formalizations imported in [`lean/OpenMath.lean`](lean/OpenMath.lean) co
 │   ├── lean-toolchain
 │   ├── OpenMath.lean
 │   └── OpenMath/        # 100 verified Lean 4 modules
-└── targets/             # 1401 verified target directories
+└── targets/             # 1409 verified target directories
 ```
 
 Each target directory contains `TARGET.md`, `COUNTEREXAMPLE.md` or `PROOF.md`, `AUDIT.md`, `verify.py`, and `notes/` (independent checker script and report, audit helper/ruling notes where applicable, and Gate 2/3 novelty receipts).
