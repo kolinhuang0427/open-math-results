@@ -1,10 +1,10 @@
 # Open Math — Verified Results
 
-This repository contains **1426 verified mathematical results** and their verification artifacts (exact-arithmetic Python verifiers, independent adversarial audit and novelty reports, and **100 Lean 4 formalizations**).
+This repository contains **1429 verified mathematical results** and their verification artifacts (exact-arithmetic Python verifiers, independent adversarial audit and novelty reports, and **100 Lean 4 formalizations**).
 
 > **Note:** Internal auditing, exact computation, and formalization of primary-source definitions do not constitute external peer review. See [`RESULTS.md`](RESULTS.md) and each target's `AUDIT.md` for full statements, scope, novelty receipts, and caveats.
 
-## Summary of Results (1426 Verified)
+## Summary of Results (1429 Verified)
 
 | # | Target | Conjecture / Problem | Verdict | Independent Python Verifier | Lean 4 Formalization |
 |---|---|---|---|---|---|
@@ -1427,6 +1427,9 @@ This repository contains **1426 verified mathematical results** and their verifi
 | 1417 | [`duginov-dmtcs2090-convex-biclique-part`](targets/duginov-dmtcs2090-convex-biclique-part/PROOF.md) | [targets/duginov-dmtcs2090-convex-biclique-part/](targets/duginov-dmtcs2090-convex-biclique-part/) | **Proved** (`audited`) | — | — |
 | 1418 | [`goldman-zilberstein-jair1427-it-io-decpomdp`](targets/goldman-zilberstein-jair1427-it-io-decpomdp/PROOF.md) | [targets/goldman-zilberstein-jair1427-it-io-decpomdp/](targets/goldman-zilberstein-jair1427-it-io-decpomdp/) | **Proved** (`audited`) | — | — |
 | 1419 | [`goos-suomela-toc2016.v012a019-eulerian-tour-pls`](targets/goos-suomela-toc2016.v012a019-eulerian-tour-pls/COUNTEREXAMPLE.md) | [targets/goos-suomela-toc2016.v012a019-eulerian-tour-pls/](targets/goos-suomela-toc2016.v012a019-eulerian-tour-pls/) | **False** (`audited`) | — | — |
+| 1420 | [`maua-jair4355-ihmm-strong-inf`](targets/maua-jair4355-ihmm-strong-inf/PROOF.md) | [targets/maua-jair4355-ihmm-strong-inf/](targets/maua-jair4355-ihmm-strong-inf/) | **Proved** (`audited`) | — | — |
+| 1421 | [`barrett-dmtcs2294-sgee-sigma2p`](targets/barrett-dmtcs2294-sgee-sigma2p/PROOF.md) | [targets/barrett-dmtcs2294-sgee-sigma2p/](targets/barrett-dmtcs2294-sgee-sigma2p/) | **Proved** (`audited`) | — | — |
+| 1422 | [`backstrom-jonsson-jair3534-macro-vs-crar`](targets/backstrom-jonsson-jair3534-macro-vs-crar/PROOF.md) | [targets/backstrom-jonsson-jair3534-macro-vs-crar/](targets/backstrom-jonsson-jair3534-macro-vs-crar/) | **Proved** (`audited`) | — | — |
 
 Full statements, proof summaries, novelty receipts, and caveats are recorded in [`RESULTS.md`](RESULTS.md) and each target's `TARGET.md` and `AUDIT.md`.
 
@@ -1434,7 +1437,7 @@ Full statements, proof summaries, novelty receipts, and caveats are recorded in 
 
 ### 1. Exact-Arithmetic Python Verifiers
 
-Every target directory includes both the finder's `verify.py` and an independent checker script under `notes/check-check-*.py` (407 of 1426 independent checkers require Python 3.10+ standard library only; the remaining 118 use `sympy` and/or `mpmath`).
+Every target directory includes both the finder's `verify.py` and an independent checker script under `notes/check-check-*.py` (407 of 1429 independent checkers require Python 3.10+ standard library only; the remaining 118 use `sympy` and/or `mpmath`).
 
 To run any single independent verifier:
 
@@ -1442,7 +1445,7 @@ To run any single independent verifier:
 python3 targets/<target-id>/notes/check-check-*.py
 ```
 
-To run all 1426 independent verifiers:
+To run all 1429 independent verifiers:
 
 ```bash
 for s in targets/*/notes/check-check-*.py; do
@@ -1575,7 +1578,7 @@ All 100 formalizations imported in [`lean/OpenMath.lean`](lean/OpenMath.lean) co
 │   ├── lean-toolchain
 │   ├── OpenMath.lean
 │   └── OpenMath/        # 100 verified Lean 4 modules
-└── targets/             # 1426 verified target directories
+└── targets/             # 1429 verified target directories
 ```
 
 Each target directory contains `TARGET.md`, `COUNTEREXAMPLE.md` or `PROOF.md`, `AUDIT.md`, `verify.py`, and `notes/` (independent checker script and report, audit helper/ruling notes where applicable, and Gate 2/3 novelty receipts).
