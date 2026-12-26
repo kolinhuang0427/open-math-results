@@ -1,10 +1,10 @@
 # Open Math — Verified Results
 
-This repository contains **1332 verified mathematical results** and their verification artifacts (exact-arithmetic Python verifiers, independent adversarial audit and novelty reports, and **100 Lean 4 formalizations**).
+This repository contains **1344 verified mathematical results** and their verification artifacts (exact-arithmetic Python verifiers, independent adversarial audit and novelty reports, and **100 Lean 4 formalizations**).
 
 > **Note:** Internal auditing, exact computation, and formalization of primary-source definitions do not constitute external peer review. See [`RESULTS.md`](RESULTS.md) and each target's `AUDIT.md` for full statements, scope, novelty receipts, and caveats.
 
-## Summary of Results (1332 Verified)
+## Summary of Results (1344 Verified)
 
 | # | Target | Conjecture / Problem | Verdict | Independent Python Verifier | Lean 4 Formalization |
 |---|---|---|---|---|---|
@@ -1333,6 +1333,18 @@ This repository contains **1332 verified mathematical results** and their verifi
 | 1323 | [`quistorff-ejc1746-lee-plotkin-eq10`](targets/quistorff-ejc1746-lee-plotkin-eq10/PROOF.md) | [targets/quistorff-ejc1746-lee-plotkin-eq10/](targets/quistorff-ejc1746-lee-plotkin-eq10/) | **Proved** (`audited`) | — | — |
 | 1324 | [`compton-ejc1454-q3-thue-morse-counterexample`](targets/compton-ejc1454-q3-thue-morse-counterexample/PROOF.md) | [targets/compton-ejc1454-q3-thue-morse) | **No (Negative)** (`audited`) | — | — |
 | 1325 | [`frougny-dmtcs415-conj20-parry-delta-c`](targets/frougny-dmtcs415-conj20-parry-delta-c/COUNTEREXAMPLE.md) | [targets/frougny-dmtcs415-conj20-parry-delta-c/](targets/frougny-dmtcs415-conj20-parry-delta-c/) | **False** (`audited`) | — | — |
+| 1326 | [`gimenez-jonsson-jair2432-macro-3s-linear`](targets/gimenez-jonsson-jair2432-macro-3s-linear/PROOF.md) | [targets/gimenez-jonsson-jair2432-macro-3s-linear/](targets/gimenez-jonsson-jair2432-macro-3s-linear/) | **Proved** (`audited`) | — | — |
+| 1327 | [`favaron-dmtcs433-kr-covered-total-dom`](targets/favaron-dmtcs433-kr-covered-total-dom/COUNTEREXAMPLE.md) | [targets/favaron-dmtcs433-kr-covered-total-dom/](targets/favaron-dmtcs433-kr-covered-total-dom/) | **False** (`audited`) | — | — |
+| 1328 | [`barbeau-ejc1301-golomb-k-gt-1-nonincreasing`](targets/barbeau-ejc1301-golomb-k-gt-1-nonincreasing/PROOF.md) | [targets/barbeau-ejc1301-golomb-k-gt-1-nonincreasing/](targets/barbeau-ejc1301-golomb-k-gt-1-nonincreasing/) | **No (Negative)** (`audited`) | — | — |
+| 1329 | [`feldman-tamir-jair2892-lpt-irmax-unbounded`](targets/feldman-tamir-jair2892-lpt-irmax-unbounded/COUNTEREXAMPLE.md) | [targets/feldman-tamir-jair2892-lpt-irmax-unbounded/](targets/feldman-tamir-jair2892-lpt-irmax-unbounded/) | **False** (`audited`) | — | — |
+| 1330 | [`janson-szpankowski-ejc1302-fx-not-decreasing`](targets/janson-szpankowski-ejc1302-fx-not-decreasing/COUNTEREXAMPLE.md) | [targets/janson-szpankowski-ejc1302-fx-not-decreasing/](targets/janson-szpankowski-ejc1302-fx-not-decreasing/) | **False** (`audited`) | — | — |
+| 1331 | [`domshlak-jair2817-encoding-b-abstraction`](targets/domshlak-jair2817-encoding-b-abstraction/COUNTEREXAMPLE.md) | [targets/domshlak-jair2817-encoding-b-abstraction/](targets/domshlak-jair2817-encoding-b-abstraction/) | **False** (`audited`) | — | — |
+| 1332 | [`hoffmann-jair3276-bylander-local-minima`](targets/hoffmann-jair3276-bylander-local-minima/COUNTEREXAMPLE.md) | [targets/hoffmann-jair3276-bylander-local-minima/](targets/hoffmann-jair3276-bylander-local-minima/) | **False** (`audited`) | — | — |
+| 1333 | [`bender-williamson-ejc1343-thm32-periodic-sort`](targets/bender-williamson-ejc1343-thm32-periodic-sort/COUNTEREXAMPLE.md) | [targets/bender-williamson-ejc1343-thm32-periodic-sort/](targets/bender-williamson-ejc1343-thm32-periodic-sort/) | **False** (`audited`) | — | — |
+| 1334 | [`kash-jair3213-ladder-learning-poly`](targets/kash-jair3213-ladder-learning-poly/COUNTEREXAMPLE.md) | [targets/kash-jair3213-ladder-learning-poly/](targets/kash-jair3213-ladder-learning-poly/) | **False** (`audited`) | — | — |
+| 1335 | [`bodirsky-hils-jair3747-ei-not-horn-horn`](targets/bodirsky-hils-jair3747-ei-not-horn-horn/PROOF.md) | [targets/bodirsky-hils-jair3747-ei-not-horn-horn/](targets/bodirsky-hils-jair3747-ei-not-horn-horn/) | **Solved** (`audited`) | — | — |
+| 1336 | [`szymanska-dmtcs596-strong-3graph-k5-dichotomy`](targets/szymanska-dmtcs596-strong-3graph-k5-dichotomy/PROOF.md) | [targets/szymanska-dmtcs596-strong-3graph-k5-dichotomy/](targets/szymanska-dmtcs596-strong-3graph-k5-dichotomy/) | **Proved** (`audited`) | — | — |
+| 1337 | [`gravier-dmtcs1253-xi-k-ell-gt-1`](targets/gravier-dmtcs1253-xi-k-ell-gt-1/PROOF.md) | [targets/gravier-dmtcs1253-xi-k-ell-gt-1/](targets/gravier-dmtcs1253-xi-k-ell-gt-1/) | **Proved** (`audited`) | — | — |
 
 Full statements, proof summaries, novelty receipts, and caveats are recorded in [`RESULTS.md`](RESULTS.md) and each target's `TARGET.md` and `AUDIT.md`.
 
@@ -1340,7 +1352,7 @@ Full statements, proof summaries, novelty receipts, and caveats are recorded in 
 
 ### 1. Exact-Arithmetic Python Verifiers
 
-Every target directory includes both the finder's `verify.py` and an independent checker script under `notes/check-check-*.py` (407 of 1332 independent checkers require Python 3.10+ standard library only; the remaining 118 use `sympy` and/or `mpmath`).
+Every target directory includes both the finder's `verify.py` and an independent checker script under `notes/check-check-*.py` (407 of 1344 independent checkers require Python 3.10+ standard library only; the remaining 118 use `sympy` and/or `mpmath`).
 
 To run any single independent verifier:
 
@@ -1348,7 +1360,7 @@ To run any single independent verifier:
 python3 targets/<target-id>/notes/check-check-*.py
 ```
 
-To run all 1332 independent verifiers:
+To run all 1344 independent verifiers:
 
 ```bash
 for s in targets/*/notes/check-check-*.py; do
@@ -1481,7 +1493,7 @@ All 100 formalizations imported in [`lean/OpenMath.lean`](lean/OpenMath.lean) co
 │   ├── lean-toolchain
 │   ├── OpenMath.lean
 │   └── OpenMath/        # 100 verified Lean 4 modules
-└── targets/             # 1332 verified target directories
+└── targets/             # 1344 verified target directories
 ```
 
 Each target directory contains `TARGET.md`, `COUNTEREXAMPLE.md` or `PROOF.md`, `AUDIT.md`, `verify.py`, and `notes/` (independent checker script and report, audit helper/ruling notes where applicable, and Gate 2/3 novelty receipts).
