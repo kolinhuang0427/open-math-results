@@ -1,10 +1,10 @@
 # Open Math — Verified Results
 
-This repository contains **1328 verified mathematical results** and their verification artifacts (exact-arithmetic Python verifiers, independent adversarial audit and novelty reports, and **100 Lean 4 formalizations**).
+This repository contains **1332 verified mathematical results** and their verification artifacts (exact-arithmetic Python verifiers, independent adversarial audit and novelty reports, and **100 Lean 4 formalizations**).
 
 > **Note:** Internal auditing, exact computation, and formalization of primary-source definitions do not constitute external peer review. See [`RESULTS.md`](RESULTS.md) and each target's `AUDIT.md` for full statements, scope, novelty receipts, and caveats.
 
-## Summary of Results (1328 Verified)
+## Summary of Results (1332 Verified)
 
 | # | Target | Conjecture / Problem | Verdict | Independent Python Verifier | Lean 4 Formalization |
 |---|---|---|---|---|---|
@@ -1329,6 +1329,10 @@ This repository contains **1328 verified mathematical results** and their verifi
 | 1319 | [`eguia-dmtcs626-dom-arboricity-bound`](targets/eguia-dmtcs626-dom-arboricity-bound/PROOF.md) | [targets/eguia-dmtcs626-dom-arboricity-bound/](targets/eguia-dmtcs626-dom-arboricity-bound/) | **Proved** (`audited`) | — | — |
 | 1320 | [`hoshino-jair3388-bttp-n3-max-trips`](targets/hoshino-jair3388-bttp-n3-max-trips/PROOF.md) | [targets/hoshino-jair3388-bttp-n3-max-trips/](targets/hoshino-jair3388-bttp-n3-max-trips/) | **Proved** (`audited`) | — | — |
 | 1321 | [`adamus-dmtcs459-conjb-balanced-bipartite`](targets/adamus-dmtcs459-conjb-balanced-bipartite/COUNTEREXAMPLE.md) | [targets/adamus-dmtcs459-conjb-balanced-bipartite/](targets/adamus-dmtcs459-conjb-balanced-bipartite/) | **False** (`audited`) | — | — |
+| 1322 | [`llano-olsen-ejc5446-conj24`](targets/llano-olsen-ejc5446-conj24/PROOF.md) | [targets/llano-olsen-ejc5446-conj24/](targets/llano-olsen-ejc5446-conj24/) | **Proved** (`audited`) | — | — |
+| 1323 | [`quistorff-ejc1746-lee-plotkin-eq10`](targets/quistorff-ejc1746-lee-plotkin-eq10/PROOF.md) | [targets/quistorff-ejc1746-lee-plotkin-eq10/](targets/quistorff-ejc1746-lee-plotkin-eq10/) | **Proved** (`audited`) | — | — |
+| 1324 | [`compton-ejc1454-q3-thue-morse-counterexample`](targets/compton-ejc1454-q3-thue-morse-counterexample/PROOF.md) | [targets/compton-ejc1454-q3-thue-morse) | **No (Negative)** (`audited`) | — | — |
+| 1325 | [`frougny-dmtcs415-conj20-parry-delta-c`](targets/frougny-dmtcs415-conj20-parry-delta-c/COUNTEREXAMPLE.md) | [targets/frougny-dmtcs415-conj20-parry-delta-c/](targets/frougny-dmtcs415-conj20-parry-delta-c/) | **False** (`audited`) | — | — |
 
 Full statements, proof summaries, novelty receipts, and caveats are recorded in [`RESULTS.md`](RESULTS.md) and each target's `TARGET.md` and `AUDIT.md`.
 
@@ -1336,7 +1340,7 @@ Full statements, proof summaries, novelty receipts, and caveats are recorded in 
 
 ### 1. Exact-Arithmetic Python Verifiers
 
-Every target directory includes both the finder's `verify.py` and an independent checker script under `notes/check-check-*.py` (407 of 1328 independent checkers require Python 3.10+ standard library only; the remaining 118 use `sympy` and/or `mpmath`).
+Every target directory includes both the finder's `verify.py` and an independent checker script under `notes/check-check-*.py` (407 of 1332 independent checkers require Python 3.10+ standard library only; the remaining 118 use `sympy` and/or `mpmath`).
 
 To run any single independent verifier:
 
@@ -1344,7 +1348,7 @@ To run any single independent verifier:
 python3 targets/<target-id>/notes/check-check-*.py
 ```
 
-To run all 1328 independent verifiers:
+To run all 1332 independent verifiers:
 
 ```bash
 for s in targets/*/notes/check-check-*.py; do
@@ -1477,7 +1481,7 @@ All 100 formalizations imported in [`lean/OpenMath.lean`](lean/OpenMath.lean) co
 │   ├── lean-toolchain
 │   ├── OpenMath.lean
 │   └── OpenMath/        # 100 verified Lean 4 modules
-└── targets/             # 1328 verified target directories
+└── targets/             # 1332 verified target directories
 ```
 
 Each target directory contains `TARGET.md`, `COUNTEREXAMPLE.md` or `PROOF.md`, `AUDIT.md`, `verify.py`, and `notes/` (independent checker script and report, audit helper/ruling notes where applicable, and Gate 2/3 novelty receipts).
