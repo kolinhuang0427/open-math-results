@@ -1,10 +1,10 @@
 # Open Math — Verified Results
 
-This repository contains **1419 verified mathematical results** and their verification artifacts (exact-arithmetic Python verifiers, independent adversarial audit and novelty reports, and **100 Lean 4 formalizations**).
+This repository contains **1426 verified mathematical results** and their verification artifacts (exact-arithmetic Python verifiers, independent adversarial audit and novelty reports, and **100 Lean 4 formalizations**).
 
 > **Note:** Internal auditing, exact computation, and formalization of primary-source definitions do not constitute external peer review. See [`RESULTS.md`](RESULTS.md) and each target's `AUDIT.md` for full statements, scope, novelty receipts, and caveats.
 
-## Summary of Results (1419 Verified)
+## Summary of Results (1426 Verified)
 
 | # | Target | Conjecture / Problem | Verdict | Independent Python Verifier | Lean 4 Formalization |
 |---|---|---|---|---|---|
@@ -1420,6 +1420,13 @@ This repository contains **1419 verified mathematical results** and their verifi
 | 1410 | [`jelinkova-dmtcs542-seidel-mindeg`](targets/jelinkova-dmtcs542-seidel-mindeg/PROOF.md) | [targets/jelinkova-dmtcs542-seidel-mindeg/](targets/jelinkova-dmtcs542-seidel-mindeg/) | **Proved** (`audited`) | — | — |
 | 1411 | [`procaccia-jair2148-junta-conjecture1`](targets/procaccia-jair2148-junta-conjecture1/PROOF.md) | [targets/procaccia-jair2148-junta-conjecture1/](targets/procaccia-jair2148-junta-conjecture1/) | **Proved** (`audited`) | — | — |
 | 1412 | [`bacchus-jair2648-dpll-cache-sep`](targets/bacchus-jair2648-dpll-cache-sep/PROOF.md) | [targets/bacchus-jair2648-dpll-cache-sep/](targets/bacchus-jair2648-dpll-cache-sep/) | **Proved** (`audited`) | — | — |
+| 1413 | [`francis-lmcs2015-rpq-linear-datalog`](targets/francis-lmcs2015-rpq-linear-datalog/COUNTEREXAMPLE.md) | [targets/francis-lmcs2015-rpq-linear-datalog/](targets/francis-lmcs2015-rpq-linear-datalog/) | **False** (`audited`) | — | — |
+| 1414 | [`gourves-dmtcs586-planar-2mono-paths`](targets/gourves-dmtcs586-planar-2mono-paths/PROOF.md) | [targets/gourves-dmtcs586-planar-2mono-paths/](targets/gourves-dmtcs586-planar-2mono-paths/) | **Proved** (`audited`) | — | — |
+| 1415 | [`goller-lohrey-lmcs2014-semithue-fo-elem`](targets/goller-lohrey-lmcs2014-semithue-fo-elem/PROOF.md) | [targets/goller-lohrey-lmcs2014-semithue-fo-elem/](targets/goller-lohrey-lmcs2014-semithue-fo-elem/) | **Proved** (`audited`) | — | — |
+| 1416 | [`boker-henzinger-lmcs2014-nda-det-blowup`](targets/boker-henzinger-lmcs2014-nda-det-blowup/COUNTEREXAMPLE.md) | [targets/boker-henzinger-lmcs2014-nda-det-blowup/](targets/boker-henzinger-lmcs2014-nda-det-blowup/) | **False** (`audited`) | — | — |
+| 1417 | [`duginov-dmtcs2090-convex-biclique-part`](targets/duginov-dmtcs2090-convex-biclique-part/PROOF.md) | [targets/duginov-dmtcs2090-convex-biclique-part/](targets/duginov-dmtcs2090-convex-biclique-part/) | **Proved** (`audited`) | — | — |
+| 1418 | [`goldman-zilberstein-jair1427-it-io-decpomdp`](targets/goldman-zilberstein-jair1427-it-io-decpomdp/PROOF.md) | [targets/goldman-zilberstein-jair1427-it-io-decpomdp/](targets/goldman-zilberstein-jair1427-it-io-decpomdp/) | **Proved** (`audited`) | — | — |
+| 1419 | [`goos-suomela-toc2016.v012a019-eulerian-tour-pls`](targets/goos-suomela-toc2016.v012a019-eulerian-tour-pls/COUNTEREXAMPLE.md) | [targets/goos-suomela-toc2016.v012a019-eulerian-tour-pls/](targets/goos-suomela-toc2016.v012a019-eulerian-tour-pls/) | **False** (`audited`) | — | — |
 
 Full statements, proof summaries, novelty receipts, and caveats are recorded in [`RESULTS.md`](RESULTS.md) and each target's `TARGET.md` and `AUDIT.md`.
 
@@ -1427,7 +1434,7 @@ Full statements, proof summaries, novelty receipts, and caveats are recorded in 
 
 ### 1. Exact-Arithmetic Python Verifiers
 
-Every target directory includes both the finder's `verify.py` and an independent checker script under `notes/check-check-*.py` (407 of 1419 independent checkers require Python 3.10+ standard library only; the remaining 118 use `sympy` and/or `mpmath`).
+Every target directory includes both the finder's `verify.py` and an independent checker script under `notes/check-check-*.py` (407 of 1426 independent checkers require Python 3.10+ standard library only; the remaining 118 use `sympy` and/or `mpmath`).
 
 To run any single independent verifier:
 
@@ -1435,7 +1442,7 @@ To run any single independent verifier:
 python3 targets/<target-id>/notes/check-check-*.py
 ```
 
-To run all 1419 independent verifiers:
+To run all 1426 independent verifiers:
 
 ```bash
 for s in targets/*/notes/check-check-*.py; do
@@ -1568,7 +1575,7 @@ All 100 formalizations imported in [`lean/OpenMath.lean`](lean/OpenMath.lean) co
 │   ├── lean-toolchain
 │   ├── OpenMath.lean
 │   └── OpenMath/        # 100 verified Lean 4 modules
-└── targets/             # 1419 verified target directories
+└── targets/             # 1426 verified target directories
 ```
 
 Each target directory contains `TARGET.md`, `COUNTEREXAMPLE.md` or `PROOF.md`, `AUDIT.md`, `verify.py`, and `notes/` (independent checker script and report, audit helper/ruling notes where applicable, and Gate 2/3 novelty receipts).
