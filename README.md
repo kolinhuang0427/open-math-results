@@ -1,10 +1,10 @@
 # Open Math — Verified Results
 
-This repository contains **1438 verified mathematical results** and their verification artifacts (exact-arithmetic Python verifiers, independent adversarial audit and novelty reports, and **100 Lean 4 formalizations**).
+This repository contains **1442 verified mathematical results** and their verification artifacts (exact-arithmetic Python verifiers, independent adversarial audit and novelty reports, and **100 Lean 4 formalizations**).
 
 > **Note:** Internal auditing, exact computation, and formalization of primary-source definitions do not constitute external peer review. See [`RESULTS.md`](RESULTS.md) and each target's `AUDIT.md` for full statements, scope, novelty receipts, and caveats.
 
-## Summary of Results (1438 Verified)
+## Summary of Results (1442 Verified)
 
 | # | Target | Conjecture / Problem | Verdict | Independent Python Verifier | Lean 4 Formalization |
 |---|---|---|---|---|---|
@@ -1439,6 +1439,10 @@ This repository contains **1438 verified mathematical results** and their verifi
 | 1429 | [`colcombet-loding-lmcs2007-set-interp-countable`](targets/colcombet-loding-lmcs2007-set-interp-countable/PROOF.md) | [targets/colcombet-loding-lmcs2007-set-interp-countable/](targets/colcombet-loding-lmcs2007-set-interp-countable/) | **Proved** (`audited`) | — | — |
 | 1430 | [`habib-dmtcs269-p4-indiff-2sweep`](targets/habib-dmtcs269-p4-indiff-2sweep/COUNTEREXAMPLE.md) | [targets/habib-dmtcs269-p4-indiff-2sweep/](targets/habib-dmtcs269-p4-indiff-2sweep/) | **False** (`audited`) | — | — |
 | 1431 | [`tancer-cjtcs2010.003-3-collapsibility`](targets/tancer-cjtcs2010.003-3-collapsibility/PROOF.md) | [targets/tancer-cjtcs2010.003-3-collapsibility/](targets/tancer-cjtcs2010.003-3-collapsibility/) | **Proved** (`audited`) | — | — |
+| 1432 | [`nisan-ronen-jair2046-bounded-vcg-mir`](targets/nisan-ronen-jair2046-bounded-vcg-mir/PROOF.md) | [targets/nisan-ronen-jair2046-bounded-vcg-mir/](targets/nisan-ronen-jair2046-bounded-vcg-mir/) | **Proved** (`audited`) | — | — |
+| 1433 | [`conradie-lmcs2006-sqema-conjecture515`](targets/conradie-lmcs2006-sqema-conjecture515/PROOF.md) | [targets/conradie-lmcs2006-sqema-conjecture515/](targets/conradie-lmcs2006-sqema-conjecture515/) | **Proved** (`audited`) | — | — |
+| 1434 | [`grohe-schwandtner-lmcs2009-datalog-lo-closure`](targets/grohe-schwandtner-lmcs2009-datalog-lo-closure/PROOF.md) | [targets/grohe-schwandtner-lmcs2009-datalog-lo-closure/](targets/grohe-schwandtner-lmcs2009-datalog-lo-closure/) | **Proved** (`audited`) | — | — |
+| 1435 | [`nebel-jair735-nonmodular-compilation`](targets/nebel-jair735-nonmodular-compilation/PROOF.md) | [targets/nebel-jair735-nonmodular-compilation/](targets/nebel-jair735-nonmodular-compilation/) | **Proved** (`audited`) | — | — |
 
 Full statements, proof summaries, novelty receipts, and caveats are recorded in [`RESULTS.md`](RESULTS.md) and each target's `TARGET.md` and `AUDIT.md`.
 
@@ -1446,7 +1450,7 @@ Full statements, proof summaries, novelty receipts, and caveats are recorded in 
 
 ### 1. Exact-Arithmetic Python Verifiers
 
-Every target directory includes both the finder's `verify.py` and an independent checker script under `notes/check-check-*.py` (407 of 1438 independent checkers require Python 3.10+ standard library only; the remaining 118 use `sympy` and/or `mpmath`).
+Every target directory includes both the finder's `verify.py` and an independent checker script under `notes/check-check-*.py` (407 of 1442 independent checkers require Python 3.10+ standard library only; the remaining 118 use `sympy` and/or `mpmath`).
 
 To run any single independent verifier:
 
@@ -1454,7 +1458,7 @@ To run any single independent verifier:
 python3 targets/<target-id>/notes/check-check-*.py
 ```
 
-To run all 1438 independent verifiers:
+To run all 1442 independent verifiers:
 
 ```bash
 for s in targets/*/notes/check-check-*.py; do
@@ -1587,7 +1591,7 @@ All 100 formalizations imported in [`lean/OpenMath.lean`](lean/OpenMath.lean) co
 │   ├── lean-toolchain
 │   ├── OpenMath.lean
 │   └── OpenMath/        # 100 verified Lean 4 modules
-└── targets/             # 1438 verified target directories
+└── targets/             # 1442 verified target directories
 ```
 
 Each target directory contains `TARGET.md`, `COUNTEREXAMPLE.md` or `PROOF.md`, `AUDIT.md`, `verify.py`, and `notes/` (independent checker script and report, audit helper/ruling notes where applicable, and Gate 2/3 novelty receipts).
