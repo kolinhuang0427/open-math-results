@@ -1,10 +1,10 @@
 # Open Math — Verified Results
 
-This repository contains **1444 verified mathematical results** and their verification artifacts (exact-arithmetic Python verifiers, independent adversarial audit and novelty reports, and **100 Lean 4 formalizations**).
+This repository contains **1448 verified mathematical results** and their verification artifacts (exact-arithmetic Python verifiers, independent adversarial audit and novelty reports, and **100 Lean 4 formalizations**).
 
 > **Note:** Internal auditing, exact computation, and formalization of primary-source definitions do not constitute external peer review. See [`RESULTS.md`](RESULTS.md) and each target's `AUDIT.md` for full statements, scope, novelty receipts, and caveats.
 
-## Summary of Results (1444 Verified)
+## Summary of Results (1448 Verified)
 
 | # | Target | Conjecture / Problem | Verdict | Independent Python Verifier | Lean 4 Formalization |
 |---|---|---|---|---|---|
@@ -1445,6 +1445,10 @@ This repository contains **1444 verified mathematical results** and their verifi
 | 1435 | [`nebel-jair735-nonmodular-compilation`](targets/nebel-jair735-nonmodular-compilation/PROOF.md) | [targets/nebel-jair735-nonmodular-compilation/](targets/nebel-jair735-nonmodular-compilation/) | **Proved** (`audited`) | — | — |
 | 1436 | [`vanbenthem-lmcs2009-mucalc-lindstrom`](targets/vanbenthem-lmcs2009-mucalc-lindstrom/COUNTEREXAMPLE.md) | [targets/vanbenthem-lmcs2009-mucalc-lindstrom/](targets/vanbenthem-lmcs2009-mucalc-lindstrom/) | **False** (`audited`) | — | — |
 | 1437 | [`dujmovic-dmtcs315-track-layout-3col`](targets/dujmovic-dmtcs315-track-layout-3col/PROOF.md) | [targets/dujmovic-dmtcs315-track-layout-3col/](targets/dujmovic-dmtcs315-track-layout-3col/) | **Proved** (`audited`) | — | — |
+| 1438 | [`avigad-lmcs2006-refute-no-case-splits`](targets/avigad-lmcs2006-refute-no-case-splits/PROOF.md) | [targets/avigad-lmcs2006-refute-no-case-splits/](targets/avigad-lmcs2006-refute-no-case-splits/) | **Proved** (`audited`) | — | — |
+| 1439 | [`yakaryilmaz-dmtcs509-1qfa-restart-2qcfa`](targets/yakaryilmaz-dmtcs509-1qfa-restart-2qcfa/PROOF.md) | [targets/yakaryilmaz-dmtcs509-1qfa-restart-2qcfa/](targets/yakaryilmaz-dmtcs509-1qfa-restart-2qcfa/) | **Proved** (`audited`) | — | — |
+| 1440 | [`anselmo-dmtcs406-reg-subset-ald`](targets/anselmo-dmtcs406-reg-subset-ald/PROOF.md) | [targets/anselmo-dmtcs406-reg-subset-ald/](targets/anselmo-dmtcs406-reg-subset-ald/) | **Proved** (`audited`) | — | — |
+| 1441 | [`jurdzinski-lmcs2008-1cpta-ptctl-nonpunctual`](targets/jurdzinski-lmcs2008-1cpta-ptctl-nonpunctual/PROOF.md) | [targets/jurdzinski-lmcs2008-1cpta-ptctl-nonpunctual/](targets/jurdzinski-lmcs2008-1cpta-ptctl-nonpunctual/) | **Proved** (`audited`) | — | — |
 
 Full statements, proof summaries, novelty receipts, and caveats are recorded in [`RESULTS.md`](RESULTS.md) and each target's `TARGET.md` and `AUDIT.md`.
 
@@ -1452,7 +1456,7 @@ Full statements, proof summaries, novelty receipts, and caveats are recorded in 
 
 ### 1. Exact-Arithmetic Python Verifiers
 
-Every target directory includes both the finder's `verify.py` and an independent checker script under `notes/check-check-*.py` (407 of 1444 independent checkers require Python 3.10+ standard library only; the remaining 118 use `sympy` and/or `mpmath`).
+Every target directory includes both the finder's `verify.py` and an independent checker script under `notes/check-check-*.py` (407 of 1448 independent checkers require Python 3.10+ standard library only; the remaining 118 use `sympy` and/or `mpmath`).
 
 To run any single independent verifier:
 
@@ -1460,7 +1464,7 @@ To run any single independent verifier:
 python3 targets/<target-id>/notes/check-check-*.py
 ```
 
-To run all 1444 independent verifiers:
+To run all 1448 independent verifiers:
 
 ```bash
 for s in targets/*/notes/check-check-*.py; do
@@ -1593,7 +1597,7 @@ All 100 formalizations imported in [`lean/OpenMath.lean`](lean/OpenMath.lean) co
 │   ├── lean-toolchain
 │   ├── OpenMath.lean
 │   └── OpenMath/        # 100 verified Lean 4 modules
-└── targets/             # 1444 verified target directories
+└── targets/             # 1448 verified target directories
 ```
 
 Each target directory contains `TARGET.md`, `COUNTEREXAMPLE.md` or `PROOF.md`, `AUDIT.md`, `verify.py`, and `notes/` (independent checker script and report, audit helper/ruling notes where applicable, and Gate 2/3 novelty receipts).
