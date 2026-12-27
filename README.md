@@ -1,10 +1,10 @@
 # Open Math — Verified Results
 
-This repository contains **1450 verified mathematical results** and their verification artifacts (exact-arithmetic Python verifiers, independent adversarial audit and novelty reports, and **100 Lean 4 formalizations**).
+This repository contains **1465 verified mathematical results** and their verification artifacts (exact-arithmetic Python verifiers, independent adversarial audit and novelty reports, and **100 Lean 4 formalizations**).
 
 > **Note:** Internal auditing, exact computation, and formalization of primary-source definitions do not constitute external peer review. See [`RESULTS.md`](RESULTS.md) and each target's `AUDIT.md` for full statements, scope, novelty receipts, and caveats.
 
-## Summary of Results (1450 Verified)
+## Summary of Results (1465 Verified)
 
 | # | Target | Conjecture / Problem | Verdict | Independent Python Verifier | Lean 4 Formalization |
 |---|---|---|---|---|---|
@@ -1451,6 +1451,21 @@ This repository contains **1450 verified mathematical results** and their verifi
 | 1441 | [`jurdzinski-lmcs2008-1cpta-ptctl-nonpunctual`](targets/jurdzinski-lmcs2008-1cpta-ptctl-nonpunctual/PROOF.md) | [targets/jurdzinski-lmcs2008-1cpta-ptctl-nonpunctual/](targets/jurdzinski-lmcs2008-1cpta-ptctl-nonpunctual/) | **Proved** (`audited`) | — | — |
 | 1442 | [`alekseev-dmtcs311-o-free2k2p4`](targets/alekseev-dmtcs311-o-free2k2p4/PROOF.md) | [targets/alekseev-dmtcs311-o-free2k2p4/](targets/alekseev-dmtcs311-o-free2k2p4/) | **Proved** (`audited`) | — | — |
 | 1443 | [`boudet-dmtcs270-permuted-term-undec`](targets/boudet-dmtcs270-permuted-term-undec/PROOF.md) | [targets/boudet-dmtcs270-permuted-term-undec/](targets/boudet-dmtcs270-permuted-term-undec/) | **Proved** (`audited`) | — | — |
+| 1444 | [`giakoumakis-dmtcs232-jung-p4-tidy`](targets/giakoumakis-dmtcs232-jung-p4-tidy/PROOF.md) | [targets/giakoumakis-dmtcs232-jung-p4-tidy/](targets/giakoumakis-dmtcs232-jung-p4-tidy/) | **Proved** (`audited`) | — | — |
+| 1445 | [`koiran-dmtcs292-pwa-entropy-computable`](targets/koiran-dmtcs292-pwa-entropy-computable/PROOF.md) | [targets/koiran-dmtcs292-pwa-entropy-computable/](targets/koiran-dmtcs292-pwa-entropy-computable/) | **Proved** (`audited`) | — | — |
+| 1446 | [`bacon-childs-vandam-cjtcs2006.002-subset-sum-uniform-sampling`](targets/bacon-childs-vandam-cjtcs2006.002-subset-sum-uniform-sampling/PROOF.md) | [targets/bacon-childs-vandam-cjtcs2006.002-subset-sum-uniform-sampling/](targets/bacon-childs-vandam-cjtcs2006.002-subset-sum-uniform-sampling/) | **Proved** (`audited`) | — | — |
+| 1447 | [`bruyere-raskin-lmcs2007-ptctl-no-eq`](targets/bruyere-raskin-lmcs2007-ptctl-no-eq/PROOF.md) | [targets/bruyere-raskin-lmcs2007-ptctl-no-eq/](targets/bruyere-raskin-lmcs2007-ptctl-no-eq/) | **Proved** (`audited`) | — | — |
+| 1448 | [`joyner-dmtcs429-qqr-code-duality`](targets/joyner-dmtcs429-qqr-code-duality/PROOF.md) | [targets/joyner-dmtcs429-qqr-code-duality/](targets/joyner-dmtcs429-qqr-code-duality/) | **Proved** (`audited`) | — | — |
+| 1449 | [`chang-dmtcs470-sierpinski-ncss-vs-nsf`](targets/chang-dmtcs470-sierpinski-ncss-vs-nsf/PROOF.md) | [targets/chang-dmtcs470-sierpinski-ncss-vs-nsf/](targets/chang-dmtcs470-sierpinski-ncss-vs-nsf/) | **Proved** (`audited`) | — | — |
+| 1450 | [`hancock-pattinson-ghani-lmcs2009-stream-proc-equiv`](targets/hancock-pattinson-ghani-lmcs2009-stream-proc-equiv/PROOF.md) | [targets/hancock-pattinson-ghani-lmcs2009-stream-proc-equiv/](targets/hancock-pattinson-ghani-lmcs2009-stream-proc-equiv/) | **Proved** (`audited`) | — | — |
+| 1451 | [`brotherston-calcagno-lmcs2010-cbi-bbi-left-adjoint`](targets/brotherston-calcagno-lmcs2010-cbi-bbi-left-adjoint/PROOF.md) | [targets/brotherston-calcagno-lmcs2010-cbi-bbi-left-adjoint/](targets/brotherston-calcagno-lmcs2010-cbi-bbi-left-adjoint/) | **Proved** (`audited`) | — | — |
+| 1452 | [`jonsson-nordlander-lmcs2010-supercomp-r14-linearity`](targets/jonsson-nordlander-lmcs2010-supercomp-r14-linearity/PROOF.md) | [targets/jonsson-nordlander-lmcs2010-supercomp-r14-linearity/](targets/jonsson-nordlander-lmcs2010-supercomp-r14-linearity/) | **Proved** (`audited`) | — | — |
+| 1453 | [`abadi-plotkin-lmcs2010-coop-threads-stutter-mumble`](targets/abadi-plotkin-lmcs2010-coop-threads-stutter-mumble/PROOF.md) | [targets/abadi-plotkin-lmcs2010-coop-threads-stutter-mumble/](targets/abadi-plotkin-lmcs2010-coop-threads-stutter-mumble/) | **Proved** (`audited`) | — | — |
+| 1454 | [`planken-jair3509-snowball-sep-ordering`](targets/planken-jair3509-snowball-sep-ordering/PROOF.md) | [targets/planken-jair3509-snowball-sep-ordering/](targets/planken-jair3509-snowball-sep-ordering/) | **Proved** (`audited`) | — | — |
+| 1455 | [`abdulla-mahata-mayr-lmcs2007-multiclock-tpn`](targets/abdulla-mahata-mayr-lmcs2007-multiclock-tpn/PROOF.md) | [targets/abdulla-mahata-mayr-lmcs2007-multiclock-tpn/](targets/abdulla-mahata-mayr-lmcs2007-multiclock-tpn/) | **Proved** (`audited`) | — | — |
+| 1456 | [`barguno-lmcs2010-right-shallow-trs-complexity`](targets/barguno-lmcs2010-right-shallow-trs-complexity/PROOF.md) | [targets/barguno-lmcs2010-right-shallow-trs-complexity/](targets/barguno-lmcs2010-right-shallow-trs-complexity/) | **Proved** (`audited`) | — | — |
+| 1457 | [`kaiser-lessenich-csl2012.366-qmu-cmso-hopds`](targets/kaiser-lessenich-csl2012.366-qmu-cmso-hopds/PROOF.md) | [targets/kaiser-lessenich-csl2012.366-qmu-cmso-hopds/](targets/kaiser-lessenich-csl2012.366-qmu-cmso-hopds/) | **Proved** (`audited`) | — | — |
+| 1458 | [`belardinelli-lomuscio-jair3547-monodic-fote-decid`](targets/belardinelli-lomuscio-jair3547-monodic-fote-decid/PROOF.md) | [targets/belardinelli-lomuscio-jair3547-monodic-fote-decid/](targets/belardinelli-lomuscio-jair3547-monodic-fote-decid/) | **Proved** (`audited`) | — | — |
 
 Full statements, proof summaries, novelty receipts, and caveats are recorded in [`RESULTS.md`](RESULTS.md) and each target's `TARGET.md` and `AUDIT.md`.
 
@@ -1458,7 +1473,7 @@ Full statements, proof summaries, novelty receipts, and caveats are recorded in 
 
 ### 1. Exact-Arithmetic Python Verifiers
 
-Every target directory includes both the finder's `verify.py` and an independent checker script under `notes/check-check-*.py` (407 of 1450 independent checkers require Python 3.10+ standard library only; the remaining 118 use `sympy` and/or `mpmath`).
+Every target directory includes both the finder's `verify.py` and an independent checker script under `notes/check-check-*.py` (407 of 1465 independent checkers require Python 3.10+ standard library only; the remaining 118 use `sympy` and/or `mpmath`).
 
 To run any single independent verifier:
 
@@ -1466,7 +1481,7 @@ To run any single independent verifier:
 python3 targets/<target-id>/notes/check-check-*.py
 ```
 
-To run all 1450 independent verifiers:
+To run all 1465 independent verifiers:
 
 ```bash
 for s in targets/*/notes/check-check-*.py; do
@@ -1599,7 +1614,7 @@ All 100 formalizations imported in [`lean/OpenMath.lean`](lean/OpenMath.lean) co
 │   ├── lean-toolchain
 │   ├── OpenMath.lean
 │   └── OpenMath/        # 100 verified Lean 4 modules
-└── targets/             # 1450 verified target directories
+└── targets/             # 1465 verified target directories
 ```
 
 Each target directory contains `TARGET.md`, `COUNTEREXAMPLE.md` or `PROOF.md`, `AUDIT.md`, `verify.py`, and `notes/` (independent checker script and report, audit helper/ruling notes where applicable, and Gate 2/3 novelty receipts).
