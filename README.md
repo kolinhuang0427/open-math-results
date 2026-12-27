@@ -1,10 +1,10 @@
 # Open Math — Verified Results
 
-This repository contains **1465 verified mathematical results** and their verification artifacts (exact-arithmetic Python verifiers, independent adversarial audit and novelty reports, and **100 Lean 4 formalizations**).
+This repository contains **1474 verified mathematical results** and their verification artifacts (exact-arithmetic Python verifiers, independent adversarial audit and novelty reports, and **100 Lean 4 formalizations**).
 
 > **Note:** Internal auditing, exact computation, and formalization of primary-source definitions do not constitute external peer review. See [`RESULTS.md`](RESULTS.md) and each target's `AUDIT.md` for full statements, scope, novelty receipts, and caveats.
 
-## Summary of Results (1465 Verified)
+## Summary of Results (1474 Verified)
 
 | # | Target | Conjecture / Problem | Verdict | Independent Python Verifier | Lean 4 Formalization |
 |---|---|---|---|---|---|
@@ -1466,6 +1466,15 @@ This repository contains **1465 verified mathematical results** and their verifi
 | 1456 | [`barguno-lmcs2010-right-shallow-trs-complexity`](targets/barguno-lmcs2010-right-shallow-trs-complexity/PROOF.md) | [targets/barguno-lmcs2010-right-shallow-trs-complexity/](targets/barguno-lmcs2010-right-shallow-trs-complexity/) | **Proved** (`audited`) | — | — |
 | 1457 | [`kaiser-lessenich-csl2012.366-qmu-cmso-hopds`](targets/kaiser-lessenich-csl2012.366-qmu-cmso-hopds/PROOF.md) | [targets/kaiser-lessenich-csl2012.366-qmu-cmso-hopds/](targets/kaiser-lessenich-csl2012.366-qmu-cmso-hopds/) | **Proved** (`audited`) | — | — |
 | 1458 | [`belardinelli-lomuscio-jair3547-monodic-fote-decid`](targets/belardinelli-lomuscio-jair3547-monodic-fote-decid/PROOF.md) | [targets/belardinelli-lomuscio-jair3547-monodic-fote-decid/](targets/belardinelli-lomuscio-jair3547-monodic-fote-decid/) | **Proved** (`audited`) | — | — |
+| 1459 | [`rintanen-jair554-lex-pdl-pi3p`](targets/rintanen-jair554-lex-pdl-pi3p/PROOF.md) | [targets/rintanen-jair554-lex-pdl-pi3p/](targets/rintanen-jair554-lex-pdl-pi3p/) | **Proved** (`audited`) | — | — |
+| 1460 | [`fraenkel-cs0106019-hit-cyclic`](targets/fraenkel-cs0106019-hit-cyclic/PROOF.md) | [targets/fraenkel-cs0106019-hit-cyclic/](targets/fraenkel-cs0106019-hit-cyclic/) | **Proved** (`audited`) | — | — |
+| 1461 | [`kopparty-kumar-saks-toc2016.v012a007-counting-to-indexing`](targets/kopparty-kumar-saks-toc2016.v012a007-counting-to-indexing/PROOF.md) | [targets/kopparty-kumar-saks-toc2016.v012a007-counting-to-indexing/](targets/kopparty-kumar-saks-toc2016.v012a007-counting-to-indexing/) | **Proved** (`audited`) | — | — |
+| 1462 | [`grandi-cs0308029-alcq-comp-compl`](targets/grandi-cs0308029-alcq-comp-compl/PROOF.md) | [targets/grandi-cs0308029-alcq-comp-compl/](targets/grandi-cs0308029-alcq-comp-compl/) | **Proved** (`audited`) | — | — |
+| 1463 | [`varghese-arora-gouda-cjtcs1997-uniform-tree-correction`](targets/varghese-arora-gouda-cjtcs1997-uniform-tree-correction/PROOF.md) | [targets/varghese-arora-gouda-cjtcs1997-uniform-tree-correction/](targets/varghese-arora-gouda-cjtcs1997-uniform-tree-correction/) | **No (Negative)** (`audited`) | — | — |
+| 1464 | [`friedman-cs0307070-coherence`](targets/friedman-cs0307070-coherence/PROOF.md) | [targets/friedman-cs0307070-coherence/](targets/friedman-cs0307070-coherence/) | **Proved** (`audited`) | — | — |
+| 1465 | [`feige-kilian-cjtcs1997.001-deterministic-table-t`](targets/feige-kilian-cjtcs1997.001-deterministic-table-t/PROOF.md) | [targets/feige-kilian-cjtcs1997.001-deterministic-table-t/](targets/feige-kilian-cjtcs1997.001-deterministic-table-t/) | **Proved** (`audited`) | — | — |
+| 1466 | [`manzini-dmtcs1998-spmv-multiple-copies`](targets/manzini-dmtcs1998-spmv-multiple-copies/PROOF.md) | [targets/manzini-dmtcs1998-spmv-multiple-copies/](targets/manzini-dmtcs1998-spmv-multiple-copies/) | **No (Negative)** (`audited`) | — | — |
+| 1467 | [`rothe-cjtcs2000.001-sl-seq-approx-theta2p`](targets/rothe-cjtcs2000.001-sl-seq-approx-theta2p/PROOF.md) | [targets/rothe-cjtcs2000.001-sl-seq-approx-theta2p/](targets/rothe-cjtcs2000.001-sl-seq-approx-theta2p/) | **Proved** (`audited`) | — | — |
 
 Full statements, proof summaries, novelty receipts, and caveats are recorded in [`RESULTS.md`](RESULTS.md) and each target's `TARGET.md` and `AUDIT.md`.
 
@@ -1473,7 +1482,7 @@ Full statements, proof summaries, novelty receipts, and caveats are recorded in 
 
 ### 1. Exact-Arithmetic Python Verifiers
 
-Every target directory includes both the finder's `verify.py` and an independent checker script under `notes/check-check-*.py` (407 of 1465 independent checkers require Python 3.10+ standard library only; the remaining 118 use `sympy` and/or `mpmath`).
+Every target directory includes both the finder's `verify.py` and an independent checker script under `notes/check-check-*.py` (407 of 1474 independent checkers require Python 3.10+ standard library only; the remaining 118 use `sympy` and/or `mpmath`).
 
 To run any single independent verifier:
 
@@ -1481,7 +1490,7 @@ To run any single independent verifier:
 python3 targets/<target-id>/notes/check-check-*.py
 ```
 
-To run all 1465 independent verifiers:
+To run all 1474 independent verifiers:
 
 ```bash
 for s in targets/*/notes/check-check-*.py; do
@@ -1614,7 +1623,7 @@ All 100 formalizations imported in [`lean/OpenMath.lean`](lean/OpenMath.lean) co
 │   ├── lean-toolchain
 │   ├── OpenMath.lean
 │   └── OpenMath/        # 100 verified Lean 4 modules
-└── targets/             # 1465 verified target directories
+└── targets/             # 1474 verified target directories
 ```
 
 Each target directory contains `TARGET.md`, `COUNTEREXAMPLE.md` or `PROOF.md`, `AUDIT.md`, `verify.py`, and `notes/` (independent checker script and report, audit helper/ruling notes where applicable, and Gate 2/3 novelty receipts).
