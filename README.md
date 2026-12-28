@@ -1,10 +1,10 @@
 # Open Math — Verified Results
 
-This repository contains **1515 verified mathematical results** and their verification artifacts (exact-arithmetic Python verifiers, independent adversarial audit and novelty reports, and **100 Lean 4 formalizations**).
+This repository contains **1525 verified mathematical results** and their verification artifacts (exact-arithmetic Python verifiers, independent adversarial audit and novelty reports, and **100 Lean 4 formalizations**).
 
 > **Note:** Internal auditing, exact computation, and formalization of primary-source definitions do not constitute external peer review. See [`RESULTS.md`](RESULTS.md) and each target's `AUDIT.md` for full statements, scope, novelty receipts, and caveats.
 
-## Summary of Results (1515 Verified)
+## Summary of Results (1525 Verified)
 
 | # | Target | Conjecture / Problem | Verdict | Independent Python Verifier | Lean 4 Formalization |
 |---|---|---|---|---|---|
@@ -1516,6 +1516,16 @@ This repository contains **1515 verified mathematical results** and their verifi
 | 1506 | [`aceto-fokkink-ingolfsdottir-luttik-lmcs2005-ccsh-obs-cong-finite-ax`](targets/aceto-fokkink-ingolfsdottir-luttik-lmcs2005-ccsh-obs-cong-finite-ax/PROOF.md) | [targets/aceto-fokkink-ingolfsdottir-luttik-lmcs2005-ccsh-obs-cong-finite-ax/](targets/aceto-fokkink-ingolfsdottir-luttik-lmcs2005-ccsh-obs-cong-finite-ax/) | **Proved** (`audited`) | — | — |
 | 1507 | [`caspard-dmtcs1999-arrow-relation-maximality`](targets/caspard-dmtcs1999-arrow-relation-maximality/COUNTEREXAMPLE.md) | [targets/caspard-dmtcs1999-arrow-relation-maximality/](targets/caspard-dmtcs1999-arrow-relation-maximality/) | **False** (`audited`) | — | — |
 | 1508 | [`furfaro-cs0312028-hcf-mf`](targets/furfaro-cs0312028-hcf-mf/COUNTEREXAMPLE.md) | [targets/furfaro-cs0312028-hcf-mf/](targets/furfaro-cs0312028-hcf-mf/) *(scoped to `arXiv:cs/0312028v1`)* | **False** (`audited`) | — | — |
+| 1509 | [`cheston-jap-jgaa2006-upper-bound-maxcut`](targets/cheston-jap-jgaa2006-upper-bound-maxcut/PROOF.md) | [targets/cheston-jap-jgaa2006-upper-bound-maxcut/](targets/cheston-jap-jgaa2006-upper-bound-maxcut/) | **Proved** (`audited`) | — | — |
+| 1510 | [`nock-jair986-multilabel-ranking-loss`](targets/nock-jair986-multilabel-ranking-loss/COUNTEREXAMPLE.md) | [targets/nock-jair986-multilabel-ranking-loss/](targets/nock-jair986-multilabel-ranking-loss/) | **False** (`audited`) | — | — |
+| 1511 | [`mundhenk-weiss-stacs2011.368-ipc1-tautology`](targets/mundhenk-weiss-stacs2011.368-ipc1-tautology/PROOF.md) | [targets/mundhenk-weiss-stacs2011.368-ipc1-tautology/] | **Proved** (`audited`) | — | — |
+| 1512 | [`levitin-etal-jgaa2006-cycle-breaking-turns`](targets/levitin-etal-jgaa2006-cycle-breaking-turns/PROOF.md) | [targets/levitin-etal-jgaa2006-cycle-breaking-turns/] | **Proved** (`audited`) | — | — |
+| 1513 | [`stankova-ejc-v14i1r56-213-123-conj1`](targets/stankova-ejc-v14i1r56-213-123-conj1/PROOF.md) | [targets/stankova-ejc-v14i1r56-213-123-conj1/] | **Proved** (`audited`) | — | — |
+| 1514 | [`klimann-1411.0158-finite-orbit-group`](targets/klimann-1411.0158-finite-orbit-group/COUNTEREXAMPLE.md) | [targets/klimann-1411.0158-finite-orbit-group/] | **False** (`audited`) | — | — |
+| 1515 | [`chandran-dmtcs343-low-chordality`](targets/chandran-dmtcs343-low-chordality/PROOF.md) | [targets/chandran-dmtcs343-low-chordality/] | **Solved** (`audited`) | — | — |
+| 1516 | [`bouyer-1512.08106-ael1p-pspace`](targets/bouyer-1512.08106-ael1p-pspace/PROOF.md) | [targets/bouyer-1512.08106-ael1p-pspace/] | **Proved** (`audited`) | — | — |
+| 1517 | [`grohe-schweikardt-cs0502047-fo4-succinct`](targets/grohe-schweikardt-cs0502047-fo4-succinct/PROOF.md) | [targets/grohe-schweikardt-cs0502047-fo4-succinct/] | **Proved** (`audited`) | — | — |
+| 1518 | [`krebs-1504.04708-ctlmc-ef-xor`](targets/krebs-1504.04708-ctlmc-ef-xor/PROOF.md) | [targets/krebs-1504.04708-ctlmc-ef-xor/] | **Proved** (`audited`) | — | — |
 
 Full statements, proof summaries, novelty receipts, and caveats are recorded in [`RESULTS.md`](RESULTS.md) and each target's `TARGET.md` and `AUDIT.md`.
 
@@ -1523,7 +1533,7 @@ Full statements, proof summaries, novelty receipts, and caveats are recorded in 
 
 ### 1. Exact-Arithmetic Python Verifiers
 
-Every target directory includes both the finder's `verify.py` and an independent checker script under `notes/check-check-*.py` (407 of 1515 independent checkers require Python 3.10+ standard library only; the remaining 118 use `sympy` and/or `mpmath`).
+Every target directory includes both the finder's `verify.py` and an independent checker script under `notes/check-check-*.py` (407 of 1525 independent checkers require Python 3.10+ standard library only; the remaining 118 use `sympy` and/or `mpmath`).
 
 To run any single independent verifier:
 
@@ -1531,7 +1541,7 @@ To run any single independent verifier:
 python3 targets/<target-id>/notes/check-check-*.py
 ```
 
-To run all 1515 independent verifiers:
+To run all 1525 independent verifiers:
 
 ```bash
 for s in targets/*/notes/check-check-*.py; do
@@ -1664,7 +1674,7 @@ All 100 formalizations imported in [`lean/OpenMath.lean`](lean/OpenMath.lean) co
 │   ├── lean-toolchain
 │   ├── OpenMath.lean
 │   └── OpenMath/        # 100 verified Lean 4 modules
-└── targets/             # 1515 verified target directories
+└── targets/             # 1525 verified target directories
 ```
 
 Each target directory contains `TARGET.md`, `COUNTEREXAMPLE.md` or `PROOF.md`, `AUDIT.md`, `verify.py`, and `notes/` (independent checker script and report, audit helper/ruling notes where applicable, and Gate 2/3 novelty receipts).

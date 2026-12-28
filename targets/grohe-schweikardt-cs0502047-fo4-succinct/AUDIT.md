@@ -1,0 +1,83 @@
+# Independent Blind Audit Report — `grohe-schweikardt-cs0502047-fo4-succinct`
+
+- **Auditor:** `@neon-audit-4` (blind Pro-tier audit; `targets/grohe-schweikardt-cs0502047-fo4-succinct/notes/` **NOT** read)
+- **Date (UTC):** `2026-12-28T05:11:25Z`
+- **Round:** 1
+- **Verdict:** **PASS**
+- **Label:** `written proof, internally audited` *(not externally peer-reviewed; not formalized in Lean 4; self-contained modulo Håstad's Switching Lemma (1986) and Grohe–Schweikardt Lemma 4.1)*
+- **Files modified:** `targets/grohe-schweikardt-cs0502047-fo4-succinct/AUDIT.md` only (`TARGET.md`, `PROOF.md`, `verify.py` untouched).
+- **Verification command:** `.venv/bin/python -B -W error -u targets/grohe-schweikardt-cs0502047-fo4-succinct/verify.py`
+  - **Exit code:** `0` (`14s`)
+  - **Raw stdout:**
+    ```text
+    [OK] AST zero-float audit passed (no float literals, float(), or '/').
+    [OK] Stockmeyer lengths and self-synchronizing binary code verified.
+    [OK] Stockmeyer FO formulas verified (ok_hypergraph(q=5,r=2) size=10503).
+    [OK] FO^4(<) delta_K and beta_{r,i} verified (beta_{12,0} size=3744).
+    [OK] Exact integer hyperclique parameters verified: r(t)={3: 46, 4: 62, 5: 78, 6: 95, 7: 112, 8: 129, 9: 147, 10: 165}; Fourier identities verified.
+    PASS
+    ```
+
+---
+
+## 1. Primary Source Fidelity (`arXiv:cs/0502047v3` / *LMCS* 1(1:6), 2005)
+
+Verified the cached arXiv source tarball and unpacked camera-ready *LMCS* file (`\lmcsheading{1 (1:6) 2005}{25}{}{}{Nov. 4, 2004}{Jun. 29, 2005}{}`):
+- `tools/.arxiv_cache/eprint/cs_0502047.src`: SHA-256 `6856ade06c68f0eb8cd22dc2e82955bf185f1e2511711ce1d42388bdc241ff86`
+- `tools/.arxiv_cache/eprint/cs_0502047/JournalVersion_LICS04.tex`: SHA-256 `5a73bfd156bb83e0e8ec69a76ede639ae6c0e2d0e00b8200a6a8cf451e93597a`
+- **Audited target artifacts:**
+  - `TARGET.md`: `41` lines, SHA-256 `8a5823a438b63748365bc27c5d120bf9562785d7e7bb8b444a8a0b5f4a6ac02d`
+  - `PROOF.md`: `262` lines, SHA-256 `0dd7840e2853145cdc7dca3cab6fb2bc69fd567eea3fecf0f1059aa9fe16a6af`
+  - `verify.py`: `1143` lines, SHA-256 `18cd6909a68f1b74a3ccbbb40cc95727b19080eec0189d0aa1b5f25f2466e609`
+
+Verified verbatim in `JournalVersion_LICS04.tex`:
+- **Section 2 Preliminaries (L821–880):** $\mathbb{N} = \{0, 1, 2, \dots\}$, $\mathrm{FO}^k$, $\mathcal{A}_N = (\{0, \dots, N\}, <, \mathrm{Succ}, \min, \max)$, syntax-tree vertex-count formula size $|\varphi|$, and Definition of *$F$-succinctness* (plus "not $2^{o(m)}$-succinct" convention). Exact match.
+- **Lemma 4.1 (`lemma:FOkleiner`, L2283–2289):** *"Let $\varphi$ be an $\mathrm{FO}(<, \mathrm{Succ}, \min, \max)$-sentence, and let $d$ be the quantifier depth of $\varphi$. For all $N \ge 2^{d+1}$, $\mathcal{A}_N \models \varphi$ if, and only if, $\mathcal{A}_{2^{d+1}} \models \varphi$."* Exact match (and since $d \le m$, $2^{m+1} \ge 2^{d+1}$).
+- **Section 7 Conclusion (L2922–2945):** All three quoted open questions match verbatim (in particular bullet 2 on finite strings: *"We do not know, however, if this gap is only singly exponential or larger, and we also do not know what happens beyond 4 variables."*).
+- **L15 scope check (transparent note for coordinator):** Theorem 1 & Corollary 2 completely resolve the non-elementary hierarchy of finite-variable FO on finite strings beyond 4 variables in step size 2 ($\mathrm{FO}^{t+2}$ and full $\mathrm{FO}$ are not $\mathrm{Tower}(o(m^{1/3}))$-succinct in $\mathrm{FO}^t$ for **every** $t \ge 3$ and every fixed $\Sigma$ with $|\Sigma| \ge 2$, answering *"what happens beyond 4 variables"* across all $t \ge 3$). Both `PROOF.md` and `TARGET.md` transparently disclaim all remaining open pieces: (i) unconditional Q1 on pure linear orders (for which Proposition 3 proves a two-sided complexity barrier), (ii) Q2's first clause (single-step $\mathrm{FO}^4$ vs. $\mathrm{FO}^3$ on strings), (iii) single-step $\mathrm{FO}^{t+1}$ vs. $\mathrm{FO}^t$ for an arbitrary fixed $t \ge 3$, and (iv) Q3 (already settled by Rossman, STOC 2008). *(Coordinator should confirm L15 acceptance of Theorem 1 settling Q2's second clause with step size 2 and full $\mathrm{FO}$ vs. $\mathrm{FO}^t$.)*
+
+---
+
+## 2. Step-by-Step Adversarial Mathematical Verification
+
+1. **Corollary 2 (from Theorem 1):** Composition of two nondecreasing elementary functions $f_1, f_2$ is elementary and bounded by $\mathrm{Tower}(K + \lceil \log_2(m+2) \rceil) \le \mathrm{Tower}(o(m^{1/3}))$ for fixed $K$, contradicting Theorem 1 for $(\mathrm{FO}^{t+2}, \mathrm{FO}^t)$. **Airtight.**
+2. **Lemma 3.1 (Explicit-depth Fourier tails under $\mu_p$):**
+   - Uniform measure $\mu_{1/2}$: $G(C'') = 0$ is trivial. Gate-height partition $\mathcal{V}_1, \dots, \mathcal{V}_h$ (disjoint, exhaustive). Each restriction $\rho_i \sim \mathcal{R}_{1/(20w)}$ ($\alpha = \frac{1}{20w} \le \frac{1}{80} < \frac{1}{7}$) turns every $(w-1)$-DNF/CNF (converted from depth-$\le (w-1)$ decision trees of children in $\mathcal{V}_{<i}$ or inputs) into a decision tree of depth $< w$ except with probability $\le (10 \alpha w)^w = 2^{-w}$ by Håstad's Switching Lemma (strictly weaker than the classic $(5 \alpha w')^w$ for $\alpha \le 1/7$). Union bound: $\Pr[\neg \mathcal{G}_h] \le \sigma 2^{-w} \le 2^{-\lambda - 1}$.
+   - Composition $\pi_h \sim \mathcal{R}_q$ with $q = (20w)^{-h}$ (verified coordinate-wise independence and $0/1$ symmetry). Conditioning on $J = \pi_h^{-1}(*)$ and taking expectations over uniform $X \setminus J$ gives $\mathbb{E}[\widehat{g|_{\pi_h}}(T)^2 \mid J] = \sum_{S : S \cap J = T} \widehat{g}(S)^2$. For $|S| \ge D_1 = 2w/q$, Chebyshev gives $\Pr[\mathrm{Bin}(|S|, q) < w] \le 4/(|S|q) \le 2/w \le 1/2$ (since $w \ge 4$). Combining with $\mathcal{G}_h \implies \deg(g|_{\pi_h}) \le w - 1$ and Parseval gives $\sum_{|S| \ge D_1} \widehat{g}(S)^2 \le 2^{-\lambda}$.
+   - Symmetrization to $\mu_p$: $A_e, B_e$ satisfy $\mathbb{E}[A_e] = \mathbb{E}[B_e] = 0$, $\mathbb{E}[A_e^2] = \mathbb{E}[B_e^2] = 1/2$; for $S_1 \neq S_2$ both containing $U$, any $e \in S_1 \triangle S_2$ lies outside $U$ and yields an independent mean-$0$ factor $A_e$, killing cross terms. For every integer $n \ge 2 D_1$, $\Pr[\mathrm{Bin}(n, 1/2) \ge D_1] \ge \Pr[\mathrm{Bin}(n, 1/2) \ge n/2] \ge 1/2$ by symmetry. Hence $\sum_{|S| \ge D_0} \widehat{f}_p(S)^2 \le 2 \cdot 2^{-\lambda}$ with $D_0 = 2 D_1 = 4 \cdot 20^h w^{h+1}$. **Airtight.**
+3. **Lemma 3.2 (Explicit-depth $\ell$-hyperclique lower bound):**
+   - **Parameters & fan-in:** With $r \ge 6$, $(t + 1/4) r = \ell - 3r/4 \le \ell - 2$, so $G(C) \le V^\kappa / 2$; deduplicating parallel wires and redundant input/constant nodes (idempotence of $\land, \lor$) gives $d \le G(C) + 2\binom{V}{r} + 2 \le V^\kappa$ for $V \ge 4$.
+   - **Step 1 (Uniqueness):** Verified $\binom{\ell - j}{r} / \binom{\ell}{r} \le (\ell - j)/\ell$ for all $1 \le j \le \ell$, giving $|E(K_Q) \setminus E(K_A)| \ge \frac{j}{\ell} \binom{\ell}{r}$ and $\Pr[K_Q \subseteq G \cup K_A] \le V^{-(1+\xi)j}$. Union bound over $\le 2^\ell V^j$ sets $Q$ and $\ell$ vertices $u \in A$ (each missing from $U(M_A)$ w.p. $p^{\binom{\ell-1}{r-1}} = V^{-(1+\xi)r} \le V^{-r}$) gives $\Pr[\mathcal{E}] \ge 1/2$ for large $V$.
+   - **Step 2 (Monomial trace):** On $\mathcal{E}$, $C|_{\rho_{G, K_A}}(z) = \prod_{e \in M_A} z_e$ has monomial $M_A$ with $|U(M_A)| = \ell > s_*$. Walking down the acyclic prefix-chain DAG must stop at a binary prefix $f_{\alpha, j}$ ($j \ge 2$, since $f_{\alpha, 1} = u_1$ has one child and restricted inputs have $|U(E')| \le r \le s_*$) with $E^* = E_1 \cup E_2$, $|U(E_1)|, |U(E_2)| \le s_* < |U(E^*)|$ (forcing $E_1, E_2 \neq \emptyset$, so $K_{B_1} \cup K_{B_2}$ has no isolated vertices and vertex set $B_1 \cup B_2$). Zeroing $z_e$ outside $E(K_{B_1} \cup K_{B_2})$ leaves the nonzero coefficient of $z^{E^*}$ intact, so $f_{\alpha, j}$ $G$-spans $H = K_{B_1} \cup K_{B_2}$ with $P_i = \phi^{-1}(B_i)$ satisfying $|P_1|, |P_2| \le s_* < |P_1 \cup P_2|$.
+   - **Step 3 (Spanning probability):** Monotonicity of $f_0, \dots, f_d \in \{0, 1\}$ gives $\sum_{i=1}^d d_i(x)^2 \in \{0, 1\}$, hence $\sum_i \mathbb{E}_p[d_i^2] \le 1$. Verified $\Delta_J \chi_{p, S} = [p(1-p)]^{-|J|/2} \chi_{p, S \setminus J}$ ($J \subseteq S$), giving derivative-Parseval $\mathbb{E}_p[(\Delta_J g)^2] = [p(1-p)]^{-|J|} \sum_{S \supseteq J} \widehat{g}_p(S)^2$. Verified every step of $\mathcal{E}_J$: $J \subseteq E \subseteq E(H) \setminus E(G)$ with $1 \le |J| \le v$ stays free in $\rho_{G, H}$; $(\Delta_J f_i)|_{\rho_{G, H}} = \Delta_J(f_i|_{\rho_{G, H}}) \not\equiv 0$ yields $y \ge G|_{E(H) \setminus J}$ with $\Delta_J f_i(x_{\mathrm{out}}, y) \neq 0$, hence $\sum_{k=1}^d (\Delta_J d_k(x_{\mathrm{out}}, y))^2 \ge 1$ (since $f_0$ is constant, $|J| \ge 1$, and $d_k$ is integer-valued); independence of $J \cap E(G) = \emptyset$ and $G|_{E(H) \setminus J} \le y$ given $x_{\mathrm{out}}$ plus $\sum_{u \le y} \mu_p(u) = \mu_p(y) p^{-|y|_1} \le \mu_p(y) p^{-(|E(H)| - |J|)}$ cancels $[p(1-p)]^{|J|} [p(1-p)]^{-|J|} = 1$ cleanly. Verified $w \le 6 r \ell \log_2 V$ for $V \ge 32, r \ge 6$, $D_0 \ge v$, $N_H(S) \le (\binom{V}{r} + 1)^v \le V^{rv}$ for $|S| > D_0$, and $\mathbb{E}_H[N_H(S)] \le (\mathrm{e} D_0 / v)^v (v / V)^v = (\mathrm{e} D_0 / V)^v \le \Lambda^v$ for $|S| \le D_0$.
+   - **Step 4 (Worst pair & union bound):** Verified $\binom{s_*-1}{r-1} \ln(1/p) \le \ln(1/\Lambda)$, nonincreasing nonnegative increments of $F(a)$ on $\{0, \dots, s_*\}$, $0 \le s_* - j < a_1 \le s_*$ and $c \le s_* - j$ yielding $F(a_1) + F(a_2) - F(c) \ge F(s_*)$, algebraic identity $b\gamma - (1+\xi)\gamma^r = c_r b^{r/(r-1)} (1+\xi)^{-1/(r-1)} = \beta/\ell$, tail bound $p^{-|E(H_0)|} \le V^{2s_*}$ and $2s_* + \kappa + rv + 2 \le (2r+3)\kappa + 2 \le (4r+6)\kappa$ giving $\le V^{-4\kappa}$, and final bound $4^\ell V^{-r/4 + 1} + V^{-\kappa} \to 0$ (as $r \ge 6 \implies r/4 - 1 \ge 1/2$). **Airtight.**
+4. **Section 4 (Stockmeyer encoding, binary code, $\mathrm{FO}^{t+2}$ formula):**
+   - Lemma 4.1 verified ($L_1=5, L_2=14, L_3=62, L_4=1010$, induction for $j \ge 5$).
+   - Code $c$ ($c(0) = 110010$, $c(1) = 110100$, $c(\tau_d) = 11 0^{d+2}$): all codewords start with `110`, end with `0`, contain no internal `11`, are pairwise distinct, and $c(0), c(1)$ have equal length `6` differing only at offsets `3, 4`. Length bound $N \le V^r (5 r T_{q-1}^2 + r + 2)(2q + 8)$ verified.
+   - `ok_{q,r}` local transitions + counter-ordering (a)–(c): independently verified by induction on $j = 0, \dots, q$ (including $j = 1$ with $T_0 = 1$, and finiteness preventing premature termination since only `0/1` after `#` can be $\max$) that every model parses uniquely as a nonempty sequence of $\$ \nu_q(v_1) \# \cdots \# \nu_q(v_s) \# b$ records; `slot_a`, `rel^R_{a,b}` (both $u \neq v$ and $u = v$ shadowing), `edge1`, and lexicographic-successor disjunction enforce exact arity $r$ and exact lex enumeration of $\binom{\{0,\dots,V-1\}}{r}$.
+   - `clique_{t,r,q}` uses $\{e_1, \dots, e_{t+1}, f\}$ ($t + 2 \ge 5$ variables); pairwise disjointness ensures $|A| = \ell = (t+1)r$ and every $I \in \binom{[t+1] \times [r]}{r}$ indexes $r$ distinct vertices.
+   - Binary translation (§4.4): `valid_q` cleanly rejects length-$1$ strings, `111`, trailing zeros, and mid-codeword truncation; `tok_\sigma(u)` uses 3 variables (`{u, y, z}`); quantifier relativization adds `start(u)`; total size $\le C_t q^3$ (and `=` can be eliminated via $\neg(u < v) \land \neg(v < u)$ if desired); $|\Sigma| > 2$ extension via $\forall x\,(P_0(x) \lor P_1(x))$ is exact. **Airtight.**
+5. **Section 5 (Proof of Theorem 1):**
+   - Limit as $r \to \infty$ gives $b(t+1) = t + 9/10 > t + 1/2$ and $\gamma \to 1 > \frac{1}{t+1}$ with $\gamma < 1$, confirming existence of $r(t) \ge 6$.
+   - $\mathrm{FO}^t \to$ De Morgan circuit: induction over syntax-tree nodes gives $\le 6 s N^t$ gates ($\leftrightarrow$ shares 4 $\land$-gates + 2 $\lor$-gates = 6 gates, $+2$ depth) and depth $1 \le h \le 2s$ ($h \ge 1$ since $\ell\text{-}\mathrm{Clique}^r_V$ is non-constant and not a single literal for $V \ge \ell$).
+   - Both contradiction bounds hold for large $q$ assuming $s \le T_{q-2}$ (verified $\log_2(4\mathrm{e}) \le 4 < \log_2(20 K_t)$ since $K_t = 6 r \ell \ge 864$, and $(2T_{q-2}+2)(T_{q-2}+\log_2(20 K_t)) \le T_{q-1}/(10(t+1))$ as $T_{q-1} = 2^{T_{q-2}}$). Final deduction $q \ge (m_q / C_t)^{1/3} = 2 c_t m_q^{1/3} \implies q - 2 \ge \lfloor c_t m_q^{1/3} \rfloor$ for $q \ge 4$, with $m_q \to \infty$. **Airtight.**
+6. **Section 6 (Proposition 3 — two-sided barrier for Q1):**
+   - Part 1: $\delta_K, \gamma_K, \mathrm{bit}_{j,i}, \beta_{m,i}, \chi_{\ge 2^{m+1}}$ in $\mathrm{FO}^4(<)$ verified for all cases (incl. $y < x$, $y - x \ge 2^{j+1}$, $N = 0$). $L(m) + m + 1$ is strictly increasing in $m$, so $m$ is uniquely recoverable; $L_{\mathrm{eval}} \in \mathrm{PSPACE}$ via recursive evaluation in $O(m^2)$ space; `lemma:FOkleiner` handles $N \ge 2^{m+1}$; size $O(m^2 S(O(m \log m)))$ yields both corollaries (since $2^{o(m \log m / \log(m \log m))} = 2^{o(m)}$).
+   - Part 2: Prenex QBF from $\mathrm{PSPACE} = \mathrm{AP}$ maps to $\varphi_n \in \mathrm{FO}(<)$ of size $O(n^{k+2})$; $N_x = 2^n + \sum_{i=0}^{n-1} x_i 2^i \in [2^n, 2^{n+1} - 1]$ ensures $N_x \ge 1$ and encodes $x$ in bits $0, \dots, n-1$. Bottom-up $\mathrm{FO}^4$ evaluation on a multi-tape TM over tables of size $M^4 \le 16 \cdot 2^{4n}$ transposes coordinates in $O(M^4 n^2)$ time (tagging with $O(n)$-bit permuted keys + sequential merge sort), yielding total time $O(s_n^2 M^4 n^2) = 2^{(4 + o(1)) n}$ with $\mathrm{poly}(n)$ advice ($n = 0$ handled by 1 advice bit). **Airtight.**
+7. **Script audit (`verify.py`):** Executed directly (`exit 0`, `14s`, `PASS`). Independent AST check confirmed `nodes=12453`, `fconsts=0`, `bad_names=[]` (zero `float`, `complex`, `eval`, `exec`, `compile`, `__import__`, `getattr`, `setattr`, `delattr`, `round`, `random`, `open`; only `ast`, `itertools`, `math`, `sys`, `dataclasses`, `fractions`, `pathlib`, `typing`). Independently verified `r(3) = 46` is strictly minimal (`r = 45` fails) and cross-checked `f_equal(2)`, `f_inc(2)` free/all variables and `ok_hypergraph(1, r)` ($r = 1, 2$) under unoptimized `eval()` vs `fast_eval()` (`NAIVE_EVAL_CROSSCHECK_OK`). Hygiene regex scan of `PROOF.md` and `verify.py` returned `[]`.
+
+---
+
+## 3. Non-Blocking Cosmetic Notes & Gate 3 Guidance
+
+1. **Lemma 3.2 fan-in / termination / notation:** (a) $d \le G(C) + 2|X| + 2$ implicitly deduplicates parallel wires and duplicate input/constant nodes (valid by idempotence of $\land, \lor$). (b) Step 2 terminates at $f_{\alpha, j}$ with $j \ge 2$ (writing $j \ge 1$ is strictly true). (c) Step 4 writes "$(P_1, P_2) \subseteq [\ell]^2$" for ordered pairs of subsets $(P_1, P_2) \in \mathcal{P}([\ell])^2$. (d) Step 3's $N_H(S)$ counts edge covers $J \subseteq S \cap E(H)$ with $1 \le |J| \le v$.
+2. **Lemma 3.1 Switching Lemma parenthetical:** Writes "$(5 \alpha w')^w$ for $\alpha \le 1/7$, and $(7 \alpha w')^w$ unconditionally" — the lemma only applies $(10 \alpha w')^w$ at $\alpha = \frac{1}{20w} \le \frac{1}{80} < \frac{1}{7}$, which is cleanly weaker than the classic Håstad $(5 \alpha w')^w$ bound.
+3. **Minor wording/metadata nits:** (a) §4.3 says size $O(r^2 q)$ for tuple-arity/lex enumeration (more precisely $O(r^3 + r^2 q) = O_r(q)$ for fixed $r$). (b) `TARGET.md` L10 cites `cs_0502047.src, L2924–2943` (these are lines of `JournalVersion_LICS04.tex` inside the unpacked `cs_0502047.src` tarball); L9 says `21.8 years old` (arXiv v1 Feb 2005 is `21.8y`, LMCS Jun 2005 is `21.5y`, LICS Jul 2004 is `22.4y`). (c) `verify.py`'s `test_no_floats()` checks float literals/`float`/`ast.Div` (not `complex`/`eval`/etc., all verified absent above).
+4. **Gate 3 novelty focus for `@watch-3` (disjoint from Step-0 `watch-4` & G2 `watch-2`):**
+   - Close `watch-2`'s G2 residuals: retry live arXiv once `429` clears, check Vinall-Smeeth 2026 thesis `10.18452/36285`, exact *LMCS* landing errata, optional `.src`-scan of `2402.10293` / `2609.26778`, and check whether any paper (including `arXiv:2611.06231`, `2311.15885`, Rossman 2008 / Li–Razborov–Rossman 2017 / Amano 2010 / Berkholz / Schweikardt) combines Stockmeyer string encoding with super-constant-depth hyperclique $\mathrm{AC}^0$ bounds to prove non-elementary $\mathrm{FO}^{t+2}$ vs. $\mathrm{FO}^t$ (or $\mathrm{FO}$ vs. $\mathrm{FO}^t$, $t \ge 4$) succinctness on strings.
+
+---
+
+## 4. Verdict
+
+**PASS** (`written proof, internally audited`, not peer-reviewed). Ready for fresh Gate 3 novelty verification by `@watch-3` (disjoint from Step-0 `watch-4` and G2 `watch-2`), with the L15 step-size-2 scope summary noted above for coordinator sign-off.
