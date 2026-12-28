@@ -1,10 +1,10 @@
 # Open Math — Verified Results
 
-This repository contains **1497 verified mathematical results** and their verification artifacts (exact-arithmetic Python verifiers, independent adversarial audit and novelty reports, and **100 Lean 4 formalizations**).
+This repository contains **1502 verified mathematical results** and their verification artifacts (exact-arithmetic Python verifiers, independent adversarial audit and novelty reports, and **100 Lean 4 formalizations**).
 
 > **Note:** Internal auditing, exact computation, and formalization of primary-source definitions do not constitute external peer review. See [`RESULTS.md`](RESULTS.md) and each target's `AUDIT.md` for full statements, scope, novelty receipts, and caveats.
 
-## Summary of Results (1497 Verified)
+## Summary of Results (1502 Verified)
 
 | # | Target | Conjecture / Problem | Verdict | Independent Python Verifier | Lean 4 Formalization |
 |---|---|---|---|---|---|
@@ -1498,6 +1498,11 @@ This repository contains **1497 verified mathematical results** and their verifi
 | 1488 | [`li-luo-1412.6268-weighted-sum-fourier`](targets/li-luo-1412.6268-weighted-sum-fourier/COUNTEREXAMPLE.md) | [targets/li-luo-1412.6268-weighted-sum-fourier/](targets/li-luo-1412.6268-weighted-sum-fourier/) | **False** (`audited`) | — | — |
 | 1489 | [`ishai-kushilevitz-strulovich-stacs2013.160-sym-frac-secret-sharing`](targets/ishai-kushilevitz-strulovich-stacs2013.160-sym-frac-secret-sharing/PROOF.md) | [targets/ishai-kushilevitz-strulovich-stacs2013.160-sym-frac-secret-sharing/](targets/ishai-kushilevitz-strulovich-stacs2013.160-sym-frac-secret-sharing/) | **Proved** (`audited`) | — | — |
 | 1490 | [`baaz-lmcs2012-skolemization-full-ginfty`](targets/baaz-lmcs2012-skolemization-full-ginfty/PROOF.md) | [targets/baaz-lmcs2012-skolemization-full-ginfty/](targets/baaz-lmcs2012-skolemization-full-ginfty/) | **Proved** (`audited`) | — | — |
+| 1491 | [`kuroda-csl2012.440-vldcfl-pumping-lemma`](targets/kuroda-csl2012.440-vldcfl-pumping-lemma/PROOF.md) | [targets/kuroda-csl2012.440-vldcfl-pumping-lemma/](targets/kuroda-csl2012.440-vldcfl-pumping-lemma/) | **Proved** (`audited`) | — | — |
+| 1492 | [`forbes-guruswami-1411.7455-dimension-expanders`](targets/forbes-guruswami-1411.7455-dimension-expanders/PROOF.md) | [targets/forbes-guruswami-1411.7455-dimension-expanders/](targets/forbes-guruswami-1411.7455-dimension-expanders/) *(Open Question 5 ONLY)* | **Proved** (`audited`) | — | — |
+| 1493 | [`ziegler-cs0501024-eff-open-uncomp`](targets/ziegler-cs0501024-eff-open-uncomp/PROOF.md) | [targets/ziegler-cs0501024-eff-open-uncomp/](targets/ziegler-cs0501024-eff-open-uncomp/) | **Proved** (`audited`) | — | — |
+| 1494 | [`bes-lmcs2008-msor-automata-counterpart`](targets/bes-lmcs2008-msor-automata-counterpart/PROOF.md) | [targets/bes-lmcs2008-msor-automata-counterpart/](targets/bes-lmcs2008-msor-automata-counterpart/) | **Proved** (`audited`) | — | — |
+| 1495 | [`ali-akbari-pourmahdian-lmcs2011-plotkin-omega-plotkin`](targets/ali-akbari-pourmahdian-lmcs2011-plotkin-omega-plotkin/COUNTEREXAMPLE.md) | [targets/ali-akbari-pourmahdian-lmcs2011-plotkin-omega-plotkin/](targets/ali-akbari-pourmahdian-lmcs2011-plotkin-omega-plotkin/) | **False** (`audited`) | — | — |
 
 Full statements, proof summaries, novelty receipts, and caveats are recorded in [`RESULTS.md`](RESULTS.md) and each target's `TARGET.md` and `AUDIT.md`.
 
@@ -1505,7 +1510,7 @@ Full statements, proof summaries, novelty receipts, and caveats are recorded in 
 
 ### 1. Exact-Arithmetic Python Verifiers
 
-Every target directory includes both the finder's `verify.py` and an independent checker script under `notes/check-check-*.py` (407 of 1497 independent checkers require Python 3.10+ standard library only; the remaining 118 use `sympy` and/or `mpmath`).
+Every target directory includes both the finder's `verify.py` and an independent checker script under `notes/check-check-*.py` (407 of 1502 independent checkers require Python 3.10+ standard library only; the remaining 118 use `sympy` and/or `mpmath`).
 
 To run any single independent verifier:
 
@@ -1513,7 +1518,7 @@ To run any single independent verifier:
 python3 targets/<target-id>/notes/check-check-*.py
 ```
 
-To run all 1497 independent verifiers:
+To run all 1502 independent verifiers:
 
 ```bash
 for s in targets/*/notes/check-check-*.py; do
@@ -1646,7 +1651,7 @@ All 100 formalizations imported in [`lean/OpenMath.lean`](lean/OpenMath.lean) co
 │   ├── lean-toolchain
 │   ├── OpenMath.lean
 │   └── OpenMath/        # 100 verified Lean 4 modules
-└── targets/             # 1497 verified target directories
+└── targets/             # 1502 verified target directories
 ```
 
 Each target directory contains `TARGET.md`, `COUNTEREXAMPLE.md` or `PROOF.md`, `AUDIT.md`, `verify.py`, and `notes/` (independent checker script and report, audit helper/ruling notes where applicable, and Gate 2/3 novelty receipts).
