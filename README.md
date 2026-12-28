@@ -1,10 +1,10 @@
 # Open Math — Verified Results
 
-This repository contains **1492 verified mathematical results** and their verification artifacts (exact-arithmetic Python verifiers, independent adversarial audit and novelty reports, and **100 Lean 4 formalizations**).
+This repository contains **1497 verified mathematical results** and their verification artifacts (exact-arithmetic Python verifiers, independent adversarial audit and novelty reports, and **100 Lean 4 formalizations**).
 
 > **Note:** Internal auditing, exact computation, and formalization of primary-source definitions do not constitute external peer review. See [`RESULTS.md`](RESULTS.md) and each target's `AUDIT.md` for full statements, scope, novelty receipts, and caveats.
 
-## Summary of Results (1492 Verified)
+## Summary of Results (1497 Verified)
 
 | # | Target | Conjecture / Problem | Verdict | Independent Python Verifier | Lean 4 Formalization |
 |---|---|---|---|---|---|
@@ -1493,6 +1493,11 @@ This repository contains **1492 verified mathematical results** and their verifi
 | 1483 | [`luck-1709.05253-mtl-s4-upper`](targets/luck-1709.05253-mtl-s4-upper/PROOF.md) | [targets/luck-1709.05253-mtl-s4-upper/](targets/luck-1709.05253-mtl-s4-upper/) | **Proved** (`audited`) | — | — |
 | 1484 | [`luck-1709.05253-mtl-strict-undec`](targets/luck-1709.05253-mtl-strict-undec/PROOF.md) | [targets/luck-1709.05253-mtl-strict-undec/](targets/luck-1709.05253-mtl-strict-undec/) | **Proved** (`audited`) | — | — |
 | 1485 | [`luck-1804.04968-fo2k-sat`](targets/luck-1804.04968-fo2k-sat/PROOF.md) | [targets/luck-1804.04968-fo2k-sat/](targets/luck-1804.04968-fo2k-sat/) | **Proved** (`audited`) | — | — |
+| 1486 | [`hannula-1608.04301-val-entail-mlind`](targets/hannula-1608.04301-val-entail-mlind/PROOF.md) | [targets/hannula-1608.04301-val-entail-mlind/](targets/hannula-1608.04301-val-entail-mlind/) | **Proved** (`audited`) | — | — |
+| 1487 | [`bouyer-1610.07858-ael-expspace-2exptime`](targets/bouyer-1610.07858-ael-expspace-2exptime/PROOF.md) | [targets/bouyer-1610.07858-ael-expspace-2exptime/](targets/bouyer-1610.07858-ael-expspace-2exptime/) | **Proved** (`audited`) | — | — |
+| 1488 | [`li-luo-1412.6268-weighted-sum-fourier`](targets/li-luo-1412.6268-weighted-sum-fourier/COUNTEREXAMPLE.md) | [targets/li-luo-1412.6268-weighted-sum-fourier/](targets/li-luo-1412.6268-weighted-sum-fourier/) | **False** (`audited`) | — | — |
+| 1489 | [`ishai-kushilevitz-strulovich-stacs2013.160-sym-frac-secret-sharing`](targets/ishai-kushilevitz-strulovich-stacs2013.160-sym-frac-secret-sharing/PROOF.md) | [targets/ishai-kushilevitz-strulovich-stacs2013.160-sym-frac-secret-sharing/](targets/ishai-kushilevitz-strulovich-stacs2013.160-sym-frac-secret-sharing/) | **Proved** (`audited`) | — | — |
+| 1490 | [`baaz-lmcs2012-skolemization-full-ginfty`](targets/baaz-lmcs2012-skolemization-full-ginfty/PROOF.md) | [targets/baaz-lmcs2012-skolemization-full-ginfty/](targets/baaz-lmcs2012-skolemization-full-ginfty/) | **Proved** (`audited`) | — | — |
 
 Full statements, proof summaries, novelty receipts, and caveats are recorded in [`RESULTS.md`](RESULTS.md) and each target's `TARGET.md` and `AUDIT.md`.
 
@@ -1500,7 +1505,7 @@ Full statements, proof summaries, novelty receipts, and caveats are recorded in 
 
 ### 1. Exact-Arithmetic Python Verifiers
 
-Every target directory includes both the finder's `verify.py` and an independent checker script under `notes/check-check-*.py` (407 of 1492 independent checkers require Python 3.10+ standard library only; the remaining 118 use `sympy` and/or `mpmath`).
+Every target directory includes both the finder's `verify.py` and an independent checker script under `notes/check-check-*.py` (407 of 1497 independent checkers require Python 3.10+ standard library only; the remaining 118 use `sympy` and/or `mpmath`).
 
 To run any single independent verifier:
 
@@ -1508,7 +1513,7 @@ To run any single independent verifier:
 python3 targets/<target-id>/notes/check-check-*.py
 ```
 
-To run all 1492 independent verifiers:
+To run all 1497 independent verifiers:
 
 ```bash
 for s in targets/*/notes/check-check-*.py; do
@@ -1641,7 +1646,7 @@ All 100 formalizations imported in [`lean/OpenMath.lean`](lean/OpenMath.lean) co
 │   ├── lean-toolchain
 │   ├── OpenMath.lean
 │   └── OpenMath/        # 100 verified Lean 4 modules
-└── targets/             # 1492 verified target directories
+└── targets/             # 1497 verified target directories
 ```
 
 Each target directory contains `TARGET.md`, `COUNTEREXAMPLE.md` or `PROOF.md`, `AUDIT.md`, `verify.py`, and `notes/` (independent checker script and report, audit helper/ruling notes where applicable, and Gate 2/3 novelty receipts).
