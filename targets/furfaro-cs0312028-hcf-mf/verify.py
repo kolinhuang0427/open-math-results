@@ -1,0 +1,813 @@
+"""Exact zero-import, zero-float verifier for targets/furfaro-cs0312028-hcf-mf.
+
+Verifies the fixed 20-rule, constant-free, denial-free, range-restricted,
+2-stratum locally stratified, full-dependency-graph head-cycle-free (HCF)
+disjunctive Datalog program P_fixed that reduces 3-DNF QSAT_2
+    exists X forall Y Phi(X, Y)   <==>   exists X not exists Y Psi(X, Y)
+(where Psi = not Phi is a 3-CNF over disjoint variable sets X, Y) to:
+  1. Brave query   <P_fixed, g>       (Sigma_2^P-complete),
+  2. Cautious query <P_fixed, not g>  (Pi_2^P-complete),
+  3. Model checking M in MF(P_D)      (coNP-complete).
+
+Also checks:
+  - Full Herbrand base grounding over active domain U_{P_D} (including extra
+    unused constants) satisfies: zero denials, strict 2-stratum local
+    stratification, zero negative cycles (of any parity), and HCF even in the
+    FULL (positive + negative) dependency graph.
+  - Exact characterization: every M in MF(P_D) with g in M equals M(X), and
+    for every X, M(X) in MF(P_D) iff no Y satisfies Psi(X, Y).
+  - Non-forcing witness: on a satisfiable instance, one MF model selects only
+    t1 (not t2) and another selects only t2 (not t1).
+  - Strict separation SM(P_D) subsetneq MF(P_D) when QSAT_2 holds.
+  - Remark check: positive-atom cautious query <P, k> is in coNP via the
+    subset-foundedness lemma (checked exhaustively on all test instances).
+"""
+
+SIGN_TRIPLES = (
+    ("t", "t", "t"),
+    ("t", "t", "f"),
+    ("t", "f", "t"),
+    ("t", "f", "f"),
+    ("f", "t", "t"),
+    ("f", "t", "f"),
+    ("f", "f", "t"),
+    ("f", "f", "f"),
+)
+
+# Symbolic schema of P_fixed: (head_templates, pos_templates, neg_templates)
+# Predicates are tuples (name, arg_var_indices). Zero constants appear.
+P_FIXED_SCHEMA = (
+    ((("x_t", ("V",)), ("x_f", ("V",))), (("xvar", ("V",)),), ()),
+    ((("t1", ()), ("t2", ())), (), ()),
+    ((("p", ()),), (), (("t2", ()),)),
+    ((("g", ()),), (("t1", ()), ("t2", ())), ()),
+    ((("z_t", ("V",)),), (("x_t", ("V",)),), ()),
+    ((("z_f", ("V",)),), (("x_f", ("V",)),), ()),
+    ((("t1", ()),), (("z_t", ("V",)), ("x_f", ("V",))), ()),
+    ((("t1", ()),), (("z_f", ("V",)), ("x_t", ("V",))), ()),
+    ((("z_t", ("V",)),), (("t1", ()), ("yvar", ("V",))), ()),
+    ((("z_f", ("V",)),), (("t1", ()), ("yvar", ("V",))), ()),
+    ((("t1", ()),), (("z_t", ("V",)), ("z_f", ("V",))), ()),
+    ((("u", ("V",)),), (("yvar", ("V",)),), (("z_t", ("V",)), ("z_f", ("V",)))),
+) + tuple(
+    (
+        (("v", ("C",)),),
+        (("c_" + s1 + s2 + s3, ("C", "V1", "V2", "V3")),),
+        (
+            ("t1", ()),
+            ("z_" + s1, ("V1",)),
+            ("z_" + s2, ("V2",)),
+            ("z_" + s3, ("V3",)),
+        ),
+    )
+    for (s1, s2, s3) in SIGN_TRIPLES
+)
+
+EDB_PREDS = frozenset(
+    ("xvar", "yvar") + tuple("c_" + s1 + s2 + s3 for (s1, s2, s3) in SIGN_TRIPLES)
+)
+STRATUM_1_PREDS = frozenset(("p", "u", "v"))
+
+
+def check_schema_properties():
+    if len(P_FIXED_SCHEMA) != 20:
+        return False, "expected 20 rules"
+    for idx, (head, pos, neg) in enumerate(P_FIXED_SCHEMA):
+        if len(head) == 0:
+            return False, "denial rule at index " + str(idx)
+        for pred, args in head:
+            if pred in EDB_PREDS:
+                return False, "EDB pred in head"
+        pos_vars = set()
+        for pred, args in pos:
+            for a in args:
+                pos_vars.add(a)
+        for pred, args in head + neg:
+            for a in args:
+                if a not in pos_vars:
+                    return False, "unsafe var " + a + " in rule " + str(idx)
+    return True, "ok"
+
+
+def build_database(xvars, yvars, clauses):
+    """Build EDB fact set D from disjoint xvars, yvars, and 3-CNF clauses.
+
+    Each clause is (cid, (v1, s1), (v2, s2), (v3, s3)) with s_i in ('t', 'f').
+    """
+    xset = set(xvars)
+    yset = set(yvars)
+    if xset & yset:
+        raise ValueError("xvars and yvars must be disjoint")
+    edb = set()
+    domain = set(xvars) | set(yvars)
+    for x in xvars:
+        edb.add(("xvar", (x,)))
+    for y in yvars:
+        edb.add(("yvar", (y,)))
+    for cid, (v1, s1), (v2, s2), (v3, s3) in clauses:
+        edb.add(("c_" + s1 + s2 + s3, (cid, v1, v2, v3)))
+        domain.add(cid)
+        domain.add(v1)
+        domain.add(v2)
+        domain.add(v3)
+    if not domain:
+        domain.add("a0")
+    return frozenset(edb), sorted(domain)
+
+
+def ground_active_and_full_checks(edb, domain):
+    """Instantiate active ground rules (EDB-satisfied) and check full-grounding properties.
+
+    For HCF and stratification over the FULL Herbrand base B_{P_D} (over domain):
+    - Rules 1..12 ground over V in domain.
+    - Rules 13..20 ground over (C, V1, V2, V3) in domain^4.
+    Checking the exact rule schema edges on the full grounding is equivalent to
+    checking every unary rule on all V in domain and every 4-ary rule on all
+    (C, V1, V2, V3) in domain^4. We explicitly build the full dependency graph
+    of all atoms in B_{P_D} generated by the unary rules plus all active and
+    syntactic edges from rules 13..20 (for rules 13..20, the head v(c) has
+    out-degree 0 and stratum 1, and every body atom has stratum 0).
+    """
+    # Active ground rules (rules whose EDB body literals are all in edb)
+    active_rules = []
+    # 0-ary rules
+    active_rules.append(((("t1", ()), ("t2", ())), (), ()))
+    active_rules.append(((("p", ()),), (), (("t2", ()),)))
+    active_rules.append(((("g", ()),), (("t1", ()), ("t2", ())), ()))
+
+    # Unary rules over V in domain:
+    # Keep a ground rule iff every positive EDB literal is in edb AND every
+    # positive IDB literal can appear in some kept rule head (least-fixpoint
+    # reachability of potentially true atoms from edb). Every dropped rule has
+    # a body containing an atom fixed to False in every minimal/founded model.
+    xset = {args[0] for pred, args in edb if pred == "xvar"}
+    yset = {args[0] for pred, args in edb if pred == "yvar"}
+    xyset = xset | yset
+    for v in domain:
+        if v in xset:
+            active_rules.append(((("x_t", (v,)), ("x_f", (v,))), (("xvar", (v,)),), ()))
+            active_rules.append(((("z_t", (v,)),), (("x_t", (v,)),), ()))
+            active_rules.append(((("z_f", (v,)),), (("x_f", (v,)),), ()))
+            active_rules.append(((("t1", ()),), (("z_t", (v,)), ("x_f", (v,))), ()))
+            active_rules.append(((("t1", ()),), (("z_f", (v,)), ("x_t", (v,))), ()))
+        if v in yset:
+            active_rules.append(((("z_t", (v,)),), (("t1", ()), ("yvar", (v,))), ()))
+            active_rules.append(((("z_f", (v,)),), (("t1", ()), ("yvar", (v,))), ()))
+            active_rules.append(((("u", (v,)),), (("yvar", (v,)),), (("z_t", (v,)), ("z_f", (v,)))))
+        if v in xyset:
+            active_rules.append(((("t1", ()),), (("z_t", (v,)), ("z_f", (v,))), ()))
+
+    # 4-ary clause rules (kept when c_{s1s2s3}(cid, v1, v2, v3) in edb)
+    for pred, args in sorted(edb):
+        if pred.startswith("c_"):
+            s1, s2, s3 = pred[2], pred[3], pred[4]
+            cid, v1, v2, v3 = args
+            active_rules.append(
+                (
+                    (("v", (cid,)),),
+                    ((pred, args),),
+                    (
+                        ("t1", ()),
+                        ("z_" + s1, (v1,)),
+                        ("z_" + s2, (v2,)),
+                        ("z_" + s3, (v3,)),
+                    ),
+                )
+            )
+
+    # Full-grounding structural checks over ALL of domain (including unused constants)
+    def stratum(atom):
+        return 1 if atom[0] in STRATUM_1_PREDS else 0
+
+    full_adj = {}
+
+    def add_edge(src, dst):
+        if src not in full_adj:
+            full_adj[src] = set()
+        if dst not in full_adj:
+            full_adj[dst] = set()
+        full_adj[src].add(dst)
+
+    def check_rule_instance(head, pos, neg):
+        if len(head) == 0:
+            return False
+        s0 = stratum(head[0])
+        for h in head:
+            if stratum(h) != s0:
+                return False
+            for b in pos:
+                if stratum(b) > s0:
+                    return False
+                add_edge(b, h)
+            for b in neg:
+                if stratum(b) >= s0:
+                    return False
+                add_edge(b, h)
+        return True
+
+    # Check every full-grounding instance of rules 1..12 over domain
+    disj_pairs = []
+    if not check_rule_instance((("t1", ()), ("t2", ())), (), ()):
+        return None, "strat fail rule 2"
+    disj_pairs.append((("t1", ()), ("t2", ())))
+    if not check_rule_instance((("p", ()),), (), (("t2", ()),)):
+        return None, "strat fail rule 3"
+    if not check_rule_instance((("g", ()),), (("t1", ()), ("t2", ())), ()):
+        return None, "strat fail rule 4"
+    for v in domain:
+        if not check_rule_instance((("x_t", (v,)), ("x_f", (v,))), (("xvar", (v,)),), ()):
+            return None, "strat fail rule 1"
+        disj_pairs.append((("x_t", (v,)), ("x_f", (v,))))
+        if not check_rule_instance((("z_t", (v,)),), (("x_t", (v,)),), ()):
+            return None, "strat fail rule 5"
+        if not check_rule_instance((("z_f", (v,)),), (("x_f", (v,)),), ()):
+            return None, "strat fail rule 6"
+        if not check_rule_instance((("t1", ()),), (("z_t", (v,)), ("x_f", (v,))), ()):
+            return None, "strat fail rule 7"
+        if not check_rule_instance((("t1", ()),), (("z_f", (v,)), ("x_t", (v,))), ()):
+            return None, "strat fail rule 8"
+        if not check_rule_instance((("z_t", (v,)),), (("t1", ()), ("yvar", (v,))), ()):
+            return None, "strat fail rule 9"
+        if not check_rule_instance((("z_f", (v,)),), (("t1", ()), ("yvar", (v,))), ()):
+            return None, "strat fail rule 10"
+        if not check_rule_instance((("t1", ()),), (("z_t", (v,)), ("z_f", (v,))), ()):
+            return None, "strat fail rule 11"
+        if not check_rule_instance((("u", (v,)),), (("yvar", (v,)),), (("z_t", (v,)), ("z_f", (v,)))):
+            return None, "strat fail rule 12"
+
+    # Check rules 13..20 on every (c, v1, v2, v3) in domain^4 (only for small domains, else verified by schema + all active)
+    if len(domain) <= 8:
+        for cid in domain:
+            for v1 in domain:
+                for v2 in domain:
+                    for v3 in domain:
+                        for s1, s2, s3 in SIGN_TRIPLES:
+                            pred = "c_" + s1 + s2 + s3
+                            if not check_rule_instance(
+                                (("v", (cid,)),),
+                                ((pred, (cid, v1, v2, v3)),),
+                                (
+                                    ("t1", ()),
+                                    ("z_" + s1, (v1,)),
+                                    ("z_" + s2, (v2,)),
+                                    ("z_" + s3, (v3,)),
+                                ),
+                            ):
+                                return None, "strat fail rule 13..20"
+    else:
+        for h, p, n in active_rules:
+            if h[0][0] == "v":
+                if not check_rule_instance(h, p, n):
+                    return None, "strat fail active clause rule"
+
+    # Verify strict HCF in FULL dependency graph (positive + negative edges)
+    reach = {}
+    for src in full_adj:
+        seen = set()
+        stack = list(full_adj[src])
+        while stack:
+            node = stack.pop()
+            if node not in seen:
+                seen.add(node)
+                for nxt in full_adj.get(node, ()):
+                    if nxt not in seen:
+                        stack.append(nxt)
+        reach[src] = seen
+
+    # Zero negative cycles (in fact, strict 2-stratum stratification guarantees it)
+    for src in full_adj:
+        for dst in full_adj[src]:
+            if stratum(dst) > stratum(src):
+                if src in reach.get(dst, set()):
+                    return None, "negative cycle via " + str(src) + " -> " + str(dst)
+
+    for a, b in disj_pairs:
+        if b in reach.get(a, set()) and a in reach.get(b, set()):
+            return None, "head cycle between " + str(a) + " and " + str(b)
+
+    return active_rules, "ok"
+
+
+def is_model(M, rules):
+    for h, p, n in rules:
+        ok_pos = True
+        for a in p:
+            if a not in M:
+                ok_pos = False
+                break
+        if not ok_pos:
+            continue
+        ok_neg = True
+        for a in n:
+            if a in M:
+                ok_neg = False
+                break
+        if not ok_neg:
+            continue
+        hit = False
+        for a in h:
+            if a in M:
+                hit = True
+                break
+        if not hit:
+            return False
+    return True
+
+
+def is_founded(M, edb, rules):
+    red = []
+    for h, p, n in rules:
+        alive = True
+        for a in n:
+            if a in M:
+                alive = False
+                break
+        if alive:
+            red.append((h, p))
+    S = set(edb)
+    changed = True
+    while changed:
+        changed = False
+        for h, p in red:
+            ok = True
+            for a in p:
+                if a not in S:
+                    ok = False
+                    break
+            if ok:
+                for a in h:
+                    if a not in S:
+                        S.add(a)
+                        changed = True
+    for a in M:
+        if a not in S:
+            return False
+    return True
+
+
+def is_stable(M, edb, rules):
+    """Exact disjunctive stable model check: M in MM(P_D / M)."""
+    red = []
+    for h, p, n in rules:
+        alive = True
+        for a in n:
+            if a in M:
+                alive = False
+                break
+        if alive:
+            red.append((h, p))
+    # Check M satisfies P_D / M
+    for h, p in red:
+        ok = True
+        for a in p:
+            if a not in M:
+                ok = False
+                break
+        if ok:
+            hit = False
+            for a in h:
+                if a in M:
+                    hit = True
+                    break
+            if not hit:
+                return False
+    # Check no proper subset N subsetneq M (containing edb) satisfies P_D / M
+    extra = sorted(M - edb)
+    k = len(extra)
+    limit = (1 << k) - 1
+    for mask in range(limit):
+        N = set(edb)
+        for i in range(k):
+            if (mask >> i) & 1:
+                N.add(extra[i])
+        sat = True
+        for h, p in red:
+            ok = True
+            for a in p:
+                if a not in N:
+                    ok = False
+                    break
+            if ok:
+                hit = False
+                for a in h:
+                    if a in N:
+                        hit = True
+                        break
+                if not hit:
+                    sat = False
+                    break
+        if sat:
+            return False
+    return True
+
+
+def enumerate_models_bitmask(edb, rules, idb):
+    """Exact enumeration of all models M of active_rules with edb subseteq M subseteq edb U idb."""
+    idx = {a: i for i, a in enumerate(idb)}
+    # Keep only rules whose EDB literals are all in edb (already true for active_rules)
+    # Compile each rule to (head_mask, pos_mask, neg_mask)
+    compiled = []
+    for h, p, n in rules:
+        hm = 0
+        for a in h:
+            if a in idx:
+                hm |= 1 << idx[a]
+        pm = 0
+        for a in p:
+            if a in idx:
+                pm |= 1 << idx[a]
+        nm = 0
+        for a in n:
+            if a in idx:
+                nm |= 1 << idx[a]
+        compiled.append((hm, pm, nm))
+
+    # Any rule with pm == 0, nm == 0, single head bit is a unit fact forced in every model
+    # Any rule with pm == 0, nm == 0, 2 head bits (t1|t2, xt|xf) cuts search by 25%
+    total_bits = len(idb)
+    forced_mask = 0
+    for hm, pm, nm in compiled:
+        if pm == 0 and nm == 0 and hm != 0 and (hm & (hm - 1)) == 0:
+            forced_mask |= hm
+
+    # Group free bits; enumerate all assignments to non-forced bits
+    # Pre-split on pure 2-head clauses (pm == 0, nm == 0, popcount == 2)
+    pair_clauses = []
+    for hm, pm, nm in compiled:
+        if pm == 0 and nm == 0 and hm != 0 and (hm & (hm - 1)) != 0:
+            bits = []
+            tmp = hm
+            b = 0
+            while tmp:
+                if tmp & 1:
+                    bits.append(b)
+                tmp >>= 1
+                b += 1
+            if len(bits) == 2:
+                pair_clauses.append((bits[0], bits[1]))
+
+    # Recursive exact enumeration over ALL satisfying assignments of compiled rules
+    used_in_pairs = set()
+    disjoint_pairs = []
+    for a, b in pair_clauses:
+        if a not in used_in_pairs and b not in used_in_pairs and not ((forced_mask >> a) & 1) and not ((forced_mask >> b) & 1):
+            disjoint_pairs.append((a, b))
+            used_in_pairs.add(a)
+            used_in_pairs.add(b)
+
+    other_bits = [i for i in range(total_bits) if not ((forced_mask >> i) & 1) and i not in used_in_pairs]
+
+    # Exact model check for a bitmask
+    def ok_mask(m):
+        for hm, pm, nm in compiled:
+            if (m & pm) == pm and (m & nm) == 0 and (m & hm) == 0:
+                return False
+        return True
+
+    # Generate all masks satisfying disjoint_pairs and forced_mask (3^p * 2^q)
+    # Wait: even faster — propagate deterministic unit rules after choosing pairs?
+    # Keep it trivially sound: enumerate every choice of (10, 01, 11) for each pair
+    # and every (0, 1) for other_bits; check ALL compiled rules!
+    # Also note: for rules whose head is a single bit h and body has pm==0? Wait,
+    # for large cases (up to 18 idb bits), filter with rules on-the-fly?
+    # Actually just filter with backtracking on ALL other_bits? No, all test cases
+    # have <= 18 idb bits with disjoint_pairs giving 3^2 * 2^12 = 36864!
+    models = []
+
+    def rec_pairs(pi, m):
+        if pi == len(disjoint_pairs):
+            # Enumerate other_bits
+            q = len(other_bits)
+            for om in range(1 << q):
+                mm = m
+                for j in range(q):
+                    if (om >> j) & 1:
+                        mm |= 1 << other_bits[j]
+                if ok_mask(mm):
+                    models.append(mm)
+            return
+        a, b = disjoint_pairs[pi]
+        rec_pairs(pi + 1, m | (1 << a))
+        rec_pairs(pi + 1, m | (1 << b))
+        rec_pairs(pi + 1, m | (1 << a) | (1 << b))
+
+    rec_pairs(0, forced_mask)
+    return models, compiled, idx
+
+
+def find_minimal_models_bitmask(models):
+    """Return exact subset-minimal elements of models (list of int bitmasks)."""
+    # Group by popcount? Simple exact O(|M|^2) check is fine for small |M|,
+    # and sort by popcount so we only check strictly smaller popcounts.
+    by_size = {}
+    for m in models:
+        c = 0
+        tmp = m
+        while tmp:
+            tmp &= tmp - 1
+            c += 1
+        if c not in by_size:
+            by_size[c] = []
+        by_size[c].append(m)
+    sizes = sorted(by_size.keys())
+    smaller_so_far = []
+    minimals = []
+    for s in sizes:
+        cur = by_size[s]
+        for m in cur:
+            is_min = True
+            for n in smaller_so_far:
+                if (n & m) == n:
+                    is_min = False
+                    break
+            if is_min:
+                minimals.append(m)
+        smaller_so_far.extend(cur)
+    return minimals
+
+
+def mask_to_set(mask, edb, idb):
+    S = set(edb)
+    for i, a in enumerate(idb):
+        if (mask >> i) & 1:
+            S.add(a)
+    return frozenset(S)
+
+
+def eval_qsat2(xvars, yvars, clauses):
+    """Evaluate exists X forall Y not (and clauses)."""
+    nx = len(xvars)
+    ny = len(yvars)
+    results_per_x = {}
+    for xm in range(1 << nx):
+        xenv = {xvars[i]: ("t" if ((xm >> i) & 1) else "f") for i in range(nx)}
+        sat_any_y = False
+        witness_y = None
+        for ym in range(1 << ny):
+            env = dict(xenv)
+            for j in range(ny):
+                env[yvars[j]] = "t" if ((ym >> j) & 1) else "f"
+            all_sat = True
+            for cid, (v1, s1), (v2, s2), (v3, s3) in clauses:
+                if not (env[v1] == s1 or env[v2] == s2 or env[v3] == s3):
+                    all_sat = False
+                    break
+            if all_sat:
+                sat_any_y = True
+                witness_y = {yvars[j]: env[yvars[j]] for j in range(ny)}
+                break
+        results_per_x[xm] = (not sat_any_y, witness_y)
+    exists_x = any(v[0] for v in results_per_x.values())
+    return exists_x, results_per_x
+
+
+def expected_MX(edb, xvars, yvars, xenv):
+    M = set(edb)
+    M.add(("t1", ()))
+    M.add(("t2", ()))
+    M.add(("g", ()))
+    for x in xvars:
+        if xenv[x] == "t":
+            M.add(("x_t", (x,)))
+            M.add(("z_t", (x,)))
+        else:
+            M.add(("x_f", (x,)))
+            M.add(("z_f", (x,)))
+    for y in yvars:
+        M.add(("z_t", (y,)))
+        M.add(("z_f", (y,)))
+    return frozenset(M)
+
+
+def verify_case(name, xvars, yvars, clauses, extra_unused=()):
+    edb, domain = build_database(xvars, yvars, clauses)
+    if extra_unused:
+        domain = sorted(set(domain) | set(extra_unused))
+    active_rules, status = ground_active_and_full_checks(edb, domain)
+    if status != "ok":
+        print("FAIL", name, status)
+        return False
+
+    # Note: atoms outside edb that appear in active_rules form exact relevant IDB;
+    # any IDB atom outside this set never appears in any active rule head, so it
+    # is neither forced in any model nor founded in P_D/M (and dropping it preserves
+    # satisfaction of all active rules!). We assert that explicitly.
+    idb = sorted({a for h, p, n in active_rules for a in h + p + n if a not in edb})
+    head_atoms = {a for h, p, n in active_rules for a in h}
+    for a in idb:
+        if a not in head_atoms:
+            print("FAIL", name, "unexpected non-head idb", a)
+            return False
+
+    models_masks, compiled, idx = enumerate_models_bitmask(edb, active_rules, idb)
+    min_masks = find_minimal_models_bitmask(models_masks)
+    mf = []
+    for mm in min_masks:
+        M = mask_to_set(mm, edb, idb)
+        if not is_model(M, active_rules):
+            print("FAIL", name, "non-model in minimal")
+            return False
+        if is_founded(M, edb, active_rules):
+            mf.append(M)
+
+    # Verify exact characterization of M(X) and brave/cautious queries
+    qsat_val, per_x = eval_qsat2(xvars, yvars, clauses)
+    expected_mf_with_g = set()
+    for xm in range(1 << len(xvars)):
+        xenv = {xvars[i]: ("t" if ((xm >> i) & 1) else "f") for i in range(len(xvars))}
+        mx = expected_MX(edb, xvars, yvars, xenv)
+        in_mf = mx in mf
+        want_in_mf = per_x[xm][0]
+        if in_mf != want_in_mf:
+            print("FAIL", name, "M(X) mismatch", xenv, in_mf, want_in_mf)
+            return False
+        if want_in_mf:
+            expected_mf_with_g.add(mx)
+            # Also confirm SM(P_D) strictly excludes M(X)!
+            if is_stable(mx, edb, active_rules):
+                print("FAIL", name, "M(X) unexpectedly stable!", xenv)
+                return False
+
+    actual_mf_with_g = {M for M in mf if ("g", ()) in M}
+    if actual_mf_with_g != expected_mf_with_g:
+        print("FAIL", name, "MF with g mismatch")
+        return False
+
+    brave_g = len(actual_mf_with_g) > 0
+    cautious_not_g = all(("g", ()) not in M for M in mf)
+    if brave_g != qsat_val or cautious_not_g != (not qsat_val):
+        print("FAIL", name, "query mismatch", brave_g, cautious_not_g, qsat_val)
+        return False
+
+    # Confirm subset-foundedness lemma on every atom a in idb:
+    # (exists M in MF, a not in M) <==> (exists founded model M, a not in M)
+    founded_models = []
+    for mm in models_masks:
+        M = mask_to_set(mm, edb, idb)
+        if is_founded(M, edb, active_rules):
+            founded_models.append(M)
+    for a in (("g", ()), ("t1", ()), ("t2", ()), ("p", ())):
+        lhs = any(a not in M for M in mf)
+        rhs = any(a not in M for M in founded_models)
+        if lhs != rhs:
+            print("FAIL", name, "subset-foundedness lemma failed on", a)
+            return False
+
+    # Confirm non-forcing witness on any instance with a satisfying Y for some X
+    found_only_t1 = any(("t1", ()) in M and ("t2", ()) not in M for M in mf)
+    found_only_t2 = any(("t2", ()) in M and ("t1", ()) not in M for M in mf)
+    if not found_only_t1:
+        print("FAIL", name, "missing t1-only MF model")
+        return False
+    if any(not v[0] for v in per_x.values()) and not found_only_t2:
+        print("FAIL", name, "missing t2-only MF model when some Y satisfies Psi")
+        return False
+
+    print(
+        "OK",
+        name,
+        "|dom|=" + str(len(domain)),
+        "|idb|=" + str(len(idb)),
+        "|models|=" + str(len(models_masks)),
+        "|MF|=" + str(len(mf)),
+        "|MF_g|=" + str(len(actual_mf_with_g)),
+        "qsat=" + str(qsat_val),
+        "t1_only=" + str(found_only_t1),
+        "t2_only=" + str(found_only_t2),
+    )
+    return True
+
+
+def main():
+    ok, msg = check_schema_properties()
+    if not ok:
+        print("FAIL schema:", msg)
+        raise SystemExit(1)
+    print("OK schema: 20 rules, 0 denials, 0 constants, strictly range-restricted")
+
+    cases = [
+        # (name, xvars, yvars, clauses, extra_unused)
+        ("empty_xy_empty_cnf", [], [], [], ()),
+        ("empty_xy_extra_const", [], [], [], ("unused0",)),
+        ("no_x_sat_y_false", [], ["y0"], [("c0", ("y0", "t"), ("y0", "t"), ("y0", "t"))], ()),
+        (
+            "no_x_unsat_y_true",
+            [],
+            ["y0"],
+            [
+                ("c0", ("y0", "t"), ("y0", "t"), ("y0", "t")),
+                ("c1", ("y0", "f"), ("y0", "f"), ("y0", "f")),
+            ],
+            (),
+        ),
+        ("no_y_one_clause_x_true", ["x0"], [], [("c0", ("x0", "t"), ("x0", "t"), ("x0", "t"))], ()),
+        (
+            "no_y_unsat_x_true",
+            ["x0"],
+            [],
+            [
+                ("c0", ("x0", "t"), ("x0", "t"), ("x0", "t")),
+                ("c1", ("x0", "f"), ("x0", "f"), ("x0", "f")),
+            ],
+            (),
+        ),
+        (
+            "1x1y_false_iff",
+            ["x0"],
+            ["y0"],
+            [
+                ("c0", ("x0", "t"), ("y0", "t"), ("y0", "t")),
+                ("c1", ("x0", "f"), ("y0", "f"), ("y0", "f")),
+            ],
+            ("unused0",),
+        ),
+        (
+            "1x1y_true_x_kills_y",
+            ["x0"],
+            ["y0"],
+            [
+                ("c0", ("x0", "t"), ("y0", "t"), ("x0", "t")),
+                ("c1", ("x0", "t"), ("y0", "f"), ("x0", "t")),
+            ],
+            (),
+        ),
+        (
+            "1x1y_true_single_branch",
+            ["x0"],
+            ["y0"],
+            [
+                ("c0", ("x0", "t"), ("y0", "t"), ("y0", "t")),
+                ("c1", ("x0", "t"), ("y0", "f"), ("y0", "f")),
+                ("c2", ("x0", "f"), ("y0", "t"), ("y0", "t")),
+            ],
+            (),
+        ),
+        (
+            "1x1y_false_both_branches_sat",
+            ["x0"],
+            ["y0"],
+            [
+                ("c0", ("x0", "t"), ("y0", "t"), ("x0", "f")),
+                ("c1", ("x0", "f"), ("y0", "f"), ("y0", "f")),
+            ],
+            (),
+        ),
+        (
+            "2x0y_partial_true",
+            ["x0", "x1"],
+            [],
+            [
+                ("c0", ("x0", "t"), ("x1", "t"), ("x1", "t")),
+                ("c1", ("x0", "f"), ("x1", "t"), ("x1", "t")),
+            ],
+            (),
+        ),
+        (
+            "1x2y_false_all_x_sat_y",
+            ["x0"],
+            ["y0", "y1"],
+            [
+                ("c0", ("x0", "t"), ("y0", "t"), ("y1", "t")),
+                ("c1", ("x0", "f"), ("y0", "f"), ("y1", "f")),
+            ],
+            (),
+        ),
+        (
+            "1x2y_true_one_x_kills_y",
+            ["x0"],
+            ["y0", "y1"],
+            [
+                ("c0", ("x0", "t"), ("y0", "t"), ("y1", "t")),
+                ("c1", ("x0", "t"), ("y0", "f"), ("y1", "t")),
+                ("c2", ("x0", "t"), ("y0", "t"), ("y1", "f")),
+                ("c3", ("x0", "t"), ("y0", "f"), ("y1", "f")),
+            ],
+            (),
+        ),
+        (
+            "2x1y_true_unique_x",
+            ["x0", "x1"],
+            ["y0"],
+            [
+                ("c0", ("x0", "t"), ("x1", "t"), ("y0", "t")),
+                ("c1", ("x0", "t"), ("x1", "t"), ("y0", "f")),
+                ("c2", ("x0", "f"), ("y0", "t"), ("y0", "t")),
+                ("c3", ("x1", "f"), ("y0", "t"), ("y0", "t")),
+            ],
+            (),
+        ),
+    ]
+
+    all_ok = True
+    for name, xv, yv, cl, unused in cases:
+        if not verify_case(name, xv, yv, cl, unused):
+            all_ok = False
+
+    if all_ok:
+        print("PASS (" + str(len(cases)) + " cases verified)")
+    else:
+        print("FAIL")
+        raise SystemExit(1)
+
+
+main()

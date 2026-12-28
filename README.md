@@ -1,10 +1,10 @@
 # Open Math — Verified Results
 
-This repository contains **1506 verified mathematical results** and their verification artifacts (exact-arithmetic Python verifiers, independent adversarial audit and novelty reports, and **100 Lean 4 formalizations**).
+This repository contains **1515 verified mathematical results** and their verification artifacts (exact-arithmetic Python verifiers, independent adversarial audit and novelty reports, and **100 Lean 4 formalizations**).
 
 > **Note:** Internal auditing, exact computation, and formalization of primary-source definitions do not constitute external peer review. See [`RESULTS.md`](RESULTS.md) and each target's `AUDIT.md` for full statements, scope, novelty receipts, and caveats.
 
-## Summary of Results (1506 Verified)
+## Summary of Results (1515 Verified)
 
 | # | Target | Conjecture / Problem | Verdict | Independent Python Verifier | Lean 4 Formalization |
 |---|---|---|---|---|---|
@@ -1507,6 +1507,15 @@ This repository contains **1506 verified mathematical results** and their verifi
 | 1497 | [`atassi-baillot-terui-lmcs2007-propositional-dlal-inference`](targets/atassi-baillot-terui-lmcs2007-propositional-dlal-inference/PROOF.md) | [targets/atassi-baillot-terui-lmcs2007-propositional-dlal-inference/](targets/atassi-baillot-terui-lmcs2007-propositional-dlal-inference/) | **Proved** (`audited`) | — | — |
 | 1498 | [`jez-okhotin-stacs2009.1806-nat-eq-finite-const-complexity`](targets/jez-okhotin-stacs2009.1806-nat-eq-finite-const-complexity/PROOF.md) | [targets/jez-okhotin-stacs2009.1806-nat-eq-finite-const-complexity/](targets/jez-okhotin-stacs2009.1806-nat-eq-finite-const-complexity/) | **Proved** (`audited`) | — | — |
 | 1499 | [`le-cook-ye-csl2011.381-vcc-gale-shapley`](targets/le-cook-ye-csl2011.381-vcc-gale-shapley/PROOF.md) | [targets/le-cook-ye-csl2011.381-vcc-gale-shapley/](targets/le-cook-ye-csl2011.381-vcc-gale-shapley/) | **Proved** (`audited`) | — | — |
+| 1500 | [`rothe-cjtcs2000.001-sl-seq-exact-color`](targets/rothe-cjtcs2000.001-sl-seq-exact-color/PROOF.md) | [targets/rothe-cjtcs2000.001-sl-seq-exact-color/](targets/rothe-cjtcs2000.001-sl-seq-exact-color/) | **Proved** (`audited`) | — | — |
+| 1501 | [`beygelzimer-cs9911007-aowf-many-to-one`](targets/beygelzimer-cs9911007-aowf-many-to-one/PROOF.md) | [targets/beygelzimer-cs9911007-aowf-many-to-one/](targets/beygelzimer-cs9911007-aowf-many-to-one/) *(scoped to `arXiv:cs/9911007v1` & `arXiv:cs/0010005v1`)* | **Proved** (`audited`) | — | — |
+| 1502 | [`esparza-lmcs2006-ppda-unique-eq`](targets/esparza-lmcs2006-ppda-unique-eq/PROOF.md) | [targets/esparza-lmcs2006-ppda-unique-eq/](targets/esparza-lmcs2006-ppda-unique-eq/) | **No (Negative)** (`audited`) | — | — |
+| 1503 | [`beyersdorff-lmcs2011-ctl-mc-posts-lattice`](targets/beyersdorff-lmcs2011-ctl-mc-posts-lattice/PROOF.md) | [targets/beyersdorff-lmcs2011-ctl-mc-posts-lattice/](targets/beyersdorff-lmcs2011-ctl-mc-posts-lattice/) | **Proved** (`audited`) | — | — |
+| 1504 | [`avron-lahav-lmcs2010-constructive-connectives`](targets/avron-lahav-lmcs2010-constructive-connectives/PROOF.md) | [targets/avron-lahav-lmcs2010-constructive-connectives/](targets/avron-lahav-lmcs2010-constructive-connectives/) *(§8 Part 2 ONLY)* | **Proved** (`audited`) | — | — |
+| 1505 | [`johnson-cs0305007-ddd-complexity`](targets/johnson-cs0305007-ddd-complexity/PROOF.md) | [targets/johnson-cs0305007-ddd-complexity/](targets/johnson-cs0305007-ddd-complexity/) *(scoped to `arXiv:cs/0305007v1`)* | **Proved** (`audited`) | — | — |
+| 1506 | [`aceto-fokkink-ingolfsdottir-luttik-lmcs2005-ccsh-obs-cong-finite-ax`](targets/aceto-fokkink-ingolfsdottir-luttik-lmcs2005-ccsh-obs-cong-finite-ax/PROOF.md) | [targets/aceto-fokkink-ingolfsdottir-luttik-lmcs2005-ccsh-obs-cong-finite-ax/](targets/aceto-fokkink-ingolfsdottir-luttik-lmcs2005-ccsh-obs-cong-finite-ax/) | **Proved** (`audited`) | — | — |
+| 1507 | [`caspard-dmtcs1999-arrow-relation-maximality`](targets/caspard-dmtcs1999-arrow-relation-maximality/COUNTEREXAMPLE.md) | [targets/caspard-dmtcs1999-arrow-relation-maximality/](targets/caspard-dmtcs1999-arrow-relation-maximality/) | **False** (`audited`) | — | — |
+| 1508 | [`furfaro-cs0312028-hcf-mf`](targets/furfaro-cs0312028-hcf-mf/COUNTEREXAMPLE.md) | [targets/furfaro-cs0312028-hcf-mf/](targets/furfaro-cs0312028-hcf-mf/) *(scoped to `arXiv:cs/0312028v1`)* | **False** (`audited`) | — | — |
 
 Full statements, proof summaries, novelty receipts, and caveats are recorded in [`RESULTS.md`](RESULTS.md) and each target's `TARGET.md` and `AUDIT.md`.
 
@@ -1514,7 +1523,7 @@ Full statements, proof summaries, novelty receipts, and caveats are recorded in 
 
 ### 1. Exact-Arithmetic Python Verifiers
 
-Every target directory includes both the finder's `verify.py` and an independent checker script under `notes/check-check-*.py` (407 of 1506 independent checkers require Python 3.10+ standard library only; the remaining 118 use `sympy` and/or `mpmath`).
+Every target directory includes both the finder's `verify.py` and an independent checker script under `notes/check-check-*.py` (407 of 1515 independent checkers require Python 3.10+ standard library only; the remaining 118 use `sympy` and/or `mpmath`).
 
 To run any single independent verifier:
 
@@ -1522,7 +1531,7 @@ To run any single independent verifier:
 python3 targets/<target-id>/notes/check-check-*.py
 ```
 
-To run all 1506 independent verifiers:
+To run all 1515 independent verifiers:
 
 ```bash
 for s in targets/*/notes/check-check-*.py; do
@@ -1655,7 +1664,7 @@ All 100 formalizations imported in [`lean/OpenMath.lean`](lean/OpenMath.lean) co
 │   ├── lean-toolchain
 │   ├── OpenMath.lean
 │   └── OpenMath/        # 100 verified Lean 4 modules
-└── targets/             # 1506 verified target directories
+└── targets/             # 1515 verified target directories
 ```
 
 Each target directory contains `TARGET.md`, `COUNTEREXAMPLE.md` or `PROOF.md`, `AUDIT.md`, `verify.py`, and `notes/` (independent checker script and report, audit helper/ruling notes where applicable, and Gate 2/3 novelty receipts).
