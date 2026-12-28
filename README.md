@@ -1,10 +1,10 @@
 # Open Math — Verified Results
 
-This repository contains **1474 verified mathematical results** and their verification artifacts (exact-arithmetic Python verifiers, independent adversarial audit and novelty reports, and **100 Lean 4 formalizations**).
+This repository contains **1481 verified mathematical results** and their verification artifacts (exact-arithmetic Python verifiers, independent adversarial audit and novelty reports, and **100 Lean 4 formalizations**).
 
 > **Note:** Internal auditing, exact computation, and formalization of primary-source definitions do not constitute external peer review. See [`RESULTS.md`](RESULTS.md) and each target's `AUDIT.md` for full statements, scope, novelty receipts, and caveats.
 
-## Summary of Results (1474 Verified)
+## Summary of Results (1481 Verified)
 
 | # | Target | Conjecture / Problem | Verdict | Independent Python Verifier | Lean 4 Formalization |
 |---|---|---|---|---|---|
@@ -1475,6 +1475,13 @@ This repository contains **1474 verified mathematical results** and their verifi
 | 1465 | [`feige-kilian-cjtcs1997.001-deterministic-table-t`](targets/feige-kilian-cjtcs1997.001-deterministic-table-t/PROOF.md) | [targets/feige-kilian-cjtcs1997.001-deterministic-table-t/](targets/feige-kilian-cjtcs1997.001-deterministic-table-t/) | **Proved** (`audited`) | — | — |
 | 1466 | [`manzini-dmtcs1998-spmv-multiple-copies`](targets/manzini-dmtcs1998-spmv-multiple-copies/PROOF.md) | [targets/manzini-dmtcs1998-spmv-multiple-copies/](targets/manzini-dmtcs1998-spmv-multiple-copies/) | **No (Negative)** (`audited`) | — | — |
 | 1467 | [`rothe-cjtcs2000.001-sl-seq-approx-theta2p`](targets/rothe-cjtcs2000.001-sl-seq-approx-theta2p/PROOF.md) | [targets/rothe-cjtcs2000.001-sl-seq-approx-theta2p/](targets/rothe-cjtcs2000.001-sl-seq-approx-theta2p/) | **Proved** (`audited`) | — | — |
+| 1468 | [`dang-cs0110063-uniform-boundedness`](targets/dang-cs0110063-uniform-boundedness/PROOF.md) | [targets/dang-cs0110063-uniform-boundedness/](targets/dang-cs0110063-uniform-boundedness/) | **Proved** (`audited`) | — | — |
+| 1469 | [`halpern-cs0312037-le-lpp-exp`](targets/halpern-cs0312037-le-lpp-exp/PROOF.md) | [targets/halpern-cs0312037-le-lpp-exp/](targets/halpern-cs0312037-le-lpp-exp/) | **No (Negative)** (`audited`) | — | — |
+| 1470 | [`korovin-cs0207068-unary-kbo`](targets/korovin-cs0207068-unary-kbo/PROOF.md) | [targets/korovin-cs0207068-unary-kbo/](targets/korovin-cs0207068-unary-kbo/) | **Proved** (`audited`) | — | — |
+| 1471 | [`krauthgamer-roughgarden-toc2011.v007a005-metric-sparse-cover`](targets/krauthgamer-roughgarden-toc2011.v007a005-metric-sparse-cover/PROOF.md) | [targets/krauthgamer-roughgarden-toc2011.v007a005-metric-sparse-cover/](targets/krauthgamer-roughgarden-toc2011.v007a005-metric-sparse-cover/) | **Proved** (`audited`) | — | — |
+| 1472 | [`koch-0807.4620-wsa-poss-theta2`](targets/koch-0807.4620-wsa-poss-theta2/PROOF.md) | [targets/koch-0807.4620-wsa-poss-theta2/](targets/koch-0807.4620-wsa-poss-theta2/) | **Proved** (`audited`) | — | — |
+| 1473 | [`lehel-0711.3958-d11-maxdicut-np`](targets/lehel-0711.3958-d11-maxdicut-np/PROOF.md) | [targets/lehel-0711.3958-d11-maxdicut-np/](targets/lehel-0711.3958-d11-maxdicut-np/) | **Proved** (`audited`) | — | — |
+| 1474 | [`danicic-1007.3878-schema-nexptime`](targets/danicic-1007.3878-schema-nexptime/PROOF.md) | [targets/danicic-1007.3878-schema-nexptime/](targets/danicic-1007.3878-schema-nexptime/) | **Proved** (`audited`) | — | — |
 
 Full statements, proof summaries, novelty receipts, and caveats are recorded in [`RESULTS.md`](RESULTS.md) and each target's `TARGET.md` and `AUDIT.md`.
 
@@ -1482,7 +1489,7 @@ Full statements, proof summaries, novelty receipts, and caveats are recorded in 
 
 ### 1. Exact-Arithmetic Python Verifiers
 
-Every target directory includes both the finder's `verify.py` and an independent checker script under `notes/check-check-*.py` (407 of 1474 independent checkers require Python 3.10+ standard library only; the remaining 118 use `sympy` and/or `mpmath`).
+Every target directory includes both the finder's `verify.py` and an independent checker script under `notes/check-check-*.py` (407 of 1481 independent checkers require Python 3.10+ standard library only; the remaining 118 use `sympy` and/or `mpmath`).
 
 To run any single independent verifier:
 
@@ -1490,7 +1497,7 @@ To run any single independent verifier:
 python3 targets/<target-id>/notes/check-check-*.py
 ```
 
-To run all 1474 independent verifiers:
+To run all 1481 independent verifiers:
 
 ```bash
 for s in targets/*/notes/check-check-*.py; do
@@ -1623,7 +1630,7 @@ All 100 formalizations imported in [`lean/OpenMath.lean`](lean/OpenMath.lean) co
 │   ├── lean-toolchain
 │   ├── OpenMath.lean
 │   └── OpenMath/        # 100 verified Lean 4 modules
-└── targets/             # 1474 verified target directories
+└── targets/             # 1481 verified target directories
 ```
 
 Each target directory contains `TARGET.md`, `COUNTEREXAMPLE.md` or `PROOF.md`, `AUDIT.md`, `verify.py`, and `notes/` (independent checker script and report, audit helper/ruling notes where applicable, and Gate 2/3 novelty receipts).
