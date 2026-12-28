@@ -1,10 +1,10 @@
 # Open Math — Verified Results
 
-This repository contains **1488 verified mathematical results** and their verification artifacts (exact-arithmetic Python verifiers, independent adversarial audit and novelty reports, and **100 Lean 4 formalizations**).
+This repository contains **1492 verified mathematical results** and their verification artifacts (exact-arithmetic Python verifiers, independent adversarial audit and novelty reports, and **100 Lean 4 formalizations**).
 
 > **Note:** Internal auditing, exact computation, and formalization of primary-source definitions do not constitute external peer review. See [`RESULTS.md`](RESULTS.md) and each target's `AUDIT.md` for full statements, scope, novelty receipts, and caveats.
 
-## Summary of Results (1488 Verified)
+## Summary of Results (1492 Verified)
 
 | # | Target | Conjecture / Problem | Verdict | Independent Python Verifier | Lean 4 Formalization |
 |---|---|---|---|---|---|
@@ -1489,6 +1489,10 @@ This repository contains **1488 verified mathematical results** and their verifi
 | 1479 | [`diakonikolas-kane-1811.03491-low-weight-ptf`](targets/diakonikolas-kane-1811.03491-low-weight-ptf/PROOF.md) | [targets/diakonikolas-kane-1811.03491-low-weight-ptf/](targets/diakonikolas-kane-1811.03491-low-weight-ptf/) | **Proved** (`audited`) | — | — |
 | 1480 | [`inaba-0910.2315-1param-oimtt`](targets/inaba-0910.2315-1param-oimtt/PROOF.md) | [targets/inaba-0910.2315-1param-oimtt/](targets/inaba-0910.2315-1param-oimtt/) | **No (Negative)** (`audited`) | — | — |
 | 1481 | [`jendrej-oleszkiewicz-wojtaszczyk-toc2015.v011a018-banach-separated-sumset`](targets/jendrej-oleszkiewicz-wojtaszczyk-toc2015.v011a018-banach-separated-sumset/COUNTEREXAMPLE.md) | [targets/jendrej-oleszkiewicz-wojtaszczyk-toc2015.v011a018-banach-separated-sumset/](targets/jendrej-oleszkiewicz-wojtaszczyk-toc2015.v011a018-banach-separated-sumset/) | **False** (`audited`) | — | — |
+| 1482 | [`hannula-1608.04301-entail-mlinc`](targets/hannula-1608.04301-entail-mlinc/PROOF.md) | [targets/hannula-1608.04301-entail-mlinc/](targets/hannula-1608.04301-entail-mlinc/) | **Proved** (`audited`) | — | — |
+| 1483 | [`luck-1709.05253-mtl-s4-upper`](targets/luck-1709.05253-mtl-s4-upper/PROOF.md) | [targets/luck-1709.05253-mtl-s4-upper/](targets/luck-1709.05253-mtl-s4-upper/) | **Proved** (`audited`) | — | — |
+| 1484 | [`luck-1709.05253-mtl-strict-undec`](targets/luck-1709.05253-mtl-strict-undec/PROOF.md) | [targets/luck-1709.05253-mtl-strict-undec/](targets/luck-1709.05253-mtl-strict-undec/) | **Proved** (`audited`) | — | — |
+| 1485 | [`luck-1804.04968-fo2k-sat`](targets/luck-1804.04968-fo2k-sat/PROOF.md) | [targets/luck-1804.04968-fo2k-sat/](targets/luck-1804.04968-fo2k-sat/) | **Proved** (`audited`) | — | — |
 
 Full statements, proof summaries, novelty receipts, and caveats are recorded in [`RESULTS.md`](RESULTS.md) and each target's `TARGET.md` and `AUDIT.md`.
 
@@ -1496,7 +1500,7 @@ Full statements, proof summaries, novelty receipts, and caveats are recorded in 
 
 ### 1. Exact-Arithmetic Python Verifiers
 
-Every target directory includes both the finder's `verify.py` and an independent checker script under `notes/check-check-*.py` (407 of 1488 independent checkers require Python 3.10+ standard library only; the remaining 118 use `sympy` and/or `mpmath`).
+Every target directory includes both the finder's `verify.py` and an independent checker script under `notes/check-check-*.py` (407 of 1492 independent checkers require Python 3.10+ standard library only; the remaining 118 use `sympy` and/or `mpmath`).
 
 To run any single independent verifier:
 
@@ -1504,7 +1508,7 @@ To run any single independent verifier:
 python3 targets/<target-id>/notes/check-check-*.py
 ```
 
-To run all 1488 independent verifiers:
+To run all 1492 independent verifiers:
 
 ```bash
 for s in targets/*/notes/check-check-*.py; do
@@ -1637,7 +1641,7 @@ All 100 formalizations imported in [`lean/OpenMath.lean`](lean/OpenMath.lean) co
 │   ├── lean-toolchain
 │   ├── OpenMath.lean
 │   └── OpenMath/        # 100 verified Lean 4 modules
-└── targets/             # 1488 verified target directories
+└── targets/             # 1492 verified target directories
 ```
 
 Each target directory contains `TARGET.md`, `COUNTEREXAMPLE.md` or `PROOF.md`, `AUDIT.md`, `verify.py`, and `notes/` (independent checker script and report, audit helper/ruling notes where applicable, and Gate 2/3 novelty receipts).
