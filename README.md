@@ -1,10 +1,10 @@
 # Open Math — Verified Results
 
-This repository contains **1502 verified mathematical results** and their verification artifacts (exact-arithmetic Python verifiers, independent adversarial audit and novelty reports, and **100 Lean 4 formalizations**).
+This repository contains **1506 verified mathematical results** and their verification artifacts (exact-arithmetic Python verifiers, independent adversarial audit and novelty reports, and **100 Lean 4 formalizations**).
 
 > **Note:** Internal auditing, exact computation, and formalization of primary-source definitions do not constitute external peer review. See [`RESULTS.md`](RESULTS.md) and each target's `AUDIT.md` for full statements, scope, novelty receipts, and caveats.
 
-## Summary of Results (1502 Verified)
+## Summary of Results (1506 Verified)
 
 | # | Target | Conjecture / Problem | Verdict | Independent Python Verifier | Lean 4 Formalization |
 |---|---|---|---|---|---|
@@ -1503,6 +1503,10 @@ This repository contains **1502 verified mathematical results** and their verifi
 | 1493 | [`ziegler-cs0501024-eff-open-uncomp`](targets/ziegler-cs0501024-eff-open-uncomp/PROOF.md) | [targets/ziegler-cs0501024-eff-open-uncomp/](targets/ziegler-cs0501024-eff-open-uncomp/) | **Proved** (`audited`) | — | — |
 | 1494 | [`bes-lmcs2008-msor-automata-counterpart`](targets/bes-lmcs2008-msor-automata-counterpart/PROOF.md) | [targets/bes-lmcs2008-msor-automata-counterpart/](targets/bes-lmcs2008-msor-automata-counterpart/) | **Proved** (`audited`) | — | — |
 | 1495 | [`ali-akbari-pourmahdian-lmcs2011-plotkin-omega-plotkin`](targets/ali-akbari-pourmahdian-lmcs2011-plotkin-omega-plotkin/COUNTEREXAMPLE.md) | [targets/ali-akbari-pourmahdian-lmcs2011-plotkin-omega-plotkin/](targets/ali-akbari-pourmahdian-lmcs2011-plotkin-omega-plotkin/) | **False** (`audited`) | — | — |
+| 1496 | [`arvind-mukhopadhyay-0804.0957-vv-derandomization`](targets/arvind-mukhopadhyay-0804.0957-vv-derandomization/PROOF.md) | [targets/arvind-mukhopadhyay-0804.0957-vv-derandomization/](targets/arvind-mukhopadhyay-0804.0957-vv-derandomization/) | **Proved** (`audited`) | — | — |
+| 1497 | [`atassi-baillot-terui-lmcs2007-propositional-dlal-inference`](targets/atassi-baillot-terui-lmcs2007-propositional-dlal-inference/PROOF.md) | [targets/atassi-baillot-terui-lmcs2007-propositional-dlal-inference/](targets/atassi-baillot-terui-lmcs2007-propositional-dlal-inference/) | **Proved** (`audited`) | — | — |
+| 1498 | [`jez-okhotin-stacs2009.1806-nat-eq-finite-const-complexity`](targets/jez-okhotin-stacs2009.1806-nat-eq-finite-const-complexity/PROOF.md) | [targets/jez-okhotin-stacs2009.1806-nat-eq-finite-const-complexity/](targets/jez-okhotin-stacs2009.1806-nat-eq-finite-const-complexity/) | **Proved** (`audited`) | — | — |
+| 1499 | [`le-cook-ye-csl2011.381-vcc-gale-shapley`](targets/le-cook-ye-csl2011.381-vcc-gale-shapley/PROOF.md) | [targets/le-cook-ye-csl2011.381-vcc-gale-shapley/](targets/le-cook-ye-csl2011.381-vcc-gale-shapley/) | **Proved** (`audited`) | — | — |
 
 Full statements, proof summaries, novelty receipts, and caveats are recorded in [`RESULTS.md`](RESULTS.md) and each target's `TARGET.md` and `AUDIT.md`.
 
@@ -1510,7 +1514,7 @@ Full statements, proof summaries, novelty receipts, and caveats are recorded in 
 
 ### 1. Exact-Arithmetic Python Verifiers
 
-Every target directory includes both the finder's `verify.py` and an independent checker script under `notes/check-check-*.py` (407 of 1502 independent checkers require Python 3.10+ standard library only; the remaining 118 use `sympy` and/or `mpmath`).
+Every target directory includes both the finder's `verify.py` and an independent checker script under `notes/check-check-*.py` (407 of 1506 independent checkers require Python 3.10+ standard library only; the remaining 118 use `sympy` and/or `mpmath`).
 
 To run any single independent verifier:
 
@@ -1518,7 +1522,7 @@ To run any single independent verifier:
 python3 targets/<target-id>/notes/check-check-*.py
 ```
 
-To run all 1502 independent verifiers:
+To run all 1506 independent verifiers:
 
 ```bash
 for s in targets/*/notes/check-check-*.py; do
@@ -1651,7 +1655,7 @@ All 100 formalizations imported in [`lean/OpenMath.lean`](lean/OpenMath.lean) co
 │   ├── lean-toolchain
 │   ├── OpenMath.lean
 │   └── OpenMath/        # 100 verified Lean 4 modules
-└── targets/             # 1502 verified target directories
+└── targets/             # 1506 verified target directories
 ```
 
 Each target directory contains `TARGET.md`, `COUNTEREXAMPLE.md` or `PROOF.md`, `AUDIT.md`, `verify.py`, and `notes/` (independent checker script and report, audit helper/ruling notes where applicable, and Gate 2/3 novelty receipts).
