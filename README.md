@@ -1,10 +1,10 @@
 # Open Math — Verified Results
 
-This repository contains **1525 verified mathematical results** and their verification artifacts (exact-arithmetic Python verifiers, independent adversarial audit and novelty reports, and **100 Lean 4 formalizations**).
+This repository contains **1561 verified mathematical results** and their verification artifacts (exact-arithmetic Python verifiers, independent adversarial audit and novelty reports, and **100 Lean 4 formalizations**).
 
 > **Note:** Internal auditing, exact computation, and formalization of primary-source definitions do not constitute external peer review. See [`RESULTS.md`](RESULTS.md) and each target's `AUDIT.md` for full statements, scope, novelty receipts, and caveats.
 
-## Summary of Results (1525 Verified)
+## Summary of Results (1561 Verified)
 
 | # | Target | Conjecture / Problem | Verdict | Independent Python Verifier | Lean 4 Formalization |
 |---|---|---|---|---|---|
@@ -1526,6 +1526,42 @@ This repository contains **1525 verified mathematical results** and their verifi
 | 1516 | [`bouyer-1512.08106-ael1p-pspace`](targets/bouyer-1512.08106-ael1p-pspace/PROOF.md) | [targets/bouyer-1512.08106-ael1p-pspace/] | **Proved** (`audited`) | — | — |
 | 1517 | [`grohe-schweikardt-cs0502047-fo4-succinct`](targets/grohe-schweikardt-cs0502047-fo4-succinct/PROOF.md) | [targets/grohe-schweikardt-cs0502047-fo4-succinct/] | **Proved** (`audited`) | — | — |
 | 1518 | [`krebs-1504.04708-ctlmc-ef-xor`](targets/krebs-1504.04708-ctlmc-ef-xor/PROOF.md) | [targets/krebs-1504.04708-ctlmc-ef-xor/] | **Proved** (`audited`) | — | — |
+| 1519 | [`hague-ong-lmcs2008-invpop-prestar-complexity`](targets/hague-ong-lmcs2008-invpop-prestar-complexity/PROOF.md) | [targets/hague-ong-lmcs2008-invpop-prestar-complexity/] | **Proved** (`audited`) | — | — |
+| 1520 | [`bouyer-1610.07858-multidim-lub-aesup`](targets/bouyer-1610.07858-multidim-lub-aesup/PROOF.md) | [targets/bouyer-1610.07858-multidim-lub-aesup/] | **Proved** (`audited`) | — | — |
+| 1521 | [`babaian-schmolze-lmcs2006-psiplan-complexity`](targets/babaian-schmolze-lmcs2006-psiplan-complexity/PROOF.md) | [targets/babaian-schmolze-lmcs2006-psiplan-complexity/] | **Proved** (`audited`) | — | — |
+| 1522 | [`baader-jair4866-alc-sigma-substitutes`](targets/baader-jair4866-alc-sigma-substitutes/PROOF.md) | [targets/baader-jair4866-alc-sigma-substitutes/] | **Proved** (`audited`) | — | — |
+| 1523 | [`bachrach-jair11270-wvg-cos-conj`](targets/bachrach-jair11270-wvg-cos-conj/COUNTEREXAMPLE.md) | [targets/bachrach-jair11270-wvg-cos-conj/] | **False** (`audited`) | — | — |
+| 1524 | [`staworko-1106.3725-union-apath-prop12`](targets/staworko-1106.3725-union-apath-prop12/PROOF.md) | [targets/staworko-1106.3725-union-apath-prop12/] | **Proved** (`audited`) | — | — |
+| 1525 | [`isaak-ejc1214-ilp-hamiltonian-path`](targets/isaak-ejc1214-ilp-hamiltonian-path/COUNTEREXAMPLE.md) | [targets/isaak-ejc1214-ilp-hamiltonian-path/] | **False** (`audited`) | — | — |
+| 1526 | [`aziz-1407.3247-sav-wsm-bounded`](targets/aziz-1407.3247-sav-wsm-bounded/PROOF.md) | [targets/aziz-1407.3247-sav-wsm-bounded/] | **Proved** (`audited`) | — | — |
+| 1527 | [`cohen-2016-spy-game-undirected`](targets/cohen-2016-spy-game-undirected/PROOF.md) | [targets/cohen-2016-spy-game-undirected/] | **Proved** (`audited`) | — | — |
+| 1528 | [`halpern-pucella-jair985-cond-upper-prob`](targets/halpern-pucella-jair985-cond-upper-prob/PROOF.md) | [targets/halpern-pucella-jair985-cond-upper-prob/] | **Proved** (`audited`) | — | — |
+| 1529 | [`heussner-lmcs2012-rcps-boundedness-liveness`](targets/heussner-lmcs2012-rcps-boundedness-liveness/PROOF.md) | [targets/heussner-lmcs2012-rcps-boundedness-liveness/] | **Proved** (`audited`) | — | — |
+| 1530 | [`karbasi-zadimoghaddam-stacs2013.550-constrained-bip`](targets/karbasi-zadimoghaddam-stacs2013.550-constrained-bip/PROOF.md) | [targets/karbasi-zadimoghaddam-stacs2013.550-constrained-bip/] | **Proved** (`audited`) | — | — |
+| 1531 | [`seebold-dmtcs416-hilbert-word`](targets/seebold-dmtcs416-hilbert-word/PROOF.md) | [targets/seebold-dmtcs416-hilbert-word/] | **Solved** (`audited`) | — | — |
+| 1532 | [`libkin-lmcs2006-etl-model-checking`](targets/libkin-lmcs2006-etl-model-checking/PROOF.md) | [targets/libkin-lmcs2006-etl-model-checking/] | **No (Negative)** (`audited`) | — | — |
+| 1533 | [`laroussinie-markey-lmcs2014-qctl-tree-size`](targets/laroussinie-markey-lmcs2014-qctl-tree-size/PROOF.md) | [targets/laroussinie-markey-lmcs2014-qctl-tree-size/] | **Proved** (`audited`) | — | — |
+| 1534 | [`hutter-cs0306036-ku-flip-io`](targets/hutter-cs0306036-ku-flip-io/COUNTEREXAMPLE.md) | [targets/hutter-cs0306036-ku-flip-io/] | **False** (`audited`) | — | — |
+| 1535 | [`pasareanu-pelanek-visser-lmcs2007-nk-bisim-completeness`](targets/pasareanu-pelanek-visser-lmcs2007-nk-bisim-completeness/PROOF.md) | [targets/pasareanu-pelanek-visser-lmcs2007-nk-bisim-completeness/] | **Solved** (`audited`) | — | — |
+| 1536 | [`cohn-li-liu-renz-jair4513-c8-hh-jsp`](targets/cohn-li-liu-renz-jair4513-c8-hh-jsp/PROOF.md) | [targets/cohn-li-liu-renz-jair4513-c8-hh-jsp/] | **Proved** (`audited`) | — | — |
+| 1537 | [`chen-hu-liu-jair5100-hybrid-online-sched`](targets/chen-hu-liu-jair5100-hybrid-online-sched/PROOF.md) | [targets/chen-hu-liu-jair5100-hybrid-online-sched/] | **Proved** (`audited`) | — | — |
+| 1538 | [`savicky-kucera-jair4989-maxdef-model-enum`](targets/savicky-kucera-jair4989-maxdef-model-enum/PROOF.md) | [targets/savicky-kucera-jair4989-maxdef-model-enum/] | **Proved** (`audited`) | — | — |
+| 1539 | [`bonnet-finkel-praveen-fsttcs2012.301-sian-parikh-expspace`](targets/bonnet-finkel-praveen-fsttcs2012.301-sian-parikh-expspace/PROOF.md) | [targets/bonnet-finkel-praveen-fsttcs2012.301-sian-parikh-expspace/] | **Proved** (`audited`) | — | — |
+| 1540 | [`chen-jair5515-2veto-comb-dcac`](targets/chen-jair5515-2veto-comb-dcac/PROOF.md) | [targets/chen-jair5515-2veto-comb-dcac/] | **Proved** (`audited`) | — | — |
+| 1541 | [`pena-jair3427-consensus-dag-2-arb`](targets/pena-jair3427-consensus-dag-2-arb/PROOF.md) | [targets/pena-jair3427-consensus-dag-2-arb/] | **Proved** (`audited`) | — | — |
+| 1542 | [`creus-gascon-godoy-rta2012.149-stg-pattern-match-p-vs-np`](targets/creus-gascon-godoy-rta2012.149-stg-pattern-match-p-vs-np/PROOF.md) | [targets/creus-gascon-godoy-rta2012.149-stg-pattern-match-p-vs-np/] | **Proved** (`audited`) | — | — |
+| 1543 | [`esparza-1307.2145-acyclic-negot-dp`](targets/esparza-1307.2145-acyclic-negot-dp/PROOF.md) | [targets/esparza-1307.2145-acyclic-negot-dp/] | **Proved** (`audited`) | — | — |
+| 1544 | [`wallner-jair5415-stage-strict-enforce`](targets/wallner-jair5415-stage-strict-enforce/PROOF.md) | [targets/wallner-jair5415-stage-strict-enforce/] | **Proved** (`audited`) | — | — |
+| 1545 | [`bilo-jair11211-fhg-tree-best-response`](targets/bilo-jair11211-fhg-tree-best-response/PROOF.md) | [targets/bilo-jair11211-fhg-tree-best-response/] | **Proved** (`audited`) | — | — |
+| 1546 | [`vlassis-1107.3090-blind-mdp-etr`](targets/vlassis-1107.3090-blind-mdp-etr/PROOF.md) | [targets/vlassis-1107.3090-blind-mdp-etr/] | **Proved** (`audited`) | — | — |
+| 1547 | [`triska-1412.3633-ltai-expspace`](targets/triska-1412.3633-ltai-expspace/PROOF.md) | [targets/triska-1412.3633-ltai-expspace/] | **Proved** (`audited`) | — | — |
+| 1548 | [`ge-fsttcs2010.240-r2-poly-treewidth`](targets/ge-fsttcs2010.240-r2-poly-treewidth/PROOF.md) | [targets/ge-fsttcs2010.240-r2-poly-treewidth/] | **Proved** (`audited`) | — | — |
+| 1549 | [`felsner-0907.1793-distributive-led-sharp-p`](targets/felsner-0907.1793-distributive-led-sharp-p/PROOF.md) | [targets/felsner-0907.1793-distributive-led-sharp-p/] | **Proved** (`audited`) | — | — |
+| 1550 | [`faliszewski-jair2697-copeland-microbribery`](targets/faliszewski-jair2697-copeland-microbribery/PROOF.md) | [targets/faliszewski-jair2697-copeland-microbribery/] | **Proved** (`audited`) | — | — |
+| 1551 | [`bredereck-jair5407-parliament-pw-n`](targets/bredereck-jair5407-parliament-pw-n/PROOF.md) | [targets/bredereck-jair5407-parliament-pw-n/] | **Proved** (`audited`) | — | — |
+| 1552 | [`axelsson-0704.3931-hfl1-pspace`](targets/axelsson-0704.3931-hfl1-pspace/PROOF.md) | [targets/axelsson-0704.3931-hfl1-pspace/] | **Proved** (`audited`) | — | — |
+| 1553 | [`nakanishi-1402.3449-qpag-vs-golovkins`](targets/nakanishi-1402.3449-qpag-vs-golovkins/PROOF.md) | [targets/nakanishi-1402.3449-qpag-vs-golovkins/] | **Proved** (`audited`) | — | — |
+| 1554 | [`cayrol-jair2965-decisive-change`](targets/cayrol-jair2965-decisive-change/PROOF.md) | [targets/cayrol-jair2965-decisive-change/] | **Proved** (`audited`) | — | — |
 
 Full statements, proof summaries, novelty receipts, and caveats are recorded in [`RESULTS.md`](RESULTS.md) and each target's `TARGET.md` and `AUDIT.md`.
 
@@ -1533,7 +1569,7 @@ Full statements, proof summaries, novelty receipts, and caveats are recorded in 
 
 ### 1. Exact-Arithmetic Python Verifiers
 
-Every target directory includes both the finder's `verify.py` and an independent checker script under `notes/check-check-*.py` (407 of 1525 independent checkers require Python 3.10+ standard library only; the remaining 118 use `sympy` and/or `mpmath`).
+Every target directory includes both the finder's `verify.py` and an independent checker script under `notes/check-check-*.py` (407 of 1561 independent checkers require Python 3.10+ standard library only; the remaining 118 use `sympy` and/or `mpmath`).
 
 To run any single independent verifier:
 
@@ -1541,7 +1577,7 @@ To run any single independent verifier:
 python3 targets/<target-id>/notes/check-check-*.py
 ```
 
-To run all 1525 independent verifiers:
+To run all 1561 independent verifiers:
 
 ```bash
 for s in targets/*/notes/check-check-*.py; do
@@ -1674,7 +1710,7 @@ All 100 formalizations imported in [`lean/OpenMath.lean`](lean/OpenMath.lean) co
 │   ├── lean-toolchain
 │   ├── OpenMath.lean
 │   └── OpenMath/        # 100 verified Lean 4 modules
-└── targets/             # 1525 verified target directories
+└── targets/             # 1561 verified target directories
 ```
 
 Each target directory contains `TARGET.md`, `COUNTEREXAMPLE.md` or `PROOF.md`, `AUDIT.md`, `verify.py`, and `notes/` (independent checker script and report, audit helper/ruling notes where applicable, and Gate 2/3 novelty receipts).
