@@ -1,10 +1,10 @@
 # Open Math — Verified Results
 
-This repository contains **1845 verified mathematical results** and their verification artifacts (exact-arithmetic Python verifiers, independent adversarial audit and novelty reports, and **100 Lean 4 formalizations**).
+This repository contains **1848 verified mathematical results** and their verification artifacts (exact-arithmetic Python verifiers, independent adversarial audit and novelty reports, and **100 Lean 4 formalizations**).
 
 > **Note:** Internal auditing, exact computation, and formalization of primary-source definitions do not constitute external peer review. See [`RESULTS.md`](RESULTS.md) and each target's `AUDIT.md` for full statements, scope, novelty receipts, and caveats.
 
-## Summary of Results (1845 Verified)
+## Summary of Results (1848 Verified)
 
 | # | Target | Conjecture / Problem | Verdict | Independent Python Verifier | Lean 4 Formalization |
 |---|---|---|---|---|---|
@@ -1846,6 +1846,9 @@ This repository contains **1845 verified mathematical results** and their verifi
 | 1836 | [`armas-romero-jair4898-module-setting-blowup`](targets/armas-romero-jair4898-module-setting-blowup/PROOF.md) | [targets/armas-romero-jair4898-module-setting-blowup] Exponential Blowup of Optimal Module Setting Families for Fact and Query Inseparability | **Proved** (`audited`) | — | — |
 | 1837 | [`backstrom-jonsson-jair3968-nonsp-causal-border`](targets/backstrom-jonsson-jair3968-nonsp-causal-border/PROOF.md) | [targets/backstrom-jonsson-jair3968-nonsp-causal-border] Closing the Polylogarithmic-to-Sub-Root Causal-Graph Borderline Under ETH | **Proved** (`audited`) | — | — |
 | 1838 | [`charatonik-witkowski-lmcs2016-c2-two-orders-gen-sat`](targets/charatonik-witkowski-lmcs2016-c2-two-orders-gen-sat/PROOF.md) | [targets/charatonik-witkowski-lmcs2016-c2-two-orders-gen-sat] Undecidability of Finite Satisfiability for $\mathsf{C}^2(*, 1, \{<_1, <_2\})$ | **Proved** (`audited`) | — | — |
+| 1839 | [`de-boer-lmcs2014-actor-futures-release`](targets/de-boer-lmcs2014-actor-futures-release/PROOF.md) | [targets/de-boer-lmcs2014-actor-futures-release] Decidability of Stateless and Read-Only Bounded Actor Systems with Futures and Release Points | **Proved** (`audited`) | — | — |
+| 1840 | [`di-noia-jair2153-fixed-subconcept-rewriting`](targets/di-noia-jair2153-fixed-subconcept-rewriting/PROOF.md) | [targets/di-noia-jair2153-fixed-subconcept-rewriting] Fixed-Subconcept Minimal Rewriting Dichotomy for Subsumption-Maximal Concept Abduction | **Proved** (`audited`) | — | — |
+| 1841 | [`aziz-jair4856-pwss-uc`](targets/aziz-jair4856-pwss-uc/PROOF.md) | [targets/aziz-jair4856-pwss-uc] Complexity of Possible Winning Subset for the Uncovered Set ($\mathrm{PWSS}_{UC}$) in Partial Tournaments | **Proved** (`audited`) | — | — |
 
 Full statements, proof summaries, novelty receipts, and caveats are recorded in [`RESULTS.md`](RESULTS.md) and each target's `TARGET.md` and `AUDIT.md`.
 
@@ -1853,7 +1856,7 @@ Full statements, proof summaries, novelty receipts, and caveats are recorded in 
 
 ### 1. Exact-Arithmetic Python Verifiers
 
-Every target directory includes both the finder's `verify.py` and an independent checker script under `notes/check-check-*.py` (407 of 1845 independent checkers require Python 3.10+ standard library only; the remaining 118 use `sympy` and/or `mpmath`).
+Every target directory includes both the finder's `verify.py` and an independent checker script under `notes/check-check-*.py` (407 of 1848 independent checkers require Python 3.10+ standard library only; the remaining 118 use `sympy` and/or `mpmath`).
 
 To run any single independent verifier:
 
@@ -1861,7 +1864,7 @@ To run any single independent verifier:
 python3 targets/<target-id>/notes/check-check-*.py
 ```
 
-To run all 1845 independent verifiers:
+To run all 1848 independent verifiers:
 
 ```bash
 for s in targets/*/notes/check-check-*.py; do
@@ -1994,7 +1997,7 @@ All 100 formalizations imported in [`lean/OpenMath.lean`](lean/OpenMath.lean) co
 │   ├── lean-toolchain
 │   ├── OpenMath.lean
 │   └── OpenMath/        # 100 verified Lean 4 modules
-└── targets/             # 1845 verified target directories
+└── targets/             # 1848 verified target directories
 ```
 
 Each target directory contains `TARGET.md`, `COUNTEREXAMPLE.md` or `PROOF.md`, `AUDIT.md`, `verify.py`, and `notes/` (independent checker script and report, audit helper/ruling notes where applicable, and Gate 2/3 novelty receipts).
