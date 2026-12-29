@@ -1,10 +1,10 @@
 # Open Math — Verified Results
 
-This repository contains **1834 verified mathematical results** and their verification artifacts (exact-arithmetic Python verifiers, independent adversarial audit and novelty reports, and **100 Lean 4 formalizations**).
+This repository contains **1839 verified mathematical results** and their verification artifacts (exact-arithmetic Python verifiers, independent adversarial audit and novelty reports, and **100 Lean 4 formalizations**).
 
 > **Note:** Internal auditing, exact computation, and formalization of primary-source definitions do not constitute external peer review. See [`RESULTS.md`](RESULTS.md) and each target's `AUDIT.md` for full statements, scope, novelty receipts, and caveats.
 
-## Summary of Results (1834 Verified)
+## Summary of Results (1839 Verified)
 
 | # | Target | Conjecture / Problem | Verdict | Independent Python Verifier | Lean 4 Formalization |
 |---|---|---|---|---|---|
@@ -1835,6 +1835,11 @@ This repository contains **1834 verified mathematical results** and their verifi
 | 1825 | [`peters-elkind-1507.03474-median-sns-nph`](targets/peters-elkind-1507.03474-median-sns-nph/PROOF.md) | [targets/peters-elkind-1507.03474-median-sns-nph] $\mathsf{NP}$-Hardness of `SNS`-Existence for Cardinal Median Hedonic Games | **Proved** (`audited`) | — | — |
 | 1826 | [`monks-1010.3039-async-axioms-undec`](targets/monks-1010.3039-async-axioms-undec/PROOF.md) | [targets/monks-1010.3039-async-axioms-undec] $\Pi_1^0$-Completeness of Axiom 13 for Bounded Asynchronous Automatic Structures | **Proved** (`audited`) | — | — |
 | 1827 | [`schroder-pattinson-stacs2010.2492-coalgebraic-hybrid-orthodox`](targets/schroder-pattinson-stacs2010.2492-coalgebraic-hybrid-orthodox/PROOF.md) | [targets/schroder-pattinson-stacs2010.2492-coalgebraic-hybrid-orthodox] Orthodox Axiomatizations for Coalgebraic Hybrid Logic with $\downarrow$ | **Proved** (`audited`) | — | — |
+| 1828 | [`peters-elkind-1507.03474-median-ns-npc`](targets/peters-elkind-1507.03474-median-ns-npc/PROOF.md) | [targets/peters-elkind-1507.03474-median-ns-npc] `NP`-Completeness of `NS`-Existence in Cardinal Median Hedonic Games on `S` | **Proved** (`audited`) | — | — |
+| 1829 | [`peters-elkind-1507.03474-smi-sns-ptime`](targets/peters-elkind-1507.03474-smi-sns-ptime/PROOF.md) | [targets/peters-elkind-1507.03474-smi-sns-ptime] Polynomial-Time Algorithm for `SNS`-Existence in Strict `SMI` | **Proved** (`audited`) | — | — |
+| 1830 | [`peters-elkind-1507.03474-wbpref-sns`](targets/peters-elkind-1507.03474-wbpref-sns/PROOF.md) | [targets/peters-elkind-1507.03474-wbpref-sns] `coNP`-Hardness of `SNS`-Existence for $\mathcal{WB}$-Preferences (No Ties) | **Proved** (`audited`) | — | — |
+| 1831 | [`peters-elkind-1507.03474-wpref-sns`](targets/peters-elkind-1507.03474-wpref-sns/PROOF.md) | [targets/peters-elkind-1507.03474-wpref-sns] `coNP`-Hardness of `SNS`-Existence for $\mathcal{W}$-Preferences (No Ties) | **False** (`audited`) | — | — |
+| 1832 | [`shpilka-tal-volk-1304.0371-spectral-norm-poly`](targets/shpilka-tal-volk-1304.0371-spectral-norm-poly/PROOF.md) | [targets/shpilka-tal-volk-1304.0371-spectral-norm-poly] Disproof of the `poly(n, A)` $\oplus_p$-Decision-Tree Size Conjecture for Small Spectral Norm | **Proved** (`audited`) | — | — |
 
 Full statements, proof summaries, novelty receipts, and caveats are recorded in [`RESULTS.md`](RESULTS.md) and each target's `TARGET.md` and `AUDIT.md`.
 
@@ -1842,7 +1847,7 @@ Full statements, proof summaries, novelty receipts, and caveats are recorded in 
 
 ### 1. Exact-Arithmetic Python Verifiers
 
-Every target directory includes both the finder's `verify.py` and an independent checker script under `notes/check-check-*.py` (407 of 1834 independent checkers require Python 3.10+ standard library only; the remaining 118 use `sympy` and/or `mpmath`).
+Every target directory includes both the finder's `verify.py` and an independent checker script under `notes/check-check-*.py` (407 of 1839 independent checkers require Python 3.10+ standard library only; the remaining 118 use `sympy` and/or `mpmath`).
 
 To run any single independent verifier:
 
@@ -1850,7 +1855,7 @@ To run any single independent verifier:
 python3 targets/<target-id>/notes/check-check-*.py
 ```
 
-To run all 1834 independent verifiers:
+To run all 1839 independent verifiers:
 
 ```bash
 for s in targets/*/notes/check-check-*.py; do
@@ -1983,7 +1988,7 @@ All 100 formalizations imported in [`lean/OpenMath.lean`](lean/OpenMath.lean) co
 │   ├── lean-toolchain
 │   ├── OpenMath.lean
 │   └── OpenMath/        # 100 verified Lean 4 modules
-└── targets/             # 1834 verified target directories
+└── targets/             # 1839 verified target directories
 ```
 
 Each target directory contains `TARGET.md`, `COUNTEREXAMPLE.md` or `PROOF.md`, `AUDIT.md`, `verify.py`, and `notes/` (independent checker script and report, audit helper/ruling notes where applicable, and Gate 2/3 novelty receipts).
