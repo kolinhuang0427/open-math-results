@@ -1,10 +1,10 @@
 # Open Math — Verified Results
 
-This repository contains **1873 verified mathematical results** and their verification artifacts (exact-arithmetic Python verifiers, independent adversarial audit and novelty reports, and **100 Lean 4 formalizations**).
+This repository contains **1874 verified mathematical results** and their verification artifacts (exact-arithmetic Python verifiers, independent adversarial audit and novelty reports, and **100 Lean 4 formalizations**).
 
 > **Note:** Internal auditing, exact computation, and formalization of primary-source definitions do not constitute external peer review. See [`RESULTS.md`](RESULTS.md) and each target's `AUDIT.md` for full statements, scope, novelty receipts, and caveats.
 
-## Summary of Results (1873 Verified)
+## Summary of Results (1874 Verified)
 
 | # | Target | Conjecture / Problem | Verdict | Independent Python Verifier | Lean 4 Formalization |
 |---|---|---|---|---|---|
@@ -1874,6 +1874,7 @@ This repository contains **1873 verified mathematical results** and their verifi
 | 1864 | [`petrosyan-1411.0290-cyclic-interval-deg`](targets/petrosyan-1411.0290-cyclic-interval-deg/PROOF.md) | [targets/petrosyan-1411.0290-cyclic-interval-deg] Existence of Non-Interval-Cyclically-Colorable Connected Graphs with $4 \le \Delta(G) \le 11$ (`K_5^{*7}`, $\Delta = 8$) | **Proved** (`audited`) | — | — |
 | 1865 | [`poon-cs0602080-pants-convexity`](targets/poon-cs0602080-pants-convexity/COUNTEREXAMPLE.md) | [targets/poon-cs0602080-pants-convexity] Counterexample to Convexity of Cycles in a Shortest Non-Crossing Pants Decomposition (`arXiv:cs/0602080`) | **False** (`audited`) | — | — |
 | 1866 | [`cao-1403.1515-interval-editing-fpt`](targets/cao-1403.1515-interval-editing-fpt/PROOF.md) | [targets/cao-1403.1515-interval-editing-fpt] `Interval Editing` Is Fixed-Parameter Tractable in $2^{O(k \log k)} n^{O(1)}$ Time (FLAGSHIP) | **Proved** (`audited`) | — | — |
+| 1867 | [`saether-telle-vatshelle-jair4831-ktrap-bigraph-recog`](targets/saether-telle-vatshelle-jair4831-ktrap-bigraph-recog/PROOF.md) | [targets/saether-telle-vatshelle-jair4831-ktrap-bigraph-recog] $\mathsf{NP}$-Completeness of Recognizing Connected $k$-Trapezoid Bigraphs ($k = 2$, $k = 3$, and Input $k$) (MILESTONE, standalone split) | **Proved** (`audited`) | — | — |
 
 Full statements, proof summaries, novelty receipts, and caveats are recorded in [`RESULTS.md`](RESULTS.md) and each target's `TARGET.md` and `AUDIT.md`.
 
@@ -1881,7 +1882,7 @@ Full statements, proof summaries, novelty receipts, and caveats are recorded in 
 
 ### 1. Exact-Arithmetic Python Verifiers
 
-Every target directory includes both the finder's `verify.py` and an independent checker script under `notes/check-check-*.py` (407 of 1873 independent checkers require Python 3.10+ standard library only; the remaining 118 use `sympy` and/or `mpmath`).
+Every target directory includes both the finder's `verify.py` and an independent checker script under `notes/check-check-*.py` (407 of 1874 independent checkers require Python 3.10+ standard library only; the remaining 118 use `sympy` and/or `mpmath`).
 
 To run any single independent verifier:
 
@@ -1889,7 +1890,7 @@ To run any single independent verifier:
 python3 targets/<target-id>/notes/check-check-*.py
 ```
 
-To run all 1873 independent verifiers:
+To run all 1874 independent verifiers:
 
 ```bash
 for s in targets/*/notes/check-check-*.py; do
@@ -2022,7 +2023,7 @@ All 100 formalizations imported in [`lean/OpenMath.lean`](lean/OpenMath.lean) co
 │   ├── lean-toolchain
 │   ├── OpenMath.lean
 │   └── OpenMath/        # 100 verified Lean 4 modules
-└── targets/             # 1873 verified target directories
+└── targets/             # 1874 verified target directories
 ```
 
 Each target directory contains `TARGET.md`, `COUNTEREXAMPLE.md` or `PROOF.md`, `AUDIT.md`, `verify.py`, and `notes/` (independent checker script and report, audit helper/ruling notes where applicable, and Gate 2/3 novelty receipts).
