@@ -1,10 +1,10 @@
 # Open Math — Verified Results
 
-This repository contains **1848 verified mathematical results** and their verification artifacts (exact-arithmetic Python verifiers, independent adversarial audit and novelty reports, and **100 Lean 4 formalizations**).
+This repository contains **1854 verified mathematical results** and their verification artifacts (exact-arithmetic Python verifiers, independent adversarial audit and novelty reports, and **100 Lean 4 formalizations**).
 
 > **Note:** Internal auditing, exact computation, and formalization of primary-source definitions do not constitute external peer review. See [`RESULTS.md`](RESULTS.md) and each target's `AUDIT.md` for full statements, scope, novelty receipts, and caveats.
 
-## Summary of Results (1848 Verified)
+## Summary of Results (1854 Verified)
 
 | # | Target | Conjecture / Problem | Verdict | Independent Python Verifier | Lean 4 Formalization |
 |---|---|---|---|---|---|
@@ -1849,6 +1849,12 @@ This repository contains **1848 verified mathematical results** and their verifi
 | 1839 | [`de-boer-lmcs2014-actor-futures-release`](targets/de-boer-lmcs2014-actor-futures-release/PROOF.md) | [targets/de-boer-lmcs2014-actor-futures-release] Decidability of Stateless and Read-Only Bounded Actor Systems with Futures and Release Points | **Proved** (`audited`) | — | — |
 | 1840 | [`di-noia-jair2153-fixed-subconcept-rewriting`](targets/di-noia-jair2153-fixed-subconcept-rewriting/PROOF.md) | [targets/di-noia-jair2153-fixed-subconcept-rewriting] Fixed-Subconcept Minimal Rewriting Dichotomy for Subsumption-Maximal Concept Abduction | **Proved** (`audited`) | — | — |
 | 1841 | [`aziz-jair4856-pwss-uc`](targets/aziz-jair4856-pwss-uc/PROOF.md) | [targets/aziz-jair4856-pwss-uc] Complexity of Possible Winning Subset for the Uncovered Set ($\mathrm{PWSS}_{UC}$) in Partial Tournaments | **Proved** (`audited`) | — | — |
+| 1842 | [`ye-dmtcs472-extensible-bin-unequal`](targets/ye-dmtcs472-extensible-bin-unequal/PROOF.md) | [targets/ye-dmtcs472-extensible-bin-unequal] Exact Optimality Dichotomy for $A_2(b_2/3)$ in Two-Bin Extensible Bin Packing with Unequal Bin Sizes | **Proved** (`audited`) | — | — |
+| 1843 | [`henshall-schachte-sondergaard-whiting-cjtcs2010.011-robdd-affine-approx`](targets/henshall-schachte-sondergaard-whiting-cjtcs2010.011-robdd-affine-approx/PROOF.md) | [targets/henshall-schachte-sondergaard-whiting-cjtcs2010.011-robdd-affine-approx] Complexity Analysis of Algorithm 5 (`to_aff`) for Affine Approximation of ROBDDs | **Proved** (`audited`) | — | — |
+| 1844 | [`denijs-jair5023-expressible-submod-recog`](targets/denijs-jair5023-expressible-submod-recog/PROOF.md) | [targets/denijs-jair5023-expressible-submod-recog] $\mathsf{coNP}$-Hardness of Recognizing Expressible Supermodular Degree-4 Pseudo-Boolean Functions | **Proved** (`audited`) | — | — |
+| 1845 | [`vajnovszki-dmtcs393-lyndon-2gray`](targets/vajnovszki-dmtcs393-lyndon-2gray/PROOF.md) | [targets/vajnovszki-dmtcs393-lyndon-2gray] Loopless $O(1)$ Worst-Case Dual-Reflected Gray-Code Generator for Binary Pre-Necklaces, Necklaces, and Lyndon Words (Part 2) | **Proved** (`audited`) | — | — |
+| 1846 | [`biedl-dmtcs482-clawfree-b2epg`](targets/biedl-dmtcs482-clawfree-b2epg/PROOF.md) | [targets/biedl-dmtcs482-clawfree-b2epg] Claw-Free Graphs Do Not All Admit 2-Bend EPG Representations (Unbounded Bend-Number $\Omega(n/\log n)$) | **No (Negative)** (`audited`) | — | — |
+| 1847 | [`cygan-jair11253-mav-det-ptas`](targets/cygan-jair11253-mav-det-ptas/PROOF.md) | [targets/cygan-jair11253-mav-det-ptas] Deterministic PTAS for Minimax Approval Voting Matching the Randomized Scheme | **Proved** (`audited`) | — | — |
 
 Full statements, proof summaries, novelty receipts, and caveats are recorded in [`RESULTS.md`](RESULTS.md) and each target's `TARGET.md` and `AUDIT.md`.
 
@@ -1856,7 +1862,7 @@ Full statements, proof summaries, novelty receipts, and caveats are recorded in 
 
 ### 1. Exact-Arithmetic Python Verifiers
 
-Every target directory includes both the finder's `verify.py` and an independent checker script under `notes/check-check-*.py` (407 of 1848 independent checkers require Python 3.10+ standard library only; the remaining 118 use `sympy` and/or `mpmath`).
+Every target directory includes both the finder's `verify.py` and an independent checker script under `notes/check-check-*.py` (407 of 1854 independent checkers require Python 3.10+ standard library only; the remaining 118 use `sympy` and/or `mpmath`).
 
 To run any single independent verifier:
 
@@ -1864,7 +1870,7 @@ To run any single independent verifier:
 python3 targets/<target-id>/notes/check-check-*.py
 ```
 
-To run all 1848 independent verifiers:
+To run all 1854 independent verifiers:
 
 ```bash
 for s in targets/*/notes/check-check-*.py; do
@@ -1997,7 +2003,7 @@ All 100 formalizations imported in [`lean/OpenMath.lean`](lean/OpenMath.lean) co
 │   ├── lean-toolchain
 │   ├── OpenMath.lean
 │   └── OpenMath/        # 100 verified Lean 4 modules
-└── targets/             # 1848 verified target directories
+└── targets/             # 1854 verified target directories
 ```
 
 Each target directory contains `TARGET.md`, `COUNTEREXAMPLE.md` or `PROOF.md`, `AUDIT.md`, `verify.py`, and `notes/` (independent checker script and report, audit helper/ruling notes where applicable, and Gate 2/3 novelty receipts).
