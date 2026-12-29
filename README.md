@@ -1,10 +1,10 @@
 # Open Math — Verified Results
 
-This repository contains **1609 verified mathematical results** and their verification artifacts (exact-arithmetic Python verifiers, independent adversarial audit and novelty reports, and **100 Lean 4 formalizations**).
+This repository contains **1624 verified mathematical results** and their verification artifacts (exact-arithmetic Python verifiers, independent adversarial audit and novelty reports, and **100 Lean 4 formalizations**).
 
 > **Note:** Internal auditing, exact computation, and formalization of primary-source definitions do not constitute external peer review. See [`RESULTS.md`](RESULTS.md) and each target's `AUDIT.md` for full statements, scope, novelty receipts, and caveats.
 
-## Summary of Results (1609 Verified)
+## Summary of Results (1624 Verified)
 
 | # | Target | Conjecture / Problem | Verdict | Independent Python Verifier | Lean 4 Formalization |
 |---|---|---|---|---|---|
@@ -1610,6 +1610,21 @@ This repository contains **1609 verified mathematical results** and their verifi
 | 1600 | [`kolarz-moczurad-dmtcs455-directed-figure-codicity`](targets/kolarz-moczurad-dmtcs455-directed-figure-codicity/PROOF.md) | [targets/kolarz-moczurad-dmtcs455-directed-figure-codicity/] | **Proved** (`audited`) | — | — |
 | 1601 | [`ben-amram-lee-lmcs2009-sct-ranking-multiset`](targets/ben-amram-lee-lmcs2009-sct-ranking-multiset/PROOF.md) | [targets/ben-amram-lee-lmcs2009-sct-ranking-multiset/] | **Proved** (`audited`) | — | — |
 | 1602 | [`staworko-0908.0464-completion-optimal-repair-checking`](targets/staworko-0908.0464-completion-optimal-repair-checking/PROOF.md) | [targets/staworko-0908.0464-completion-optimal-repair-checking/] | **Proved** (`audited`) | — | — |
+| 1603 | [`atkey-lmcs2011-sep-logic-linear-resource`](targets/atkey-lmcs2011-sep-logic-linear-resource/PROOF.md) | [targets/atkey-lmcs2011-sep-logic-linear-resource/] | **False** (`audited`) | — | — |
+| 1604 | [`day-cjtcs2010.004-process-strict-gap`](targets/day-cjtcs2010.004-process-strict-gap/PROOF.md) | [targets/day-cjtcs2010.004-process-strict-gap/] | **Proved** (`audited`) | — | — |
+| 1605 | [`mathissen-lmcs2010-rmso-membership`](targets/mathissen-lmcs2010-rmso-membership/PROOF.md) | [targets/mathissen-lmcs2010-rmso-membership/] | **Proved** (`audited`) | — | — |
+| 1606 | [`zhang-zhang-jair2656-ordinal-bargaining-dp2`](targets/zhang-zhang-jair2656-ordinal-bargaining-dp2/PROOF.md) | [targets/zhang-zhang-jair2656-ordinal-bargaining-dp2/] | **Proved** (`audited`) | — | — |
+| 1607 | [`hirschkoff-lozes-sangiorgi-lmcs2006-al-persistence`](targets/hirschkoff-lozes-sangiorgi-lmcs2006-al-persistence/PROOF.md) | [targets/hirschkoff-lozes-sangiorgi-lmcs2006-al-persistence/] | **Proved** (`audited`) | — | — |
+| 1608 | [`mezzini-jgaa2007-algebraic-subset-superset`](targets/mezzini-jgaa2007-algebraic-subset-superset/PROOF.md) | [targets/mezzini-jgaa2007-algebraic-subset-superset/] | **Proved** (`audited`) | — | — |
+| 1609 | [`comon-jacquemard-perrin-lmcs2008-bu-vpta`](targets/comon-jacquemard-perrin-lmcs2008-bu-vpta/PROOF.md) | [targets/comon-jacquemard-perrin-lmcs2008-bu-vpta/] | **Proved** (`audited`) | — | — |
+| 1610 | [`duntsch-pratt-hartmann-0911.5246-cmnplus-axioms`](targets/duntsch-pratt-hartmann-0911.5246-cmnplus-axioms/PROOF.md) | [targets/duntsch-pratt-hartmann-0911.5246-cmnplus-axioms/] | **No (Negative)** (`audited`) | — | — |
+| 1611 | [`gravier-dmtcs1303-dr-q4-eq-2`](targets/gravier-dmtcs1303-dr-q4-eq-2/PROOF.md) | [targets/gravier-dmtcs1303-dr-q4-eq-2/] | **Proved** (`audited`) | — | — |
+| 1612 | [`paulden-smith-ejc-v14i1r55-prufer-conj1`](targets/paulden-smith-ejc-v14i1r55-prufer-conj1/PROOF.md) | [targets/paulden-smith-ejc-v14i1r55-prufer-conj1/] | **Proved** (`audited`) | — | — |
+| 1613 | [`angrand-sakarovitch-1108.5711-monotone-nrat`](targets/angrand-sakarovitch-1108.5711-monotone-nrat/PROOF.md) | [targets/angrand-sakarovitch-1108.5711-monotone-nrat/] | **Proved** (`audited`) | — | — |
+| 1614 | [`finkel-lmcs2009-borel-class-sigma13`](targets/finkel-lmcs2009-borel-class-sigma13/PROOF.md) | [targets/finkel-lmcs2009-borel-class-sigma13/] | **Proved** (`audited`) | — | — |
+| 1615 | [`atserias-balcazar-piceno-1501.04826-high-threshold-entailment`](targets/atserias-balcazar-piceno-1501.04826-high-threshold-entailment/PROOF.md) | [targets/atserias-balcazar-piceno-1501.04826-high-threshold-entailment/] | **Proved** (`audited`) | — | — |
+| 1616 | [`scheder-1005.4874-schoning-graph`](targets/scheder-1005.4874-schoning-graph/PROOF.md) | [targets/scheder-1005.4874-schoning-graph/] | **Proved** (`audited`) | — | — |
+| 1617 | [`goldreich-gur-cjtcs2018.003-pairwise-far-gap`](targets/goldreich-gur-cjtcs2018.003-pairwise-far-gap/PROOF.md) | [targets/goldreich-gur-cjtcs2018.003-pairwise-far-gap/] | **Proved** (`audited`) | — | — |
 
 Full statements, proof summaries, novelty receipts, and caveats are recorded in [`RESULTS.md`](RESULTS.md) and each target's `TARGET.md` and `AUDIT.md`.
 
@@ -1617,7 +1632,7 @@ Full statements, proof summaries, novelty receipts, and caveats are recorded in 
 
 ### 1. Exact-Arithmetic Python Verifiers
 
-Every target directory includes both the finder's `verify.py` and an independent checker script under `notes/check-check-*.py` (407 of 1609 independent checkers require Python 3.10+ standard library only; the remaining 118 use `sympy` and/or `mpmath`).
+Every target directory includes both the finder's `verify.py` and an independent checker script under `notes/check-check-*.py` (407 of 1624 independent checkers require Python 3.10+ standard library only; the remaining 118 use `sympy` and/or `mpmath`).
 
 To run any single independent verifier:
 
@@ -1625,7 +1640,7 @@ To run any single independent verifier:
 python3 targets/<target-id>/notes/check-check-*.py
 ```
 
-To run all 1609 independent verifiers:
+To run all 1624 independent verifiers:
 
 ```bash
 for s in targets/*/notes/check-check-*.py; do
@@ -1758,7 +1773,7 @@ All 100 formalizations imported in [`lean/OpenMath.lean`](lean/OpenMath.lean) co
 │   ├── lean-toolchain
 │   ├── OpenMath.lean
 │   └── OpenMath/        # 100 verified Lean 4 modules
-└── targets/             # 1609 verified target directories
+└── targets/             # 1624 verified target directories
 ```
 
 Each target directory contains `TARGET.md`, `COUNTEREXAMPLE.md` or `PROOF.md`, `AUDIT.md`, `verify.py`, and `notes/` (independent checker script and report, audit helper/ruling notes where applicable, and Gate 2/3 novelty receipts).
