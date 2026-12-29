@@ -1,10 +1,10 @@
 # Open Math — Verified Results
 
-This repository contains **1561 verified mathematical results** and their verification artifacts (exact-arithmetic Python verifiers, independent adversarial audit and novelty reports, and **100 Lean 4 formalizations**).
+This repository contains **1572 verified mathematical results** and their verification artifacts (exact-arithmetic Python verifiers, independent adversarial audit and novelty reports, and **100 Lean 4 formalizations**).
 
 > **Note:** Internal auditing, exact computation, and formalization of primary-source definitions do not constitute external peer review. See [`RESULTS.md`](RESULTS.md) and each target's `AUDIT.md` for full statements, scope, novelty receipts, and caveats.
 
-## Summary of Results (1561 Verified)
+## Summary of Results (1572 Verified)
 
 | # | Target | Conjecture / Problem | Verdict | Independent Python Verifier | Lean 4 Formalization |
 |---|---|---|---|---|---|
@@ -1562,6 +1562,17 @@ This repository contains **1561 verified mathematical results** and their verifi
 | 1552 | [`axelsson-0704.3931-hfl1-pspace`](targets/axelsson-0704.3931-hfl1-pspace/PROOF.md) | [targets/axelsson-0704.3931-hfl1-pspace/] | **Proved** (`audited`) | — | — |
 | 1553 | [`nakanishi-1402.3449-qpag-vs-golovkins`](targets/nakanishi-1402.3449-qpag-vs-golovkins/PROOF.md) | [targets/nakanishi-1402.3449-qpag-vs-golovkins/] | **Proved** (`audited`) | — | — |
 | 1554 | [`cayrol-jair2965-decisive-change`](targets/cayrol-jair2965-decisive-change/PROOF.md) | [targets/cayrol-jair2965-decisive-change/] | **Proved** (`audited`) | — | — |
+| 1555 | [`buhrman-cs9902005-mutual-search-row-conj`](targets/buhrman-cs9902005-mutual-search-row-conj/PROOF.md) | [targets/buhrman-cs9902005-mutual-search-row-conj/] | **Proved** (`audited`) | — | — |
+| 1556 | [`hangos-tuza-yeo-brics0118-prop2i-conpc`](targets/hangos-tuza-yeo-brics0118-prop2i-conpc/PROOF.md) | [targets/hangos-tuza-yeo-brics0118-prop2i-conpc/] | **Proved** (`audited`) | — | — |
+| 1557 | [`esik-kuich-brics0027-free-inductive-star-semiring`](targets/esik-kuich-brics0027-free-inductive-star-semiring/PROOF.md) | [targets/esik-kuich-brics0027-free-inductive-star-semiring/] | **Proved** (`audited`) | — | — |
+| 1558 | [`lonc-truszczynski-cs0107027-spm-horn-w1`](targets/lonc-truszczynski-cs0107027-spm-horn-w1/PROOF.md) | [targets/lonc-truszczynski-cs0107027-spm-horn-w1/] | **Proved** (`audited`) | — | — |
+| 1559 | [`kao-tate-cs0011016-price-rel-prob3`](targets/kao-tate-cs0011016-price-rel-prob3/PROOF.md) | [targets/kao-tate-cs0011016-price-rel-prob3/] | **Proved** (`audited`) | — | — |
+| 1560 | [`eisner-cs0102019-ot-rankable-conp`](targets/eisner-cs0102019-ot-rankable-conp/PROOF.md) | [targets/eisner-cs0102019-ot-rankable-conp/] | **Proved** (`audited`) | — | — |
+| 1561 | [`bodlaender-dmtcs256-domino-tw-linear`](targets/bodlaender-dmtcs256-domino-tw-linear/PROOF.md) | [targets/bodlaender-dmtcs256-domino-tw-linear/] | **Proved** (`audited`) | — | — |
+| 1562 | [`afi-brics9849-bccspstar-failure-preorder`](targets/afi-brics9849-bccspstar-failure-preorder/PROOF.md) | [targets/afi-brics9849-bccspstar-failure-preorder/] | **Proved** (`audited`) | — | — |
+| 1563 | [`groote-brics0519-bccsp-free-comm-sg-omega`](targets/groote-brics0519-bccsp-free-comm-sg-omega/PROOF.md) | [targets/groote-brics0519-bccsp-free-comm-sg-omega/] | **Proved** (`audited`) | — | — |
+| 1564 | [`conitzer-cs0307003-randcup-destructive`](targets/conitzer-cs0307003-randcup-destructive/PROOF.md) | [targets/conitzer-cs0307003-randcup-destructive/] | **Proved** (`audited`) | — | — |
+| 1565 | [`adler-gottlob-grohe-dmtcs3424-hbramble-mw`](targets/adler-gottlob-grohe-dmtcs3424-hbramble-mw/PROOF.md) | [targets/adler-gottlob-grohe-dmtcs3424-hbramble-mw/] | **Proved** (`audited`) | — | — |
 
 Full statements, proof summaries, novelty receipts, and caveats are recorded in [`RESULTS.md`](RESULTS.md) and each target's `TARGET.md` and `AUDIT.md`.
 
@@ -1569,7 +1580,7 @@ Full statements, proof summaries, novelty receipts, and caveats are recorded in 
 
 ### 1. Exact-Arithmetic Python Verifiers
 
-Every target directory includes both the finder's `verify.py` and an independent checker script under `notes/check-check-*.py` (407 of 1561 independent checkers require Python 3.10+ standard library only; the remaining 118 use `sympy` and/or `mpmath`).
+Every target directory includes both the finder's `verify.py` and an independent checker script under `notes/check-check-*.py` (407 of 1572 independent checkers require Python 3.10+ standard library only; the remaining 118 use `sympy` and/or `mpmath`).
 
 To run any single independent verifier:
 
@@ -1577,7 +1588,7 @@ To run any single independent verifier:
 python3 targets/<target-id>/notes/check-check-*.py
 ```
 
-To run all 1561 independent verifiers:
+To run all 1572 independent verifiers:
 
 ```bash
 for s in targets/*/notes/check-check-*.py; do
@@ -1710,7 +1721,7 @@ All 100 formalizations imported in [`lean/OpenMath.lean`](lean/OpenMath.lean) co
 │   ├── lean-toolchain
 │   ├── OpenMath.lean
 │   └── OpenMath/        # 100 verified Lean 4 modules
-└── targets/             # 1561 verified target directories
+└── targets/             # 1572 verified target directories
 ```
 
 Each target directory contains `TARGET.md`, `COUNTEREXAMPLE.md` or `PROOF.md`, `AUDIT.md`, `verify.py`, and `notes/` (independent checker script and report, audit helper/ruling notes where applicable, and Gate 2/3 novelty receipts).
