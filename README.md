@@ -1,10 +1,10 @@
 # Open Math — Verified Results
 
-This repository contains **1624 verified mathematical results** and their verification artifacts (exact-arithmetic Python verifiers, independent adversarial audit and novelty reports, and **100 Lean 4 formalizations**).
+This repository contains **1643 verified mathematical results** and their verification artifacts (exact-arithmetic Python verifiers, independent adversarial audit and novelty reports, and **100 Lean 4 formalizations**).
 
 > **Note:** Internal auditing, exact computation, and formalization of primary-source definitions do not constitute external peer review. See [`RESULTS.md`](RESULTS.md) and each target's `AUDIT.md` for full statements, scope, novelty receipts, and caveats.
 
-## Summary of Results (1624 Verified)
+## Summary of Results (1643 Verified)
 
 | # | Target | Conjecture / Problem | Verdict | Independent Python Verifier | Lean 4 Formalization |
 |---|---|---|---|---|---|
@@ -1625,6 +1625,25 @@ This repository contains **1624 verified mathematical results** and their verifi
 | 1615 | [`atserias-balcazar-piceno-1501.04826-high-threshold-entailment`](targets/atserias-balcazar-piceno-1501.04826-high-threshold-entailment/PROOF.md) | [targets/atserias-balcazar-piceno-1501.04826-high-threshold-entailment/] | **Proved** (`audited`) | — | — |
 | 1616 | [`scheder-1005.4874-schoning-graph`](targets/scheder-1005.4874-schoning-graph/PROOF.md) | [targets/scheder-1005.4874-schoning-graph/] | **Proved** (`audited`) | — | — |
 | 1617 | [`goldreich-gur-cjtcs2018.003-pairwise-far-gap`](targets/goldreich-gur-cjtcs2018.003-pairwise-far-gap/PROOF.md) | [targets/goldreich-gur-cjtcs2018.003-pairwise-far-gap/] | **Proved** (`audited`) | — | — |
+| 1618 | [`endrullis-hendriks-lmcs2010-outermost-csr-labelings`](targets/endrullis-hendriks-lmcs2010-outermost-csr-labelings/PROOF.md) | [targets/endrullis-hendriks-lmcs2010-outermost-csr-labelings/] | **Proved** (`audited`) | — | — |
+| 1619 | [`bhattacharyya-1008.4401-labeled-hom-containment`](targets/bhattacharyya-1008.4401-labeled-hom-containment/PROOF.md) | [targets/bhattacharyya-1008.4401-labeled-hom-containment/] | **Proved** (`audited`) | — | — |
+| 1620 | [`fijalkow-1104.3055-leaktight-prob-invar`](targets/fijalkow-1104.3055-leaktight-prob-invar/PROOF.md) | [targets/fijalkow-1104.3055-leaktight-prob-invar/] | **Proved** (`audited`) | — | — |
+| 1621 | [`grenet-koiran-portier-0912.2607-deg2-resultant-fp`](targets/grenet-koiran-portier-0912.2607-deg2-resultant-fp/PROOF.md) | [targets/grenet-koiran-portier-0912.2607-deg2-resultant-fp/] | **Proved** (`audited`) | — | — |
+| 1622 | [`jukna-2013-prob7.3-disjointness-or2`](targets/jukna-2013-prob7.3-disjointness-or2/PROOF.md) | [targets/jukna-2013-prob7.3-disjointness-or2/] | **Proved** (`audited`) | — | — |
+| 1623 | [`fijalkow-1104.3055-q2-markov-witness`](targets/fijalkow-1104.3055-q2-markov-witness/PROOF.md) | [targets/fijalkow-1104.3055-q2-markov-witness/] | **Proved** (`audited`) | — | — |
+| 1624 | [`krysta-telelis-ventre-jair4587-multiunit-ca-gap`](targets/krysta-telelis-ventre-jair4587-multiunit-ca-gap/PROOF.md) | [targets/krysta-telelis-ventre-jair4587-multiunit-ca-gap/] | **Proved** (`audited`) | — | — |
+| 1625 | [`czerwinski-1308.3996-strnormed-prestar`](targets/czerwinski-1308.3996-strnormed-prestar/PROOF.md) | [targets/czerwinski-1308.3996-strnormed-prestar/] | **Proved** (`audited`) | — | — |
+| 1626 | [`galeana-1201.2712-kcol-kernel-cycle`](targets/galeana-1201.2712-kcol-kernel-cycle/COUNTEREXAMPLE.md) | [targets/galeana-1201.2712-kcol-kernel-cycle/] | **False** (`audited`) | — | — |
+| 1627 | [`cirstea-lmcs2011-coalgebraic-mu-unguarded-tableaux`](targets/cirstea-lmcs2011-coalgebraic-mu-unguarded-tableaux/PROOF.md) | [targets/cirstea-lmcs2011-coalgebraic-mu-unguarded-tableaux/] | **Proved** (`audited`) | — | — |
+| 1628 | [`chen-0909.3696-ecds-rank-pred`](targets/chen-0909.3696-ecds-rank-pred/PROOF.md) | [targets/chen-0909.3696-ecds-rank-pred/] | **Proved** (`audited`) | — | — |
+| 1629 | [`brandt-brill-hemaspaandra-jair4647-sp-partition-ctrl`](targets/brandt-brill-hemaspaandra-jair4647-sp-partition-ctrl/PROOF.md) | [targets/brandt-brill-hemaspaandra-jair4647-sp-partition-ctrl/] | **Proved** (`audited`) | — | — |
+| 1630 | [`finkel-lmcs2014-pi02-max-amb-zfc`](targets/finkel-lmcs2014-pi02-max-amb-zfc/PROOF.md) | [targets/finkel-lmcs2014-pi02-max-amb-zfc/] | **Proved** (`audited`) | — | — |
+| 1631 | [`baeten-1011.6429-encap-omission`](targets/baeten-1011.6429-encap-omission/PROOF.md) | [targets/baeten-1011.6429-encap-omission/] | **Proved** (`audited`) | — | — |
+| 1632 | [`erdelyi-1004.3659-fallback-control-params`](targets/erdelyi-1004.3659-fallback-control-params/PROOF.md) | [targets/erdelyi-1004.3659-fallback-control-params/] | **Proved** (`audited`) | — | — |
+| 1633 | [`etessami-yannakakis-lmcs2008-1rmdp-val1-reach`](targets/etessami-yannakakis-lmcs2008-1rmdp-val1-reach/PROOF.md) | [targets/etessami-yannakakis-lmcs2008-1rmdp-val1-reach/] | **Proved** (`audited`) | — | — |
+| 1634 | [`conitzer-walsh-xia-1106.5448-pw2-maximin`](targets/conitzer-walsh-xia-1106.5448-pw2-maximin/PROOF.md) | [targets/conitzer-walsh-xia-1106.5448-pw2-maximin/] | **Proved** (`audited`) | — | — |
+| 1635 | [`bergstra-ponse-staudt-1010.3674-cscl-rpscl-incomplete`](targets/bergstra-ponse-staudt-1010.3674-cscl-rpscl-incomplete/PROOF.md) | [targets/bergstra-ponse-staudt-1010.3674-cscl-rpscl-incomplete/] | **Proved** (`audited`) | — | — |
+| 1636 | [`goles-noual-dmtcs2762-circuit-schedule-classes`](targets/goles-noual-dmtcs2762-circuit-schedule-classes/PROOF.md) | [targets/goles-noual-dmtcs2762-circuit-schedule-classes/] | **Proved** (`audited`) | — | — |
 
 Full statements, proof summaries, novelty receipts, and caveats are recorded in [`RESULTS.md`](RESULTS.md) and each target's `TARGET.md` and `AUDIT.md`.
 
@@ -1632,7 +1651,7 @@ Full statements, proof summaries, novelty receipts, and caveats are recorded in 
 
 ### 1. Exact-Arithmetic Python Verifiers
 
-Every target directory includes both the finder's `verify.py` and an independent checker script under `notes/check-check-*.py` (407 of 1624 independent checkers require Python 3.10+ standard library only; the remaining 118 use `sympy` and/or `mpmath`).
+Every target directory includes both the finder's `verify.py` and an independent checker script under `notes/check-check-*.py` (407 of 1643 independent checkers require Python 3.10+ standard library only; the remaining 118 use `sympy` and/or `mpmath`).
 
 To run any single independent verifier:
 
@@ -1640,7 +1659,7 @@ To run any single independent verifier:
 python3 targets/<target-id>/notes/check-check-*.py
 ```
 
-To run all 1624 independent verifiers:
+To run all 1643 independent verifiers:
 
 ```bash
 for s in targets/*/notes/check-check-*.py; do
@@ -1773,7 +1792,7 @@ All 100 formalizations imported in [`lean/OpenMath.lean`](lean/OpenMath.lean) co
 │   ├── lean-toolchain
 │   ├── OpenMath.lean
 │   └── OpenMath/        # 100 verified Lean 4 modules
-└── targets/             # 1624 verified target directories
+└── targets/             # 1643 verified target directories
 ```
 
 Each target directory contains `TARGET.md`, `COUNTEREXAMPLE.md` or `PROOF.md`, `AUDIT.md`, `verify.py`, and `notes/` (independent checker script and report, audit helper/ruling notes where applicable, and Gate 2/3 novelty receipts).
