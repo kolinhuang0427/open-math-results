@@ -1,10 +1,10 @@
 # Open Math — Verified Results
 
-This repository contains **1865 verified mathematical results** and their verification artifacts (exact-arithmetic Python verifiers, independent adversarial audit and novelty reports, and **100 Lean 4 formalizations**).
+This repository contains **1873 verified mathematical results** and their verification artifacts (exact-arithmetic Python verifiers, independent adversarial audit and novelty reports, and **100 Lean 4 formalizations**).
 
 > **Note:** Internal auditing, exact computation, and formalization of primary-source definitions do not constitute external peer review. See [`RESULTS.md`](RESULTS.md) and each target's `AUDIT.md` for full statements, scope, novelty receipts, and caveats.
 
-## Summary of Results (1865 Verified)
+## Summary of Results (1873 Verified)
 
 | # | Target | Conjecture / Problem | Verdict | Independent Python Verifier | Lean 4 Formalization |
 |---|---|---|---|---|---|
@@ -1866,6 +1866,14 @@ This repository contains **1865 verified mathematical results** and their verifi
 | 1856 | [`mendel-schwob-cjtcs2009.002-fast-abn-partition`](targets/mendel-schwob-cjtcs2009.002-fast-abn-partition/PROOF.md) | [targets/mendel-schwob-cjtcs2009.002-fast-abn-partition] Conditional $\Omega(m^{2-o(1)})$ Lower Bounds for Bartal/ABN Probabilistic Partitions and Unconditional $\Omega(n^2)$ Metric-Query Bound for CKR | **Proved** (`audited`) | — | — |
 | 1857 | [`bougeret-1510.00598-b1epg-mis-fpt`](targets/bougeret-1510.00598-b1epg-mis-fpt/PROOF.md) | [targets/bougeret-1510.00598-b1epg-mis-fpt] Fixed-Parameter Tractability ($2^{O(k^3)} \cdot n^2$) of Maximum Independent Set on General 4-Shape $B_1$-EPG Graphs | **Proved** (`audited`) | — | — |
 | 1858 | [`balaguer-chatain-lmcs2013-shared-clocks-ctx`](targets/balaguer-chatain-lmcs2013-shared-clocks-ctx/PROOF.md) | [targets/balaguer-chatain-lmcs2013-shared-clocks-ctx] Disproof of the Symmetric $\mathrm{UR}_{s_2}(s_1)$ Contextual-TTS Extension of Theorem 3.10 | **Proved** (`audited`) | — | — |
+| 1859 | [`neininger-ruschendorf-dmtcs369-branching-lyapunov`](targets/neininger-ruschendorf-dmtcs369-branching-lyapunov/PROOF.md) | [targets/neininger-ruschendorf-dmtcs369-branching-lyapunov] Complete Resolution of Problem 4.8: Branching-Recursion Lyapunov Exponents for the Multivariate Contraction Method | **Proved** (`audited`) | — | — |
+| 1860 | [`harwath-schweikardt-lmcs2016-order-inv-fo-mod2-strings`](targets/harwath-schweikardt-lmcs2016-order-inv-fo-mod2-strings/PROOF.md) | [targets/harwath-schweikardt-lmcs2016-order-inv-fo-mod2-strings] Affirmative Resolution: Decidable Algebraic Characterization and Effective Syntax for $\mathord{<}\text{-inv-FO+MOD}_2$ on Strings | **Proved** (`audited`) | — | — |
+| 1861 | [`du-alechina-jair5140-lnfs-lbpt-r2-decid`](targets/du-alechina-jair5140-lnfs-lbpt-r2-decid/PROOF.md) | [targets/du-alechina-jair5140-lnfs-lbpt-r2-decid] Undecidability ($\Pi^0_1$-Hardness) of Finite Satisfiability for `LNFS` and `LBPT` in 2D Euclidean Space | **Proved** (`audited`) | — | — |
+| 1862 | [`fotakis-krysta-ventre-jair11215-submod-payments`](targets/fotakis-krysta-ventre-jair11215-submod-payments/PROOF.md) | [targets/fotakis-krysta-ventre-jair11215-submod-payments] Polynomial-Time (`FP`) Truthful Payments for Greedy Submodular Combinatorial Auctions under Strong Verification (Discrete `L`-Bit Domains) | **Proved** (`audited`) | — | — |
+| 1863 | [`schachinger-dmtcs281-trie-clt-irrational`](targets/schachinger-dmtcs281-trie-clt-irrational/PROOF.md) | [targets/schachinger-dmtcs281-trie-clt-irrational] Asymptotic Normality of Binary-Trie Additive Valuations with Irrational Log-Ratio and $o(\sqrt{N})$ Toll | **Proved** (`audited`) | — | — |
+| 1864 | [`petrosyan-1411.0290-cyclic-interval-deg`](targets/petrosyan-1411.0290-cyclic-interval-deg/PROOF.md) | [targets/petrosyan-1411.0290-cyclic-interval-deg] Existence of Non-Interval-Cyclically-Colorable Connected Graphs with $4 \le \Delta(G) \le 11$ (`K_5^{*7}`, $\Delta = 8$) | **Proved** (`audited`) | — | — |
+| 1865 | [`poon-cs0602080-pants-convexity`](targets/poon-cs0602080-pants-convexity/COUNTEREXAMPLE.md) | [targets/poon-cs0602080-pants-convexity] Counterexample to Convexity of Cycles in a Shortest Non-Crossing Pants Decomposition (`arXiv:cs/0602080`) | **False** (`audited`) | — | — |
+| 1866 | [`cao-1403.1515-interval-editing-fpt`](targets/cao-1403.1515-interval-editing-fpt/PROOF.md) | [targets/cao-1403.1515-interval-editing-fpt] `Interval Editing` Is Fixed-Parameter Tractable in $2^{O(k \log k)} n^{O(1)}$ Time (FLAGSHIP) | **Proved** (`audited`) | — | — |
 
 Full statements, proof summaries, novelty receipts, and caveats are recorded in [`RESULTS.md`](RESULTS.md) and each target's `TARGET.md` and `AUDIT.md`.
 
@@ -1873,7 +1881,7 @@ Full statements, proof summaries, novelty receipts, and caveats are recorded in 
 
 ### 1. Exact-Arithmetic Python Verifiers
 
-Every target directory includes both the finder's `verify.py` and an independent checker script under `notes/check-check-*.py` (407 of 1865 independent checkers require Python 3.10+ standard library only; the remaining 118 use `sympy` and/or `mpmath`).
+Every target directory includes both the finder's `verify.py` and an independent checker script under `notes/check-check-*.py` (407 of 1873 independent checkers require Python 3.10+ standard library only; the remaining 118 use `sympy` and/or `mpmath`).
 
 To run any single independent verifier:
 
@@ -1881,7 +1889,7 @@ To run any single independent verifier:
 python3 targets/<target-id>/notes/check-check-*.py
 ```
 
-To run all 1865 independent verifiers:
+To run all 1873 independent verifiers:
 
 ```bash
 for s in targets/*/notes/check-check-*.py; do
@@ -2014,7 +2022,7 @@ All 100 formalizations imported in [`lean/OpenMath.lean`](lean/OpenMath.lean) co
 │   ├── lean-toolchain
 │   ├── OpenMath.lean
 │   └── OpenMath/        # 100 verified Lean 4 modules
-└── targets/             # 1865 verified target directories
+└── targets/             # 1873 verified target directories
 ```
 
 Each target directory contains `TARGET.md`, `COUNTEREXAMPLE.md` or `PROOF.md`, `AUDIT.md`, `verify.py`, and `notes/` (independent checker script and report, audit helper/ruling notes where applicable, and Gate 2/3 novelty receipts).
