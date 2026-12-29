@@ -1,10 +1,10 @@
 # Open Math — Verified Results
 
-This repository contains **1662 verified mathematical results** and their verification artifacts (exact-arithmetic Python verifiers, independent adversarial audit and novelty reports, and **100 Lean 4 formalizations**).
+This repository contains **1690 verified mathematical results** and their verification artifacts (exact-arithmetic Python verifiers, independent adversarial audit and novelty reports, and **100 Lean 4 formalizations**).
 
 > **Note:** Internal auditing, exact computation, and formalization of primary-source definitions do not constitute external peer review. See [`RESULTS.md`](RESULTS.md) and each target's `AUDIT.md` for full statements, scope, novelty receipts, and caveats.
 
-## Summary of Results (1662 Verified)
+## Summary of Results (1690 Verified)
 
 | # | Target | Conjecture / Problem | Verdict | Independent Python Verifier | Lean 4 Formalization |
 |---|---|---|---|---|---|
@@ -1663,6 +1663,34 @@ This repository contains **1662 verified mathematical results** and their verifi
 | 1653 | [`brankovic-lopez-miller-sebe-amc220-triangle-rand`](targets/brankovic-lopez-miller-sebe-amc220-triangle-rand/PROOF.md) | [targets/brankovic-lopez-miller-sebe-amc220-triangle-rand/] | **Proved** (`audited`) | — | — |
 | 1654 | [`chatterjee-1502.00611-multi-quant-stoch-memory`](targets/chatterjee-1502.00611-multi-quant-stoch-memory/PROOF.md) | [targets/chatterjee-1502.00611-multi-quant-stoch-memory/] | **Proved** (`audited`) | — | — |
 | 1655 | [`dey-1404.2367-detection-open-cells`](targets/dey-1404.2367-detection-open-cells/PROOF.md) | [targets/dey-1404.2367-detection-open-cells/] | **Proved** (`audited`) | — | — |
+| 1656 | [`guo-shrestha-jgaa339-disjoint-threshold-vd`](targets/guo-shrestha-jgaa339-disjoint-threshold-vd/PROOF.md) | [targets/guo-shrestha-jgaa339-disjoint-threshold-vd/] | **Proved** (`audited`) | — | — |
+| 1657 | [`foucaud-klasing-jgaa449-detpair-single-exp`](targets/foucaud-klasing-jgaa449-detpair-single-exp/PROOF.md) | [targets/foucaud-klasing-jgaa449-detpair-single-exp/] | **Proved** (`audited`) | — | — |
+| 1658 | [`hirsch-mclean-lmcs3730-disjoint-union-fo-undec`](targets/hirsch-mclean-lmcs3730-disjoint-union-fo-undec/PROOF.md) | [targets/hirsch-mclean-lmcs3730-disjoint-union-fo-undec/] | **Proved** (`audited`) | — | — |
+| 1659 | [`mahmood-meier-1904.06107-msat-splits`](targets/mahmood-meier-1904.06107-msat-splits/PROOF.md) | [targets/mahmood-meier-1904.06107-msat-splits/] | **Proved** (`audited`) | — | — |
+| 1660 | [`dey-1504.08248-maximin-frugal-bribery`](targets/dey-1504.08248-maximin-frugal-bribery/PROOF.md) | [targets/dey-1504.08248-maximin-frugal-bribery/] | **Proved** (`audited`) | — | — |
+| 1661 | [`dey-1504.08248-copeland-frugal-bribery`](targets/dey-1504.08248-copeland-frugal-bribery/PROOF.md) | [targets/dey-1504.08248-copeland-frugal-bribery/] | **Proved** (`audited`) | — | — |
+| 1662 | [`milanic-amc282-f-minimal-idd-perfect`](targets/milanic-amc282-f-minimal-idd-perfect/PROOF.md) | [targets/milanic-amc282-f-minimal-idd-perfect/] | **Proved** (`audited`) | — | — |
+| 1663 | [`mishra-pal-jgaa311-ramsey-k11b`](targets/mishra-pal-jgaa311-ramsey-k11b/PROOF.md) | [targets/mishra-pal-jgaa311-ramsey-k11b/] | **Proved** (`audited`) | — | — |
+| 1664 | [`dey-1504.08248-stv-frugal-bribery`](targets/dey-1504.08248-stv-frugal-bribery/PROOF.md) | [targets/dey-1504.08248-stv-frugal-bribery/] | **Proved** (`audited`) | — | — |
+| 1665 | [`shuchat-shull-trenk-amc159-twd-dual-bfs`](targets/shuchat-shull-trenk-amc159-twd-dual-bfs/PROOF.md) | [targets/shuchat-shull-trenk-amc159-twd-dual-bfs/] | **Proved** (`audited`) | — | — |
+| 1666 | [`dey-1504.08248-runoff-frugal-priced-bribery`](targets/dey-1504.08248-runoff-frugal-priced-bribery/PROOF.md) | [targets/dey-1504.08248-runoff-frugal-priced-bribery/] | **Proved** (`audited`) | — | — |
+| 1667 | [`stevens-williams-jgaa278-recycle-rewind`](targets/stevens-williams-jgaa278-recycle-rewind/PROOF.md) | [targets/stevens-williams-jgaa278-recycle-rewind/] | **Proved** (`audited`) | — | — |
+| 1668 | [`gao-culberson-jair2155-tightness-conjecture`](targets/gao-culberson-jair2155-tightness-conjecture/COUNTEREXAMPLE.md) | [targets/gao-culberson-jair2155-tightness-conjecture/] | **False** (`audited`) | — | — |
+| 1669 | [`brandt-geist-jair4959-fishburn-min-voters`](targets/brandt-geist-jair4959-fishburn-min-voters/PROOF.md) | [targets/brandt-geist-jair4959-fishburn-min-voters/] | **Proved** (`audited`) | — | — |
+| 1670 | [`shulman-lmcs2016-idem-qidem-embed`](targets/shulman-lmcs2016-idem-qidem-embed/COUNTEREXAMPLE.md) | [targets/shulman-lmcs2016-idem-qidem-embed/] | **False** (`audited`) | — | — |
+| 1671 | [`aisbett-dmtcs2141-132avoid-lex-pop`](targets/aisbett-dmtcs2141-132avoid-lex-pop/COUNTEREXAMPLE.md) | [targets/aisbett-dmtcs2141-132avoid-lex-pop/] | **False** (`audited`) | — | — |
+| 1672 | [`caceres-dmtcs4054-kbroadcast-unique`](targets/caceres-dmtcs4054-kbroadcast-unique/COUNTEREXAMPLE.md) | [targets/caceres-dmtcs4054-kbroadcast-unique/] | **False** (`audited`) | — | — |
+| 1673 | [`salimov-dmtcs522-iet-strong-recurrence`](targets/salimov-dmtcs522-iet-strong-recurrence/COUNTEREXAMPLE.md) | [targets/salimov-dmtcs522-iet-strong-recurrence/] | **False** (`audited`) | — | — |
+| 1674 | [`rothe-cjtcs2000.001-dd-seq-exact-color`](targets/rothe-cjtcs2000.001-dd-seq-exact-color/PROOF.md) | [targets/rothe-cjtcs2000.001-dd-seq-exact-color/] | **Proved** (`audited`) | — | — |
+| 1675 | [`chandran-mathew-dmtcs609-bipartite-power-kchordal`](targets/chandran-mathew-dmtcs609-bipartite-power-kchordal/COUNTEREXAMPLE.md) | [targets/chandran-mathew-dmtcs609-bipartite-power-kchordal/] | **False** (`audited`) | — | — |
+| 1676 | [`rothe-cjtcs2000.001-wood-exact-color`](targets/rothe-cjtcs2000.001-wood-exact-color/PROOF.md) | [targets/rothe-cjtcs2000.001-wood-exact-color/] | **Proved** (`audited`) | — | — |
+| 1677 | [`stewart-cs0112002-npsa1-re`](targets/stewart-cs0112002-npsa1-re/PROOF.md) | [targets/stewart-cs0112002-npsa1-re/] | **Proved** (`audited`) | — | — |
+| 1678 | [`slany-cs9911004-avoid-ramsey-parity`](targets/slany-cs9911004-avoid-ramsey-parity/COUNTEREXAMPLE.md) | [targets/slany-cs9911004-avoid-ramsey-parity/] | **False** (`audited`) | — | — |
+| 1679 | [`berger-cs0202026-def-r3a`](targets/berger-cs0202026-def-r3a/COUNTEREXAMPLE.md) | [targets/berger-cs0202026-def-r3a/] | **False** (`audited`) | — | — |
+| 1680 | [`bailey-0803.2559-ucv-equality`](targets/bailey-0803.2559-ucv-equality/PROOF.md) | [targets/bailey-0803.2559-ucv-equality/] | **Proved** (`audited`) | — | — |
+| 1681 | [`beeson-cs0301026-stronger-dne`](targets/beeson-cs0301026-stronger-dne/PROOF.md) | [targets/beeson-cs0301026-stronger-dne/] | **Proved** (`audited`) | — | — |
+| 1682 | [`sgall-tr98-044-height2`](targets/sgall-tr98-044-height2/PROOF.md) | [targets/sgall-tr98-044-height2/] | **Proved** (`audited`) | — | — |
+| 1683 | [`bfg-cs0204039-lookahead-equiv-formats`](targets/bfg-cs0204039-lookahead-equiv-formats/COUNTEREXAMPLE.md) | [targets/bfg-cs0204039-lookahead-equiv-formats/] | **False** (`audited`) | — | — |
 
 Full statements, proof summaries, novelty receipts, and caveats are recorded in [`RESULTS.md`](RESULTS.md) and each target's `TARGET.md` and `AUDIT.md`.
 
@@ -1670,7 +1698,7 @@ Full statements, proof summaries, novelty receipts, and caveats are recorded in 
 
 ### 1. Exact-Arithmetic Python Verifiers
 
-Every target directory includes both the finder's `verify.py` and an independent checker script under `notes/check-check-*.py` (407 of 1662 independent checkers require Python 3.10+ standard library only; the remaining 118 use `sympy` and/or `mpmath`).
+Every target directory includes both the finder's `verify.py` and an independent checker script under `notes/check-check-*.py` (407 of 1690 independent checkers require Python 3.10+ standard library only; the remaining 118 use `sympy` and/or `mpmath`).
 
 To run any single independent verifier:
 
@@ -1678,7 +1706,7 @@ To run any single independent verifier:
 python3 targets/<target-id>/notes/check-check-*.py
 ```
 
-To run all 1662 independent verifiers:
+To run all 1690 independent verifiers:
 
 ```bash
 for s in targets/*/notes/check-check-*.py; do
@@ -1811,7 +1839,7 @@ All 100 formalizations imported in [`lean/OpenMath.lean`](lean/OpenMath.lean) co
 │   ├── lean-toolchain
 │   ├── OpenMath.lean
 │   └── OpenMath/        # 100 verified Lean 4 modules
-└── targets/             # 1662 verified target directories
+└── targets/             # 1690 verified target directories
 ```
 
 Each target directory contains `TARGET.md`, `COUNTEREXAMPLE.md` or `PROOF.md`, `AUDIT.md`, `verify.py`, and `notes/` (independent checker script and report, audit helper/ruling notes where applicable, and Gate 2/3 novelty receipts).
