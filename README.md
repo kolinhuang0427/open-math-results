@@ -1,10 +1,10 @@
 # Open Math — Verified Results
 
-This repository contains **1643 verified mathematical results** and their verification artifacts (exact-arithmetic Python verifiers, independent adversarial audit and novelty reports, and **100 Lean 4 formalizations**).
+This repository contains **1662 verified mathematical results** and their verification artifacts (exact-arithmetic Python verifiers, independent adversarial audit and novelty reports, and **100 Lean 4 formalizations**).
 
 > **Note:** Internal auditing, exact computation, and formalization of primary-source definitions do not constitute external peer review. See [`RESULTS.md`](RESULTS.md) and each target's `AUDIT.md` for full statements, scope, novelty receipts, and caveats.
 
-## Summary of Results (1643 Verified)
+## Summary of Results (1662 Verified)
 
 | # | Target | Conjecture / Problem | Verdict | Independent Python Verifier | Lean 4 Formalization |
 |---|---|---|---|---|---|
@@ -1644,6 +1644,25 @@ This repository contains **1643 verified mathematical results** and their verifi
 | 1634 | [`conitzer-walsh-xia-1106.5448-pw2-maximin`](targets/conitzer-walsh-xia-1106.5448-pw2-maximin/PROOF.md) | [targets/conitzer-walsh-xia-1106.5448-pw2-maximin/] | **Proved** (`audited`) | — | — |
 | 1635 | [`bergstra-ponse-staudt-1010.3674-cscl-rpscl-incomplete`](targets/bergstra-ponse-staudt-1010.3674-cscl-rpscl-incomplete/PROOF.md) | [targets/bergstra-ponse-staudt-1010.3674-cscl-rpscl-incomplete/] | **Proved** (`audited`) | — | — |
 | 1636 | [`goles-noual-dmtcs2762-circuit-schedule-classes`](targets/goles-noual-dmtcs2762-circuit-schedule-classes/PROOF.md) | [targets/goles-noual-dmtcs2762-circuit-schedule-classes/] | **Proved** (`audited`) | — | — |
+| 1637 | [`bes-rabinovich-lmcs2011-uniform-z-expansions`](targets/bes-rabinovich-lmcs2011-uniform-z-expansions/PROOF.md) | [targets/bes-rabinovich-lmcs2011-uniform-z-expansions/] | **Proved** (`audited`) | — | — |
+| 1638 | [`ferreira-oliva-lmcs2011-mod-real-depaiva`](targets/ferreira-oliva-lmcs2011-mod-real-depaiva/PROOF.md) | [targets/ferreira-oliva-lmcs2011-mod-real-depaiva/] | **No (Negative)** (`audited`) | — | — |
+| 1639 | [`gordeev-weiermann-dmtcs2771-sharp-swp`](targets/gordeev-weiermann-dmtcs2771-sharp-swp/PROOF.md) | [targets/gordeev-weiermann-dmtcs2771-sharp-swp/] | **Proved** (`audited`) | — | — |
+| 1640 | [`rosgen-0712.2595-const-depth-qcd`](targets/rosgen-0712.2595-const-depth-qcd/PROOF.md) | [targets/rosgen-0712.2595-const-depth-qcd/] | **Proved** (`audited`) | — | — |
+| 1641 | [`vanglabbeek-plotkin-0912.4023-trans-equiv`](targets/vanglabbeek-plotkin-0912.4023-trans-equiv/PROOF.md) | [targets/vanglabbeek-plotkin-0912.4023-trans-equiv/] | **Proved** (`audited`) | — | — |
+| 1642 | [`gutierrez-1011.1172-fc-hpb`](targets/gutierrez-1011.1172-fc-hpb/PROOF.md) | [targets/gutierrez-1011.1172-fc-hpb/] | **Proved** (`audited`) | — | — |
+| 1643 | [`cozman-maua-jair5482-unbounded-credal-plp`](targets/cozman-maua-jair5482-unbounded-credal-plp/PROOF.md) | [targets/cozman-maua-jair5482-unbounded-credal-plp/] | **Proved** (`audited`) | — | — |
+| 1644 | [`kontorovich-trachtenberg-1111.6431-bigram-dfa-lb`](targets/kontorovich-trachtenberg-1111.6431-bigram-dfa-lb/PROOF.md) | [targets/kontorovich-trachtenberg-1111.6431-bigram-dfa-lb/] | **Proved** (`audited`) | — | — |
+| 1645 | [`formenti-1109.0825-psspm-furthest`](targets/formenti-1109.0825-psspm-furthest/PROOF.md) | [targets/formenti-1109.0825-psspm-furthest/] | **Proved** (`audited`) | — | — |
+| 1646 | [`charlier-rampersad-shallit-1102.3698-transducer-code`](targets/charlier-rampersad-shallit-1102.3698-transducer-code/PROOF.md) | [targets/charlier-rampersad-shallit-1102.3698-transducer-code/] | **No (Negative)** (`audited`) | — | — |
+| 1647 | [`scheder-stacs2010.2490-flin3`](targets/scheder-stacs2010.2490-flin3/PROOF.md) | [targets/scheder-stacs2010.2490-flin3/] | **Proved** (`audited`) | — | — |
+| 1648 | [`vanglabbeek-1007.5491-liveness-conj`](targets/vanglabbeek-1007.5491-liveness-conj/PROOF.md) | [targets/vanglabbeek-1007.5491-liveness-conj/] | **Proved** (`audited`) | — | — |
+| 1649 | [`aichholzer-jgaa346-arc-quad-conj1`](targets/aichholzer-jgaa346-arc-quad-conj1/PROOF.md) | [targets/aichholzer-jgaa346-arc-quad-conj1/] | **Proved** (`audited`) | — | — |
+| 1650 | [`bannister-eppstein-simons-jgaa263-path-compaction`](targets/bannister-eppstein-simons-jgaa263-path-compaction/PROOF.md) | [targets/bannister-eppstein-simons-jgaa263-path-compaction/] | **Proved** (`audited`) | — | — |
+| 1651 | [`bonizzoni-1510.01574-complete-p2-p3`](targets/bonizzoni-1510.01574-complete-p2-p3/PROOF.md) | [targets/bonizzoni-1510.01574-complete-p2-p3/] | **Proved** (`audited`) | — | — |
+| 1652 | [`eppstein-jgaa395-d3red-rect-int`](targets/eppstein-jgaa395-d3red-rect-int/PROOF.md) | [targets/eppstein-jgaa395-d3red-rect-int/] | **Proved** (`audited`) | — | — |
+| 1653 | [`brankovic-lopez-miller-sebe-amc220-triangle-rand`](targets/brankovic-lopez-miller-sebe-amc220-triangle-rand/PROOF.md) | [targets/brankovic-lopez-miller-sebe-amc220-triangle-rand/] | **Proved** (`audited`) | — | — |
+| 1654 | [`chatterjee-1502.00611-multi-quant-stoch-memory`](targets/chatterjee-1502.00611-multi-quant-stoch-memory/PROOF.md) | [targets/chatterjee-1502.00611-multi-quant-stoch-memory/] | **Proved** (`audited`) | — | — |
+| 1655 | [`dey-1404.2367-detection-open-cells`](targets/dey-1404.2367-detection-open-cells/PROOF.md) | [targets/dey-1404.2367-detection-open-cells/] | **Proved** (`audited`) | — | — |
 
 Full statements, proof summaries, novelty receipts, and caveats are recorded in [`RESULTS.md`](RESULTS.md) and each target's `TARGET.md` and `AUDIT.md`.
 
@@ -1651,7 +1670,7 @@ Full statements, proof summaries, novelty receipts, and caveats are recorded in 
 
 ### 1. Exact-Arithmetic Python Verifiers
 
-Every target directory includes both the finder's `verify.py` and an independent checker script under `notes/check-check-*.py` (407 of 1643 independent checkers require Python 3.10+ standard library only; the remaining 118 use `sympy` and/or `mpmath`).
+Every target directory includes both the finder's `verify.py` and an independent checker script under `notes/check-check-*.py` (407 of 1662 independent checkers require Python 3.10+ standard library only; the remaining 118 use `sympy` and/or `mpmath`).
 
 To run any single independent verifier:
 
@@ -1659,7 +1678,7 @@ To run any single independent verifier:
 python3 targets/<target-id>/notes/check-check-*.py
 ```
 
-To run all 1643 independent verifiers:
+To run all 1662 independent verifiers:
 
 ```bash
 for s in targets/*/notes/check-check-*.py; do
@@ -1792,7 +1811,7 @@ All 100 formalizations imported in [`lean/OpenMath.lean`](lean/OpenMath.lean) co
 │   ├── lean-toolchain
 │   ├── OpenMath.lean
 │   └── OpenMath/        # 100 verified Lean 4 modules
-└── targets/             # 1643 verified target directories
+└── targets/             # 1662 verified target directories
 ```
 
 Each target directory contains `TARGET.md`, `COUNTEREXAMPLE.md` or `PROOF.md`, `AUDIT.md`, `verify.py`, and `notes/` (independent checker script and report, audit helper/ruling notes where applicable, and Gate 2/3 novelty receipts).
