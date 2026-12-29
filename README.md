@@ -1,10 +1,10 @@
 # Open Math — Verified Results
 
-This repository contains **1839 verified mathematical results** and their verification artifacts (exact-arithmetic Python verifiers, independent adversarial audit and novelty reports, and **100 Lean 4 formalizations**).
+This repository contains **1844 verified mathematical results** and their verification artifacts (exact-arithmetic Python verifiers, independent adversarial audit and novelty reports, and **100 Lean 4 formalizations**).
 
 > **Note:** Internal auditing, exact computation, and formalization of primary-source definitions do not constitute external peer review. See [`RESULTS.md`](RESULTS.md) and each target's `AUDIT.md` for full statements, scope, novelty receipts, and caveats.
 
-## Summary of Results (1839 Verified)
+## Summary of Results (1844 Verified)
 
 | # | Target | Conjecture / Problem | Verdict | Independent Python Verifier | Lean 4 Formalization |
 |---|---|---|---|---|---|
@@ -1840,6 +1840,11 @@ This repository contains **1839 verified mathematical results** and their verifi
 | 1830 | [`peters-elkind-1507.03474-wbpref-sns`](targets/peters-elkind-1507.03474-wbpref-sns/PROOF.md) | [targets/peters-elkind-1507.03474-wbpref-sns] `coNP`-Hardness of `SNS`-Existence for $\mathcal{WB}$-Preferences (No Ties) | **Proved** (`audited`) | — | — |
 | 1831 | [`peters-elkind-1507.03474-wpref-sns`](targets/peters-elkind-1507.03474-wpref-sns/PROOF.md) | [targets/peters-elkind-1507.03474-wpref-sns] `coNP`-Hardness of `SNS`-Existence for $\mathcal{W}$-Preferences (No Ties) | **False** (`audited`) | — | — |
 | 1832 | [`shpilka-tal-volk-1304.0371-spectral-norm-poly`](targets/shpilka-tal-volk-1304.0371-spectral-norm-poly/PROOF.md) | [targets/shpilka-tal-volk-1304.0371-spectral-norm-poly] Disproof of the `poly(n, A)` $\oplus_p$-Decision-Tree Size Conjecture for Small Spectral Norm | **Proved** (`audited`) | — | — |
+| 1833 | [`avanzini-eguchi-moser-rta2011.123-epo-star-superexp`](targets/avanzini-eguchi-moser-rta2011.123-epo-star-superexp/PROOF.md) | [targets/avanzini-eguchi-moser-rta2011.123-epo-star-superexp] Generalizing $\mathrm{EPO}^\star$ to $k$-Fold-Exponential Time Functions ($\mathrm{EPO}^\star_K$, All $K \ge 1$) | **Proved** (`audited`) | — | — |
+| 1834 | [`atig-lmcs2012-ompa-ctl-mc`](targets/atig-lmcs2012-ompa-ctl-mc/PROOF.md) | [targets/atig-lmcs2012-ompa-ctl-mc] Global `CTL` / `CTL*` Model Checking for Ordered Multi-Pushdown Automata (`Sat_M(φ)` Recognizability) | **Proved** (`audited`) | — | — |
+| 1835 | [`basile-degano-ferrari-lmcs2016-may-test-strong-agreement`](targets/basile-degano-ferrari-lmcs2016-may-test-strong-agreement/PROOF.md) | [targets/basile-degano-ferrari-lmcs2016-may-test-strong-agreement] May-/Must-Testing Compliance vs. Strong Agreement & Strong Safety in Contract Automata | **False** (`audited`) | — | — |
+| 1836 | [`armas-romero-jair4898-module-setting-blowup`](targets/armas-romero-jair4898-module-setting-blowup/PROOF.md) | [targets/armas-romero-jair4898-module-setting-blowup] Exponential Blowup of Optimal Module Setting Families for Fact and Query Inseparability | **Proved** (`audited`) | — | — |
+| 1837 | [`backstrom-jonsson-jair3968-nonsp-causal-border`](targets/backstrom-jonsson-jair3968-nonsp-causal-border/PROOF.md) | [targets/backstrom-jonsson-jair3968-nonsp-causal-border] Closing the Polylogarithmic-to-Sub-Root Causal-Graph Borderline Under ETH | **Proved** (`audited`) | — | — |
 
 Full statements, proof summaries, novelty receipts, and caveats are recorded in [`RESULTS.md`](RESULTS.md) and each target's `TARGET.md` and `AUDIT.md`.
 
@@ -1847,7 +1852,7 @@ Full statements, proof summaries, novelty receipts, and caveats are recorded in 
 
 ### 1. Exact-Arithmetic Python Verifiers
 
-Every target directory includes both the finder's `verify.py` and an independent checker script under `notes/check-check-*.py` (407 of 1839 independent checkers require Python 3.10+ standard library only; the remaining 118 use `sympy` and/or `mpmath`).
+Every target directory includes both the finder's `verify.py` and an independent checker script under `notes/check-check-*.py` (407 of 1844 independent checkers require Python 3.10+ standard library only; the remaining 118 use `sympy` and/or `mpmath`).
 
 To run any single independent verifier:
 
@@ -1855,7 +1860,7 @@ To run any single independent verifier:
 python3 targets/<target-id>/notes/check-check-*.py
 ```
 
-To run all 1839 independent verifiers:
+To run all 1844 independent verifiers:
 
 ```bash
 for s in targets/*/notes/check-check-*.py; do
@@ -1988,7 +1993,7 @@ All 100 formalizations imported in [`lean/OpenMath.lean`](lean/OpenMath.lean) co
 │   ├── lean-toolchain
 │   ├── OpenMath.lean
 │   └── OpenMath/        # 100 verified Lean 4 modules
-└── targets/             # 1839 verified target directories
+└── targets/             # 1844 verified target directories
 ```
 
 Each target directory contains `TARGET.md`, `COUNTEREXAMPLE.md` or `PROOF.md`, `AUDIT.md`, `verify.py`, and `notes/` (independent checker script and report, audit helper/ruling notes where applicable, and Gate 2/3 novelty receipts).
