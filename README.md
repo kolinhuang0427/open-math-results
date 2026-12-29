@@ -1,10 +1,10 @@
 # Open Math — Verified Results
 
-This repository contains **1854 verified mathematical results** and their verification artifacts (exact-arithmetic Python verifiers, independent adversarial audit and novelty reports, and **100 Lean 4 formalizations**).
+This repository contains **1855 verified mathematical results** and their verification artifacts (exact-arithmetic Python verifiers, independent adversarial audit and novelty reports, and **100 Lean 4 formalizations**).
 
 > **Note:** Internal auditing, exact computation, and formalization of primary-source definitions do not constitute external peer review. See [`RESULTS.md`](RESULTS.md) and each target's `AUDIT.md` for full statements, scope, novelty receipts, and caveats.
 
-## Summary of Results (1854 Verified)
+## Summary of Results (1855 Verified)
 
 | # | Target | Conjecture / Problem | Verdict | Independent Python Verifier | Lean 4 Formalization |
 |---|---|---|---|---|---|
@@ -1855,6 +1855,7 @@ This repository contains **1854 verified mathematical results** and their verifi
 | 1845 | [`vajnovszki-dmtcs393-lyndon-2gray`](targets/vajnovszki-dmtcs393-lyndon-2gray/PROOF.md) | [targets/vajnovszki-dmtcs393-lyndon-2gray] Loopless $O(1)$ Worst-Case Dual-Reflected Gray-Code Generator for Binary Pre-Necklaces, Necklaces, and Lyndon Words (Part 2) | **Proved** (`audited`) | — | — |
 | 1846 | [`biedl-dmtcs482-clawfree-b2epg`](targets/biedl-dmtcs482-clawfree-b2epg/PROOF.md) | [targets/biedl-dmtcs482-clawfree-b2epg] Claw-Free Graphs Do Not All Admit 2-Bend EPG Representations (Unbounded Bend-Number $\Omega(n/\log n)$) | **No (Negative)** (`audited`) | — | — |
 | 1847 | [`cygan-jair11253-mav-det-ptas`](targets/cygan-jair11253-mav-det-ptas/PROOF.md) | [targets/cygan-jair11253-mav-det-ptas] Deterministic PTAS for Minimax Approval Voting Matching the Randomized Scheme | **Proved** (`audited`) | — | — |
+| 1848 | [`teufl-dmtcs471-self-similar-enum`](targets/teufl-dmtcs471-self-similar-enum/COUNTEREXAMPLE.md) | [targets/teufl-dmtcs471-self-similar-enum] Disproof of Conjecture A (Non-Convexity of Spanning-Forest Recurrences on Self-Similar Graphs) | **False** (`audited`) | — | — |
 
 Full statements, proof summaries, novelty receipts, and caveats are recorded in [`RESULTS.md`](RESULTS.md) and each target's `TARGET.md` and `AUDIT.md`.
 
@@ -1862,7 +1863,7 @@ Full statements, proof summaries, novelty receipts, and caveats are recorded in 
 
 ### 1. Exact-Arithmetic Python Verifiers
 
-Every target directory includes both the finder's `verify.py` and an independent checker script under `notes/check-check-*.py` (407 of 1854 independent checkers require Python 3.10+ standard library only; the remaining 118 use `sympy` and/or `mpmath`).
+Every target directory includes both the finder's `verify.py` and an independent checker script under `notes/check-check-*.py` (407 of 1855 independent checkers require Python 3.10+ standard library only; the remaining 118 use `sympy` and/or `mpmath`).
 
 To run any single independent verifier:
 
@@ -1870,7 +1871,7 @@ To run any single independent verifier:
 python3 targets/<target-id>/notes/check-check-*.py
 ```
 
-To run all 1854 independent verifiers:
+To run all 1855 independent verifiers:
 
 ```bash
 for s in targets/*/notes/check-check-*.py; do
@@ -2003,7 +2004,7 @@ All 100 formalizations imported in [`lean/OpenMath.lean`](lean/OpenMath.lean) co
 │   ├── lean-toolchain
 │   ├── OpenMath.lean
 │   └── OpenMath/        # 100 verified Lean 4 modules
-└── targets/             # 1854 verified target directories
+└── targets/             # 1855 verified target directories
 ```
 
 Each target directory contains `TARGET.md`, `COUNTEREXAMPLE.md` or `PROOF.md`, `AUDIT.md`, `verify.py`, and `notes/` (independent checker script and report, audit helper/ruling notes where applicable, and Gate 2/3 novelty receipts).
