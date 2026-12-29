@@ -1,10 +1,10 @@
 # Open Math — Verified Results
 
-This repository contains **1690 verified mathematical results** and their verification artifacts (exact-arithmetic Python verifiers, independent adversarial audit and novelty reports, and **100 Lean 4 formalizations**).
+This repository contains **1834 verified mathematical results** and their verification artifacts (exact-arithmetic Python verifiers, independent adversarial audit and novelty reports, and **100 Lean 4 formalizations**).
 
 > **Note:** Internal auditing, exact computation, and formalization of primary-source definitions do not constitute external peer review. See [`RESULTS.md`](RESULTS.md) and each target's `AUDIT.md` for full statements, scope, novelty receipts, and caveats.
 
-## Summary of Results (1690 Verified)
+## Summary of Results (1834 Verified)
 
 | # | Target | Conjecture / Problem | Verdict | Independent Python Verifier | Lean 4 Formalization |
 |---|---|---|---|---|---|
@@ -1691,6 +1691,150 @@ This repository contains **1690 verified mathematical results** and their verifi
 | 1681 | [`beeson-cs0301026-stronger-dne`](targets/beeson-cs0301026-stronger-dne/PROOF.md) | [targets/beeson-cs0301026-stronger-dne/] | **Proved** (`audited`) | — | — |
 | 1682 | [`sgall-tr98-044-height2`](targets/sgall-tr98-044-height2/PROOF.md) | [targets/sgall-tr98-044-height2/] | **Proved** (`audited`) | — | — |
 | 1683 | [`bfg-cs0204039-lookahead-equiv-formats`](targets/bfg-cs0204039-lookahead-equiv-formats/COUNTEREXAMPLE.md) | [targets/bfg-cs0204039-lookahead-equiv-formats/] | **False** (`audited`) | — | — |
+| 1684 | [`bekker-0810.5516-counting-rkm`](targets/bekker-0810.5516-counting-rkm/PROOF.md) | [targets/bekker-0810.5516-counting-rkm/] | **Proved** (`audited`) | — | — |
+| 1685 | [`bekker-0810.5516-nonelem-conj`](targets/bekker-0810.5516-nonelem-conj/PROOF.md) | [targets/bekker-0810.5516-nonelem-conj/] | **Proved** (`audited`) | — | — |
+| 1686 | [`pritchard-0708.0580-symmetric-ndca`](targets/pritchard-0708.0580-symmetric-ndca/PROOF.md) | [targets/pritchard-0708.0580-symmetric-ndca/] | **Proved** (`audited`) | — | — |
+| 1687 | [`pipatsrisawat-darwiche-2008-sd-dnnf-negation`](targets/pipatsrisawat-darwiche-2008-sd-dnnf-negation/PROOF.md) | [targets/pipatsrisawat-darwiche-2008-sd-dnnf-negation/] | **Proved** (`audited`) | — | — |
+| 1688 | [`vardoulakis-shivers-lmcs2011-cfa2-exp-lower-bound`](targets/vardoulakis-shivers-lmcs2011-cfa2-exp-lower-bound/PROOF.md) | [targets/vardoulakis-shivers-lmcs2011-cfa2-exp-lower-bound/] | **Proved** (`audited`) | — | — |
+| 1689 | [`slany-cs9911004-gachieve-fixed-a`](targets/slany-cs9911004-gachieve-fixed-a/PROOF.md) | [targets/slany-cs9911004-gachieve-fixed-a/] | **Proved** (`audited`) | — | — |
+| 1690 | [`afil-brics0519-acp-handshaking-no-finite-base`](targets/afil-brics0519-acp-handshaking-no-finite-base/PROOF.md) | [targets/afil-brics0519-acp-handshaking-no-finite-base/] | **Proved** (`audited`) | — | — |
+| 1691 | [`bouchy-0911.3405-3-purely-dcm-undec`](targets/bouchy-0911.3405-3-purely-dcm-undec/PROOF.md) | [targets/bouchy-0911.3405-3-purely-dcm-undec/] | **Proved** (`audited`) | — | — |
+| 1692 | [`aziz-1103.3310-multi-owner-path-games`](targets/aziz-1103.3310-multi-owner-path-games/PROOF.md) | [targets/aziz-1103.3310-multi-owner-path-games/] | **No (Negative)** (`audited`) | — | — |
+| 1693 | [`brazdil-1205.1473-ocmdp-periodic`](targets/brazdil-1205.1473-ocmdp-periodic/COUNTEREXAMPLE.md) | [targets/brazdil-1205.1473-ocmdp-periodic/] | **False** (`audited`) | — | — |
+| 1694 | [`proof-complexity-lossy-sod-cheb-sos-r1`](targets/proof-complexity-lossy-sod-cheb-sos-r1/PROOF.md) | [targets/proof-complexity-lossy-sod-cheb-sos-r1/] | **Proved** (`audited`) | — | — |
+| 1695 | [`harary-cs0110049-symm-nphard`](targets/harary-cs0110049-symm-nphard/PROOF.md) | [targets/harary-cs0110049-symm-nphard/] | **Proved** (`audited`) | — | — |
+| 1696 | [`demaine-cs0204002-labeled-coins`](targets/demaine-cs0204002-labeled-coins/PROOF.md) | [targets/demaine-cs0204002-labeled-coins/] | **Proved** (`audited`) | — | — |
+| 1697 | [`schweikardt-cs0212049-monadic-arb`](targets/schweikardt-cs0212049-monadic-arb/PROOF.md) | [targets/schweikardt-cs0212049-monadic-arb/] | **No (Negative)** (`audited`) | — | — |
+| 1698 | [`riege-cs0212016-exact-def1-partition`](targets/riege-cs0212016-exact-def1-partition/PROOF.md) | [targets/riege-cs0212016-exact-def1-partition/] | **No (Negative)** (`audited`) | — | — |
+| 1699 | [`kaluzhny-cs0203003-circum-compact`](targets/kaluzhny-cs0203003-circum-compact/COUNTEREXAMPLE.md) | [targets/kaluzhny-cs0203003-circum-compact/] | **False** (`audited`) | — | — |
+| 1700 | [`lehmann-cs0202030-gqp-total-inter`](targets/lehmann-cs0202030-gqp-total-inter/COUNTEREXAMPLE.md) | [targets/lehmann-cs0202030-gqp-total-inter/] | **False** (`audited`) | — | — |
+| 1701 | [`lehmann-cs0202033-expansion-undef`](targets/lehmann-cs0202033-expansion-undef/PROOF.md) | [targets/lehmann-cs0202033-expansion-undef/] | **Proved** (`audited`) | — | — |
+| 1702 | [`lehmann-cs0202018-conser-ext`](targets/lehmann-cs0202018-conser-ext/COUNTEREXAMPLE.md) | [targets/lehmann-cs0202018-conser-ext/] | **False** (`audited`) | — | — |
+| 1703 | [`dunne-cs0207024-stab-ext-inf`](targets/dunne-cs0207024-stab-ext-inf/PROOF.md) | [targets/dunne-cs0207024-stab-ext-inf/] | **Proved** (`audited`) | — | — |
+| 1704 | [`freund-cs0202031-ded-ext-disj`](targets/freund-cs0202031-ded-ext-disj/COUNTEREXAMPLE.md) | [targets/freund-cs0202031-ded-ext-disj/] | **False** (`audited`) | — | — |
+| 1705 | [`lehmann-cs0202030-savage521`](targets/lehmann-cs0202030-savage521/COUNTEREXAMPLE.md) | [targets/lehmann-cs0202030-savage521/] | **False** (`audited`) | — | — |
+| 1706 | [`krob-cs0112012-gamma-monot`](targets/krob-cs0112012-gamma-monot/COUNTEREXAMPLE.md) | [targets/krob-cs0112012-gamma-monot/] | **False** (`audited`) | — | — |
+| 1707 | [`lehmann-cs0205079-hilbert-llogics`](targets/lehmann-cs0205079-hilbert-llogics/PROOF.md) | [targets/lehmann-cs0205079-hilbert-llogics/] | **No (Negative)** (`audited`) | — | — |
+| 1708 | [`leinders-cs0308014-sa-order`](targets/leinders-cs0308014-sa-order/PROOF.md) | [targets/leinders-cs0308014-sa-order/] | **No (Negative)** (`audited`) | — | — |
+| 1709 | [`tyszkiewicz-cs0110003-asymptotic-prob`](targets/tyszkiewicz-cs0110003-asymptotic-prob/PROOF.md) | [targets/tyszkiewicz-cs0110003-asymptotic-prob/] | **Proved** (`audited`) | — | — |
+| 1710 | [`mciver-cs0309024-fix-x`](targets/mciver-cs0309024-fix-x/COUNTEREXAMPLE.md) | [targets/mciver-cs0309024-fix-x/] | **False** (`audited`) | — | — |
+| 1711 | [`geerts-cs0503012-fstf-complete`](targets/geerts-cs0503012-fstf-complete/PROOF.md) | [targets/geerts-cs0503012-fstf-complete/] | **No (Negative)** (`audited`) | — | — |
+| 1712 | [`martens-cs0606094-tci-phard`](targets/martens-cs0606094-tci-phard/PROOF.md) | [targets/martens-cs0606094-tci-phard/] | **Proved** (`audited`) | — | — |
+| 1713 | [`cachat-cs0608120-ltl-omega-omega-kamp`](targets/cachat-cs0608120-ltl-omega-omega-kamp/PROOF.md) | [targets/cachat-cs0608120-ltl-omega-omega-kamp/] | **Proved** (`audited`) | — | — |
+| 1714 | [`gelade-0812.1915-dyck2-dynprop-succ`](targets/gelade-0812.1915-dyck2-dynprop-succ/PROOF.md) | [targets/gelade-0812.1915-dyck2-dynprop-succ/] | **No (Negative)** (`audited`) | — | — |
+| 1715 | [`hansen-0901.4430-modsat-hm`](targets/hansen-0901.4430-modsat-hm/COUNTEREXAMPLE.md) | [targets/hansen-0901.4430-modsat-hm/] | **False** (`audited`) | — | — |
+| 1716 | [`pal-0907.1369-concave-bs-nphard`](targets/pal-0907.1369-concave-bs-nphard/PROOF.md) | [targets/pal-0907.1369-concave-bs-nphard/] | **Proved** (`audited`) | — | — |
+| 1717 | [`olschewski-1004.3246-srw-fpnp`](targets/olschewski-1004.3246-srw-fpnp/PROOF.md) | [targets/olschewski-1004.3246-srw-fpnp/] | **No (Negative)** (`audited`) | — | — |
+| 1718 | [`shen-1006.0403-no-strongest-np-system`](targets/shen-1006.0403-no-strongest-np-system/PROOF.md) | [targets/shen-1006.0403-no-strongest-np-system/] | **Proved** (`audited`) | — | — |
+| 1719 | [`haesevoets-0810.5725-center-of-mass`](targets/haesevoets-0810.5725-center-of-mass/PROOF.md) | [targets/haesevoets-0810.5725-center-of-mass/] | **Proved** (`audited`) | — | — |
+| 1720 | [`herscovici-0905.3949-gnd-counterexample`](targets/herscovici-0905.3949-gnd-counterexample/COUNTEREXAMPLE.md) | [targets/herscovici-0905.3949-gnd-counterexample/] | **False** (`audited`) | — | — |
+| 1721 | [`esperet-1006.3692-sigma-npc`](targets/esperet-1006.3692-sigma-npc/PROOF.md) | [targets/esperet-1006.3692-sigma-npc/] | **Proved** (`audited`) | — | — |
+| 1722 | [`barcelo-1507.07911-nrlplus-vs-rl`](targets/barcelo-1507.07911-nrlplus-vs-rl/PROOF.md) | [targets/barcelo-1507.07911-nrlplus-vs-rl/] | **Proved** (`audited`) | — | — |
+| 1723 | [`botoeva-1604.04164-alc-hornalc-kb-2exptime`](targets/botoeva-1604.04164-alc-hornalc-kb-2exptime/PROOF.md) | [targets/botoeva-1604.04164-alc-hornalc-kb-2exptime/] | **Proved** (`audited`) | — | — |
+| 1724 | [`stiebe-0907.5136-spn-ch-matfin`](targets/stiebe-0907.5136-spn-ch-matfin/PROOF.md) | [targets/stiebe-0907.5136-spn-ch-matfin/] | **Proved** (`audited`) | — | — |
+| 1725 | [`summers-0907.1307-const-scale-kolm-temp`](targets/summers-0907.1307-const-scale-kolm-temp/PROOF.md) | [targets/summers-0907.1307-const-scale-kolm-temp/] | **No (Negative)** (`audited`) | — | — |
+| 1726 | [`feigenbaum-0910.5714-approx-privacy-par`](targets/feigenbaum-0910.5714-approx-privacy-par/PROOF.md) | [targets/feigenbaum-0910.5714-approx-privacy-par/] | **Proved** (`audited`) | — | — |
+| 1727 | [`hillar-0911.1393-bilinear-bp-bls`](targets/hillar-0911.1393-bilinear-bp-bls/PROOF.md) | [targets/hillar-0911.1393-bilinear-bp-bls/] | **Proved** (`audited`) | — | — |
+| 1728 | [`alviano-1212.5895-nonground-sc`](targets/alviano-1212.5895-nonground-sc/PROOF.md) | [targets/alviano-1212.5895-nonground-sc/] | **Proved** (`audited`) | — | — |
+| 1729 | [`constantinescu-1004.0170-quasi-flag-fvec`](targets/constantinescu-1004.0170-quasi-flag-fvec/COUNTEREXAMPLE.md) | [targets/constantinescu-1004.0170-quasi-flag-fvec/] | **False** (`audited`) | — | — |
+| 1730 | [`vagvolgyi-1006.5516-modularity-prf`](targets/vagvolgyi-1006.5516-modularity-prf/PROOF.md) | [targets/vagvolgyi-1006.5516-modularity-prf/] | **Proved** (`audited`) | — | — |
+| 1731 | [`behsaz-1008.3208-gp-vertex-cover`](targets/behsaz-1008.3208-gp-vertex-cover/PROOF.md) | [targets/behsaz-1008.3208-gp-vertex-cover/] | **Proved** (`audited`) | — | — |
+| 1732 | [`lee-1008.2194-signcoh-ce`](targets/lee-1008.2194-signcoh-ce/COUNTEREXAMPLE.md) | [targets/lee-1008.2194-signcoh-ce/] | **False** (`audited`) | — | — |
+| 1733 | [`richoux-1011.4744-nonhom-coboolean-csp`](targets/richoux-1011.4744-nonhom-coboolean-csp/PROOF.md) | [targets/richoux-1011.4744-nonhom-coboolean-csp/] | **Proved** (`audited`) | — | — |
+| 1734 | [`say-yakaryilmaz-1102.1199-dpda-ctc1`](targets/say-yakaryilmaz-1102.1199-dpda-ctc1/PROOF.md) | [targets/say-yakaryilmaz-1102.1199-dpda-ctc1/] | **Proved** (`audited`) | — | — |
+| 1735 | [`mundhenk-1107.1963-tree-semantics-nc`](targets/mundhenk-1107.1963-tree-semantics-nc/PROOF.md) | [targets/mundhenk-1107.1963-tree-semantics-nc/] | **Proved** (`audited`) | — | — |
+| 1736 | [`gruner-1106.1236-creation-reachability`](targets/gruner-1106.1236-creation-reachability/PROOF.md) | [targets/gruner-1106.1236-creation-reachability/] | **Proved** (`audited`) | — | — |
+| 1737 | [`fink-1107.4970-restricted-rac1-pse`](targets/fink-1107.4970-restricted-rac1-pse/PROOF.md) | [targets/fink-1107.4970-restricted-rac1-pse/] | **Proved** (`audited`) | — | — |
+| 1738 | [`samal-1112.6140-guarding-scc-deg`](targets/samal-1112.6140-guarding-scc-deg/PROOF.md) | [targets/samal-1112.6140-guarding-scc-deg/] | **Proved** (`audited`) | — | — |
+| 1739 | [`phillips-1108.4470-eil-char-formula`](targets/phillips-1108.4470-eil-char-formula/PROOF.md) | [targets/phillips-1108.4470-eil-char-formula/] | **Proved** (`audited`) | — | — |
+| 1740 | [`gurski-1202.4160-1sirs-ordering`](targets/gurski-1202.4160-1sirs-ordering/PROOF.md) | [targets/gurski-1202.4160-1sirs-ordering/] | **Proved** (`audited`) | — | — |
+| 1741 | [`menton-1206.2111-ppvc-npc`](targets/menton-1206.2111-ppvc-npc/PROOF.md) | [targets/menton-1206.2111-ppvc-npc/] | **Proved** (`audited`) | — | — |
+| 1742 | [`yasuoka-1207.0871-qif-se-const-pp`](targets/yasuoka-1207.0871-qif-se-const-pp/PROOF.md) | [targets/yasuoka-1207.0871-qif-se-const-pp/] | **Proved** (`audited`) | — | — |
+| 1743 | [`wacker-1208.2765-fully-aca-undecidable`](targets/wacker-1208.2765-fully-aca-undecidable/PROOF.md) | [targets/wacker-1208.2765-fully-aca-undecidable/] | **Proved** (`audited`) | — | — |
+| 1744 | [`mints-1208.0861-ipce-cut-elim`](targets/mints-1208.0861-ipce-cut-elim/COUNTEREXAMPLE.md) | [targets/mints-1208.0861-ipce-cut-elim/] | **False** (`audited`) | — | — |
+| 1745 | [`madelaine-1210.6893-single-binary`](targets/madelaine-1210.6893-single-binary/PROOF.md) | [targets/madelaine-1210.6893-single-binary/] | **Proved** (`audited`) | — | — |
+| 1746 | [`askalidis-1302.3309-soc-stable-tree-master`](targets/askalidis-1302.3309-soc-stable-tree-master/PROOF.md) | [targets/askalidis-1302.3309-soc-stable-tree-master/] | **Proved** (`audited`) | — | — |
+| 1747 | [`nasre-1301.0902-coalition-better-always`](targets/nasre-1301.0902-coalition-better-always/PROOF.md) | [targets/nasre-1301.0902-coalition-better-always/] | **Proved** (`audited`) | — | — |
+| 1748 | [`kelk-1207.7034-nonbinary-reticulation-fpt`](targets/kelk-1207.7034-nonbinary-reticulation-fpt/PROOF.md) | [targets/kelk-1207.7034-nonbinary-reticulation-fpt/] | **Proved** (`audited`) | — | — |
+| 1749 | [`heninger-math0509316-preparata-roots`](targets/heninger-math0509316-preparata-roots/PROOF.md) | [targets/heninger-math0509316-preparata-roots/] | **Proved** (`audited`) | — | — |
+| 1750 | [`slany-cs9911004-open4-bipartite-deg`](targets/slany-cs9911004-open4-bipartite-deg/PROOF.md) | [targets/slany-cs9911004-open4-bipartite-deg/] | **Proved** (`audited`) | — | — |
+| 1751 | [`carapelle-1306.0814-zmc-ehomdef-mso`](targets/carapelle-1306.0814-zmc-ehomdef-mso/PROOF.md) | [targets/carapelle-1306.0814-zmc-ehomdef-mso/] | **No (Negative)** (`audited`) | — | — |
+| 1752 | [`chirkova-1308.4027-expl-wave-conp`](targets/chirkova-1308.4027-expl-wave-conp/PROOF.md) | [targets/chirkova-1308.4027-expl-wave-conp/] | **Proved** (`audited`) | — | — |
+| 1753 | [`dilena-stacs2009.1819-stable-ca-attractors`](targets/dilena-stacs2009.1819-stable-ca-attractors/PROOF.md) | [targets/dilena-stacs2009.1819-stable-ca-attractors/] | **No (Negative)** (`audited`) | — | — |
+| 1754 | [`bensmail-dmtcs2161-k-strong-orient`](targets/bensmail-dmtcs2161-k-strong-orient/PROOF.md) | [targets/bensmail-dmtcs2161-k-strong-orient/] | **Proved** (`audited`) | — | — |
+| 1755 | [`aziz-1312.6546-opt-weak-prop`](targets/aziz-1312.6546-opt-weak-prop/PROOF.md) | [targets/aziz-1312.6546-opt-weak-prop/] | **No (Negative)** (`audited`) | — | — |
+| 1756 | [`brazdil-brozek-kucera-obdrzalek-stacs2009.1837-sbpa-val1-quant-reach`](targets/brazdil-brozek-kucera-obdrzalek-stacs2009.1837-sbpa-val1-quant-reach/PROOF.md) | [targets/brazdil-brozek-kucera-obdrzalek-stacs2009.1837-sbpa-val1-quant-reach/] | **Proved** (`audited`) | — | — |
+| 1757 | [`correa-1309.6659-diagonal-touching-mhs`](targets/correa-1309.6659-diagonal-touching-mhs/PROOF.md) | [targets/correa-1309.6659-diagonal-touching-mhs/] | **Proved** (`audited`) | — | — |
+| 1758 | [`aziz-1407.3247-pav-wm-polywd`](targets/aziz-1407.3247-pav-wm-polywd/PROOF.md) | [targets/aziz-1407.3247-pav-wm-polywd/] | **Proved** (`audited`) | — | — |
+| 1759 | [`burke-1401.3687-qbf-games-3cnf`](targets/burke-1401.3687-qbf-games-3cnf/PROOF.md) | [targets/burke-1401.3687-qbf-games-3cnf] `PSPACE`-Completeness of `Either-Local-Same` on Exact `3CNF` (Closing the `4CNF → 3CNF` Gap) | **Proved** (`audited`) | — | — |
+| 1760 | [`bliem-1411.6549-ssv-mso`](targets/bliem-1411.6549-ssv-mso/PROOF.md) | [targets/bliem-1411.6549-ssv-mso] Secure Set Verification (`SSV`) Is Not Expressible in $\mathrm{MSO}_2$ (or $\mathrm{MSO}_1$) | **Proved** (`audited`) | — | — |
+| 1761 | [`cela-1102.3030-wiener-min-qap`](targets/cela-1102.3030-wiener-min-qap/PROOF.md) | [targets/cela-1102.3030-wiener-min-qap] Strongly Polynomial-Time $O(n^4)$ Algorithm for the Wiener Min-QAP | **Proved** (`audited`) | — | — |
+| 1762 | [`engelfriet-1311.2400-diftup-decidability`](targets/engelfriet-1311.2400-diftup-decidability/PROOF.md) | [targets/engelfriet-1311.2400-diftup-decidability] Undecidability of Difference-Tuple Membership $\mathrm{diftup}(M)$ for Total Deterministic Top-Down Tree Transducers with Regular Look-Ahead | **Proved** (`audited`) | — | — |
+| 1763 | [`campeanu-1407.0160-fmin-compute`](targets/campeanu-1407.0160-fmin-compute/PROOF.md) | [targets/campeanu-1407.0160-fmin-compute] Exact Characterization and Algorithm for Computing the Minimal Two-Sided Distinguishability Set $\underline{\mathsf{F}}(L)$ | **Proved** (`audited`) | — | — |
+| 1764 | [`cseh-1412.0271-minbp-2-infty`](targets/cseh-1412.0271-minbp-2-infty/PROOF.md) | [targets/cseh-1412.0271-minbp-2-infty] Disproof of Conjecture `co:2_infty`: `MIN BP SM FORBIDDEN` with Women's Lists of Length $\le 2$ Is $\mathrm{NP}$-Complete | **Proved** (`audited`) | — | — |
+| 1765 | [`bredereck-1604.06302-nddcc-npc`](targets/bredereck-1604.06302-nddcc-npc/PROOF.md) | [targets/bredereck-1604.06302-nddcc-npc] Weak $\mathrm{NP}$-Completeness of `#DDCC` (Rendered `#DDConC`) | **Proved** (`audited`) | — | — |
+| 1766 | [`brijder-1503.04005-anderson-l-empty`](targets/brijder-1503.04005-anderson-l-empty/PROOF.md) | [targets/brijder-1503.04005-anderson-l-empty] Removing the Assumption $L \neq \emptyset$ from Anderson–Enciso–Johnston's Theorem (Brijder 2015) | **Proved** (`audited`) | — | — |
+| 1767 | [`fernau-eptcs151.17-cd2-tleq-strict`](targets/fernau-eptcs151.17-cd2-tleq-strict/PROOF.md) | [targets/fernau-eptcs151.17-cd2-tleq-strict] Strictness of $\mathcal{L}_k(\mathrm{CF}) \subseteq \mathcal{L}(\mathrm{CD}_2, \mathrm{CF}[-\lambda], (t \wedge \le k))$ for All $k \ge 2$ | **Proved** (`audited`) | — | — |
+| 1768 | [`defant-1511.06966-conj1-orbit-restricted`](targets/defant-1511.06966-conj1-orbit-restricted/PROOF.md) | [targets/defant-1511.06966-conj1-orbit-restricted] Orbit-Restrictedness of $\{F_{m,n}\}_{n \ge 3}$ and $\{G_{m,n}\}_{n \ge 3}$ Over $\mathbb{Z}/m\mathbb{Z}$ (Conjecture `\ref{Conj1}`) | **Proved** (`audited`) | — | — |
+| 1769 | [`bredereck-1604.06302-da-fpt-delta`](targets/bredereck-1604.06302-da-fpt-delta/PROOF.md) | [targets/bredereck-1604.06302-da-fpt-delta] Fixed-Parameter Tractability of Digraph Degree Anonymity (`DA` / Rendered `DDA`) with Respect to $\Delta_D$ | **Proved** (`audited`) | — | — |
+| 1770 | [`insko-1101.3255-pet7-nonlogconcave`](targets/insko-1101.3255-pet7-nonlogconcave/COUNTEREXAMPLE.md) | [targets/insko-1101.3255-pet7-nonlogconcave] Disproof of Log-Concavity of $h_{g, \mathrm{Pet}_n}(\mathsf{u})$ at $g = \mathrm{id}$, $n = 7$ | **False** (`audited`) | — | — |
+| 1771 | [`hellmuth-1501.03931-hypercube-cograph`](targets/hellmuth-1501.03931-hypercube-cograph/PROOF.md) | [targets/hellmuth-1501.03931-hypercube-cograph] Optimal Cograph $k$-Decomposition of Hypercubes $Q_{2k}$ (`conj:k-part2`) | **Proved** (`audited`) | — | — |
+| 1772 | [`hoffmann-mfcs2017.47-hexagon-conflict-3cycle`](targets/hoffmann-mfcs2017.47-hexagon-conflict-3cycle/COUNTEREXAMPLE.md) | [targets/hoffmann-mfcs2017.47-hexagon-conflict-3cycle] Counterexample `h3_9` Disproving 2- and 3-Cycle Avoidance in Hexagon Conflict Digraphs (`MFCS 2017` §3) | **False** (`audited`) | — | — |
+| 1773 | [`ilik-1401.2567-levitz-height-n`](targets/ilik-1401.2567-levitz-height-n/COUNTEREXAMPLE.md) | [targets/ilik-1401.2567-levitz-height-n] Negative Answer to Finite Axiomatizability by $\mathsf{HSI}$ (or Any Finite $T$) of Height-$n$ Extensions of the Levitz Class $\mathcal{L}$ | **False** (`audited`) | — | — |
+| 1774 | [`igarashi-1602.05342-scr-path-npc`](targets/igarashi-1602.05342-scr-path-npc/PROOF.md) | [targets/igarashi-1602.05342-scr-path-npc] $\mathrm{NP}$-Completeness of Strictly Core Stable Partitions (`SCR`) on Paths | **Proved** (`audited`) | — | — |
+| 1775 | [`hartig-1507.04614-ldql-websafe-undec`](targets/hartig-1507.04614-ldql-websafe-undec/PROOF.md) | [targets/hartig-1507.04614-ldql-websafe-undec] Undecidability ($\Pi^0_1$-Hardness) of Web-Safeness for LDQL Queries | **Proved** (`audited`) | — | — |
+| 1776 | [`hellmuth-1501.03931-cograph-delta-decomp`](targets/hellmuth-1501.03931-cograph-delta-decomp/PROOF.md) | [targets/hellmuth-1501.03931-cograph-delta-decomp] Cograph $\Delta$-Decomposition Conjecture (`conj:k-partDelta`, All $\Delta \ge 1$) | **Proved** (`audited`) | — | — |
+| 1777 | [`hampson-1509.02060-k-dprod-alt1-exptime`](targets/hampson-1509.02060-k-dprod-alt1-exptime/PROOF.md) | [targets/hampson-1509.02060-k-dprod-alt1-exptime] $\mathrm{EXPTIME}$ Decidability of $\mathbf{K} \times^\delta \mathbf{Alt}(1)$ (and $\mathbf{K} \times^\delta \mathbf{DAlt}(1)$) | **Proved** (`audited`) | — | — |
+| 1778 | [`durand-1510.09040-inc-ci-in-fobbotle`](targets/durand-1510.09040-inc-ci-in-fobbotle/PROOF.md) | [targets/durand-1510.09040-inc-ci-in-fobbotle] Definability of Inclusion and Conditional Independence Atoms in $\mathrm{FO}(\perp\!\!\!\perp_{\mathrm{c}}, \leq)$ Under Lax Multiteam Semantics | **Proved** (`audited`) | — | — |
+| 1779 | [`kante-1508.04718-pwtd-lrw`](targets/kante-1508.04718-pwtd-lrw/COUNTEREXAMPLE.md) | [targets/kante-1508.04718-pwtd-lrw] Disproof of $\mathrm{pw}(T_D) \le \mathrm{lrw}(G)$ for Distance-Hereditary Graphs | **False** (`audited`) | — | — |
+| 1780 | [`kosa-cjtcs1999.009-self-oblivious`](targets/kosa-cjtcs1999.009-self-oblivious/COUNTEREXAMPLE.md) | [targets/kosa-cjtcs1999.009-self-oblivious] Non-Necessity of Self-Obliviousness for Fast Linearizable Operations | **False** (`audited`) | — | — |
+| 1781 | [`deluca-1505.02309-separating-orbit`](targets/deluca-1505.02309-separating-orbit/COUNTEREXAMPLE.md) | [targets/deluca-1505.02309-separating-orbit] Disproof of Finite Exceptional Set Question in Shift-Orbit Closures of Uniformly Recurrent Words | **False** (`audited`) | — | — |
+| 1782 | [`lampis-1309.6504-3uh-arc-kayles-fpt`](targets/lampis-1309.6504-3uh-arc-kayles-fpt/PROOF.md) | [targets/lampis-1309.6504-3uh-arc-kayles-fpt] Arc Kayles on General 3-Uniform Hypergraphs Is Linear-Time FPT | **Proved** (`audited`) | — | — |
+| 1783 | [`koch-1306.2978-general-oor`](targets/koch-1306.2978-general-oor/PROOF.md) | [targets/koch-1306.2978-general-oor] Characterization and Linear-Time Recognition of General Plane Outside-Obstacle Representations | **Proved** (`audited`) | — | — |
+| 1784 | [`klavik-1406.6228-rep-mod`](targets/klavik-1406.6228-rep-mod/PROOF.md) | [targets/klavik-1406.6228-rep-mod] $\mathsf{NP}$-Completeness of Freeing Pre-Drawn Intervals and Removing Vertices for Partial Interval Representations | **Proved** (`audited`) | — | — |
+| 1785 | [`konig-1507.05145-3-subgroups-undec`](targets/konig-1507.05145-3-subgroups-undec/PROOF.md) | [targets/konig-1507.05145-3-subgroups-undec] Undecidability of Membership in a Product of Three Fixed Abelian Subgroups of $H_3(\mathbb{Z})^d$ | **Proved** (`audited`) | — | — |
+| 1786 | [`ko-1610.09834-sl2z-kfreeness`](targets/ko-1610.09834-sl2z-kfreeness/PROOF.md) | [targets/ko-1610.09834-sl2z-kfreeness] Decidability of the $k$-Freeness Problem for Matrix Semigroups in $\mathrm{SL}(2, \mathbb{Z})$ | **Proved** (`audited`) | — | — |
+| 1787 | [`le-1612.08057-ecc-c4-free`](targets/le-1612.08057-ecc-c4-free/PROOF.md) | [targets/le-1612.08057-ecc-c4-free] $\mathsf{NP}$-Completeness of `EDGE CLIQUE COVER` on $(K_4, C_4)$-Free Graphs / `COMPLETE WIDTH` on $(4K_1, 2K_2)$-Free Graphs | **Proved** (`audited`) | — | — |
+| 1788 | [`krishna-1406.7289-rha-ref-tb-reach`](targets/krishna-1406.7289-rha-ref-tb-reach/PROOF.md) | [targets/krishna-1406.7289-rha-ref-tb-reach] Decidability (`NEXPTIME`) of Time-Bounded Reachability and Termination for Pass-by-Reference Recursive Hybrid Automata | **Proved** (`audited`) | — | — |
+| 1789 | [`labai-1512.02507-finite-s-rank`](targets/labai-1512.02507-finite-s-rank/PROOF.md) | [targets/labai-1512.02507-finite-s-rank] Continuum Many $\tau_{\mathrm{graphs}}$-Properties of Finite S-Rank and C-Rank (Refuting Labai–Makowsky Open Problem 1 & 1(2) and Answering 2(1)) | **Proved** (`audited`) | — | — |
+| 1790 | [`leroux-stacs2017.50-minkowski-param`](targets/leroux-stacs2017.50-minkowski-param/PROOF.md) | [targets/leroux-stacs2017.50-minkowski-param] $\mathrm{W}[1]$- and $\mathrm{W}[2]$-Hardness of Boundedness Minkowski Games Parameterized by Dimension | **Proved** (`audited`) | — | — |
+| 1791 | [`lewitzka-1306.2068-canonical-model`](targets/lewitzka-1306.2068-canonical-model/PROOF.md) | [targets/lewitzka-1306.2068-canonical-model] Existence of a Canonical Model for Lewitzka's Amalgam Logic $L$ | **Proved** (`audited`) | — | — |
+| 1792 | [`maffray-1309.0435-pyramid-free-prisms-lgbs`](targets/maffray-1309.0435-pyramid-free-prisms-lgbs/PROOF.md) | [targets/maffray-1309.0435-pyramid-free-prisms-lgbs] $\mathsf{NP}$-Completeness of Detecting $\mathrm{LGBS}\,K_4$, Odd Prism, and Even Prism in Pyramid-Free Graphs | **Proved** (`audited`) | — | — |
+| 1793 | [`lohrey-stacs2014.530-one-transduction`](targets/lohrey-stacs2014.530-one-transduction/PROOF.md) | [targets/lohrey-stacs2014.530-one-transduction] Reducing Theorem 9 (Boolean-Closed Full Trios & Rational Kripke Frames) to a Single Rational Transduction | **Proved** (`audited`) | — | — |
+| 1794 | [`neider-eptcs96.13-muller-size-quality`](targets/neider-eptcs96.13-muller-size-quality/COUNTEREXAMPLE.md) | [targets/neider-eptcs96.13-muller-size-quality] Counterexample to No Size-vs-Quality Tradeoff in Muller Games | **False** (`audited`) | — | — |
+| 1795 | [`nguyen-ccc2017.6-ip-alt-d3-2`](targets/nguyen-ccc2017.6-ip-alt-d3-2/PROOF.md) | [targets/nguyen-ccc2017.6-ip-alt-d3-2] $\mathsf{NP}$-Completeness of `(1, 2, 2)` Alternating Integer Programming | **Proved** (`audited`) | — | — |
+| 1796 | [`peters-1509.02333-bipartite-core-sigma2p`](targets/peters-1509.02333-bipartite-core-sigma2p/PROOF.md) | [targets/peters-1509.02333-bipartite-core-sigma2p] $\Sigma_2^p$-Completeness of Core and Strict-Core Existence in Bipartite Symmetric Bounded-Degree Additive Hedonic Games | **Proved** (`audited`) | — | — |
+| 1797 | [`petrosyan-1608.00904-wdef-power2`](targets/petrosyan-1608.00904-wdef-power2/COUNTEREXAMPLE.md) | [targets/petrosyan-1608.00904-wdef-power2] Disproof of $W_{\mathrm{def}}(K_{2^{q+1}+1}) = 3 \cdot 2^q$ at $q = 2$ ($W_{\mathrm{def}}(K_9) \ge 13 > 12$) | **False** (`audited`) | — | — |
+| 1798 | [`truszczynski-cs0002001-co-ssm-wp`](targets/truszczynski-cs0002001-co-ssm-wp/PROOF.md) | [targets/truszczynski-cs0002001-co-ssm-wp] Exact $\mathrm{W[P]}$-Completeness of Deciding Stable Models of Size at Least (and Exactly) $/\mathrm{At}(P)/ - k$ | **Proved** (`audited`) | — | — |
+| 1799 | [`smarandache-cs0510049-pg216-max-pcw`](targets/smarandache-cs0510049-pg216-max-pcw/COUNTEREXAMPLE.md) | [targets/smarandache-cs0510049-pg216-max-pcw] Counterexample to Smarandache–Wauer Pseudo-Weight Bound $(2q+1)^2/(q+2)$ in $\mathrm{PG}(2, 16)$ | **False** (`audited`) | — | — |
+| 1800 | [`wagner-0512043-anticorrelated-walk`](targets/wagner-0512043-anticorrelated-walk/PROOF.md) | [targets/wagner-0512043-anticorrelated-walk] Asymptotic Expected Maximum ($E_k \to 1$, $k(1 - E_k) \to 4$) of the Anti-Correlated Urn Walk | **Proved** (`audited`) | — | — |
+| 1801 | [`srba-0901.2068-vpda-empty-popping`](targets/srba-0901.2068-vpda-empty-popping/PROOF.md) | [targets/srba-0901.2068-vpda-empty-popping] Failure of Equivalence-Independent Unbounded Popping and $\mathsf{PSPACE}$-Hardness on $\mathrm{vPDA}_\bot$ / $\mathrm{v1CA}_\bot$ | **Proved** (`audited`) | — | — |
+| 1802 | [`tiu-1005.4508-nd-to-seq-polytime`](targets/tiu-1005.4508-nd-to-seq-polytime/PROOF.md) | [targets/tiu-1005.4508-nd-to-seq-polytime] Polynomial-Time Translation $\mathcal{N} \to \mathcal{S}$ (with Cuts) for Intruder Deduction with $E = \emptyset$ | **Proved** (`audited`) | — | — |
+| 1803 | [`salo-1310.0650-subshift-games`](targets/salo-1310.0650-subshift-games/COUNTEREXAMPLE.md) | [targets/salo-1310.0650-subshift-games] Disproof of Entropy Continuity Conjecture for Winning Shifts ($/S/ \ge 3$) | **False** (`audited`) | — | — |
+| 1804 | [`vanbenthem-1307.1277-femp`](targets/vanbenthem-1307.1277-femp/PROOF.md) | [targets/vanbenthem-1307.1277-femp] Finite Extended Models for $\mathsf{Ev}, \mathsf{Ev}_u$ and Finite Evidence Model Property for $\mathsf{Ev}_\flat$ | **Proved** (`audited`) | — | — |
+| 1805 | [`smarandache-cs0602089-pg28-binary-pcw`](targets/smarandache-cs0602089-pg28-binary-pcw/COUNTEREXAMPLE.md) | [targets/smarandache-cs0602089-pg28-binary-pcw] Disproof of Smarandache–Vontobel Conjecture 15 on Binary Minimal Pseudo-Codewords of $\mathrm{PG}(2,q)$ | **False** (`audited`) | — | — |
+| 1806 | [`sanderson-1310.7117-deadends-247`](targets/sanderson-1310.7117-deadends-247/COUNTEREXAMPLE.md) | [targets/sanderson-1310.7117-deadends-247] Disproof of Sanderson's Conjecture on Dead-Ends in Finite-Square-Avoiding Graphs | **False** (`audited`) | — | — |
+| 1807 | [`raskin-1405.4733-memdp-quant`](targets/raskin-1405.4733-memdp-quant/PROOF.md) | [targets/raskin-1405.4733-memdp-quant] `#P`-Hardness of Exact Quantitative Reachability in Acyclic 2-Env MEMDPs & Counterexample to `Lemma hardness-epsilon` | **Proved** (`audited`) | — | — |
+| 1808 | [`schwerdtfeger-1312.6679-d-distance-dichotomy`](targets/schwerdtfeger-1312.6679-d-distance-dichotomy/PROOF.md) | [targets/schwerdtfeger-1312.6679-d-distance-dichotomy] Complete Post's-Lattice Dichotomy for $d$-Distance Solution-Space Connectivity of Boolean Formulas and Circuits | **Proved** (`audited`) | — | — |
+| 1809 | [`vaniersel-1402.2136-deletion-aaf-nphard`](targets/vaniersel-1402.2136-deletion-aaf-nphard/PROOF.md) | [targets/vaniersel-1402.2136-deletion-aaf-nphard] NP-Hardness of Reconstructing an Optimal 3-Tree Hybridization Network from Its Deletion AAF | **Proved** (`audited`) | — | — |
+| 1810 | [`vorel-1403.3972-subset-careful-classes`](targets/vorel-1403.3972-subset-careful-classes/PROOF.md) | [targets/vorel-1403.3972-subset-careful-classes] Complexity of Subset Synchronizability (Aperiodic `PSPACE`-Complete; Commutative `NL`/`P`) and Careful Synchronizability (Kleene-Commutative `NL`/`P`) | **Proved** (`audited`) | — | — |
+| 1811 | [`yamada-1403.0406-steinbach-npc`](targets/yamada-1403.0406-steinbach-npc/PROOF.md) | [targets/yamada-1403.0406-steinbach-npc] $\mathsf{NP}$-Completeness of Steinbach AC-KBO Orientability | **Proved** (`audited`) | — | — |
+| 1812 | [`vanderzanden-1411.5951-2btn-2door-closed`](targets/vanderzanden-1411.5951-2btn-2door-closed/PROOF.md) | [targets/vanderzanden-1411.5951-2btn-2door-closed] $\mathsf{PSPACE}$-Completeness of Games with 2-Buttons and 2-Doors When All Doors Are Initially Closed | **Proved** (`audited`) | — | — |
+| 1813 | [`wild-1411.6432-sigma-j-optimum-base`](targets/wild-1411.6432-sigma-j-optimum-base/PROOF.md) | [targets/wild-1411.6432-sigma-j-optimum-base] Exact Characterization of Finite Lattices Whose Optimum Bases All Contain $\Sigma_J$ & Modular-Lattice Counterexample $\mathcal{M}_n \oplus \mathbf{1}$ | **Proved** (`audited`) | — | — |
+| 1814 | [`pan-1007.4663-langford-mu-unimodal`](targets/pan-1007.4663-langford-mu-unimodal/COUNTEREXAMPLE.md) | [targets/pan-1007.4663-langford-mu-unimodal] Disproof of Zan Pan's Langford $\mu$-Sequence Unimodality Conjecture (`conj:mu`) | **False** (`audited`) | — | — |
+| 1815 | [`torfah-1408.5752-ltl-tree-count-expspace`](targets/torfah-1408.5752-ltl-tree-count-expspace/PROOF.md) | [targets/torfah-1408.5752-ltl-tree-count-expspace] `#EXPSPACE`-Completeness of Binary-Bound LTL $k$-Tree-Model Counting | **Proved** (`audited`) | — | — |
+| 1816 | [`dangeli-1410.6097-transitive-dual-free`](targets/dangeli-1410.6097-transitive-dual-free/COUNTEREXAMPLE.md) | [targets/dangeli-1410.6097-transitive-dual-free] Counterexample to D'Angeli–Rodaro Open Problem 6 (Transitive Automaton Semigroup with Non-Free Dual) | **False** (`audited`) | — | — |
+| 1817 | [`brent-1208.3819-maxdet-minors`](targets/brent-1208.3819-maxdet-minors/PROOF.md) | [targets/brent-1208.3819-maxdet-minors] Proof of Brent–Osborn Conjecture 15 ($E(\det(M)^2) \ge m!$ for Maxdet Matrices) | **Proved** (`audited`) | — | — |
+| 1818 | [`afm-1403.5961-cograph-hpart-bound`](targets/afm-1403.5961-cograph-hpart-bound/PROOF.md) | [targets/afm-1403.5961-cograph-hpart-bound] Computable Size Bound on Forbidden Induced Cographs for $(H_1, \dots, H_k)$-Partitioning | **Proved** (`audited`) | — | — |
+| 1819 | [`bougeret-1512.02207-h5-h3-h6-partition`](targets/bougeret-1512.02207-h5-h3-h6-partition/PROOF.md) | [targets/bougeret-1512.02207-h5-h3-h6-partition] Partitionability of $(K_4, K_4^-, \text{butterfly})$-Free Graphs with $\Delta \le 4$ (`h_5 ∩ h_3` and `h_5 ∩ h_6`) | **Proved** (`audited`) | — | — |
+| 1820 | [`burcsi-1404.2824-memberpn-avg-linear`](targets/burcsi-1404.2824-memberpn-avg-linear/PROOF.md) | [targets/burcsi-1404.2824-memberpn-avg-linear] Average-Case $O(n)$ Running Time of `MemberPN` / `MemberPNF` for Prefix Normal Words | **Proved** (`audited`) | — | — |
+| 1821 | [`rubinstein-1512.09045-disjoint-fourier`](targets/rubinstein-1512.09045-disjoint-fourier/PROOF.md) | [targets/rubinstein-1512.09045-disjoint-fourier] Proof of Rubinstein–Safra Partition-Respecting Fourier Concentration Conjectures (Conjectures 9.1 & 9.2) | **Proved** (`audited`) | — | — |
+| 1822 | [`sun-1803.00284-strong-subgraph-kconn-npc`](targets/sun-1803.00284-strong-subgraph-kconn-npc/PROOF.md) | [targets/sun-1803.00284-strong-subgraph-kconn-npc] $\mathsf{NP}$-Completeness of Strong Subgraph $k$-Connectivity ($\kappa_k(D) \ge \ell$) for All Fixed $k, \ell \ge 2$ | **Proved** (`audited`) | — | — |
+| 1823 | [`singh-zenklusen-1512.01781-nonneg-2k-2-trail`](targets/singh-zenklusen-1512.01781-nonneg-2k-2-trail/COUNTEREXAMPLE.md) | [targets/singh-zenklusen-1512.01781-nonneg-2k-2-trail] Counterexample to Nonnegative-Weight `(2k-2)`-Trail vs. Degree-`k` LP (`LPA(k)`) | **False** (`audited`) | — | — |
+| 1824 | [`schwerdtfeger-1510.06700-nc-cpss-conp`](targets/schwerdtfeger-1510.06700-nc-cpss-conp/PROOF.md) | [targets/schwerdtfeger-1510.06700-nc-cpss-conp] Refutation of Schwerdtfeger's $\mathsf{P}$-Time Claim for `nc-CPSS` ($\mathrm{Conn}(\{R\}), \mathrm{Conn}(\{\overline{R}\})$ Are $\mathsf{coNP}$-Complete) | **Proved** (`audited`) | — | — |
+| 1825 | [`peters-elkind-1507.03474-median-sns-nph`](targets/peters-elkind-1507.03474-median-sns-nph/PROOF.md) | [targets/peters-elkind-1507.03474-median-sns-nph] $\mathsf{NP}$-Hardness of `SNS`-Existence for Cardinal Median Hedonic Games | **Proved** (`audited`) | — | — |
+| 1826 | [`monks-1010.3039-async-axioms-undec`](targets/monks-1010.3039-async-axioms-undec/PROOF.md) | [targets/monks-1010.3039-async-axioms-undec] $\Pi_1^0$-Completeness of Axiom 13 for Bounded Asynchronous Automatic Structures | **Proved** (`audited`) | — | — |
+| 1827 | [`schroder-pattinson-stacs2010.2492-coalgebraic-hybrid-orthodox`](targets/schroder-pattinson-stacs2010.2492-coalgebraic-hybrid-orthodox/PROOF.md) | [targets/schroder-pattinson-stacs2010.2492-coalgebraic-hybrid-orthodox] Orthodox Axiomatizations for Coalgebraic Hybrid Logic with $\downarrow$ | **Proved** (`audited`) | — | — |
 
 Full statements, proof summaries, novelty receipts, and caveats are recorded in [`RESULTS.md`](RESULTS.md) and each target's `TARGET.md` and `AUDIT.md`.
 
@@ -1698,7 +1842,7 @@ Full statements, proof summaries, novelty receipts, and caveats are recorded in 
 
 ### 1. Exact-Arithmetic Python Verifiers
 
-Every target directory includes both the finder's `verify.py` and an independent checker script under `notes/check-check-*.py` (407 of 1690 independent checkers require Python 3.10+ standard library only; the remaining 118 use `sympy` and/or `mpmath`).
+Every target directory includes both the finder's `verify.py` and an independent checker script under `notes/check-check-*.py` (407 of 1834 independent checkers require Python 3.10+ standard library only; the remaining 118 use `sympy` and/or `mpmath`).
 
 To run any single independent verifier:
 
@@ -1706,7 +1850,7 @@ To run any single independent verifier:
 python3 targets/<target-id>/notes/check-check-*.py
 ```
 
-To run all 1690 independent verifiers:
+To run all 1834 independent verifiers:
 
 ```bash
 for s in targets/*/notes/check-check-*.py; do
@@ -1839,7 +1983,7 @@ All 100 formalizations imported in [`lean/OpenMath.lean`](lean/OpenMath.lean) co
 │   ├── lean-toolchain
 │   ├── OpenMath.lean
 │   └── OpenMath/        # 100 verified Lean 4 modules
-└── targets/             # 1690 verified target directories
+└── targets/             # 1834 verified target directories
 ```
 
 Each target directory contains `TARGET.md`, `COUNTEREXAMPLE.md` or `PROOF.md`, `AUDIT.md`, `verify.py`, and `notes/` (independent checker script and report, audit helper/ruling notes where applicable, and Gate 2/3 novelty receipts).
