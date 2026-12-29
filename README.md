@@ -1,10 +1,10 @@
 # Open Math — Verified Results
 
-This repository contains **1855 verified mathematical results** and their verification artifacts (exact-arithmetic Python verifiers, independent adversarial audit and novelty reports, and **100 Lean 4 formalizations**).
+This repository contains **1864 verified mathematical results** and their verification artifacts (exact-arithmetic Python verifiers, independent adversarial audit and novelty reports, and **100 Lean 4 formalizations**).
 
 > **Note:** Internal auditing, exact computation, and formalization of primary-source definitions do not constitute external peer review. See [`RESULTS.md`](RESULTS.md) and each target's `AUDIT.md` for full statements, scope, novelty receipts, and caveats.
 
-## Summary of Results (1855 Verified)
+## Summary of Results (1864 Verified)
 
 | # | Target | Conjecture / Problem | Verdict | Independent Python Verifier | Lean 4 Formalization |
 |---|---|---|---|---|---|
@@ -1856,6 +1856,15 @@ This repository contains **1855 verified mathematical results** and their verifi
 | 1846 | [`biedl-dmtcs482-clawfree-b2epg`](targets/biedl-dmtcs482-clawfree-b2epg/PROOF.md) | [targets/biedl-dmtcs482-clawfree-b2epg] Claw-Free Graphs Do Not All Admit 2-Bend EPG Representations (Unbounded Bend-Number $\Omega(n/\log n)$) | **No (Negative)** (`audited`) | — | — |
 | 1847 | [`cygan-jair11253-mav-det-ptas`](targets/cygan-jair11253-mav-det-ptas/PROOF.md) | [targets/cygan-jair11253-mav-det-ptas] Deterministic PTAS for Minimax Approval Voting Matching the Randomized Scheme | **Proved** (`audited`) | — | — |
 | 1848 | [`teufl-dmtcs471-self-similar-enum`](targets/teufl-dmtcs471-self-similar-enum/COUNTEREXAMPLE.md) | [targets/teufl-dmtcs471-self-similar-enum] Disproof of Conjecture A (Non-Convexity of Spanning-Forest Recurrences on Self-Similar Graphs) | **False** (`audited`) | — | — |
+| 1849 | [`backstrom-jonsson-jair5535-sas-pub-pbs-np`](targets/backstrom-jonsson-jair5535-sas-pub-pbs-np/PROOF.md) | [targets/backstrom-jonsson-jair5535-sas-pub-pbs-np] $\mathsf{PSPACE}$-Completeness of $\mathrm{P}_{\mathrm{SAT}}(\mathrm{SAS}^+\text{-PUB})$ and $\mathrm{P}_{\mathrm{SAT}}(\mathrm{SAS}^+\text{-PBS})$ | **Proved** (`audited`) | — | — |
+| 1850 | [`ge-0911.4732-sample-maxrank-f2`](targets/ge-0911.4732-sample-maxrank-f2/PROOF.md) | [targets/ge-0911.4732-sample-maxrank-f2] Sampling and Counting Maximum-Rank Matrix Completions over $\mathbb{F}_2$ (and $\mathbb{F}_q$) | **Proved** (`audited`) | — | — |
+| 1851 | [`cali-1312.5912-lav-schema-containment`](targets/cali-1312.5912-lav-schema-containment/PROOF.md) | [targets/cali-1312.5912-lav-schema-containment] Decidability of Containment and Equivalence for Arbitrary LAV Schema Mappings | **Proved** (`audited`) | — | — |
+| 1852 | [`harari-1509.00100-countd-discrete-cont`](targets/harari-1509.00100-countd-discrete-cont/PROOF.md) | [targets/harari-1509.00100-countd-discrete-cont] Complete Resolution of Equivalence and Containment for Count-Distinct Queries with Comparisons | **Proved** (`audited`) | — | — |
+| 1853 | [`regnault-dmtcs518-2d-minority-conv`](targets/regnault-dmtcs518-2d-minority-conv/COUNTEREXAMPLE.md) | [targets/regnault-dmtcs518-2d-minority-conv] Disproof of Conjecture 18 (Closed-Plateau Reversible Attractors on Odd×Even 2D Minority Tori) | **False** (`audited`) | — | — |
+| 1854 | [`lopez-ortiz-jair4360-contract-avg-rand`](targets/lopez-ortiz-jair4360-contract-avg-rand/PROOF.md) | [targets/lopez-ortiz-jair4360-contract-avg-rand] Tight Randomized Contract-Scheduling Bounds (All $m, n$) and Average-Case Optimality for $(m, 1)$ & $(1, 2)$ | **Proved** (`audited`) | — | — |
+| 1855 | [`dietzfelbinger-0802.2852-blind-unimodal`](targets/dietzfelbinger-0802.2852-blind-unimodal/PROOF.md) | [targets/dietzfelbinger-0802.2852-blind-unimodal] Universal $\Omega((\ln n)^2)$ Lower Bound for Blind Randomized Local Search on Arbitrary Unimodal Functions | **Proved** (`audited`) | — | — |
+| 1856 | [`mendel-schwob-cjtcs2009.002-fast-abn-partition`](targets/mendel-schwob-cjtcs2009.002-fast-abn-partition/PROOF.md) | [targets/mendel-schwob-cjtcs2009.002-fast-abn-partition] Conditional $\Omega(m^{2-o(1)})$ Lower Bounds for Bartal/ABN Probabilistic Partitions and Unconditional $\Omega(n^2)$ Metric-Query Bound for CKR | **Proved** (`audited`) | — | — |
+| 1857 | [`bougeret-1510.00598-b1epg-mis-fpt`](targets/bougeret-1510.00598-b1epg-mis-fpt/PROOF.md) | [targets/bougeret-1510.00598-b1epg-mis-fpt] Fixed-Parameter Tractability ($2^{O(k^3)} \cdot n^2$) of Maximum Independent Set on General 4-Shape $B_1$-EPG Graphs | **Proved** (`audited`) | — | — |
 
 Full statements, proof summaries, novelty receipts, and caveats are recorded in [`RESULTS.md`](RESULTS.md) and each target's `TARGET.md` and `AUDIT.md`.
 
@@ -1863,7 +1872,7 @@ Full statements, proof summaries, novelty receipts, and caveats are recorded in 
 
 ### 1. Exact-Arithmetic Python Verifiers
 
-Every target directory includes both the finder's `verify.py` and an independent checker script under `notes/check-check-*.py` (407 of 1855 independent checkers require Python 3.10+ standard library only; the remaining 118 use `sympy` and/or `mpmath`).
+Every target directory includes both the finder's `verify.py` and an independent checker script under `notes/check-check-*.py` (407 of 1864 independent checkers require Python 3.10+ standard library only; the remaining 118 use `sympy` and/or `mpmath`).
 
 To run any single independent verifier:
 
@@ -1871,7 +1880,7 @@ To run any single independent verifier:
 python3 targets/<target-id>/notes/check-check-*.py
 ```
 
-To run all 1855 independent verifiers:
+To run all 1864 independent verifiers:
 
 ```bash
 for s in targets/*/notes/check-check-*.py; do
@@ -2004,7 +2013,7 @@ All 100 formalizations imported in [`lean/OpenMath.lean`](lean/OpenMath.lean) co
 │   ├── lean-toolchain
 │   ├── OpenMath.lean
 │   └── OpenMath/        # 100 verified Lean 4 modules
-└── targets/             # 1855 verified target directories
+└── targets/             # 1864 verified target directories
 ```
 
 Each target directory contains `TARGET.md`, `COUNTEREXAMPLE.md` or `PROOF.md`, `AUDIT.md`, `verify.py`, and `notes/` (independent checker script and report, audit helper/ruling notes where applicable, and Gate 2/3 novelty receipts).
