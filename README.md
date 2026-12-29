@@ -1,10 +1,10 @@
 # Open Math — Verified Results
 
-This repository contains **1864 verified mathematical results** and their verification artifacts (exact-arithmetic Python verifiers, independent adversarial audit and novelty reports, and **100 Lean 4 formalizations**).
+This repository contains **1865 verified mathematical results** and their verification artifacts (exact-arithmetic Python verifiers, independent adversarial audit and novelty reports, and **100 Lean 4 formalizations**).
 
 > **Note:** Internal auditing, exact computation, and formalization of primary-source definitions do not constitute external peer review. See [`RESULTS.md`](RESULTS.md) and each target's `AUDIT.md` for full statements, scope, novelty receipts, and caveats.
 
-## Summary of Results (1864 Verified)
+## Summary of Results (1865 Verified)
 
 | # | Target | Conjecture / Problem | Verdict | Independent Python Verifier | Lean 4 Formalization |
 |---|---|---|---|---|---|
@@ -1865,6 +1865,7 @@ This repository contains **1864 verified mathematical results** and their verifi
 | 1855 | [`dietzfelbinger-0802.2852-blind-unimodal`](targets/dietzfelbinger-0802.2852-blind-unimodal/PROOF.md) | [targets/dietzfelbinger-0802.2852-blind-unimodal] Universal $\Omega((\ln n)^2)$ Lower Bound for Blind Randomized Local Search on Arbitrary Unimodal Functions | **Proved** (`audited`) | — | — |
 | 1856 | [`mendel-schwob-cjtcs2009.002-fast-abn-partition`](targets/mendel-schwob-cjtcs2009.002-fast-abn-partition/PROOF.md) | [targets/mendel-schwob-cjtcs2009.002-fast-abn-partition] Conditional $\Omega(m^{2-o(1)})$ Lower Bounds for Bartal/ABN Probabilistic Partitions and Unconditional $\Omega(n^2)$ Metric-Query Bound for CKR | **Proved** (`audited`) | — | — |
 | 1857 | [`bougeret-1510.00598-b1epg-mis-fpt`](targets/bougeret-1510.00598-b1epg-mis-fpt/PROOF.md) | [targets/bougeret-1510.00598-b1epg-mis-fpt] Fixed-Parameter Tractability ($2^{O(k^3)} \cdot n^2$) of Maximum Independent Set on General 4-Shape $B_1$-EPG Graphs | **Proved** (`audited`) | — | — |
+| 1858 | [`balaguer-chatain-lmcs2013-shared-clocks-ctx`](targets/balaguer-chatain-lmcs2013-shared-clocks-ctx/PROOF.md) | [targets/balaguer-chatain-lmcs2013-shared-clocks-ctx] Disproof of the Symmetric $\mathrm{UR}_{s_2}(s_1)$ Contextual-TTS Extension of Theorem 3.10 | **Proved** (`audited`) | — | — |
 
 Full statements, proof summaries, novelty receipts, and caveats are recorded in [`RESULTS.md`](RESULTS.md) and each target's `TARGET.md` and `AUDIT.md`.
 
@@ -1872,7 +1873,7 @@ Full statements, proof summaries, novelty receipts, and caveats are recorded in 
 
 ### 1. Exact-Arithmetic Python Verifiers
 
-Every target directory includes both the finder's `verify.py` and an independent checker script under `notes/check-check-*.py` (407 of 1864 independent checkers require Python 3.10+ standard library only; the remaining 118 use `sympy` and/or `mpmath`).
+Every target directory includes both the finder's `verify.py` and an independent checker script under `notes/check-check-*.py` (407 of 1865 independent checkers require Python 3.10+ standard library only; the remaining 118 use `sympy` and/or `mpmath`).
 
 To run any single independent verifier:
 
@@ -1880,7 +1881,7 @@ To run any single independent verifier:
 python3 targets/<target-id>/notes/check-check-*.py
 ```
 
-To run all 1864 independent verifiers:
+To run all 1865 independent verifiers:
 
 ```bash
 for s in targets/*/notes/check-check-*.py; do
@@ -2013,7 +2014,7 @@ All 100 formalizations imported in [`lean/OpenMath.lean`](lean/OpenMath.lean) co
 │   ├── lean-toolchain
 │   ├── OpenMath.lean
 │   └── OpenMath/        # 100 verified Lean 4 modules
-└── targets/             # 1864 verified target directories
+└── targets/             # 1865 verified target directories
 ```
 
 Each target directory contains `TARGET.md`, `COUNTEREXAMPLE.md` or `PROOF.md`, `AUDIT.md`, `verify.py`, and `notes/` (independent checker script and report, audit helper/ruling notes where applicable, and Gate 2/3 novelty receipts).
