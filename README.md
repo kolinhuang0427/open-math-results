@@ -1,10 +1,10 @@
 # Open Math — Verified Results
 
-This repository contains **1886 verified mathematical results** and their verification artifacts (exact-arithmetic Python verifiers, independent adversarial audit and novelty reports, and **100 Lean 4 formalizations**).
+This repository contains **1902 verified mathematical results** and their verification artifacts (exact-arithmetic Python verifiers, independent adversarial audit and novelty reports, and **100 Lean 4 formalizations**).
 
 > **Note:** Internal auditing, exact computation, and formalization of primary-source definitions do not constitute external peer review. See [`RESULTS.md`](RESULTS.md) and each target's `AUDIT.md` for full statements, scope, novelty receipts, and caveats.
 
-## Summary of Results (1886 Verified)
+## Summary of Results (1902 Verified)
 
 | # | Target | Conjecture / Problem | Verdict | Independent Python Verifier | Lean 4 Formalization |
 |---|---|---|---|---|---|
@@ -1887,6 +1887,22 @@ This repository contains **1886 verified mathematical results** and their verifi
 | 1877 | [`dal-lago-hofmann-lmcs2010-qbal-unbounded-exists`](targets/dal-lago-hofmann-lmcs2010-qbal-unbounded-exists/PROOF.md) | [targets/dal-lago-hofmann-lmcs2010-qbal-unbounded-exists] Unbounded Existential Quantification in $\mathrm{QBAL}$ Captures Exactly $\mathrm{PR}$ and Does Not Embed $\mathrm{LJ}$ / $\mathrm{G2i}$ (Dal Lago–Hofmann, LMCS 2010, Milestone) | **Proved** (`audited`) | — | — |
 | 1878 | [`schwentick-zeume-lmcs2012-fo2-data-succ-lo`](targets/schwentick-zeume-lmcs2012-fo2-data-succ-lo/PROOF.md) | [targets/schwentick-zeume-lmcs2012-fo2-data-succ-lo] Fixed-Alphabet $\mathrm{FO}^2(\Sigma, \le_1, [\preceq_2, S_2])$ Finite Satisfiability Is `EXPSPACE`-Complete Even for $/\Sigma/=1$ (Schwentick–Zeume, LMCS 2012 §5) | **Proved** (`audited`) | — | — |
 | 1879 | [`kobayashi-cjtcs2014.010-directed-le-rounds`](targets/kobayashi-cjtcs2014.010-directed-le-rounds/PROOF.md) | [targets/kobayashi-cjtcs2014.010-directed-le-rounds] Exact Quantum Leader Election on Directed Anonymous Networks in $7N - 6 = O(N)$ Rounds with `1` Quantum Round (Kobayashi–Matsumoto–Tani, CJTCS 2014) | **Proved** (`audited`) | — | — |
+| 1880 | [`barylska-1512.01952-elk-persistent-power`](targets/barylska-1512.01952-elk-persistent-power/PROOF.md) | [targets/barylska-1512.01952-elk-persistent-power/](targets/barylska-1512.01952-elk-persistent-power/) | **Proved** (`audited`) | — | — |
+| 1881 | [`kurz-tautenhahn-1401.1330-weighted-types`](targets/kurz-tautenhahn-1401.1330-weighted-types/PROOF.md) | [targets/kurz-tautenhahn-1401.1330-weighted-types/](targets/kurz-tautenhahn-1401.1330-weighted-types/) | **Proved** (`audited`) | — | — |
+| 1882 | [`monti-1912.10140-greedy-max-factorisation`](targets/monti-1912.10140-greedy-max-factorisation/PROOF.md) | [targets/monti-1912.10140-greedy-max-factorisation/](targets/monti-1912.10140-greedy-max-factorisation/) | **Proved** (`audited`) | — | — |
+| 1883 | [`adzaga-1410.0532-frobenius-conjectures`](targets/adzaga-1410.0532-frobenius-conjectures/PROOF.md) | [targets/adzaga-1410.0532-frobenius-conjectures/](targets/adzaga-1410.0532-frobenius-conjectures/) | **Proved** (`audited`) | — | — |
+| 1884 | [`duchene-1902.07011-a-a4-b-grundy`](targets/duchene-1902.07011-a-a4-b-grundy/PROOF.md) | [targets/duchene-1902.07011-a-a4-b-grundy/](targets/duchene-1902.07011-a-a4-b-grundy/) | **Proved** (`audited`) | — | — |
+| 1885 | [`schrock-1909.02627-kblock-conjugacy-np`](targets/schrock-1909.02627-kblock-conjugacy-np/PROOF.md) | [targets/schrock-1909.02627-kblock-conjugacy-np/](targets/schrock-1909.02627-kblock-conjugacy-np/) | **Proved** (`audited`) | — | — |
+| 1886 | [`lischke-1104.4427-lohmann-necessary`](targets/lischke-1104.4427-lohmann-necessary/COUNTEREXAMPLE.md) | [targets/lischke-1104.4427-lohmann-necessary/](targets/lischke-1104.4427-lohmann-necessary/) | **False** (`audited`) | — | — |
+| 1887 | [`park-dmtcs575-gen-line-graph-comp1`](targets/park-dmtcs575-gen-line-graph-comp1/PROOF.md) | [targets/park-dmtcs575-gen-line-graph-comp1/](targets/park-dmtcs575-gen-line-graph-comp1/) | **Proved** (`audited`) | — | — |
+| 1888 | [`matassa-1509.08762-cominuscole-conj`](targets/matassa-1509.08762-cominuscole-conj/PROOF.md) | [targets/matassa-1509.08762-cominuscole-conj/](targets/matassa-1509.08762-cominuscole-conj/) | **Proved** (`audited`) | — | — |
+| 1889 | [`puzynina-2012.14701-sft-abelian-sofic`](targets/puzynina-2012.14701-sft-abelian-sofic/COUNTEREXAMPLE.md) | [targets/puzynina-2012.14701-sft-abelian-sofic/](targets/puzynina-2012.14701-sft-abelian-sofic/) | **False** (`audited`) | — | — |
+| 1890 | [`osada-1408.5965-hourglass-3clocks`](targets/osada-1408.5965-hourglass-3clocks/PROOF.md) | [targets/osada-1408.5965-hourglass-3clocks/](targets/osada-1408.5965-hourglass-3clocks/) | **Proved** (`audited`) | — | — |
+| 1891 | [`selivanov-1304.1239-root-card-explicit-reduction`](targets/selivanov-1304.1239-root-card-explicit-reduction/PROOF.md) | [targets/selivanov-1304.1239-root-card-explicit-reduction/](targets/selivanov-1304.1239-root-card-explicit-reduction/) | **Proved** (`audited`) | — | — |
+| 1892 | [`selivanov-1304.1239-qpolish-kernel-wadge`](targets/selivanov-1304.1239-qpolish-kernel-wadge/PROOF.md) | [targets/selivanov-1304.1239-qpolish-kernel-wadge/](targets/selivanov-1304.1239-qpolish-kernel-wadge/) | **Proved** (`audited`) | — | — |
+| 1893 | [`cabalar-cs0207032-kc-nested-conditionals`](targets/cabalar-cs0207032-kc-nested-conditionals/PROOF.md) | [targets/cabalar-cs0207032-kc-nested-conditionals/](targets/cabalar-cs0207032-kc-nested-conditionals/) | **No (Negative)** (`audited`) | — | — |
+| 1894 | [`schmidt-schauss-rta2013.239-poly-seq-conservativity`](targets/schmidt-schauss-rta2013.239-poly-seq-conservativity/PROOF.md) | [targets/schmidt-schauss-rta2013.239-poly-seq-conservativity/](targets/schmidt-schauss-rta2013.239-poly-seq-conservativity/) | **Proved** (`audited`) | — | — |
+| 1895 | [`ketema-0912.4947-wo-icrs-fair`](targets/ketema-0912.4947-wo-icrs-fair/COUNTEREXAMPLE.md) | [targets/ketema-0912.4947-wo-icrs-fair/](targets/ketema-0912.4947-wo-icrs-fair/) | **False** (`audited`) | — | — |
 
 Full statements, proof summaries, novelty receipts, and caveats are recorded in [`RESULTS.md`](RESULTS.md) and each target's `TARGET.md` and `AUDIT.md`.
 
@@ -1894,7 +1910,7 @@ Full statements, proof summaries, novelty receipts, and caveats are recorded in 
 
 ### 1. Exact-Arithmetic Python Verifiers
 
-Every target directory includes both the finder's `verify.py` and an independent checker script under `notes/check-check-*.py` (407 of 1886 independent checkers require Python 3.10+ standard library only; the remaining 118 use `sympy` and/or `mpmath`).
+Every target directory includes both the finder's `verify.py` and an independent checker script under `notes/check-check-*.py` (407 of 1902 independent checkers require Python 3.10+ standard library only; the remaining 118 use `sympy` and/or `mpmath`).
 
 To run any single independent verifier:
 
@@ -1902,7 +1918,7 @@ To run any single independent verifier:
 python3 targets/<target-id>/notes/check-check-*.py
 ```
 
-To run all 1886 independent verifiers:
+To run all 1902 independent verifiers:
 
 ```bash
 for s in targets/*/notes/check-check-*.py; do
@@ -2035,7 +2051,7 @@ All 100 formalizations imported in [`lean/OpenMath.lean`](lean/OpenMath.lean) co
 │   ├── lean-toolchain
 │   ├── OpenMath.lean
 │   └── OpenMath/        # 100 verified Lean 4 modules
-└── targets/             # 1886 verified target directories
+└── targets/             # 1902 verified target directories
 ```
 
 Each target directory contains `TARGET.md`, `COUNTEREXAMPLE.md` or `PROOF.md`, `AUDIT.md`, `verify.py`, and `notes/` (independent checker script and report, audit helper/ruling notes where applicable, and Gate 2/3 novelty receipts).
