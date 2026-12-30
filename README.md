@@ -1,10 +1,10 @@
 # Open Math — Verified Results
 
-This repository contains **1881 verified mathematical results** and their verification artifacts (exact-arithmetic Python verifiers, independent adversarial audit and novelty reports, and **100 Lean 4 formalizations**).
+This repository contains **1882 verified mathematical results** and their verification artifacts (exact-arithmetic Python verifiers, independent adversarial audit and novelty reports, and **100 Lean 4 formalizations**).
 
 > **Note:** Internal auditing, exact computation, and formalization of primary-source definitions do not constitute external peer review. See [`RESULTS.md`](RESULTS.md) and each target's `AUDIT.md` for full statements, scope, novelty receipts, and caveats.
 
-## Summary of Results (1881 Verified)
+## Summary of Results (1882 Verified)
 
 | # | Target | Conjecture / Problem | Verdict | Independent Python Verifier | Lean 4 Formalization |
 |---|---|---|---|---|---|
@@ -1882,6 +1882,7 @@ This repository contains **1881 verified mathematical results** and their verifi
 | 1872 | [`bodirsky-1506.04184-maxclosed-semilinear-csp`](targets/bodirsky-1506.04184-maxclosed-semilinear-csp/PROOF.md) | [targets/bodirsky-1506.04184-maxclosed-semilinear-csp] $\mathbf{NP}$-Completeness of Max-Closed Semilinear Constraint Satisfaction (`CSP(Γ_0)`) (FLAGSHIP) | **Proved** (`audited`) | — | — |
 | 1873 | [`basaldella-terui-lmcs2010-ludics-church-rosser`](targets/basaldella-terui-lmcs2010-ludics-church-rosser/PROOF.md) | [targets/basaldella-terui-lmcs2010-ludics-church-rosser] Disproof of Full Church–Rosser for Coinductive Extended Ludics (with Positive $\mathcal{D}_{\mathrm{fin}}$ Boundary) | **Proved** (`audited`) | — | — |
 | 1874 | [`chaplick-1607.06444-rho23-etr`](targets/chaplick-1607.06444-rho23-etr/PROOF.md) | [targets/chaplick-1607.06444-rho23-etr] $\exists\mathbb{R}$-Completeness of the 3D Plane Cover Number $\rho^2_3(G) \le k$ (FLAGSHIP) | **Proved** (`audited`) | — | — |
+| 1875 | [`orourke-cs0212050-3manifolds-boxes`](targets/orourke-cs0212050-3manifolds-boxes/PROOF.md) | [targets/orourke-cs0212050-3manifolds-boxes] Every Closed Polyhedral $3$-Manifold in $\mathbb{R}^4$ Built of Rectangular Boxes Is Orthogonal (O'Rourke, CCCG 2002, 24.4y, FLAGSHIP) | **Proved** (`audited`) | — | — |
 
 Full statements, proof summaries, novelty receipts, and caveats are recorded in [`RESULTS.md`](RESULTS.md) and each target's `TARGET.md` and `AUDIT.md`.
 
@@ -1889,7 +1890,7 @@ Full statements, proof summaries, novelty receipts, and caveats are recorded in 
 
 ### 1. Exact-Arithmetic Python Verifiers
 
-Every target directory includes both the finder's `verify.py` and an independent checker script under `notes/check-check-*.py` (407 of 1881 independent checkers require Python 3.10+ standard library only; the remaining 118 use `sympy` and/or `mpmath`).
+Every target directory includes both the finder's `verify.py` and an independent checker script under `notes/check-check-*.py` (407 of 1882 independent checkers require Python 3.10+ standard library only; the remaining 118 use `sympy` and/or `mpmath`).
 
 To run any single independent verifier:
 
@@ -1897,7 +1898,7 @@ To run any single independent verifier:
 python3 targets/<target-id>/notes/check-check-*.py
 ```
 
-To run all 1881 independent verifiers:
+To run all 1882 independent verifiers:
 
 ```bash
 for s in targets/*/notes/check-check-*.py; do
@@ -2030,7 +2031,7 @@ All 100 formalizations imported in [`lean/OpenMath.lean`](lean/OpenMath.lean) co
 │   ├── lean-toolchain
 │   ├── OpenMath.lean
 │   └── OpenMath/        # 100 verified Lean 4 modules
-└── targets/             # 1881 verified target directories
+└── targets/             # 1882 verified target directories
 ```
 
 Each target directory contains `TARGET.md`, `COUNTEREXAMPLE.md` or `PROOF.md`, `AUDIT.md`, `verify.py`, and `notes/` (independent checker script and report, audit helper/ruling notes where applicable, and Gate 2/3 novelty receipts).
