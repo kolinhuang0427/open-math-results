@@ -1,10 +1,10 @@
 # Open Math — Verified Results
 
-This repository contains **1883 verified mathematical results** and their verification artifacts (exact-arithmetic Python verifiers, independent adversarial audit and novelty reports, and **100 Lean 4 formalizations**).
+This repository contains **1885 verified mathematical results** and their verification artifacts (exact-arithmetic Python verifiers, independent adversarial audit and novelty reports, and **100 Lean 4 formalizations**).
 
 > **Note:** Internal auditing, exact computation, and formalization of primary-source definitions do not constitute external peer review. See [`RESULTS.md`](RESULTS.md) and each target's `AUDIT.md` for full statements, scope, novelty receipts, and caveats.
 
-## Summary of Results (1883 Verified)
+## Summary of Results (1885 Verified)
 
 | # | Target | Conjecture / Problem | Verdict | Independent Python Verifier | Lean 4 Formalization |
 |---|---|---|---|---|---|
@@ -1884,6 +1884,8 @@ This repository contains **1883 verified mathematical results** and their verifi
 | 1874 | [`chaplick-1607.06444-rho23-etr`](targets/chaplick-1607.06444-rho23-etr/PROOF.md) | [targets/chaplick-1607.06444-rho23-etr] $\exists\mathbb{R}$-Completeness of the 3D Plane Cover Number $\rho^2_3(G) \le k$ (FLAGSHIP) | **Proved** (`audited`) | — | — |
 | 1875 | [`orourke-cs0212050-3manifolds-boxes`](targets/orourke-cs0212050-3manifolds-boxes/PROOF.md) | [targets/orourke-cs0212050-3manifolds-boxes] Every Closed Polyhedral $3$-Manifold in $\mathbb{R}^4$ Built of Rectangular Boxes Is Orthogonal (O'Rourke, CCCG 2002, 24.4y, FLAGSHIP) | **Proved** (`audited`) | — | — |
 | 1876 | [`chen-muller-lmcs2013-pit-periomorphism-horn`](targets/chen-muller-lmcs2013-pit-periomorphism-horn/PROOF.md) | [targets/chen-muller-lmcs2013-pit-periomorphism-horn] Quantifier-Alternation Preservation for Positive Horn Formulas on $\aleph_0$-Categorical Structures Fails for Every $t \ge 1$ (Chen–Müller, LMCS 2013) | **Proved** (`audited`) | — | — |
+| 1877 | [`dal-lago-hofmann-lmcs2010-qbal-unbounded-exists`](targets/dal-lago-hofmann-lmcs2010-qbal-unbounded-exists/PROOF.md) | [targets/dal-lago-hofmann-lmcs2010-qbal-unbounded-exists] Unbounded Existential Quantification in $\mathrm{QBAL}$ Captures Exactly $\mathrm{PR}$ and Does Not Embed $\mathrm{LJ}$ / $\mathrm{G2i}$ (Dal Lago–Hofmann, LMCS 2010, Milestone) | **Proved** (`audited`) | — | — |
+| 1878 | [`schwentick-zeume-lmcs2012-fo2-data-succ-lo`](targets/schwentick-zeume-lmcs2012-fo2-data-succ-lo/PROOF.md) | [targets/schwentick-zeume-lmcs2012-fo2-data-succ-lo] Fixed-Alphabet $\mathrm{FO}^2(\Sigma, \le_1, [\preceq_2, S_2])$ Finite Satisfiability Is `EXPSPACE`-Complete Even for $/\Sigma/=1$ (Schwentick–Zeume, LMCS 2012 §5) | **Proved** (`audited`) | — | — |
 
 Full statements, proof summaries, novelty receipts, and caveats are recorded in [`RESULTS.md`](RESULTS.md) and each target's `TARGET.md` and `AUDIT.md`.
 
@@ -1891,7 +1893,7 @@ Full statements, proof summaries, novelty receipts, and caveats are recorded in 
 
 ### 1. Exact-Arithmetic Python Verifiers
 
-Every target directory includes both the finder's `verify.py` and an independent checker script under `notes/check-check-*.py` (407 of 1883 independent checkers require Python 3.10+ standard library only; the remaining 118 use `sympy` and/or `mpmath`).
+Every target directory includes both the finder's `verify.py` and an independent checker script under `notes/check-check-*.py` (407 of 1885 independent checkers require Python 3.10+ standard library only; the remaining 118 use `sympy` and/or `mpmath`).
 
 To run any single independent verifier:
 
@@ -1899,7 +1901,7 @@ To run any single independent verifier:
 python3 targets/<target-id>/notes/check-check-*.py
 ```
 
-To run all 1883 independent verifiers:
+To run all 1885 independent verifiers:
 
 ```bash
 for s in targets/*/notes/check-check-*.py; do
@@ -2032,7 +2034,7 @@ All 100 formalizations imported in [`lean/OpenMath.lean`](lean/OpenMath.lean) co
 │   ├── lean-toolchain
 │   ├── OpenMath.lean
 │   └── OpenMath/        # 100 verified Lean 4 modules
-└── targets/             # 1883 verified target directories
+└── targets/             # 1885 verified target directories
 ```
 
 Each target directory contains `TARGET.md`, `COUNTEREXAMPLE.md` or `PROOF.md`, `AUDIT.md`, `verify.py`, and `notes/` (independent checker script and report, audit helper/ruling notes where applicable, and Gate 2/3 novelty receipts).
