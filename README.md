@@ -1,10 +1,10 @@
 # Open Math — Verified Results
 
-This repository contains **1875 verified mathematical results** and their verification artifacts (exact-arithmetic Python verifiers, independent adversarial audit and novelty reports, and **100 Lean 4 formalizations**).
+This repository contains **1878 verified mathematical results** and their verification artifacts (exact-arithmetic Python verifiers, independent adversarial audit and novelty reports, and **100 Lean 4 formalizations**).
 
 > **Note:** Internal auditing, exact computation, and formalization of primary-source definitions do not constitute external peer review. See [`RESULTS.md`](RESULTS.md) and each target's `AUDIT.md` for full statements, scope, novelty receipts, and caveats.
 
-## Summary of Results (1875 Verified)
+## Summary of Results (1878 Verified)
 
 | # | Target | Conjecture / Problem | Verdict | Independent Python Verifier | Lean 4 Formalization |
 |---|---|---|---|---|---|
@@ -1876,6 +1876,9 @@ This repository contains **1875 verified mathematical results** and their verifi
 | 1866 | [`cao-1403.1515-interval-editing-fpt`](targets/cao-1403.1515-interval-editing-fpt/PROOF.md) | [targets/cao-1403.1515-interval-editing-fpt] `Interval Editing` Is Fixed-Parameter Tractable in $2^{O(k \log k)} n^{O(1)}$ Time (FLAGSHIP) | **Proved** (`audited`) | — | — |
 | 1867 | [`saether-telle-vatshelle-jair4831-ktrap-bigraph-recog`](targets/saether-telle-vatshelle-jair4831-ktrap-bigraph-recog/PROOF.md) | [targets/saether-telle-vatshelle-jair4831-ktrap-bigraph-recog] $\mathsf{NP}$-Completeness of Recognizing Connected $k$-Trapezoid Bigraphs ($k = 2$, $k = 3$, and Input $k$) (MILESTONE, standalone split) | **Proved** (`audited`) | — | — |
 | 1868 | [`richomme-dmtcs411-lyndon-generating-morphisms`](targets/richomme-dmtcs411-lyndon-generating-morphisms/PROOF.md) | [targets/richomme-dmtcs411-lyndon-generating-morphisms] Characterization and Decidability of Morphisms Generating an Infinite Lyndon Word (All Finite Alphabets $/A/ \ge 3$) | **Proved** (`audited`) | — | — |
+| 1869 | [`jerabek-1305.4912-infindep-bases`](targets/jerabek-1305.4912-infindep-bases/PROOF.md) | [targets/jerabek-1305.4912-infindep-bases] Independent Bases of Admissible Rules with Infinitely Many Parameters for All Cluster-Extensible Modal Logics | **Proved** (`audited`) | — | — |
+| 1870 | [`chatterjee-1504.06117-nwa-limavg-sum`](targets/chatterjee-1504.06117-nwa-limavg-sum/PROOF.md) | [targets/chatterjee-1504.06117-nwa-limavg-sum] Refutation of Conjecture 1 (`conj1`): Undecidability of Emptiness for Deterministic $(\mathrm{LimAvg}^{\sup}; \mathrm{Sum})$-Nested Weighted Automata | **Proved** (`audited`) | — | — |
+| 1871 | [`bkmn-1512.00481-hs-36-fpt`](targets/bkmn-1512.00481-hs-36-fpt/PROOF.md) | [targets/bkmn-1512.00481-hs-36-fpt] $\mathsf{W[1]}$-Hardness and ETH-Tight Lower Bound for `Hitting Set` on $(3, 6)$-Systems | **Proved** (`audited`) | — | — |
 
 Full statements, proof summaries, novelty receipts, and caveats are recorded in [`RESULTS.md`](RESULTS.md) and each target's `TARGET.md` and `AUDIT.md`.
 
@@ -1883,7 +1886,7 @@ Full statements, proof summaries, novelty receipts, and caveats are recorded in 
 
 ### 1. Exact-Arithmetic Python Verifiers
 
-Every target directory includes both the finder's `verify.py` and an independent checker script under `notes/check-check-*.py` (407 of 1875 independent checkers require Python 3.10+ standard library only; the remaining 118 use `sympy` and/or `mpmath`).
+Every target directory includes both the finder's `verify.py` and an independent checker script under `notes/check-check-*.py` (407 of 1878 independent checkers require Python 3.10+ standard library only; the remaining 118 use `sympy` and/or `mpmath`).
 
 To run any single independent verifier:
 
@@ -1891,7 +1894,7 @@ To run any single independent verifier:
 python3 targets/<target-id>/notes/check-check-*.py
 ```
 
-To run all 1875 independent verifiers:
+To run all 1878 independent verifiers:
 
 ```bash
 for s in targets/*/notes/check-check-*.py; do
@@ -2024,7 +2027,7 @@ All 100 formalizations imported in [`lean/OpenMath.lean`](lean/OpenMath.lean) co
 │   ├── lean-toolchain
 │   ├── OpenMath.lean
 │   └── OpenMath/        # 100 verified Lean 4 modules
-└── targets/             # 1875 verified target directories
+└── targets/             # 1878 verified target directories
 ```
 
 Each target directory contains `TARGET.md`, `COUNTEREXAMPLE.md` or `PROOF.md`, `AUDIT.md`, `verify.py`, and `notes/` (independent checker script and report, audit helper/ruling notes where applicable, and Gate 2/3 novelty receipts).
