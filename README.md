@@ -1,10 +1,10 @@
 # Open Math — Verified Results
 
-This repository contains **1913 verified mathematical results** and their verification artifacts (exact-arithmetic Python verifiers, independent adversarial audit and novelty reports, and **100 Lean 4 formalizations**).
+This repository contains **1914 verified mathematical results** and their verification artifacts (exact-arithmetic Python verifiers, independent adversarial audit and novelty reports, and **100 Lean 4 formalizations**).
 
 > **Note:** Internal auditing, exact computation, and formalization of primary-source definitions do not constitute external peer review. See [`RESULTS.md`](RESULTS.md) and each target's `AUDIT.md` for full statements, scope, novelty receipts, and caveats.
 
-## Summary of Results (1913 Verified)
+## Summary of Results (1914 Verified)
 
 | # | Target | Conjecture / Problem | Verdict | Independent Python Verifier | Lean 4 Formalization |
 |---|---|---|---|---|---|
@@ -1914,6 +1914,7 @@ This repository contains **1913 verified mathematical results** and their verifi
 | 1904 | [`lehtinen-1708.04845-mu-interpretation-conjecture`](targets/lehtinen-1708.04845-mu-interpretation-conjecture/PROOF.md) | [targets/lehtinen-1708.04845-mu-interpretation-conjecture/](targets/lehtinen-1708.04845-mu-interpretation-conjecture/) | **Proved** (`audited`) | — | — |
 | 1905 | [`salehi-1303.6129-rtva-hierarchy-blind`](targets/salehi-1303.6129-rtva-hierarchy-blind/PROOF.md) | [targets/salehi-1303.6129-rtva-hierarchy-blind/](targets/salehi-1303.6129-rtva-hierarchy-blind/) | **Proved** (`audited`) | — | — |
 | 1906 | [`dellamonica-1709.02104-omegat-complete`](targets/dellamonica-1709.02104-omegat-complete/PROOF.md) | [targets/dellamonica-1709.02104-omegat-complete/](targets/dellamonica-1709.02104-omegat-complete/) | **Proved** (`audited`) | — | — |
+| 1907 | [`kufleitner-1509.06207-bsigma2-succ-mod`](targets/kufleitner-1509.06207-bsigma2-succ-mod/PROOF.md) | [targets/kufleitner-1509.06207-bsigma2-succ-mod/](targets/kufleitner-1509.06207-bsigma2-succ-mod/) | **Proved** (`audited`) | — | — |
 
 Full statements, proof summaries, novelty receipts, and caveats are recorded in [`RESULTS.md`](RESULTS.md) and each target's `TARGET.md` and `AUDIT.md`.
 
@@ -1921,7 +1922,7 @@ Full statements, proof summaries, novelty receipts, and caveats are recorded in 
 
 ### 1. Exact-Arithmetic Python Verifiers
 
-Every target directory includes both the finder's `verify.py` and an independent checker script under `notes/check-check-*.py` (407 of 1913 independent checkers require Python 3.10+ standard library only; the remaining 118 use `sympy` and/or `mpmath`).
+Every target directory includes both the finder's `verify.py` and an independent checker script under `notes/check-check-*.py` (407 of 1914 independent checkers require Python 3.10+ standard library only; the remaining 118 use `sympy` and/or `mpmath`).
 
 To run any single independent verifier:
 
@@ -1929,7 +1930,7 @@ To run any single independent verifier:
 python3 targets/<target-id>/notes/check-check-*.py
 ```
 
-To run all 1913 independent verifiers:
+To run all 1914 independent verifiers:
 
 ```bash
 for s in targets/*/notes/check-check-*.py; do
@@ -2062,7 +2063,7 @@ All 100 formalizations imported in [`lean/OpenMath.lean`](lean/OpenMath.lean) co
 │   ├── lean-toolchain
 │   ├── OpenMath.lean
 │   └── OpenMath/        # 100 verified Lean 4 modules
-└── targets/             # 1913 verified target directories
+└── targets/             # 1914 verified target directories
 ```
 
 Each target directory contains `TARGET.md`, `COUNTEREXAMPLE.md` or `PROOF.md`, `AUDIT.md`, `verify.py`, and `notes/` (independent checker script and report, audit helper/ruling notes where applicable, and Gate 2/3 novelty receipts).
