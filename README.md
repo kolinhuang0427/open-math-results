@@ -1,10 +1,10 @@
 # Open Math — Verified Results
 
-This repository contains **1902 verified mathematical results** and their verification artifacts (exact-arithmetic Python verifiers, independent adversarial audit and novelty reports, and **100 Lean 4 formalizations**).
+This repository contains **1913 verified mathematical results** and their verification artifacts (exact-arithmetic Python verifiers, independent adversarial audit and novelty reports, and **100 Lean 4 formalizations**).
 
 > **Note:** Internal auditing, exact computation, and formalization of primary-source definitions do not constitute external peer review. See [`RESULTS.md`](RESULTS.md) and each target's `AUDIT.md` for full statements, scope, novelty receipts, and caveats.
 
-## Summary of Results (1902 Verified)
+## Summary of Results (1913 Verified)
 
 | # | Target | Conjecture / Problem | Verdict | Independent Python Verifier | Lean 4 Formalization |
 |---|---|---|---|---|---|
@@ -1903,6 +1903,17 @@ This repository contains **1902 verified mathematical results** and their verifi
 | 1893 | [`cabalar-cs0207032-kc-nested-conditionals`](targets/cabalar-cs0207032-kc-nested-conditionals/PROOF.md) | [targets/cabalar-cs0207032-kc-nested-conditionals/](targets/cabalar-cs0207032-kc-nested-conditionals/) | **No (Negative)** (`audited`) | — | — |
 | 1894 | [`schmidt-schauss-rta2013.239-poly-seq-conservativity`](targets/schmidt-schauss-rta2013.239-poly-seq-conservativity/PROOF.md) | [targets/schmidt-schauss-rta2013.239-poly-seq-conservativity/](targets/schmidt-schauss-rta2013.239-poly-seq-conservativity/) | **Proved** (`audited`) | — | — |
 | 1895 | [`ketema-0912.4947-wo-icrs-fair`](targets/ketema-0912.4947-wo-icrs-fair/COUNTEREXAMPLE.md) | [targets/ketema-0912.4947-wo-icrs-fair/](targets/ketema-0912.4947-wo-icrs-fair/) | **False** (`audited`) | — | — |
+| 1896 | [`shtrakov-cs0702129-infinite-optimal-fta`](targets/shtrakov-cs0702129-infinite-optimal-fta/PROOF.md) | [targets/shtrakov-cs0702129-infinite-optimal-fta/](targets/shtrakov-cs0702129-infinite-optimal-fta/) | **Proved** (`audited`) | — | — |
+| 1897 | [`nguyen-pak-1710.04171-existential-vc`](targets/nguyen-pak-1710.04171-existential-vc/PROOF.md) | [targets/nguyen-pak-1710.04171-existential-vc/](targets/nguyen-pak-1710.04171-existential-vc/) | **Proved** (`audited`) | — | — |
+| 1898 | [`chapdelaine-cs0606058-ntisp-half`](targets/chapdelaine-cs0606058-ntisp-half/PROOF.md) | [targets/chapdelaine-cs0606058-ntisp-half/](targets/chapdelaine-cs0606058-ntisp-half/) | **Proved** (`audited`) | — | — |
+| 1899 | [`bednarczyk-1812.04413-k4-multimodal-local-fmp`](targets/bednarczyk-1812.04413-k4-multimodal-local-fmp/PROOF.md) | [targets/bednarczyk-1812.04413-k4-multimodal-local-fmp/](targets/bednarczyk-1812.04413-k4-multimodal-local-fmp/) | **Proved** (`audited`) | — | — |
+| 1900 | [`marchant-1812.05064-2413-balloons`](targets/marchant-1812.05064-2413-balloons/PROOF.md) | [targets/marchant-1812.05064-2413-balloons/](targets/marchant-1812.05064-2413-balloons/) | **Proved** (`audited`) | — | — |
+| 1901 | [`simon-apt-1211.5938-fbrp-pspace`](targets/simon-apt-1211.5938-fbrp-pspace/PROOF.md) | [targets/simon-apt-1211.5938-fbrp-pspace/](targets/simon-apt-1211.5938-fbrp-pspace/) | **Proved** (`audited`) | — | — |
+| 1902 | [`bruyere-ita2012-multiword-aperiodic`](targets/bruyere-ita2012-multiword-aperiodic/PROOF.md) | [targets/bruyere-ita2012-multiword-aperiodic/](targets/bruyere-ita2012-multiword-aperiodic/) | **Proved** (`audited`) | — | — |
+| 1903 | [`li-zhan-esa2016.62-random-axis-yaoyao`](targets/li-zhan-esa2016.62-random-axis-yaoyao/PROOF.md) | [targets/li-zhan-esa2016.62-random-axis-yaoyao/](targets/li-zhan-esa2016.62-random-axis-yaoyao/) | **Proved** (`audited`) | — | — |
+| 1904 | [`lehtinen-1708.04845-mu-interpretation-conjecture`](targets/lehtinen-1708.04845-mu-interpretation-conjecture/PROOF.md) | [targets/lehtinen-1708.04845-mu-interpretation-conjecture/](targets/lehtinen-1708.04845-mu-interpretation-conjecture/) | **Proved** (`audited`) | — | — |
+| 1905 | [`salehi-1303.6129-rtva-hierarchy-blind`](targets/salehi-1303.6129-rtva-hierarchy-blind/PROOF.md) | [targets/salehi-1303.6129-rtva-hierarchy-blind/](targets/salehi-1303.6129-rtva-hierarchy-blind/) | **Proved** (`audited`) | — | — |
+| 1906 | [`dellamonica-1709.02104-omegat-complete`](targets/dellamonica-1709.02104-omegat-complete/PROOF.md) | [targets/dellamonica-1709.02104-omegat-complete/](targets/dellamonica-1709.02104-omegat-complete/) | **Proved** (`audited`) | — | — |
 
 Full statements, proof summaries, novelty receipts, and caveats are recorded in [`RESULTS.md`](RESULTS.md) and each target's `TARGET.md` and `AUDIT.md`.
 
@@ -1910,7 +1921,7 @@ Full statements, proof summaries, novelty receipts, and caveats are recorded in 
 
 ### 1. Exact-Arithmetic Python Verifiers
 
-Every target directory includes both the finder's `verify.py` and an independent checker script under `notes/check-check-*.py` (407 of 1902 independent checkers require Python 3.10+ standard library only; the remaining 118 use `sympy` and/or `mpmath`).
+Every target directory includes both the finder's `verify.py` and an independent checker script under `notes/check-check-*.py` (407 of 1913 independent checkers require Python 3.10+ standard library only; the remaining 118 use `sympy` and/or `mpmath`).
 
 To run any single independent verifier:
 
@@ -1918,7 +1929,7 @@ To run any single independent verifier:
 python3 targets/<target-id>/notes/check-check-*.py
 ```
 
-To run all 1902 independent verifiers:
+To run all 1913 independent verifiers:
 
 ```bash
 for s in targets/*/notes/check-check-*.py; do
@@ -2051,7 +2062,7 @@ All 100 formalizations imported in [`lean/OpenMath.lean`](lean/OpenMath.lean) co
 │   ├── lean-toolchain
 │   ├── OpenMath.lean
 │   └── OpenMath/        # 100 verified Lean 4 modules
-└── targets/             # 1902 verified target directories
+└── targets/             # 1913 verified target directories
 ```
 
 Each target directory contains `TARGET.md`, `COUNTEREXAMPLE.md` or `PROOF.md`, `AUDIT.md`, `verify.py`, and `notes/` (independent checker script and report, audit helper/ruling notes where applicable, and Gate 2/3 novelty receipts).
