@@ -1,10 +1,10 @@
 # Open Math — Verified Results
 
-This repository contains **1917 verified mathematical results** and their verification artifacts (exact-arithmetic Python verifiers, independent adversarial audit and novelty reports, and **100 Lean 4 formalizations**).
+This repository contains **1920 verified mathematical results** and their verification artifacts (exact-arithmetic Python verifiers, independent adversarial audit and novelty reports, and **100 Lean 4 formalizations**).
 
 > **Note:** Internal auditing, exact computation, and formalization of primary-source definitions do not constitute external peer review. See [`RESULTS.md`](RESULTS.md) and each target's `AUDIT.md` for full statements, scope, novelty receipts, and caveats.
 
-## Summary of Results (1917 Verified)
+## Summary of Results (1920 Verified)
 
 | # | Target | Conjecture / Problem | Verdict | Independent Python Verifier | Lean 4 Formalization |
 |---|---|---|---|---|---|
@@ -1918,6 +1918,9 @@ This repository contains **1917 verified mathematical results** and their verifi
 | 1908 | [`bollig-lmcs4-4-16-unambig-2vpa`](targets/bollig-lmcs4-4-16-unambig-2vpa/PROOF.md) | [targets/bollig-lmcs4-4-16-unambig-2vpa/](targets/bollig-lmcs4-4-16-unambig-2vpa/) | **Proved** (`audited`) | — | — |
 | 1909 | [`bourhis-lutz-2010.11842-alc-cq-containment`](targets/bourhis-lutz-2010.11842-alc-cq-containment/PROOF.md) | [targets/bourhis-lutz-2010.11842-alc-cq-containment/](targets/bourhis-lutz-2010.11842-alc-cq-containment/) | **Proved** (`audited`) | — | — |
 | 1910 | [`dave-1906.04199-linear-modulus`](targets/dave-1906.04199-linear-modulus/PROOF.md) | [targets/dave-1906.04199-linear-modulus/](targets/dave-1906.04199-linear-modulus/) | **Proved** (`audited`) | — | — |
+| 1911 | [`szymanska-dmtcs596-conj1.4-2col-hyp`](targets/szymanska-dmtcs596-conj1.4-2col-hyp/PROOF.md) | [targets/szymanska-dmtcs596-conj1.4-2col-hyp/](targets/szymanska-dmtcs596-conj1.4-2col-hyp/) | **Proved** (`audited`) | — | — |
+| 1912 | [`pantone-1403.5014-conj-wilf`](targets/pantone-1403.5014-conj-wilf/PROOF.md) | [targets/pantone-1403.5014-conj-wilf/](targets/pantone-1403.5014-conj-wilf/) | **Proved** (`audited`) | — | — |
+| 1913 | [`gupta-1302.5445-thrifty-robust-steiner`](targets/gupta-1302.5445-thrifty-robust-steiner/PROOF.md) | [targets/gupta-1302.5445-thrifty-robust-steiner/](targets/gupta-1302.5445-thrifty-robust-steiner/) | **Proved** (`audited`) | — | — |
 
 Full statements, proof summaries, novelty receipts, and caveats are recorded in [`RESULTS.md`](RESULTS.md) and each target's `TARGET.md` and `AUDIT.md`.
 
@@ -1925,7 +1928,7 @@ Full statements, proof summaries, novelty receipts, and caveats are recorded in 
 
 ### 1. Exact-Arithmetic Python Verifiers
 
-Every target directory includes both the finder's `verify.py` and an independent checker script under `notes/check-check-*.py` (407 of 1917 independent checkers require Python 3.10+ standard library only; the remaining 118 use `sympy` and/or `mpmath`).
+Every target directory includes both the finder's `verify.py` and an independent checker script under `notes/check-check-*.py` (407 of 1920 independent checkers require Python 3.10+ standard library only; the remaining 118 use `sympy` and/or `mpmath`).
 
 To run any single independent verifier:
 
@@ -1933,7 +1936,7 @@ To run any single independent verifier:
 python3 targets/<target-id>/notes/check-check-*.py
 ```
 
-To run all 1917 independent verifiers:
+To run all 1920 independent verifiers:
 
 ```bash
 for s in targets/*/notes/check-check-*.py; do
@@ -2066,7 +2069,7 @@ All 100 formalizations imported in [`lean/OpenMath.lean`](lean/OpenMath.lean) co
 │   ├── lean-toolchain
 │   ├── OpenMath.lean
 │   └── OpenMath/        # 100 verified Lean 4 modules
-└── targets/             # 1917 verified target directories
+└── targets/             # 1920 verified target directories
 ```
 
 Each target directory contains `TARGET.md`, `COUNTEREXAMPLE.md` or `PROOF.md`, `AUDIT.md`, `verify.py`, and `notes/` (independent checker script and report, audit helper/ruling notes where applicable, and Gate 2/3 novelty receipts).
