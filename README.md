@@ -1,10 +1,10 @@
 # Open Math — Verified Results
 
-This repository contains **1950 verified mathematical results** and their verification artifacts (exact-arithmetic Python verifiers, independent adversarial audit and novelty reports, and **100 Lean 4 formalizations**).
+This repository contains **1976 verified mathematical results** and their verification artifacts (exact-arithmetic Python verifiers, independent adversarial audit and novelty reports, and **100 Lean 4 formalizations**).
 
 > **Note:** Internal auditing, exact computation, and formalization of primary-source definitions do not constitute external peer review. See [`RESULTS.md`](RESULTS.md) and each target's `AUDIT.md` for full statements, scope, novelty receipts, and caveats.
 
-## Summary of Results (1950 Verified)
+## Summary of Results (1976 Verified)
 
 | # | Target | Conjecture / Problem | Verdict | Independent Python Verifier | Lean 4 Formalization |
 |---|---|---|---|---|---|
@@ -1951,6 +1951,32 @@ This repository contains **1950 verified mathematical results** and their verifi
 | 1941 | [`caminada-2015-gdg-min-length`](targets/caminada-2015-gdg-min-length/PROOF.md) | [targets/caminada-2015-gdg-min-length/](targets/caminada-2015-gdg-min-length/) | **Proved** (`audited`) | — | — |
 | 1942 | [`cyras-toni-1603.08714-abap-principle-i`](targets/cyras-toni-1603.08714-abap-principle-i/COUNTEREXAMPLE.md) | [targets/cyras-toni-1603.08714-abap-principle-i/](targets/cyras-toni-1603.08714-abap-principle-i/) | **False** (`audited`) | — | — |
 | 1943 | [`dgsr-1304.6552-toms-frob-variety`](targets/dgsr-1304.6552-toms-frob-variety/COUNTEREXAMPLE.md) | [targets/dgsr-1304.6552-toms-frob-variety/](targets/dgsr-1304.6552-toms-frob-variety/) | **False** (`audited`) | — | — |
+| 1944 | [`groshaus-dmtcs533-restricted-transversals`](targets/groshaus-dmtcs533-restricted-transversals/PROOF.md) | [targets/groshaus-dmtcs533-restricted-transversals/](targets/groshaus-dmtcs533-restricted-transversals/) | **Proved** (`audited`) | — | — |
+| 1945 | [`french-1812.11741-mac-completeness`](targets/french-1812.11741-mac-completeness/COUNTEREXAMPLE.md) | [targets/french-1812.11741-mac-completeness/](targets/french-1812.11741-mac-completeness/) | **False** (`audited`) | — | — |
+| 1946 | [`baumann-ulbricht-jair11791-conj3.7-stb-diag`](targets/baumann-ulbricht-jair11791-conj3.7-stb-diag/COUNTEREXAMPLE.md) | [targets/baumann-ulbricht-jair11791-conj3.7-stb-diag/](targets/baumann-ulbricht-jair11791-conj3.7-stb-diag/) | **False** (`audited`) | — | — |
+| 1947 | [`fernandez-gil-1404.6566-alc-tmin-complexity`](targets/fernandez-gil-1404.6566-alc-tmin-complexity/PROOF.md) | [targets/fernandez-gil-1404.6566-alc-tmin-complexity/](targets/fernandez-gil-1404.6566-alc-tmin-complexity/) | **Proved** (`audited`) | — | — |
+| 1948 | [`finkel-1712.07945-1blind-borel-gt3`](targets/finkel-1712.07945-1blind-borel-gt3/PROOF.md) | [targets/finkel-1712.07945-1blind-borel-gt3/](targets/finkel-1712.07945-1blind-borel-gt3/) | **Proved** (`audited`) | — | — |
+| 1949 | [`praveen-1106.2122-1safe-ctl-vc`](targets/praveen-1106.2122-1safe-ctl-vc/PROOF.md) | [targets/praveen-1106.2122-1safe-ctl-vc/](targets/praveen-1106.2122-1safe-ctl-vc/) | **Proved** (`audited`) | — | — |
+| 1950 | [`ten-cate-jair4057-fo-explicit-lb`](targets/ten-cate-jair4057-fo-explicit-lb/PROOF.md) | [targets/ten-cate-jair4057-fo-explicit-lb/](targets/ten-cate-jair4057-fo-explicit-lb/) | **Proved** (`audited`) | — | — |
+| 1951 | [`peters-1609.03537-sp-two-voter-tu`](targets/peters-1609.03537-sp-two-voter-tu/COUNTEREXAMPLE.md) | [targets/peters-1609.03537-sp-two-voter-tu/](targets/peters-1609.03537-sp-two-voter-tu/) | **False** (`audited`) | — | — |
+| 1952 | [`caminada-dunne-aac2019-gpg-min-sadm`](targets/caminada-dunne-aac2019-gpg-min-sadm/PROOF.md) | [targets/caminada-dunne-aac2019-gpg-min-sadm/](targets/caminada-dunne-aac2019-gpg-min-sadm/) | **Proved** (`audited`) | — | — |
+| 1953 | [`ernst-1407.0784-q1-simp-cycle`](targets/ernst-1407.0784-q1-simp-cycle/PROOF.md) | [targets/ernst-1407.0784-q1-simp-cycle/](targets/ernst-1407.0784-q1-simp-cycle/) | **Proved** (`audited`) | — | — |
+| 1954 | [`diaz-banez-1211.1490-max-stab-noncross-clusters`](targets/diaz-banez-1211.1490-max-stab-noncross-clusters/PROOF.md) | [targets/diaz-banez-1211.1490-max-stab-noncross-clusters/](targets/diaz-banez-1211.1490-max-stab-noncross-clusters/) | **Proved** (`audited`) | — | — |
+| 1955 | [`krishna-1408.5968-rta-2clk-tb-game`](targets/krishna-1408.5968-rta-2clk-tb-game/PROOF.md) | [targets/krishna-1408.5968-rta-2clk-tb-game/](targets/krishna-1408.5968-rta-2clk-tb-game/) | **Proved** (`audited`) | — | — |
+| 1956 | [`jain-fsttcs2019.18-digraph-bandwidth`](targets/jain-fsttcs2019.18-digraph-bandwidth/PROOF.md) | [targets/jain-fsttcs2019.18-digraph-bandwidth/](targets/jain-fsttcs2019.18-digraph-bandwidth/) | **Proved** (`audited`) | — | — |
+| 1957 | [`akshay-1707.01157-1r1i-coverability`](targets/akshay-1707.01157-1r1i-coverability/PROOF.md) | [targets/akshay-1707.01157-1r1i-coverability/](targets/akshay-1707.01157-1r1i-coverability/) | **Proved** (`audited`) | — | — |
+| 1958 | [`bridoux-1702.03101-ban-necc-half`](targets/bridoux-1702.03101-ban-necc-half/COUNTEREXAMPLE.md) | [targets/bridoux-1702.03101-ban-necc-half/](targets/bridoux-1702.03101-ban-necc-half/) | **False** (`audited`) | — | — |
+| 1959 | [`winkler-2111.03501-ppda-caret-exptime`](targets/winkler-2111.03501-ppda-caret-exptime/PROOF.md) | [targets/winkler-2111.03501-ppda-caret-exptime/](targets/winkler-2111.03501-ppda-caret-exptime/) | **Proved** (`audited`) | — | — |
+| 1960 | [`gaikwad-2102.06068-th1-ed-vc-polykernel`](targets/gaikwad-2102.06068-th1-ed-vc-polykernel/PROOF.md) | [targets/gaikwad-2102.06068-th1-ed-vc-polykernel/](targets/gaikwad-2102.06068-th1-ed-vc-polykernel/) | **Proved** (`audited`) | — | — |
+| 1961 | [`grandjean-icalp2018.128-subshift-inf-dirs`](targets/grandjean-icalp2018.128-subshift-inf-dirs/PROOF.md) | [targets/grandjean-icalp2018.128-subshift-inf-dirs/](targets/grandjean-icalp2018.128-subshift-inf-dirs/) | **Proved** (`audited`) | — | — |
+| 1962 | [`blasius-2302.07657-dynflow-1cap`](targets/blasius-2302.07657-dynflow-1cap/PROOF.md) | [targets/blasius-2302.07657-dynflow-1cap/](targets/blasius-2302.07657-dynflow-1cap/) | **Proved** (`audited`) | — | — |
+| 1963 | [`currie-1901.06351-lcp-morphism`](targets/currie-1901.06351-lcp-morphism/PROOF.md) | [targets/currie-1901.06351-lcp-morphism/](targets/currie-1901.06351-lcp-morphism/) | **Proved** (`audited`) | — | — |
+| 1964 | [`kagey-2210.09408-minimal-strategy`](targets/kagey-2210.09408-minimal-strategy/PROOF.md) | [targets/kagey-2210.09408-minimal-strategy/](targets/kagey-2210.09408-minimal-strategy/) | **Proved** (`audited`) | — | — |
+| 1965 | [`gurvich-2204.10241-bishortest-vplus`](targets/gurvich-2204.10241-bishortest-vplus/PROOF.md) | [targets/gurvich-2204.10241-bishortest-vplus/](targets/gurvich-2204.10241-bishortest-vplus/) | **Proved** (`audited`) | — | — |
+| 1966 | [`lubiw-1707.00219-cap-unfolding`](targets/lubiw-1707.00219-cap-unfolding/COUNTEREXAMPLE.md) | [targets/lubiw-1707.00219-cap-unfolding/](targets/lubiw-1707.00219-cap-unfolding/) | **False** (`audited`) | — | — |
+| 1967 | [`behague-2105.09806-loc-capture-linear`](targets/behague-2105.09806-loc-capture-linear/COUNTEREXAMPLE.md) | [targets/behague-2105.09806-loc-capture-linear/](targets/behague-2105.09806-loc-capture-linear/) | **False** (`audited`) | — | — |
+| 1968 | [`don-1609.06853-sync-dfa-6sym`](targets/don-1609.06853-sync-dfa-6sym/PROOF.md) | [targets/don-1609.06853-sync-dfa-6sym/](targets/don-1609.06853-sync-dfa-6sym/) | **Proved** (`audited`) | — | — |
+| 1969 | [`balkova-1101.5083-br-nonrev-recurrent`](targets/balkova-1101.5083-br-nonrev-recurrent/COUNTEREXAMPLE.md) | [targets/balkova-1101.5083-br-nonrev-recurrent/](targets/balkova-1101.5083-br-nonrev-recurrent/) | **False** (`audited`) | — | — |
 
 Full statements, proof summaries, novelty receipts, and caveats are recorded in [`RESULTS.md`](RESULTS.md) and each target's `TARGET.md` and `AUDIT.md`.
 
@@ -1958,7 +1984,7 @@ Full statements, proof summaries, novelty receipts, and caveats are recorded in 
 
 ### 1. Exact-Arithmetic Python Verifiers
 
-Every target directory includes both the finder's `verify.py` and an independent checker script under `notes/check-check-*.py` (407 of 1950 independent checkers require Python 3.10+ standard library only; the remaining 118 use `sympy` and/or `mpmath`).
+Every target directory includes both the finder's `verify.py` and an independent checker script under `notes/check-check-*.py` (407 of 1976 independent checkers require Python 3.10+ standard library only; the remaining 118 use `sympy` and/or `mpmath`).
 
 To run any single independent verifier:
 
@@ -1966,7 +1992,7 @@ To run any single independent verifier:
 python3 targets/<target-id>/notes/check-check-*.py
 ```
 
-To run all 1950 independent verifiers:
+To run all 1976 independent verifiers:
 
 ```bash
 for s in targets/*/notes/check-check-*.py; do
@@ -2099,7 +2125,7 @@ All 100 formalizations imported in [`lean/OpenMath.lean`](lean/OpenMath.lean) co
 │   ├── lean-toolchain
 │   ├── OpenMath.lean
 │   └── OpenMath/        # 100 verified Lean 4 modules
-└── targets/             # 1950 verified target directories
+└── targets/             # 1976 verified target directories
 ```
 
 Each target directory contains `TARGET.md`, `COUNTEREXAMPLE.md` or `PROOF.md`, `AUDIT.md`, `verify.py`, and `notes/` (independent checker script and report, audit helper/ruling notes where applicable, and Gate 2/3 novelty receipts).
