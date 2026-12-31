@@ -1,10 +1,10 @@
 # Open Math — Verified Results
 
-This repository contains **1945 verified mathematical results** and their verification artifacts (exact-arithmetic Python verifiers, independent adversarial audit and novelty reports, and **100 Lean 4 formalizations**).
+This repository contains **1950 verified mathematical results** and their verification artifacts (exact-arithmetic Python verifiers, independent adversarial audit and novelty reports, and **100 Lean 4 formalizations**).
 
 > **Note:** Internal auditing, exact computation, and formalization of primary-source definitions do not constitute external peer review. See [`RESULTS.md`](RESULTS.md) and each target's `AUDIT.md` for full statements, scope, novelty receipts, and caveats.
 
-## Summary of Results (1945 Verified)
+## Summary of Results (1950 Verified)
 
 | # | Target | Conjecture / Problem | Verdict | Independent Python Verifier | Lean 4 Formalization |
 |---|---|---|---|---|---|
@@ -1946,6 +1946,11 @@ This repository contains **1945 verified mathematical results** and their verifi
 | 1936 | [`bar-noy-mfcs2022.13-5setdr-stars`](targets/bar-noy-mfcs2022.13-5setdr-stars/PROOF.md) | [targets/bar-noy-mfcs2022.13-5setdr-stars/](targets/bar-noy-mfcs2022.13-5setdr-stars/) | **Proved** (`audited`) | — | — |
 | 1937 | [`walsh-2104.08257-conj-matroid`](targets/walsh-2104.08257-conj-matroid/COUNTEREXAMPLE.md) | [targets/walsh-2104.08257-conj-matroid/](targets/walsh-2104.08257-conj-matroid/) | **False** (`audited`) | — | — |
 | 1938 | [`mamageishvili-1310.8245-lp-13n-bound`](targets/mamageishvili-1310.8245-lp-13n-bound/COUNTEREXAMPLE.md) | [targets/mamageishvili-1310.8245-lp-13n-bound/](targets/mamageishvili-1310.8245-lp-13n-bound/) | **False** (`audited`) | — | — |
+| 1939 | [`berbeglia-1409.7979-durable-goods-skimming`](targets/berbeglia-1409.7979-durable-goods-skimming/COUNTEREXAMPLE.md) | [targets/berbeglia-1409.7979-durable-goods-skimming/](targets/berbeglia-1409.7979-durable-goods-skimming/) | **False** (`audited`) | — | — |
+| 1940 | [`creignou-1404.6445-krom-fair-ic5-ic7`](targets/creignou-1404.6445-krom-fair-ic5-ic7/PROOF.md) | [targets/creignou-1404.6445-krom-fair-ic5-ic7/](targets/creignou-1404.6445-krom-fair-ic5-ic7/) | **Proved** (`audited`) | — | — |
+| 1941 | [`caminada-2015-gdg-min-length`](targets/caminada-2015-gdg-min-length/PROOF.md) | [targets/caminada-2015-gdg-min-length/](targets/caminada-2015-gdg-min-length/) | **Proved** (`audited`) | — | — |
+| 1942 | [`cyras-toni-1603.08714-abap-principle-i`](targets/cyras-toni-1603.08714-abap-principle-i/COUNTEREXAMPLE.md) | [targets/cyras-toni-1603.08714-abap-principle-i/](targets/cyras-toni-1603.08714-abap-principle-i/) | **False** (`audited`) | — | — |
+| 1943 | [`dgsr-1304.6552-toms-frob-variety`](targets/dgsr-1304.6552-toms-frob-variety/COUNTEREXAMPLE.md) | [targets/dgsr-1304.6552-toms-frob-variety/](targets/dgsr-1304.6552-toms-frob-variety/) | **False** (`audited`) | — | — |
 
 Full statements, proof summaries, novelty receipts, and caveats are recorded in [`RESULTS.md`](RESULTS.md) and each target's `TARGET.md` and `AUDIT.md`.
 
@@ -1953,7 +1958,7 @@ Full statements, proof summaries, novelty receipts, and caveats are recorded in 
 
 ### 1. Exact-Arithmetic Python Verifiers
 
-Every target directory includes both the finder's `verify.py` and an independent checker script under `notes/check-check-*.py` (407 of 1945 independent checkers require Python 3.10+ standard library only; the remaining 118 use `sympy` and/or `mpmath`).
+Every target directory includes both the finder's `verify.py` and an independent checker script under `notes/check-check-*.py` (407 of 1950 independent checkers require Python 3.10+ standard library only; the remaining 118 use `sympy` and/or `mpmath`).
 
 To run any single independent verifier:
 
@@ -1961,7 +1966,7 @@ To run any single independent verifier:
 python3 targets/<target-id>/notes/check-check-*.py
 ```
 
-To run all 1945 independent verifiers:
+To run all 1950 independent verifiers:
 
 ```bash
 for s in targets/*/notes/check-check-*.py; do
@@ -2094,7 +2099,7 @@ All 100 formalizations imported in [`lean/OpenMath.lean`](lean/OpenMath.lean) co
 │   ├── lean-toolchain
 │   ├── OpenMath.lean
 │   └── OpenMath/        # 100 verified Lean 4 modules
-└── targets/             # 1945 verified target directories
+└── targets/             # 1950 verified target directories
 ```
 
 Each target directory contains `TARGET.md`, `COUNTEREXAMPLE.md` or `PROOF.md`, `AUDIT.md`, `verify.py`, and `notes/` (independent checker script and report, audit helper/ruling notes where applicable, and Gate 2/3 novelty receipts).
