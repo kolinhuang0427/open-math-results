@@ -1,10 +1,10 @@
 # Open Math — Verified Results
 
-This repository contains **1976 verified mathematical results** and their verification artifacts (exact-arithmetic Python verifiers, independent adversarial audit and novelty reports, and **100 Lean 4 formalizations**).
+This repository contains **1983 verified mathematical results** and their verification artifacts (exact-arithmetic Python verifiers, independent adversarial audit and novelty reports, and **100 Lean 4 formalizations**).
 
 > **Note:** Internal auditing, exact computation, and formalization of primary-source definitions do not constitute external peer review. See [`RESULTS.md`](RESULTS.md) and each target's `AUDIT.md` for full statements, scope, novelty receipts, and caveats.
 
-## Summary of Results (1976 Verified)
+## Summary of Results (1983 Verified)
 
 | # | Target | Conjecture / Problem | Verdict | Independent Python Verifier | Lean 4 Formalization |
 |---|---|---|---|---|---|
@@ -1977,6 +1977,13 @@ This repository contains **1976 verified mathematical results** and their verifi
 | 1967 | [`behague-2105.09806-loc-capture-linear`](targets/behague-2105.09806-loc-capture-linear/COUNTEREXAMPLE.md) | [targets/behague-2105.09806-loc-capture-linear/](targets/behague-2105.09806-loc-capture-linear/) | **False** (`audited`) | — | — |
 | 1968 | [`don-1609.06853-sync-dfa-6sym`](targets/don-1609.06853-sync-dfa-6sym/PROOF.md) | [targets/don-1609.06853-sync-dfa-6sym/](targets/don-1609.06853-sync-dfa-6sym/) | **Proved** (`audited`) | — | — |
 | 1969 | [`balkova-1101.5083-br-nonrev-recurrent`](targets/balkova-1101.5083-br-nonrev-recurrent/COUNTEREXAMPLE.md) | [targets/balkova-1101.5083-br-nonrev-recurrent/](targets/balkova-1101.5083-br-nonrev-recurrent/) | **False** (`audited`) | — | — |
+| 1970 | [`biedl-cs0107031-2row-clickomania`](targets/biedl-cs0107031-2row-clickomania/PROOF.md) | [targets/biedl-cs0107031-2row-clickomania/](targets/biedl-cs0107031-2row-clickomania/) | **Proved** (`audited`) | — | — |
+| 1971 | [`carme-cs0609015-rfta-complexity`](targets/carme-cs0609015-rfta-complexity/PROOF.md) | [targets/carme-cs0609015-rfta-complexity/](targets/carme-cs0609015-rfta-complexity/) | **Proved** (`audited`) | — | — |
+| 1972 | [`demri-cs0306117-pspace-gf2-s4`](targets/demri-cs0306117-pspace-gf2-s4/PROOF.md) | [targets/demri-cs0306117-pspace-gf2-s4/](targets/demri-cs0306117-pspace-gf2-s4/) | **Proved** (`audited`) | — | — |
+| 1973 | [`burel-0805.1464-hha-mod-normalization`](targets/burel-0805.1464-hha-mod-normalization/PROOF.md) | [targets/burel-0805.1464-hha-mod-normalization/](targets/burel-0805.1464-hha-mod-normalization/) | **Proved** (`audited`) | — | — |
+| 1974 | [`goldsmith-jair10577-cpnet-complete`](targets/goldsmith-jair10577-cpnet-complete/PROOF.md) | [targets/goldsmith-jair10577-cpnet-complete/](targets/goldsmith-jair10577-cpnet-complete/) | **Proved** (`audited`) | — | — |
+| 1975 | [`levit-tankus-0901.0858-wcw-c467`](targets/levit-tankus-0901.0858-wcw-c467/PROOF.md) | [targets/levit-tankus-0901.0858-wcw-c467/](targets/levit-tankus-0901.0858-wcw-c467/) | **Proved** (`audited`) | — | — |
+| 1976 | [`rosmanis-cjtcs2014.004-belovs-adversary-linear-range`](targets/rosmanis-cjtcs2014.004-belovs-adversary-linear-range/PROOF.md) | [targets/rosmanis-cjtcs2014.004-belovs-adversary-linear-range/](targets/rosmanis-cjtcs2014.004-belovs-adversary-linear-range/) | **Proved** (`audited`) | — | — |
 
 Full statements, proof summaries, novelty receipts, and caveats are recorded in [`RESULTS.md`](RESULTS.md) and each target's `TARGET.md` and `AUDIT.md`.
 
@@ -1984,7 +1991,7 @@ Full statements, proof summaries, novelty receipts, and caveats are recorded in 
 
 ### 1. Exact-Arithmetic Python Verifiers
 
-Every target directory includes both the finder's `verify.py` and an independent checker script under `notes/check-check-*.py` (407 of 1976 independent checkers require Python 3.10+ standard library only; the remaining 118 use `sympy` and/or `mpmath`).
+Every target directory includes both the finder's `verify.py` and an independent checker script under `notes/check-check-*.py` (407 of 1983 independent checkers require Python 3.10+ standard library only; the remaining 118 use `sympy` and/or `mpmath`).
 
 To run any single independent verifier:
 
@@ -1992,7 +1999,7 @@ To run any single independent verifier:
 python3 targets/<target-id>/notes/check-check-*.py
 ```
 
-To run all 1976 independent verifiers:
+To run all 1983 independent verifiers:
 
 ```bash
 for s in targets/*/notes/check-check-*.py; do
@@ -2125,7 +2132,7 @@ All 100 formalizations imported in [`lean/OpenMath.lean`](lean/OpenMath.lean) co
 │   ├── lean-toolchain
 │   ├── OpenMath.lean
 │   └── OpenMath/        # 100 verified Lean 4 modules
-└── targets/             # 1976 verified target directories
+└── targets/             # 1983 verified target directories
 ```
 
 Each target directory contains `TARGET.md`, `COUNTEREXAMPLE.md` or `PROOF.md`, `AUDIT.md`, `verify.py`, and `notes/` (independent checker script and report, audit helper/ruling notes where applicable, and Gate 2/3 novelty receipts).
