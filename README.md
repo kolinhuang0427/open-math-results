@@ -1,10 +1,10 @@
 # Open Math — Verified Results
 
-This repository contains **2025 verified mathematical results** and their verification artifacts (exact-arithmetic Python verifiers, independent adversarial audit and novelty reports, and **100 Lean 4 formalizations**).
+This repository contains **2031 verified mathematical results** and their verification artifacts (exact-arithmetic Python verifiers, independent adversarial audit and novelty reports, and **100 Lean 4 formalizations**).
 
 > **Note:** Internal auditing, exact computation, and formalization of primary-source definitions do not constitute external peer review. See [`RESULTS.md`](RESULTS.md) and each target's `AUDIT.md` for full statements, scope, novelty receipts, and caveats.
 
-## Summary of Results (2025 Verified)
+## Summary of Results (2031 Verified)
 
 | # | Target | Conjecture / Problem | Verdict | Independent Python Verifier | Lean 4 Formalization |
 |---|---|---|---|---|---|
@@ -2026,6 +2026,12 @@ This repository contains **2025 verified mathematical results** and their verifi
 | 2016 | [`levy-lmcs2018-ghost-omega1-conj`](targets/levy-lmcs2018-ghost-omega1-conj/PROOF.md) | [targets/levy-lmcs2018-ghost-omega1-conj/](targets/levy-lmcs2018-ghost-omega1-conj/) | **Proved** (`audited`) | — | — |
 | 2017 | [`abiteboul-bourhis-vianu-icdt2016-max-sim`](targets/abiteboul-bourhis-vianu-icdt2016-max-sim/PROOF.md) | [targets/abiteboul-bourhis-vianu-icdt2016-max-sim/](targets/abiteboul-bourhis-vianu-icdt2016-max-sim/) | **Proved** (`audited`) | — | — |
 | 2018 | [`martin-shankar-dmtcs2109-clean-room-asymp`](targets/martin-shankar-dmtcs2109-clean-room-asymp/PROOF.md) | [targets/martin-shankar-dmtcs2109-clean-room-asymp/](targets/martin-shankar-dmtcs2109-clean-room-asymp/) | **Proved** (`audited`) | — | — |
+| 2019 | [`cameron-killpatrick-dmtcs21-chord-logconc`](targets/cameron-killpatrick-dmtcs21-chord-logconc/PROOF.md) | [targets/cameron-killpatrick-dmtcs21-chord-logconc/](targets/cameron-killpatrick-dmtcs21-chord-logconc/) | **Proved** (`audited`) | — | — |
+| 2020 | [`havet-nisse-dmtcs21-ear-decomp-dichotomy`](targets/havet-nisse-dmtcs21-ear-decomp-dichotomy/PROOF.md) | [targets/havet-nisse-dmtcs21-ear-decomp-dichotomy/](targets/havet-nisse-dmtcs21-ear-decomp-dichotomy/) | **Proved** (`audited`) | — | — |
+| 2021 | [`fontaine-eptcs2016-ctlscd-2exptime`](targets/fontaine-eptcs2016-ctlscd-2exptime/PROOF.md) | [targets/fontaine-eptcs2016-ctlscd-2exptime/](targets/fontaine-eptcs2016-ctlscd-2exptime/) | **Proved** (`audited`) | — | — |
+| 2022 | [`tsuiki-tsukamoto-lmcs2015-dyadic-subbase-ds`](targets/tsuiki-tsukamoto-lmcs2015-dyadic-subbase-ds/PROOF.md) | [targets/tsuiki-tsukamoto-lmcs2015-dyadic-subbase-ds/](targets/tsuiki-tsukamoto-lmcs2015-dyadic-subbase-ds/) | **Proved** (`audited`) | — | — |
+| 2023 | [`mathissen-lmcs2010-klinear-weighted-logic`](targets/mathissen-lmcs2010-klinear-weighted-logic/PROOF.md) | [targets/mathissen-lmcs2010-klinear-weighted-logic/](targets/mathissen-lmcs2010-klinear-weighted-logic/) | **Proved** (`audited`) | — | — |
+| 2024 | [`normann-lmcs2009-urys-qcb-embedding`](targets/normann-lmcs2009-urys-qcb-embedding/PROOF.md) | [targets/normann-lmcs2009-urys-qcb-embedding/](targets/normann-lmcs2009-urys-qcb-embedding/) | **Proved** (`audited`) | — | — |
 
 Full statements, proof summaries, novelty receipts, and caveats are recorded in [`RESULTS.md`](RESULTS.md) and each target's `TARGET.md` and `AUDIT.md`.
 
@@ -2033,7 +2039,7 @@ Full statements, proof summaries, novelty receipts, and caveats are recorded in 
 
 ### 1. Exact-Arithmetic Python Verifiers
 
-Every target directory includes both the finder's `verify.py` and an independent checker script under `notes/check-check-*.py` (407 of 2025 independent checkers require Python 3.10+ standard library only; the remaining 118 use `sympy` and/or `mpmath`).
+Every target directory includes both the finder's `verify.py` and an independent checker script under `notes/check-check-*.py` (407 of 2031 independent checkers require Python 3.10+ standard library only; the remaining 118 use `sympy` and/or `mpmath`).
 
 To run any single independent verifier:
 
@@ -2041,7 +2047,7 @@ To run any single independent verifier:
 python3 targets/<target-id>/notes/check-check-*.py
 ```
 
-To run all 2025 independent verifiers:
+To run all 2031 independent verifiers:
 
 ```bash
 for s in targets/*/notes/check-check-*.py; do
@@ -2174,7 +2180,7 @@ All 100 formalizations imported in [`lean/OpenMath.lean`](lean/OpenMath.lean) co
 │   ├── lean-toolchain
 │   ├── OpenMath.lean
 │   └── OpenMath/        # 100 verified Lean 4 modules
-└── targets/             # 2025 verified target directories
+└── targets/             # 2031 verified target directories
 ```
 
 Each target directory contains `TARGET.md`, `COUNTEREXAMPLE.md` or `PROOF.md`, `AUDIT.md`, `verify.py`, and `notes/` (independent checker script and report, audit helper/ruling notes where applicable, and Gate 2/3 novelty receipts).
