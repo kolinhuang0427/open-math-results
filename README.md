@@ -1,10 +1,10 @@
 # Open Math — Verified Results
 
-This repository contains **2037 verified mathematical results** and their verification artifacts (exact-arithmetic Python verifiers, independent adversarial audit and novelty reports, and **100 Lean 4 formalizations**).
+This repository contains **2039 verified mathematical results** and their verification artifacts (exact-arithmetic Python verifiers, independent adversarial audit and novelty reports, and **100 Lean 4 formalizations**).
 
 > **Note:** Internal auditing, exact computation, and formalization of primary-source definitions do not constitute external peer review. See [`RESULTS.md`](RESULTS.md) and each target's `AUDIT.md` for full statements, scope, novelty receipts, and caveats.
 
-## Summary of Results (2037 Verified)
+## Summary of Results (2039 Verified)
 
 | # | Target | Conjecture / Problem | Verdict | Independent Python Verifier | Lean 4 Formalization |
 |---|---|---|---|---|---|
@@ -2038,6 +2038,8 @@ This repository contains **2037 verified mathematical results** and their verifi
 | 2028 | [`brunet-pous-mfcs2016-nka-literate`](targets/brunet-pous-mfcs2016-nka-literate/PROOF.md) | [targets/brunet-pous-mfcs2016-nka-literate/](targets/brunet-pous-mfcs2016-nka-literate/) | **Proved** (`audited`) | — | — |
 | 2029 | [`feng-lmcs2017-docm-mtl-tptl1-mc`](targets/feng-lmcs2017-docm-mtl-tptl1-mc/PROOF.md) | [targets/feng-lmcs2017-docm-mtl-tptl1-mc/](targets/feng-lmcs2017-docm-mtl-tptl1-mc/) | **Proved** (`audited`) | — | — |
 | 2030 | [`cigler-faltings-jair2014-market-convention-poa`](targets/cigler-faltings-jair2014-market-convention-poa/PROOF.md) | [targets/cigler-faltings-jair2014-market-convention-poa/](targets/cigler-faltings-jair2014-market-convention-poa/) | **Proved** (`audited`) | — | — |
+| 2031 | [`diaconescu-metcalfe-schnueriger-lmcs2018-real-valued-modal`](targets/diaconescu-metcalfe-schnueriger-lmcs2018-real-valued-modal/PROOF.md) | [targets/diaconescu-metcalfe-schnueriger-lmcs2018-real-valued-modal/](targets/diaconescu-metcalfe-schnueriger-lmcs2018-real-valued-modal/) | **Proved** (`audited`) | — | — |
+| 2032 | [`berger-tratt-lmcs2015-qalpha-axiom`](targets/berger-tratt-lmcs2015-qalpha-axiom/PROOF.md) | [targets/berger-tratt-lmcs2015-qalpha-axiom/](targets/berger-tratt-lmcs2015-qalpha-axiom/) | **Proved** (`audited`) | — | — |
 
 Full statements, proof summaries, novelty receipts, and caveats are recorded in [`RESULTS.md`](RESULTS.md) and each target's `TARGET.md` and `AUDIT.md`.
 
@@ -2045,7 +2047,7 @@ Full statements, proof summaries, novelty receipts, and caveats are recorded in 
 
 ### 1. Exact-Arithmetic Python Verifiers
 
-Every target directory includes both the finder's `verify.py` and an independent checker script under `notes/check-check-*.py` (407 of 2037 independent checkers require Python 3.10+ standard library only; the remaining 118 use `sympy` and/or `mpmath`).
+Every target directory includes both the finder's `verify.py` and an independent checker script under `notes/check-check-*.py` (407 of 2039 independent checkers require Python 3.10+ standard library only; the remaining 118 use `sympy` and/or `mpmath`).
 
 To run any single independent verifier:
 
@@ -2053,7 +2055,7 @@ To run any single independent verifier:
 python3 targets/<target-id>/notes/check-check-*.py
 ```
 
-To run all 2037 independent verifiers:
+To run all 2039 independent verifiers:
 
 ```bash
 for s in targets/*/notes/check-check-*.py; do
@@ -2186,7 +2188,7 @@ All 100 formalizations imported in [`lean/OpenMath.lean`](lean/OpenMath.lean) co
 │   ├── lean-toolchain
 │   ├── OpenMath.lean
 │   └── OpenMath/        # 100 verified Lean 4 modules
-└── targets/             # 2037 verified target directories
+└── targets/             # 2039 verified target directories
 ```
 
 Each target directory contains `TARGET.md`, `COUNTEREXAMPLE.md` or `PROOF.md`, `AUDIT.md`, `verify.py`, and `notes/` (independent checker script and report, audit helper/ruling notes where applicable, and Gate 2/3 novelty receipts).
