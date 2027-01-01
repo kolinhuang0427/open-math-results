@@ -1,0 +1,88 @@
+# Blind Adversarial Audit: `friedrich-1610.01861-max-disruption-br`
+
+- **Verdict:** `PASS` (Pass 1: `MINOR_NITS`; Pass 2: `PASS`, 2027-01-01 UTC)
+- **Audited files:** [TARGET.md](TARGET.md), [PROOF.md](PROOF.md) (Pass 2 staged from [notes/draft-proof.md](notes/draft-proof.md)), [verify.py](verify.py) (byte-identical to [scratch/probe_friedrich/verify.py](../../scratch/probe_friedrich/verify.py))
+- **Primary sources verified:**
+  - Tobias Friedrich, Sven Ihde, Christoph Keßler, Pascal Lenzner, Stefan Neubert, and David Schumann, `arXiv:1610.01861v2` (*SAGT 2017*, `doi:10.1007/978-3-319-66700-3_16`; *SPAA 2017* brief announcement, `doi:10.1145/3087556.3087594`), `Model.tex`, `Metatree.tex`, `Algorithm-main.tex`, `Conclusion.tex`.
+  - Sanjeev Goyal, Shahin Jabbari, Michael Kearns, Sanjeev Khanna, and Jamie Morgenstern, `arXiv:1511.05196` (*WINE 2016*, `doi:10.1007/978-3-662-54110-4_30`), `model.tex`, `adversary-examples.tex`.
+  - Carme Àlvarez and Arnau Messegué, `arXiv:2302.05348v1` (10 Feb 2023), `main.tex`.
+  - Natan Doubez, Pascal Lenzner, and Marcus Wunderlich, `arXiv:2511.10845v1` (*AAAI 2026*, `doi:10.1609/aaai.v40i20.38730`), `aaai26_arxiv_version.tex`.
+
+---
+
+## 1. Executive Summary
+
+The main result (Theorem 1 in [draft-proof.md](notes/draft-proof.md)) is **mathematically sound, genuinely novel, and mechanically verified** against exact brute force. The algorithm resolves the exact open problem posed in `arXiv:1610.01861v2` (`Conclusion.tex`, L12) for **general** (connected or disconnected) initial strategy profiles with arbitrary pre-existing incoming edges $N_{\mathrm{in}}(u)$, arbitrary rational $\alpha, \beta \ge 0$, and **both** maximum disruption tie-breaking conventions (node-uniform and region-uniform), in $O(n^{10})$ exact rational operations, $O(n^5)$ space, and $O(\log n + \mathrm{bitlen}(\alpha) + \mathrm{bitlen}(\beta))$ bit-length.
+
+No mathematical errors, counterexamples, or implementation defects were found in the algorithm or in [verify.py](../../scratch/probe_friedrich/verify.py). However, four concrete minor textual/citation nits in [draft-proof.md](notes/draft-proof.md) (including a factual misattribution of Goyal et al.'s tie-breaking convention in Section 1, a missing $W_{u0} \setminus \{u\}$ clause and minor typo in Lemma 1, an imprecise inductive invariant on the vacuous $(0, 0)$ state in Lemma 6(A.2), and an omitted detail on inner backpointer space in Lemma 6(D)) should be fixed before promotion.
+
+---
+
+## 2. Primary-Source Statement, Scope, and Novelty Check
+
+1. **Verbatim open problem:** Verified against `arXiv:1610.01861v2` (`Conclusion.tex`, L12):
+   > "Settling the complexity of computing a best response strategy with respect to the maximum disruption adversary is left as an open problem."
+   In `arXiv:1610.01861v2` (`Model.tex`, L44–54; `Algorithm-main.tex`), an input profile $\mathbf{s}_{-u}$ induces an arbitrary (in general disconnected) graph $G(\mathbf{s}_{-u}) \setminus \{u\}$ partitioned into connected components $\mathcal{C}_U$ and $\mathcal{C}_I$, with arbitrary incoming edges $\mathcal{C}_{\mathrm{inc}}$. Thus the disconnected initial-network case is an integral part of the original problem statement (including empty networks and isolated active players with $N_{\mathrm{in}}(u) = \emptyset$).
+2. **Relation to `arXiv:2302.05348v1` (Àlvarez & Messegué 2023):** Verified directly from `src_2302.05348/main.tex`:
+   - `arXiv:2302.05348v1` explicitly restricts to **connected** initial networks (`main.tex`, Abstract L124; Our Contribution L149: *"the initial network after dropping any strategy for player $u$ is connected"*) and explicitly leaves the general (disconnected) case open (`main.tex`, L2081: *"Even though our algorithm solves the best response problem considering that the initial graph resulting from the strategies of all players but $u$, is connected, we believe that our techniques can be adapted to solve the problem in the general case"*).
+   - Moreover, `arXiv:2302.05348v1`'s key reduction (`corol:simplification2`: "$S$ points only to immunised meta-nodes") **fails** on disconnected initial networks, as proved by Section 5's explicit 13-vertex counterexample (independently verified below against all $2^{11} \cdot 2 = 4{,}096$ strategies).
+   - Additionally, `arXiv:2302.05348v1` remains an unpublished preprint with internal gaps even in the connected case (e.g., shifting silently from node-uniform targeting at L237 to unweighted meta-node/region-uniform targeting at L290–291, and assuming in `prop:restricted`, L1035, that $G'(S, 0)$ and $G'(S, 1)$ coincide outside $W(u)$, which fails when $N_{\mathrm{in}}(u)$ contains vulnerable vertices).
+3. **Literature / citer check:** OpenAlex citer checks of SAGT 2017 (`W2528786700`, 19 citers), Goyal et al. WINE 2016 (`W2221218932`, 44 citers), Goyal et al. arXiv 2015 (`W2949448848`, 7 citers), `arXiv:2302.05348` (`W4320560423`, 2 citers), Niebo Zhang's 2021 UPC BSc thesis (`W3186059559`), and direct inspection of `arXiv:2511.10845v1` (*AAAI 2026*, Doubez–Lenzner–Wunderlich, `aaai26_arxiv_version.tex`, L197, which proves equilibrium social-welfare bounds and only cites `arXiv:2302.05348` in related work) confirm no prior resolution of the general (disconnected) best-response problem.
+4. **Scope verdict:** Passes all scope and novelty criteria (not a second proof, not a trivial corollary, and not a partial case).
+
+---
+
+## 3. Lemma-by-Lemma Mathematical Verification
+
+- **Section 2 (Model & trivial cases):** Exact match to Goyal et al. (`arXiv:1511.05196`, `model.tex`) and Friedrich et al. (`arXiv:1610.01861v2`, `Model.tex`), generalizing $\alpha, \beta > 0$ to $\alpha, \beta \in \mathbb{Q}_{\ge 0}$. The $n = 1$ and all-immunized ($\mathcal{R}_{\mathcal{U}} = \emptyset$) cases are handled accurately.
+- **Lemma 1 (At most one link per meta-node):** Sound for all $C \in \{C_0\} \cup \mathcal{F}$ ($i = 1$) and $C \in \mathcal{K}_0 \cup \mathcal{F}$ ($i = 0$). See **Minor Nit 2** below regarding the omitted $W_{u0} \setminus \{u\}$ clause at $i = 0$ and the $G(S', 1)[\mathcal{U}]$ typo at L67.
+- **Lemma 2 (Bipartite meta-tree via contracted block-cut tree):** Completely rigorous. Contracting connected components of $\mathcal{BC}(G') \setminus U_{\mathrm{art}}$ yields a bipartite tree with parts $\mathcal{B}$ and $U_{\mathrm{art}}$, owns all meta-nodes cleanly, guarantees $\ge 1$ immunized meta-node per $B_p$ (so $|V(T)| \le |V(G')| \le |C|$), preserves connectedness of $G'[B_p \setminus \{v\}]$ for every vulnerable $v$, and preserves the bijection between components of $G' \setminus \{w\}$ and $T \setminus \{w\}$ for every $w \in U_{\mathrm{art}}$. The remark refuting naive $G' \setminus U_{\mathrm{art}}$ on the 6-meta-node $4$-cycle example is accurate.
+- **Lemma 3 (No non-articulation vulnerable links at $|S_C| \ge 2$ or $C_0$ for $i = 1$):** Completely rigorous. Both $R \neq v$ and $R = v$ cases hold verbatim, and interchangeability of immunized meta-nodes within each $B_p$ (L116) follows from Lemma 2(4) for both $i = 0$ and $i = 1$.
+- **Lemma 4 (No vulnerable links in mixed or $\mathcal{K}_0$ components for $i = 0$):** Completely rigorous under both node-uniform and region-uniform targeting. Because $S \cap W = \{v\}$ (Lemma 1) and $W$ is disjoint from $C_0$ (for $C \in \mathcal{F}_{\mathrm{mix}}$) and from $W_{u0}$ (for $K \in \mathcal{K}_0$), $\{u, v\}$ is a bridge of $W_u(S)$ in $G(S, 0)[\mathcal{U}]$, so deleting it splits $W_u(S)$ into exactly two connected vulnerable regions $W_u'$ and $W$. The subgraph/component-squaring inequalities $\Delta(W_u', S', 0) \ge \Delta(W_u, S, 0) + |W|^2 > \Delta(W_u, S, 0)$ and $\Delta(W, S', 0) \ge \Delta(W_u, S, 0) + |W_u'|^2 > \Delta(W_u, S, 0)$, together with the 3-case comparison on $\Delta_0$, hold cleanly.
+- **Lemma 5 ($R$-cancelling outer decomposition):** Verified algebraically across all three cases (unattached, attached $W \neq W_u$, and $W = W_u(S)$ at $i = 0$), including $D_0 > M^2$ when the minimizer lies in an unattached component, and exact utility rewriting $M - i\beta - \alpha|S| - \frac{1}{A_{\mathrm{tot}}} \sum_{W \in \mathcal{A}} \omega(W) d_W$.
+- **Lemma 6 (Inner DP, Outer DP, Soundness/Optimality, Complexity):**
+  - Inner DP Step 1 ($|S_C| = 1$ enumeration) and Step 2 (meta-tree DP on `'B'` and `'U'` nodes, including $\mathrm{cnt} \in \{0, 1, \ge 2\}$ splitting and prefix/suffix convolutions) are sound. Specifically verified the subtle claim in Mode $i = 1$ (`draft-proof.md`, L228) that passing `forced = [u]` at $C_0$ matches $F_{C_0} = \{u\} \cup N_{\mathrm{in}}(u)$ even at $\alpha = 0$ with vulnerable $w \in N_{\mathrm{in}}(u) \cap U_{\mathrm{art}}(C_0)$: since $w$ is adjacent to $B_u$ (where $f_{B_u} = 1$ is forced), `f_w = 0` always dominates `f_w = 1` and wins ties in insertion/iteration order, never returning a duplicate link into $N_{\mathrm{in}}(u)$. See **Minor Nit 3** regarding the vacuous $(0, 0)$ state invariant.
+  - Outer DP for $i = 1$ and two-pass ($\mathrm{eq} \in \{0, 1\}$) outer DP for $i = 0$ (including boundary behavior when $T_{K_2} = M^2 - D_0 < 0$ or $T_{K_2} = 0$) are sound and optimal.
+  - Time $O(n^{10})$, space $O(n^5)$, and rational bit-length $O(\log n + \mathrm{bitlen}(\alpha) + \mathrm{bitlen}(\beta))$ are verified (every intermediate rational has form $d - a\alpha - b\beta - c / A_{\mathrm{tot}}$ with $0 \le d, a \le n$, $b \in \{0, 1\}$, $0 \le c \le n^2$, $1 \le A_{\mathrm{tot}} \le n$). See **Minor Nit 4** on inner backpointer space.
+- **Section 5 (13-vertex counterexample):** Every arithmetic figure ($1697/300$, $549/100$, $499/100$, $5$, $197/300$, $49/100$, $1097/300$, $299/100$) verified both by hand and by full exhaustive brute force over all $4{,}096$ strategies (with $N_{\mathrm{in}}(0) = \{1\}$) and all $8{,}192$ strategies (without $N_{\mathrm{in}}(0)$).
+
+---
+
+## 4. Minor Nits (Non-Blocking, Fix Before Promotion)
+
+1. **Nit 1 — Factual misattribution of Goyal et al.'s tie-breaking convention ([draft-proof.md](notes/draft-proof.md), L11–12):**
+   L11 writes *"Node-uniform targeting (the exact definition in `arXiv:2302.05348v1` and Goyal et al. [WINE 2016])"*, leaving region-uniform targeting unattributed on L12. In fact, Goyal et al. (`arXiv:1511.05196`, `adversary-examples.tex`, Definition `def:max-disruption`, L54–63) — and likewise Doubez–Lenzner–Wunderlich (*AAAI 2026*, `arXiv:2511.10845v1`, `aaai26_arxiv_version.tex`, L168) — define **region-uniform** targeting (*"If there are multiple such regions, the adversary picks one of them uniformly at random. Once a targeted region is selected for the attack, the adversary selects a vertex inside of that region uniformly at random to start the attack. This adversary ... defines a uniform distribution over such regions"*), whereas `arXiv:2302.05348v1` initially defines **node-uniform** targeting (`main.tex`, L224, L237) before silently shifting to unweighted meta-nodes/region-uniform targeting (`main.tex`, L290–291). Swap/correct the attribution on L11–12 accordingly.
+2. **Nit 2 — Omitted $W_{u0} \setminus \{u\}$ clause and minor typo in Lemma 1 ([draft-proof.md](notes/draft-proof.md), L61, L67):**
+   - At L61, for $i = 0$, Lemma 1 restricts $C$ to $\mathcal{K}_0 \cup \mathcal{F}$, omitting vertices in $W_{u0} \setminus (\{u\} \cup N_{\mathrm{in}}(u))$ (when $|W_{u0}| \ge 3$ and $u$ is not directly adjacent to all of $W_{u0}$). Lemmas 4, 5, and 6(B) Mode $i = 0$ assume $S \cap (W_{u0} \setminus \{u\}) = \emptyset$. Add a 1-sentence clause (or item 3) noting that any link $\{u, x\}$ with $x \in W_{u0} \setminus \{u\}$ is redundant (since $W_{u0}$ is already a connected vulnerable region containing $u$, deleting $\{u, x\}$ preserves $\mathcal{R}_{\mathcal{U}}$, $\Delta$, and $|CC_u|$ while saving $\alpha \ge 0$).
+   - At L67, *"the pre-existing edge $\{u, z\}$ with $z \in m \cap N_{\mathrm{in}}(u)$ survives in $G(S', 1)[\mathcal{U}]$"* is a literal typo because $u \in \mathcal{I} \notin \mathcal{U}$ when $i = 1$. Replace with: when $i = 1$, $u \in \mathcal{I}$, so deleting an edge incident to $u$ never alters $G[\mathcal{U}]$ (trivially preserving $\mathcal{R}_{\mathcal{U}}$), while $\{u, z\}$ survives in $G(S', 1) \setminus R$ for every $R \neq m$.
+3. **Nit 3 — Vacuous $(0, 0)$ state invariant in Lemma 6(A.2) ([draft-proof.md](notes/draft-proof.md), L204, L219, L221):**
+   At a block-group node $x = B_p$ (L204), the formula $d_v = |v|, Q_{\mathrm{out}} = 0, \mathrm{drop}(v) = 2M|v| - |v|^2$ for owned $v \in U_1$ holds for attached states $(b_P, b_{\mathrm{in}}) \neq (0, 0)$, not for a globally unattached $(0, 0)$ state. This never affects the output because $\mathrm{dp}[\cdot][0][0]$ never enters $\mathrm{dp}[r][0][1]$, and in every call with `require_nonempty = False` ($C_0$ at $i = 1$ with $u \in F_{C_0}$; $K \in \mathcal{K}_0$ at $i = 0$ with $F_K \neq \emptyset$), $F_C$ meets at least one immunized meta-node so $\mathrm{dp}[r][0][0]$ is always empty. Clarify in L204/L219/L221 that the inductive invariant applies to states with $b_P \lor b_{\mathrm{in}} = 1$ (and that $\mathrm{dp}[r][0][0] = \emptyset$ whenever $F_C \neq \emptyset$).
+4. **Nit 4 — Inner backpointer space remark in Lemma 6(D) ([draft-proof.md](notes/draft-proof.md), L262):**
+   For completeness on witness reconstruction in $O(n^5)$ space, note explicitly that reconstructing $S_C$ for each attached component $C$ at the winning triple $(M^*, D_0^*, A_{\mathrm{tot}}^*)$ stores $O(d_w \cdot n^4)$ backpointers across the $d_w$ child-fold layers of each `'U'` node $w$, which summed over all $w$ uses $(\sum_w d_w) \cdot O(n^4) \le O(n^5)$ space.
+
+---
+
+## 5. Computational Verification Summary
+
+1. **Reference verifier ([verify.py](../../scratch/probe_friedrich/verify.py)):** Executed verbatim under `.venv/bin/python -B -W error -u` (with `signal.alarm(30)`) for both `PYTHONHASHSEED=1` (`17.7s`, `RC=0`) and `PYTHONHASHSEED=2` (`17.9s`, `RC=0`):
+   - `ast_audit=PASS nodes=11867` (zero floats/complex literals or calls).
+   - `ce_13v=PASS node_Nin=1697/300 (vs_i0_S12=5,vs_i1_S12=499/100) region_Nin=549/100 (vs_i0_S12=5,vs_i1_S12=499/100) noNin_U18=1097/300 vs_U112=299/100 node_noNin=499/100 region_noNin=499/100`
+   - `edge_cases=PASS count=6`, `targeted_14v_15v_cyclic_Uart=PASS count=20`, `node_uniform_suites=PASS count=630`, `region_uniform_suites=PASS count=200`, `scale_n16=PASS`, `scale_n18=PASS`.
+   - `TOTAL_EXACT_MATCHES=860` and `ALL_CHECKS_PASSED`.
+2. **Independent adversarial checks (run outside repo):**
+   - Full exhaustive $2^{11} \cdot 2 = 4{,}096$-strategy brute force on Section 5's 13-vertex counterexample with $N_{\mathrm{in}}(0) = \{1\}$ (and full $8{,}192$-strategy brute force without $N_{\mathrm{in}}(0)$), confirming `1697/300` vs `5` (node-uniform), `549/100` vs `5` (region-uniform), and `499/100` without $N_{\mathrm{in}}(0)$ without relying on Lemma 1's 4-vertex meta-node restriction.
+   - Targeted stress tests + 400 fresh random/structured graphs ($n = 6\text{–}9$, non-zero active player $u$, $\alpha = 0$ and $\beta = 0$, vulnerable $w \in N_{\mathrm{in}}(u) \cap U_{\mathrm{art}}(C_0)$, size-3 $W_{u0}$ splitting $C_0$ into multiple mixed $K \in \mathcal{K}_0$, $T_{K_2} < 0$, high-degree $U_{\mathrm{art}}$ nodes): **400/400** exact DP-vs-brute-force matches, **0** soundness failures, and **0** overlaps between $S^*$ and $\{u\} \cup N_{\mathrm{in}}(u)$.
+3. **Markdown hygiene on [draft-proof.md](notes/draft-proof.md):** zero absolute file-URI links, zero internal identifiers, balanced display-math (`28`) and inline-math (`2274`) delimiters.
+
+---
+
+## 6. Pass-2 Verification Addendum (`2027-01-01 UTC` — Verdict: `PASS`)
+
+- **Targeted diff check ([notes/draft-proof.md](notes/draft-proof.md) vs [PROOF.md](PROOF.md)):** Verified the complete unified diff (`+13/-12` lines, zero unrequested math edits):
+  1. **Nit 1 resolved:** [PROOF.md](PROOF.md) L11–12 accurately attributes node-uniform targeting to `arXiv:2302.05348v1` (`main.tex` L224, L237 before its L290–291 shift) and region-uniform targeting to Goyal et al. [WINE 2016] (`arXiv:1511.05196`, `adversary-examples.tex` Definition `def:max-disruption` L54–63) and Doubez–Lenzner–Wunderlich [AAAI 2026] (`arXiv:2511.10845v1`, `aaai26_arxiv_version.tex` L168).
+  2. **Nit 2 resolved:** Lemma 1 adds item 3 covering $x \in W_{u0} \setminus \{u\}$ at $i = 0$ and corrects the $i = 1$ proof line ($u \in \mathcal{I} \notin \mathcal{U}$ leaves $G[\mathcal{U}]$ untouched while $\{u, z\}$ survives in $G(S', 1) \setminus R$ for every $R \neq m$).
+  3. **Nit 3 resolved:** Lemma 6(A.2) explicitly scopes the block-group $U_1$-drop formula and post-order inductive invariant to attached states $(b_P, b_{\mathrm{in}}) \neq (0, 0)$ (i.e., $b_P \lor b_{\mathrm{in}} = 1$) and notes that $(0, 0)$ never enters $\mathrm{dp}[r][0][1]$ and $\mathrm{dp}[r][0][0] = \emptyset$ whenever $F_C \neq \emptyset$.
+  4. **Nit 4 resolved:** Lemma 6(D) explicitly notes that reconstructing $S_C$ at the winning triple $(M^*, D_0^*, A_{\mathrm{tot}}^*)$ stores $(\sum_w d_w) \cdot O(n^4) \le O(n^5)$ backpointers across the `'U'`-node child-fold layers, and all verifier links/commands are updated to [verify.py](verify.py).
+- **Verifier integrity:** `shasum -a 256` confirms [verify.py](verify.py) is byte-identical to `scratch/probe_friedrich/verify.py` (`2462e1254845cab230eb3a25bce8bad9f36180743bd73618357f50fc7f5b7790`).
+- **Hygiene of [PROOF.md](PROOF.md):** zero absolute file-URI links, zero internal identifiers, balanced display-math (`28`) and inline-math (`2334`) delimiters, and all relative links resolve cleanly.
+- **Final Pass-2 Verdict:** **`PASS`** (zero open blocking or minor defects).

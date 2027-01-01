@@ -1,10 +1,10 @@
 # Open Math — Verified Results
 
-This repository contains **1991 verified mathematical results** and their verification artifacts (exact-arithmetic Python verifiers, independent adversarial audit and novelty reports, and **100 Lean 4 formalizations**).
+This repository contains **2003 verified mathematical results** and their verification artifacts (exact-arithmetic Python verifiers, independent adversarial audit and novelty reports, and **100 Lean 4 formalizations**).
 
 > **Note:** Internal auditing, exact computation, and formalization of primary-source definitions do not constitute external peer review. See [`RESULTS.md`](RESULTS.md) and each target's `AUDIT.md` for full statements, scope, novelty receipts, and caveats.
 
-## Summary of Results (1991 Verified)
+## Summary of Results (2003 Verified)
 
 | # | Target | Conjecture / Problem | Verdict | Independent Python Verifier | Lean 4 Formalization |
 |---|---|---|---|---|---|
@@ -1992,6 +1992,18 @@ This repository contains **1991 verified mathematical results** and their verifi
 | 1982 | [`michaliszyn-1210.2481-local-sat-vs-finsat`](targets/michaliszyn-1210.2481-local-sat-vs-finsat/PROOF.md) | [targets/michaliszyn-1210.2481-local-sat-vs-finsat/](targets/michaliszyn-1210.2481-local-sat-vs-finsat/) | **Proved** (`audited`) | — | — |
 | 1983 | [`kiefer-lmcs13-1-16-mta-min-consist`](targets/kiefer-lmcs13-1-16-mta-min-consist/PROOF.md) | [targets/kiefer-lmcs13-1-16-mta-min-consist/](targets/kiefer-lmcs13-1-16-mta-min-consist/) | **Proved** (`audited`) | — | — |
 | 1984 | [`gao-xu-dmtcs22-4-13-lexcycle`](targets/gao-xu-dmtcs22-4-13-lexcycle/COUNTEREXAMPLE.md) | [targets/gao-xu-dmtcs22-4-13-lexcycle/](targets/gao-xu-dmtcs22-4-13-lexcycle/) | **False** (`audited`) | — | — |
+| 1985 | [`ying-1406.6146-qmdp-reach-prsup1`](targets/ying-1406.6146-qmdp-reach-prsup1/PROOF.md) | [targets/ying-1406.6146-qmdp-reach-prsup1/](targets/ying-1406.6146-qmdp-reach-prsup1/) | **Proved** (`audited`) | — | — |
+| 1986 | [`weed-1503.00141-two-player-war`](targets/weed-1503.00141-two-player-war/PROOF.md) | [targets/weed-1503.00141-two-player-war/](targets/weed-1503.00141-two-player-war/) | **Proved** (`audited`) | — | — |
+| 1987 | [`friedrich-1610.01861-max-disruption-br`](targets/friedrich-1610.01861-max-disruption-br/PROOF.md) | [targets/friedrich-1610.01861-max-disruption-br/](targets/friedrich-1610.01861-max-disruption-br/) | **Proved** (`audited`) | — | — |
+| 1988 | [`cho-1707.04651-ogi-noncf`](targets/cho-1707.04651-ogi-noncf/PROOF.md) | [targets/cho-1707.04651-ogi-noncf/](targets/cho-1707.04651-ogi-noncf/) | **Proved** (`audited`) | — | — |
+| 1989 | [`ganardi-lmcs14-4-5-bisim-tree-dag`](targets/ganardi-lmcs14-4-5-bisim-tree-dag/PROOF.md) | [targets/ganardi-lmcs14-4-5-bisim-tree-dag/](targets/ganardi-lmcs14-4-5-bisim-tree-dag/) | **Proved** (`audited`) | — | — |
+| 1990 | [`mizuta-mfcs2019.79-mstr-ve-vs-ven`](targets/mizuta-mfcs2019.79-mstr-ve-vs-ven/PROOF.md) | [targets/mizuta-mfcs2019.79-mstr-ve-vs-ven/](targets/mizuta-mfcs2019.79-mstr-ve-vs-ven/) | **Proved** (`audited`) | — | — |
+| 1991 | [`yang-2002.00836-desappadd-sav-param`](targets/yang-2002.00836-desappadd-sav-param/PROOF.md) | [targets/yang-2002.00836-desappadd-sav-param/](targets/yang-2002.00836-desappadd-sav-param/) | **Proved** (`audited`) | — | — |
+| 1992 | [`ducoffe-dmtcs6422-2int-split-diam`](targets/ducoffe-dmtcs6422-2int-split-diam/PROOF.md) | [targets/ducoffe-dmtcs6422-2int-split-diam/](targets/ducoffe-dmtcs6422-2int-split-diam/) | **Proved** (`audited`) | — | — |
+| 1993 | [`chen-1502.04600-p2-afree-l655`](targets/chen-1502.04600-p2-afree-l655/COUNTEREXAMPLE.md) | [targets/chen-1502.04600-p2-afree-l655/](targets/chen-1502.04600-p2-afree-l655/) | **False** (`audited`) | — | — |
+| 1994 | [`datta-stacs2012.254-planar-odd-cycle`](targets/datta-stacs2012.254-planar-odd-cycle/PROOF.md) | [targets/datta-stacs2012.254-planar-odd-cycle/](targets/datta-stacs2012.254-planar-odd-cycle/) | **Proved** (`audited`) | — | — |
+| 1995 | [`bansal-1304.6188-power-cost-concave`](targets/bansal-1304.6188-power-cost-concave/PROOF.md) | [targets/bansal-1304.6188-power-cost-concave/](targets/bansal-1304.6188-power-cost-concave/) | **Proved** (`audited`) | — | — |
+| 1996 | [`blum-evendar-ligett-toc2010.v006a008-ftpl-eps4-rate`](targets/blum-evendar-ligett-toc2010.v006a008-ftpl-eps4-rate/PROOF.md) | [targets/blum-evendar-ligett-toc2010.v006a008-ftpl-eps4-rate/](targets/blum-evendar-ligett-toc2010.v006a008-ftpl-eps4-rate/) | **Proved** (`audited`) | — | — |
 
 Full statements, proof summaries, novelty receipts, and caveats are recorded in [`RESULTS.md`](RESULTS.md) and each target's `TARGET.md` and `AUDIT.md`.
 
@@ -1999,7 +2011,7 @@ Full statements, proof summaries, novelty receipts, and caveats are recorded in 
 
 ### 1. Exact-Arithmetic Python Verifiers
 
-Every target directory includes both the finder's `verify.py` and an independent checker script under `notes/check-check-*.py` (407 of 1991 independent checkers require Python 3.10+ standard library only; the remaining 118 use `sympy` and/or `mpmath`).
+Every target directory includes both the finder's `verify.py` and an independent checker script under `notes/check-check-*.py` (407 of 2003 independent checkers require Python 3.10+ standard library only; the remaining 118 use `sympy` and/or `mpmath`).
 
 To run any single independent verifier:
 
@@ -2007,7 +2019,7 @@ To run any single independent verifier:
 python3 targets/<target-id>/notes/check-check-*.py
 ```
 
-To run all 1991 independent verifiers:
+To run all 2003 independent verifiers:
 
 ```bash
 for s in targets/*/notes/check-check-*.py; do
@@ -2140,7 +2152,7 @@ All 100 formalizations imported in [`lean/OpenMath.lean`](lean/OpenMath.lean) co
 │   ├── lean-toolchain
 │   ├── OpenMath.lean
 │   └── OpenMath/        # 100 verified Lean 4 modules
-└── targets/             # 1991 verified target directories
+└── targets/             # 2003 verified target directories
 ```
 
 Each target directory contains `TARGET.md`, `COUNTEREXAMPLE.md` or `PROOF.md`, `AUDIT.md`, `verify.py`, and `notes/` (independent checker script and report, audit helper/ruling notes where applicable, and Gate 2/3 novelty receipts).
