@@ -1,10 +1,10 @@
 # Open Math — Verified Results
 
-This repository contains **2003 verified mathematical results** and their verification artifacts (exact-arithmetic Python verifiers, independent adversarial audit and novelty reports, and **100 Lean 4 formalizations**).
+This repository contains **2020 verified mathematical results** and their verification artifacts (exact-arithmetic Python verifiers, independent adversarial audit and novelty reports, and **100 Lean 4 formalizations**).
 
 > **Note:** Internal auditing, exact computation, and formalization of primary-source definitions do not constitute external peer review. See [`RESULTS.md`](RESULTS.md) and each target's `AUDIT.md` for full statements, scope, novelty receipts, and caveats.
 
-## Summary of Results (2003 Verified)
+## Summary of Results (2020 Verified)
 
 | # | Target | Conjecture / Problem | Verdict | Independent Python Verifier | Lean 4 Formalization |
 |---|---|---|---|---|---|
@@ -2004,6 +2004,23 @@ This repository contains **2003 verified mathematical results** and their verifi
 | 1994 | [`datta-stacs2012.254-planar-odd-cycle`](targets/datta-stacs2012.254-planar-odd-cycle/PROOF.md) | [targets/datta-stacs2012.254-planar-odd-cycle/](targets/datta-stacs2012.254-planar-odd-cycle/) | **Proved** (`audited`) | — | — |
 | 1995 | [`bansal-1304.6188-power-cost-concave`](targets/bansal-1304.6188-power-cost-concave/PROOF.md) | [targets/bansal-1304.6188-power-cost-concave/](targets/bansal-1304.6188-power-cost-concave/) | **Proved** (`audited`) | — | — |
 | 1996 | [`blum-evendar-ligett-toc2010.v006a008-ftpl-eps4-rate`](targets/blum-evendar-ligett-toc2010.v006a008-ftpl-eps4-rate/PROOF.md) | [targets/blum-evendar-ligett-toc2010.v006a008-ftpl-eps4-rate/](targets/blum-evendar-ligett-toc2010.v006a008-ftpl-eps4-rate/) | **Proved** (`audited`) | — | — |
+| 1997 | [`bouyer-lmcs2008-wctl-two-clock-pta`](targets/bouyer-lmcs2008-wctl-two-clock-pta/PROOF.md) | [targets/bouyer-lmcs2008-wctl-two-clock-pta/](targets/bouyer-lmcs2008-wctl-two-clock-pta/) | **Proved** (`audited`) | — | — |
+| 1998 | [`maneth-1405.5597-kvalued-ntt-equiv`](targets/maneth-1405.5597-kvalued-ntt-equiv/PROOF.md) | [targets/maneth-1405.5597-kvalued-ntt-equiv/](targets/maneth-1405.5597-kvalued-ntt-equiv/) | **Proved** (`audited`) | — | — |
+| 1999 | [`golovin-krause-jair3278-adaptive-wc-greedy`](targets/golovin-krause-jair3278-adaptive-wc-greedy/COUNTEREXAMPLE.md) | [targets/golovin-krause-jair3278-adaptive-wc-greedy/](targets/golovin-krause-jair3278-adaptive-wc-greedy/) | **False** (`audited`) | — | — |
+| 2000 | [`kutin-cjtcs2007.001-lnn-reversal-depth`](targets/kutin-cjtcs2007.001-lnn-reversal-depth/PROOF.md) | [targets/kutin-cjtcs2007.001-lnn-reversal-depth/](targets/kutin-cjtcs2007.001-lnn-reversal-depth/) | **Proved** (`audited`) | — | — |
+| 2001 | [`simonnet-dmtcs392-diff-hier-omegan`](targets/simonnet-dmtcs392-diff-hier-omegan/PROOF.md) | [targets/simonnet-dmtcs392-diff-hier-omegan/](targets/simonnet-dmtcs392-diff-hier-omegan/) | **Proved** (`audited`) | — | — |
+| 2002 | [`khuller-cs0205011-scss4`](targets/khuller-cs0205011-scss4/PROOF.md) | [targets/khuller-cs0205011-scss4/](targets/khuller-cs0205011-scss4/) | **Proved** (`audited`) | — | — |
+| 2003 | [`kontchakov-1003.5399-bcc-real-line`](targets/kontchakov-1003.5399-bcc-real-line/PROOF.md) | [targets/kontchakov-1003.5399-bcc-real-line/](targets/kontchakov-1003.5399-bcc-real-line/) | **Proved** (`audited`) | — | — |
+| 2004 | [`broadbent-goller-fsttcs2012.160-det-lo10`](targets/broadbent-goller-fsttcs2012.160-det-lo10/PROOF.md) | [targets/broadbent-goller-fsttcs2012.160-det-lo10/](targets/broadbent-goller-fsttcs2012.160-det-lo10/) | **Proved** (`audited`) | — | — |
+| 2005 | [`dixon-ginsberg-luks-jair1555-zap-aug-res`](targets/dixon-ginsberg-luks-jair1555-zap-aug-res/PROOF.md) | [targets/dixon-ginsberg-luks-jair1555-zap-aug-res/](targets/dixon-ginsberg-luks-jair1555-zap-aug-res/) | **Proved** (`audited`) | — | — |
+| 2006 | [`elabdalaoui-1301.3751-len-min-nfa`](targets/elabdalaoui-1301.3751-len-min-nfa/PROOF.md) | [targets/elabdalaoui-1301.3751-len-min-nfa/](targets/elabdalaoui-1301.3751-len-min-nfa/) | **Proved** (`audited`) | — | — |
+| 2007 | [`fischer-1306.1360-op1-partial-decomp`](targets/fischer-1306.1360-op1-partial-decomp/PROOF.md) | [targets/fischer-1306.1360-op1-partial-decomp/](targets/fischer-1306.1360-op1-partial-decomp/) | **Proved** (`audited`) | — | — |
+| 2008 | [`lamarche-strassburger-lmcs2006-free-star-auto-mix`](targets/lamarche-strassburger-lmcs2006-free-star-auto-mix/PROOF.md) | [targets/lamarche-strassburger-lmcs2006-free-star-auto-mix/](targets/lamarche-strassburger-lmcs2006-free-star-auto-mix/) | **Proved** (`audited`) | — | — |
+| 2009 | [`blum-lmcs2009-safe-ia4-obseq`](targets/blum-lmcs2009-safe-ia4-obseq/PROOF.md) | [targets/blum-lmcs2009-safe-ia4-obseq/](targets/blum-lmcs2009-safe-ia4-obseq/) | **Proved** (`audited`) | — | — |
+| 2010 | [`golovin-krause-jair3278-adaptive-wc-cover`](targets/golovin-krause-jair3278-adaptive-wc-cover/PROOF.md) | [targets/golovin-krause-jair3278-adaptive-wc-cover/](targets/golovin-krause-jair3278-adaptive-wc-cover/) | **Proved** (`audited`) | — | — |
+| 2011 | [`schroder-lmcs2008-hascasl-inf-branching`](targets/schroder-lmcs2008-hascasl-inf-branching/PROOF.md) | [targets/schroder-lmcs2008-hascasl-inf-branching/](targets/schroder-lmcs2008-hascasl-inf-branching/) | **Proved** (`audited`) | — | — |
+| 2012 | [`hyvernat-lmcs2011-fincoh-diff-exp`](targets/hyvernat-lmcs2011-fincoh-diff-exp/PROOF.md) | [targets/hyvernat-lmcs2011-fincoh-diff-exp/](targets/hyvernat-lmcs2011-fincoh-diff-exp/) | **Proved** (`audited`) | — | — |
+| 2013 | [`beyersdorff-1310.7627-2xor`](targets/beyersdorff-1310.7627-2xor/PROOF.md) | [targets/beyersdorff-1310.7627-2xor/](targets/beyersdorff-1310.7627-2xor/) | **Proved** (`audited`) | — | — |
 
 Full statements, proof summaries, novelty receipts, and caveats are recorded in [`RESULTS.md`](RESULTS.md) and each target's `TARGET.md` and `AUDIT.md`.
 
@@ -2011,7 +2028,7 @@ Full statements, proof summaries, novelty receipts, and caveats are recorded in 
 
 ### 1. Exact-Arithmetic Python Verifiers
 
-Every target directory includes both the finder's `verify.py` and an independent checker script under `notes/check-check-*.py` (407 of 2003 independent checkers require Python 3.10+ standard library only; the remaining 118 use `sympy` and/or `mpmath`).
+Every target directory includes both the finder's `verify.py` and an independent checker script under `notes/check-check-*.py` (407 of 2020 independent checkers require Python 3.10+ standard library only; the remaining 118 use `sympy` and/or `mpmath`).
 
 To run any single independent verifier:
 
@@ -2019,7 +2036,7 @@ To run any single independent verifier:
 python3 targets/<target-id>/notes/check-check-*.py
 ```
 
-To run all 2003 independent verifiers:
+To run all 2020 independent verifiers:
 
 ```bash
 for s in targets/*/notes/check-check-*.py; do
@@ -2152,7 +2169,7 @@ All 100 formalizations imported in [`lean/OpenMath.lean`](lean/OpenMath.lean) co
 │   ├── lean-toolchain
 │   ├── OpenMath.lean
 │   └── OpenMath/        # 100 verified Lean 4 modules
-└── targets/             # 2003 verified target directories
+└── targets/             # 2020 verified target directories
 ```
 
 Each target directory contains `TARGET.md`, `COUNTEREXAMPLE.md` or `PROOF.md`, `AUDIT.md`, `verify.py`, and `notes/` (independent checker script and report, audit helper/ruling notes where applicable, and Gate 2/3 novelty receipts).
