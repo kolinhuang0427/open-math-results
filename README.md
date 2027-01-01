@@ -1,10 +1,10 @@
 # Open Math — Verified Results
 
-This repository contains **2031 verified mathematical results** and their verification artifacts (exact-arithmetic Python verifiers, independent adversarial audit and novelty reports, and **100 Lean 4 formalizations**).
+This repository contains **2037 verified mathematical results** and their verification artifacts (exact-arithmetic Python verifiers, independent adversarial audit and novelty reports, and **100 Lean 4 formalizations**).
 
 > **Note:** Internal auditing, exact computation, and formalization of primary-source definitions do not constitute external peer review. See [`RESULTS.md`](RESULTS.md) and each target's `AUDIT.md` for full statements, scope, novelty receipts, and caveats.
 
-## Summary of Results (2031 Verified)
+## Summary of Results (2037 Verified)
 
 | # | Target | Conjecture / Problem | Verdict | Independent Python Verifier | Lean 4 Formalization |
 |---|---|---|---|---|---|
@@ -2032,6 +2032,12 @@ This repository contains **2031 verified mathematical results** and their verifi
 | 2022 | [`tsuiki-tsukamoto-lmcs2015-dyadic-subbase-ds`](targets/tsuiki-tsukamoto-lmcs2015-dyadic-subbase-ds/PROOF.md) | [targets/tsuiki-tsukamoto-lmcs2015-dyadic-subbase-ds/](targets/tsuiki-tsukamoto-lmcs2015-dyadic-subbase-ds/) | **Proved** (`audited`) | — | — |
 | 2023 | [`mathissen-lmcs2010-klinear-weighted-logic`](targets/mathissen-lmcs2010-klinear-weighted-logic/PROOF.md) | [targets/mathissen-lmcs2010-klinear-weighted-logic/](targets/mathissen-lmcs2010-klinear-weighted-logic/) | **Proved** (`audited`) | — | — |
 | 2024 | [`normann-lmcs2009-urys-qcb-embedding`](targets/normann-lmcs2009-urys-qcb-embedding/PROOF.md) | [targets/normann-lmcs2009-urys-qcb-embedding/](targets/normann-lmcs2009-urys-qcb-embedding/) | **Proved** (`audited`) | — | — |
+| 2025 | [`decooman-debock-diniz-jair4490-phi-mc-smallest`](targets/decooman-debock-diniz-jair4490-phi-mc-smallest/PROOF.md) | [targets/decooman-debock-diniz-jair4490-phi-mc-smallest/](targets/decooman-debock-diniz-jair4490-phi-mc-smallest/) | **Proved** (`audited`) | — | — |
+| 2026 | [`dallago-martini-lmcs2012-cps-cbv-cbn-steps`](targets/dallago-martini-lmcs2012-cps-cbv-cbn-steps/PROOF.md) | [targets/dallago-martini-lmcs2012-cps-cbv-cbn-steps/](targets/dallago-martini-lmcs2012-cps-cbv-cbn-steps/) | **Proved** (`audited`) | — | — |
+| 2027 | [`angel-stacs2014.53-speed-scaling-throughput`](targets/angel-stacs2014.53-speed-scaling-throughput/PROOF.md) | [targets/angel-stacs2014.53-speed-scaling-throughput/](targets/angel-stacs2014.53-speed-scaling-throughput/) | **Proved** (`audited`) | — | — |
+| 2028 | [`brunet-pous-mfcs2016-nka-literate`](targets/brunet-pous-mfcs2016-nka-literate/PROOF.md) | [targets/brunet-pous-mfcs2016-nka-literate/](targets/brunet-pous-mfcs2016-nka-literate/) | **Proved** (`audited`) | — | — |
+| 2029 | [`feng-lmcs2017-docm-mtl-tptl1-mc`](targets/feng-lmcs2017-docm-mtl-tptl1-mc/PROOF.md) | [targets/feng-lmcs2017-docm-mtl-tptl1-mc/](targets/feng-lmcs2017-docm-mtl-tptl1-mc/) | **Proved** (`audited`) | — | — |
+| 2030 | [`cigler-faltings-jair2014-market-convention-poa`](targets/cigler-faltings-jair2014-market-convention-poa/PROOF.md) | [targets/cigler-faltings-jair2014-market-convention-poa/](targets/cigler-faltings-jair2014-market-convention-poa/) | **Proved** (`audited`) | — | — |
 
 Full statements, proof summaries, novelty receipts, and caveats are recorded in [`RESULTS.md`](RESULTS.md) and each target's `TARGET.md` and `AUDIT.md`.
 
@@ -2039,7 +2045,7 @@ Full statements, proof summaries, novelty receipts, and caveats are recorded in 
 
 ### 1. Exact-Arithmetic Python Verifiers
 
-Every target directory includes both the finder's `verify.py` and an independent checker script under `notes/check-check-*.py` (407 of 2031 independent checkers require Python 3.10+ standard library only; the remaining 118 use `sympy` and/or `mpmath`).
+Every target directory includes both the finder's `verify.py` and an independent checker script under `notes/check-check-*.py` (407 of 2037 independent checkers require Python 3.10+ standard library only; the remaining 118 use `sympy` and/or `mpmath`).
 
 To run any single independent verifier:
 
@@ -2047,7 +2053,7 @@ To run any single independent verifier:
 python3 targets/<target-id>/notes/check-check-*.py
 ```
 
-To run all 2031 independent verifiers:
+To run all 2037 independent verifiers:
 
 ```bash
 for s in targets/*/notes/check-check-*.py; do
@@ -2180,7 +2186,7 @@ All 100 formalizations imported in [`lean/OpenMath.lean`](lean/OpenMath.lean) co
 │   ├── lean-toolchain
 │   ├── OpenMath.lean
 │   └── OpenMath/        # 100 verified Lean 4 modules
-└── targets/             # 2031 verified target directories
+└── targets/             # 2037 verified target directories
 ```
 
 Each target directory contains `TARGET.md`, `COUNTEREXAMPLE.md` or `PROOF.md`, `AUDIT.md`, `verify.py`, and `notes/` (independent checker script and report, audit helper/ruling notes where applicable, and Gate 2/3 novelty receipts).
