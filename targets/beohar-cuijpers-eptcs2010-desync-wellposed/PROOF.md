@@ -1,0 +1,97 @@
+# Proof: Desynchronisability Under Weaker Equivalences (Conjecture 2 Only)
+
+- **Target:** [TARGET.md](TARGET.md) — Harsh Beohar and Pieter Cuijpers, *A theory of desynchronisable closed loop systems*, Third Interaction and Concurrency Experience (ICE 2010), *EPTCS* **38**, pp. 99–114, 2010 (`doi:10.4204/EPTCS.38.10`, `arXiv:1010.5572`, Section 6, second conjecture).
+- **Scope:** This document settles **Conjecture 2 only** (*"achieving desynchronisability for weaker equivalences will not lead to weaker sufficient conditions"*, repeated as open in Beohar and Cuijpers, *SACS* **21**:5–38, 2011, p. 35) for abstraction scheme M1 (interleaving bags $B^{m,n}$ between plant $P$ and supervisor $S$, hiding plant–bag communications). **Conjecture 1** (whether supervisory control always yields well-posed closed-loop systems) is **excluded**: Beohar and Cuijpers already refuted and repaired Conjecture 1 in *Avoiding diamonds in desynchronisation*, *Science of Computer Programming* **91**(A):45–69, 2014 (`doi:10.1016/j.scico.2013.12.002`, Section 4 and Section 4.1, Lemma 7, citing Forschelen 2010).
+- **Result:** For abstraction scheme M1:
+  1. **True for failure equivalence (and every equivalence between failure equivalence and branching bisimulation in the van Glabbeek spectrum)** whenever the plant-output bag size $n$ is finite ($n \in \mathbb{N}^+$) and the plant-input bag size $m \in \mathbb{N}^+ \cup \{\infty\}$ (even for infinite-state deterministic input-output processes $P$ and $S$): the asynchronous closed-loop system is failure equivalent to the synchronous closed-loop system **if and only if** it is branching bisimilar to it. Consequently, no strictly weaker sufficient condition exists for failure equivalence (or any intermediate equivalence such as readiness, failure-trace, ready-trace, or weak bisimulation equivalence).
+  2. **False for trace equivalence** for every pair of buffer sizes $m, n \in \mathbb{N}^+ \cup \{\infty\}$: whenever $\rho_f(S) \cong \partial_H(P \parallel_\gamma S)$, trace equivalence holds **unconditionally** under M1, even when asynchronous deadlocks violate both failure equivalence and branching bisimilarity. We exhibit a $5$-state well-posed deterministic system satisfying both well-posedness and reordering (failing only the diamond property) that is trace equivalent to its asynchronous counterpart yet deadlocks and fails both failure equivalence and branching bisimilarity for all $m, n \in \mathbb{N}^+ \cup \{\infty\}$.
+
+## 1. Setup and Definitions
+
+Following Sections 2–5 of *ICE 2010* (*EPTCS* **38**, pp. 101–107):
+
+- Actions over $\mathit{Act}$ are partitioned into inputs $?a$, outputs $!a$, and communicated actions $\mathord{?!}a$, with $\gamma(?a, !a) = \gamma(!a, ?a) = \mathord{?!}a$, $H = \{!a, ?a \mid a \in \mathit{Act}\}$, and $I = \{\mathord{?!}a \mid a \in \mathit{Act}\}$.
+- A *plant* $P$ and *supervisor* $S$ are deterministic input-output processes: $\alpha^?(P) \cap \alpha^!(P) = \emptyset$, $\alpha^?(S) \cap \alpha^!(S) = \emptyset$, $\tau \notin \alpha(P) \cup \alpha(S)$, and neither performs communicated actions in $I$. Moreover, the underlying event names of $P$'s inputs and outputs are disjoint, i.e., $I_P^? \cap I_P^! = \emptyset$ (VoR pp. 104, 107–108), where in the closed-loop system $S$'s inputs are $P$'s outputs $I_P^! = \{\mathord{?!}a \mid {!a} \in \alpha^!(P)\}$ and $P$'s inputs are $S$'s outputs $I_P^? = \{\mathord{?!}a \mid {?a} \in \alpha^?(P)\}$.
+- The *synchronous closed-loop system* is $C = \partial_H(P \parallel_\gamma S)$.
+- For buffer sizes $m, n \in \mathbb{N}^+ \cup \{\infty\}$ (input bag of capacity $m$ over $\alpha^?(P)$, output bag of capacity $n$ over $\alpha^!(P)$), the *asynchronous closed-loop system* under method M1 is
+  $$A_{m,n} = \tau_{\hat{I}}\!\bigl(\partial_{H \cup \hat{H}}(P \parallel_{\gamma'} B^{m,n}[\varepsilon, \varepsilon] \parallel_{\gamma'} S)\bigr),$$
+  where $\gamma'$ decorates plant–bag interactions with $\hat{\_}$ (subsequently abstracted to $\tau$) and leaves supervisor–bag interactions visible as $\mathord{?!}a \in I$.
+- We write $x \xrightarrow{a} y$ for single-step transitions, $x \xrightarrow{\tau^*} y$ for zero or more $\tau$-steps, and $x \xRightarrow{w} y$ for weak transitions over $w \in I^*$. A state $x$ is *stable* if it has no outgoing $\tau$-transition; $\mathrm{en}(x) = \{a \in I \mid \exists y.\, x \xrightarrow{a} y\}$.
+- Branching bisimilarity $\approx_b$ is given by Definition 2.2 of the paper (four transfer conditions with stuttering along $\tau^*$). Notice that the paper compares method M1 (bags, branching bisimulation) with Fischer (1996), which used construction method M3 (queues) modulo failure equivalence; the theorem below resolves Conjecture 2 specifically within the paper's M1 setup.
+
+**Lemma 1 (Determinism and $\tau$-freedom of $C$).** *The synchronous closed-loop system $C = \partial_H(P \parallel_\gamma S)$ is deterministic and $\tau$-free. Moreover, the only $\tau$-transitions in $A_{m,n}$ are plant sends into the output bag $\nu$ and plant receives from the input bag $\mu$.*
+
+*Proof.* Neither $P$ nor $S$ contains $\tau$, and $\partial_H$ blocks all uncommunicated actions in $H$, so every transition of $C$ has a label $\mathord{?!}a \in I$. Because $P$ and $S$ are input-output processes with disjoint underlying input and output event names ($I_P^? \cap I_P^! = \emptyset$), each $\mathord{?!}a \in I$ arises uniquely from either $(p \xrightarrow{?a} p',\, s \xrightarrow{!a} s')$ or $(p \xrightarrow{!a} p',\, s \xrightarrow{?a} s')$; by determinism of $P$ and $S$, both $p'$ and $s'$ are unique. Hence $C$ is deterministic and $\tau$-free. In $A_{m,n}$, $\partial_{H \cup \hat{H}}$ blocks all unpaired actions and $\tau_{\hat{I}}$ renames only $\hat{I}$ to $\tau$, which by definition of $\gamma'$ consists precisely of plant sends into $\nu$ and plant receives from $\mu$. $\square$
+
+## 2. Part 1: Equivalence of Failure Equivalence and Branching Bisimilarity (Finite $n$)
+
+**Theorem 1.** *Let $P, S$ be any (possibly infinite-state) deterministic input-output processes, let $n \in \mathbb{N}^+$ be finite, and let $m \in \mathbb{N}^+ \cup \{\infty\}$. Let $C = \partial_H(P \parallel_\gamma S)$ and $A = A_{m,n}$. Then $A$ is divergence-free, and for every equivalence $\equiv$ lying between failure equivalence and branching bisimilarity (including stable failures, weak-refusal failures, CSP failures-divergences, readiness, failure-trace, ready-trace, and weak bisimulation equivalences),*
+$$A \equiv C \iff A \approx_b C.$$
+
+*Proof.* Since $\approx_b$ refines every such equivalence $\equiv$, it suffices to show that failure equivalence implies $A \approx_b C$.
+
+**Step 1 (Well-foundedness and divergence-freedom of $A$).** Every reachable state $a$ of $A$ has the form $\tau_{\hat{I}}(\partial_{H \cup \hat{H}}(p \parallel_{\gamma'} B^{m,n}[\mu, \nu] \parallel_{\gamma'} s))$ with finite bag occupancies $|\mu|, |\nu| \in \mathbb{N}$ satisfying $|\nu| \le n$ (and $|\mu| \le m$ when $m < \infty$). Define the potential
+$$\Phi(a) = (n - |\nu|) + |\mu| \in \mathbb{N}.$$
+Because $n$ is finite and $|\nu| \le n$, we have $n - |\nu| \ge 0$, and because $|\mu| \in \mathbb{N}$ is finite (even when $m = \infty$, as the bag starts empty $\varepsilon$ and grows by at most $1$ per step), $\Phi(a)$ is a well-defined non-negative integer. By Lemma 1, every $\tau$-step $a \xrightarrow{\tau} a'$ either:
+- transfers a plant output into $\nu$ ($|\nu|' = |\nu| + 1$, $|\mu|' = |\mu|$), giving $\Phi(a') = \Phi(a) - 1$, or
+- transfers a message from $\mu$ into $P$ ($|\nu|' = |\nu|$, $|\mu|' = |\mu| - 1$), giving $\Phi(a') = \Phi(a) - 1$.
+
+Therefore every $\tau$-sequence from any state $a$ of $A$ has length at most $\Phi(a) < \infty$. In particular, $A$ is $\tau$-acyclic (divergence-free), and every state $a$ of $A$ reaches at least one stable state via $\tau^*$. (Note that $C$ is $\tau$-free and hence also divergence-free, so CSP failures-divergences coincides with stable failures on $(A, C)$.)
+
+**Step 2 (Trace equality).** Under *stable failures*, $\mathrm{fail}(X) = \{(w, Z) \in I^* \times \mathcal{P}(I) \mid \exists x.\, X \xRightarrow{w} x,\, x \text{ stable},\, Z \subseteq I \setminus \mathrm{en}(x)\}$. If $w \in \mathrm{trace}(A)$, pick $a$ with $A \xRightarrow{w} a$; by Step 1, $a \xrightarrow{\tau^*} a_1$ for some stable $a_1$, so $(w, \emptyset) \in \mathrm{fail}(A) = \mathrm{fail}(C)$, whence $w \in \mathrm{trace}(C)$. Symmetrically, if $w \in \mathrm{trace}(C)$, then the unique state $c$ reached by $w$ is stable (Lemma 1), so $(w, \emptyset) \in \mathrm{fail}(C) = \mathrm{fail}(A)$, whence $w \in \mathrm{trace}(A)$. (Under *weak-refusal failures*, $\mathrm{fail}_w(X) = \{(w, Z) \mid \exists x.\, X \xRightarrow{w} x,\, \forall y \in Z.\, \neg(x \xRightarrow{y})\}$, taking $Z = \emptyset$ directly yields $\mathrm{trace}(A) = \mathrm{trace}(C)$.)
+
+**Step 3 (Branching bisimulation).** Define the binary relation
+$$\mathcal{R} = \bigl\{(c, a) \mid \exists w \in I^*.\, C \xrightarrow{w} c \text{ and } A \xRightarrow{w} a\bigr\}.$$
+The initial pair $(C_0, A_0)$ lies in $\mathcal{R}$ (witnessed by $w = \varepsilon$). Fix any $(c, a) \in \mathcal{R}$ with witness $w \in I^*$. By Lemma 1, $c$ is the *unique* state of $C$ reachable from $C_0$ via $w$. We verify all four transfer conditions of Definition 2.2:
+
+1. *Visible step from $a$:* Suppose $a \xrightarrow{x} a'$ with $x \in I$. Then $A \xRightarrow{wx} a'$, so $wx \in \mathrm{trace}(A) = \mathrm{trace}(C)$ (Step 2). By uniqueness of $c$ and determinism of $C$, there exists $c'$ with $c \xrightarrow{x} c'$ (and $C \xrightarrow{wx} c'$). Taking $c_1 = c$ (zero $\tau$-steps) and $c_2 = c'$ gives $(c, a) \in \mathcal{R}$ and $(c', a') \in \mathcal{R}$.
+2. *Silent step from $a$:* Suppose $a \xrightarrow{\tau} a'$. Then $A \xRightarrow{w} a'$ directly, so $(c, a') \in \mathcal{R}$ (stuttering clause satisfied).
+3. *Visible step from $c$:* Suppose $c \xrightarrow{x} c'$ with $x \in I$.
+   - *Under stable failures (and CSP failures-divergences):* By Step 1, choose a finite $\tau$-sequence $a = a_0 \xrightarrow{\tau} a_1 \xrightarrow{\tau} \dots \xrightarrow{\tau} a_r$ such that $a_r$ is stable. For every intermediate state $a_j$ ($0 \le j \le r$), $A \xRightarrow{w} a_j$, so $(c, a_j) \in \mathcal{R}$ (in particular $(c, a_r) \in \mathcal{R}$, establishing the stuttering requirement of Definition 2.2). Since $a_r$ is stable, $(w, I \setminus \mathrm{en}(a_r)) \in \mathrm{fail}(A) = \mathrm{fail}(C)$. Because $c$ is the unique state of $C$ reachable via $w$, $I \setminus \mathrm{en}(a_r) \subseteq I \setminus \mathrm{en}(c)$, i.e., $\mathrm{en}(c) \subseteq \mathrm{en}(a_r)$. Since $x \in \mathrm{en}(c)$, there exists $a''$ with $a_r \xrightarrow{x} a''$. Then $A \xRightarrow{wx} a''$ and $C \xrightarrow{wx} c'$, so $(c', a'') \in \mathcal{R}$.
+   - *Under weak-refusal failures:* If there were no $a_1, a''$ with $a \xrightarrow{\tau^*} a_1 \xrightarrow{x} a''$, then $(w, \{x\}) \in \mathrm{fail}_w(A) = \mathrm{fail}_w(C)$, contradicting $c \xrightarrow{x} c'$ (as $c$ is unique for $w$). Pick such $a \xrightarrow{\tau^*} a_1 \xrightarrow{x} a''$; every intermediate state $a_{\mathrm{mid}}$ along $a \xrightarrow{\tau^*} a_1$ satisfies $A \xRightarrow{w} a_{\mathrm{mid}}$, hence $(c, a_{\mathrm{mid}}) \in \mathcal{R}$, and $(c', a'') \in \mathcal{R}$.
+4. *Silent step from $c$:* Vacuous because $C$ is $\tau$-free (Lemma 1).
+
+Hence $\mathcal{R}$ is a branching bisimulation relating $C_0$ and $A_0$, so $A \approx_b C$. $\square$
+
+*(Remark: Theorem 1 leaves only the case $n = \infty$ — unbounded plant-output bag — where $P$ can perform infinite silent $\tau$-sequences into $\nu$.)*
+
+## 3. Part 2: Refutation for Trace Equivalence (All $m, n \in \mathbb{N}^+ \cup \{\infty\}$)
+
+**Proposition 1 (Unconditional trace equivalence under M1).** *Whenever $\rho_f(S) \leftrightarroweq C$ (the unnumbered displayed equation $\rho_f(S) \leftrightarroweq \partial_H(P \parallel_\gamma S)$ at the bottom of Section 4, p. 106, with $f(!a) = f(?a) = \mathord{?!}a$ on p. 107), we have $\mathrm{trace}(A_{m,n}) = \mathrm{trace}(C)$ for all $m, n \in \mathbb{N}^+ \cup \{\infty\}$.*
+
+*Proof.*
+- $\mathrm{trace}(A_{m,n}) \subseteq \mathrm{trace}(C)$: Every visible step of $A_{m,n}$ is a synchronization between $S$ and one of the two bags on an action $y \in \alpha(S)$, producing label $f(y) \in I$ while advancing $S$ along its own transition. Plant–bag steps are hidden as $\tau$ and leave $S$'s state unchanged. Projecting any execution of $A_{m,n}$ onto $S$ yields an execution of $\rho_f(S)$ with the exact same visible trace, so $\mathrm{trace}(A_{m,n}) \subseteq \mathrm{trace}(\rho_f(S)) = \mathrm{trace}(C)$.
+- $\mathrm{trace}(C) \subseteq \mathrm{trace}(A_{m,n})$: Any finite trace $x_1 \dots x_r$ of $C$ can be simulated step by step in $A_{m,n}$ while keeping both bags empty between simulated steps: for $x_k = \mathord{?!}a \in I_P^?$, $S$ executes $!a$ into $\mu$ (enabled since $m \ge 1$) and $P$ immediately consumes $?a$ via $\tau$; for $x_k = \mathord{?!}u \in I_P^!$, $P$ executes $!u$ into $\nu$ via $\tau$ (enabled since $n \ge 1$) and $S$ immediately consumes $?u$. $\square$
+
+**Theorem 2 (Separation of trace equivalence from failure equivalence and $\approx_b$).** *There exists a $5$-state deterministic input-output pair $(P, S)$ with $\rho_f(S) \cong C$ satisfying both well-posedness and reordering (failing only the diamond property) such that for **every** $m, n \in \mathbb{N}^+ \cup \{\infty\}$,*
+$$\mathrm{trace}(A_{m,n}) = \mathrm{trace}(C), \qquad \text{yet} \qquad A_{m,n} \not\equiv_{\mathrm{fail}} C \quad \text{and} \quad A_{m,n} \not\approx_b C.$$
+
+*Proof.* Set $\alpha^?(P) = \{?a\}$, $\alpha^!(P) = \{!u, !v, !w\}$, $\alpha^!(S) = \{!a\}$, $\alpha^?(S) = \{?u, ?v, ?w\}$, and define $P$ and $S$ on state set $\{0, 1, 2, 3, 4\}$ (initial state $0$):
+
+- **Plant $P$:** $0 \xrightarrow{!u} 1 \xrightarrow{?a} 2 \xrightarrow{!v} 0$, and $0 \xrightarrow{?a} 3 \xrightarrow{!u} 4 \xrightarrow{!w} 0$.
+- **Supervisor $S$:** $0 \xrightarrow{?u} 1 \xrightarrow{!a} 2 \xrightarrow{?v} 0$, and $0 \xrightarrow{!a} 3 \xrightarrow{?u} 4 \xrightarrow{?w} 0$.
+
+1. *Basic properties:* Both $P$ and $S$ are deterministic input-output processes with no $\tau$ and no actions in $I$. The synchronous closed-loop system $C = \partial_H(P \parallel_\gamma S)$ has reachable states $\{(k, k) \mid k \in \{0, 1, 2, 3, 4\}\}$ with transitions
+   $$(0,0) \xrightarrow{\mathord{?!}u} (1,1) \xrightarrow{\mathord{?!}a} (2,2) \xrightarrow{\mathord{?!}v} (0,0), \qquad (0,0) \xrightarrow{\mathord{?!}a} (3,3) \xrightarrow{\mathord{?!}u} (4,4) \xrightarrow{\mathord{?!}w} (0,0),$$
+   so $\rho_f(S) \cong C$ via $k \mapsto (k, k)$ and $\mathrm{trace}(C)$ is the set of all prefixes of $(uav + auw)^*$.
+2. *Well-posedness:* $W = \{(k, k) \mid k \in \{0, 1, 2, 3, 4\}\}$ witnesses well-posedness: every output transition of $P$ (at $0, 2, 3, 4$) is matched by the corresponding input of $S$, and every output transition of $S$ (at $0, 1$) is matched by the corresponding input of $P$.
+3. *Reordering holds (only diamond fails):* At $(0, 0)$, both $?a \in \alpha^?(P)$ and $?u \in \alpha^?(S)$ are already synchronously enabled as $\mathord{?!}a$ and $\mathord{?!}u$. Every other reachable state $(k, k)$ ($k \in \{1, 2, 3, 4\}$) has out-degree $1$ in $C$, and the unique input enabled in $P$ or $S$ at $(k, k)$ is precisely that unique synchronous transition. Hence both clauses of the reordering definition hold at every reachable state. Only the diamond property fails, at $(0, 0)$ (since $\mathord{?!}u$ leads to $(1, 1)$ enabling only $\mathord{?!}a \to (2, 2)$, whereas $\mathord{?!}a$ leads to $(3, 3)$ enabling only $\mathord{?!}u \to (4, 4)$, and $(2, 2) \ne (4, 4)$).
+4. *Trace equality:* By Proposition 1, $\mathrm{trace}(A_{m,n}) = \mathrm{trace}(C)$ for all $m, n \in \mathbb{N}^+ \cup \{\infty\}$.
+5. *Failure of failure equivalence and branching bisimilarity:* For every $m, n \in \mathbb{N}^+ \cup \{\infty\}$, execute the following sequence in $A_{m,n}$ (writing states as $(p, \mu, \nu, s)$) exhibiting visible trace $au$:
+   $$(0, \emptyset, \emptyset, 0) \xrightarrow{\mathord{?!}a} (0, \{a\}, \emptyset, 3) \xrightarrow{\tau} (1, \{a\}, \{u\}, 3) \xrightarrow{\mathord{?!}u} (1, \{a\}, \emptyset, 4) \xrightarrow{\tau} (2, \emptyset, \emptyset, 4) \xrightarrow{\tau} (0, \emptyset, \{v\}, 4).$$
+   - If $n = 1$: the bag $\nu = \{v\}$ is full, so $P$ cannot send $!u$; $\mu = \emptyset$, so $P$ cannot receive $?a$; and $S$ at state $4$ accepts only $?w \ne v$. Thus $(0, \emptyset, \{v\}, 4)$ is a **deadlock** (stable, refusing all of $I$).
+   - If $n \ge 2$ (including $n = \infty$): $P$ takes one further $\tau$-step sending $!u$ into $\nu$, reaching $(1, \emptyset, \{u, v\}, 4)$. Now $P$ at state $1$ accepts only $?a$ ($\mu = \emptyset$) and $S$ at state $4$ accepts only $?w$ ($w \notin \{u, v\}$), so $(1, \emptyset, \{u, v\}, 4)$ is a **deadlock** (stable, refusing all of $I$).
+
+   (Note that trace $ua$ never deadlocks: executing $S$'s $?u$ first requires $P$ to have already moved to state $1$, forcing completion of $uav$.)
+
+   In $C$, the unique state after trace $au$ is $(4, 4)$, which enables $\mathord{?!}w$ and hence cannot refuse $\{\mathord{?!}w\}$. Therefore $(au, \{\mathord{?!}w\}) \in \mathrm{fail}(A_{m,n}) \setminus \mathrm{fail}(C)$ (both for stable failures and for weak-refusal failures, as a deadlocked state cannot perform $\mathord{?!}w$ even weakly). Thus $A_{m,n} \not\equiv_{\mathrm{fail}} C$, and since $\approx_b$ refines $\equiv_{\mathrm{fail}}$, also $A_{m,n} \not\approx_b C$. $\square$
+
+*(Remark: Even the trivial condition "always true" suffices for trace equivalence under $\rho_f(S) \sim C$, strictly weakening the conditions needed for branching bisimilarity or failure equivalence.)*
+
+## 4. What Is Not Established
+
+- **Unbounded plant-output buffer ($n = \infty$):** Theorem 1 establishes $A \equiv_{\mathrm{fail}} C \iff A \approx_b C$ for all finite $n \in \mathbb{N}^+$ and all $m \in \mathbb{N}^+ \cup \{\infty\}$; the case $n = \infty$ (where $P$ can diverge silently by filling an unbounded output bag $\nu$) is not settled here for stable failures without divergence tracking.
+- **Alternative abstraction schemes (M2–M4) and queues (M3 in Fischer 1996):** The proof applies to abstraction scheme M1 with interleaving bags; analogous questions for M2, M3, M4 or FIFO queues are outside scope.
+- **Conjecture 1:** Excluded from this proof because Beohar and Cuijpers already refuted and repaired Conjecture 1 in *Science of Computer Programming* **91**(A):45–69, 2014 (`doi:10.1016/j.scico.2013.12.002`, Section 4 and Lemma 7).
+- **Literature check:** Harsh Beohar's 2013 TU Eindhoven PhD thesis (*Refinement of communication and states in models of embedded systems*, `doi:10.6100/IR748546`, Chapters 3–4) was inspected and does not settle Conjecture 2 (Chapter 3 treats branching bisimulation for queues/bags; Chapter 4 replaces bags by half-duplex queues under abstraction scheme A3 and contra-simulation). Beohar and Cuijpers (*Science of Computer Programming* **91**(A):45–69, 2014, p. 29) leave Conjecture 2 open.
+- **Verification script:** A companion pure-integer script [verify.py](verify.py) (SHA-256 prefix `92b4746e`, `599` lines, `22182` B, `4600` AST nodes, `0` `//` ops, `RC=0`) independently checks finite transition-system and equivalence-separation assertions.

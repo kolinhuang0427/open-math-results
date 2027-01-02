@@ -1,10 +1,10 @@
 # Open Math — Verified Results
 
-This repository contains **2068 verified mathematical results** and their verification artifacts (exact-arithmetic Python verifiers, independent adversarial audit and novelty reports, and **100 Lean 4 formalizations**).
+This repository contains **2077 verified mathematical results** and their verification artifacts (exact-arithmetic Python verifiers, independent adversarial audit and novelty reports, and **100 Lean 4 formalizations**).
 
 > **Note:** Internal auditing, exact computation, and formalization of primary-source definitions do not constitute external peer review. See [`RESULTS.md`](RESULTS.md) and each target's `AUDIT.md` for full statements, scope, novelty receipts, and caveats.
 
-## Summary of Results (2068 Verified)
+## Summary of Results (2077 Verified)
 
 | # | Target | Conjecture / Problem | Verdict | Independent Python Verifier | Lean 4 Formalization |
 |---|---|---|---|---|---|
@@ -2069,6 +2069,15 @@ This repository contains **2068 verified mathematical results** and their verifi
 | 2059 | [`quaas-eptcs2014-lu-pta-mtl`](targets/quaas-eptcs2014-lu-pta-mtl/PROOF.md) | [targets/quaas-eptcs2014-lu-pta-mtl/](targets/quaas-eptcs2014-lu-pta-mtl/) | **Proved** (`audited`) | — | — |
 | 2060 | [`salo-torma-eptcs2012-ca-topology-problems`](targets/salo-torma-eptcs2012-ca-topology-problems/PROOF.md) | [targets/salo-torma-eptcs2012-ca-topology-problems/](targets/salo-torma-eptcs2012-ca-topology-problems/) | **Proved** (`audited`) | — | — |
 | 2061 | [`herrmann-sokoli-ziegler-eptcs2013-7d-cross`](targets/herrmann-sokoli-ziegler-eptcs2013-7d-cross/PROOF.md) | [targets/herrmann-sokoli-ziegler-eptcs2013-7d-cross/](targets/herrmann-sokoli-ziegler-eptcs2013-7d-cross/) | **Proved** (`audited`) | — | — |
+| 2062 | [`cohensius-larsson-meir-wahlstedt-ejc2019.7904-duality-conj32`](targets/cohensius-larsson-meir-wahlstedt-ejc2019.7904-duality-conj32/PROOF.md) | [targets/cohensius-larsson-meir-wahlstedt-ejc2019.7904-duality-conj32/](targets/cohensius-larsson-meir-wahlstedt-ejc2019.7904-duality-conj32/) | **Proved** (`audited`) | — | — |
+| 2063 | [`bresolin-eptcs2016-subprop-modal-strong-hier`](targets/bresolin-eptcs2016-subprop-modal-strong-hier/PROOF.md) | [targets/bresolin-eptcs2016-subprop-modal-strong-hier/](targets/bresolin-eptcs2016-subprop-modal-strong-hier/) | **Proved** (`audited`) | — | — |
+| 2064 | [`bes-choffrut-lmcs2021-real-add-z-no-order-dec`](targets/bes-choffrut-lmcs2021-real-add-z-no-order-dec/PROOF.md) | [targets/bes-choffrut-lmcs2021-real-add-z-no-order-dec/](targets/bes-choffrut-lmcs2021-real-add-z-no-order-dec/) | **Proved** (`audited`) | — | — |
+| 2065 | [`beohar-cuijpers-eptcs2010-desync-wellposed`](targets/beohar-cuijpers-eptcs2010-desync-wellposed/PROOF.md) | [targets/beohar-cuijpers-eptcs2010-desync-wellposed/](targets/beohar-cuijpers-eptcs2010-desync-wellposed/) | **False** (`audited`) | — | — |
+| 2066 | [`clemente-lasota-piorkowski-concur2020.42-unary-nta-const1`](targets/clemente-lasota-piorkowski-concur2020.42-unary-nta-const1/PROOF.md) | [targets/clemente-lasota-piorkowski-concur2020.42-unary-nta-const1/](targets/clemente-lasota-piorkowski-concur2020.42-unary-nta-const1/) | **Proved** (`audited`) | — | — |
+| 2067 | [`nakazawa-katsumata-eptcs2012-lambda-mu-models`](targets/nakazawa-katsumata-eptcs2012-lambda-mu-models/PROOF.md) | [targets/nakazawa-katsumata-eptcs2012-lambda-mu-models/](targets/nakazawa-katsumata-eptcs2012-lambda-mu-models/) | **Proved** (`audited`) | — | — |
+| 2068 | [`oury-eptcs116.3-site-graph-canon`](targets/oury-eptcs116.3-site-graph-canon/PROOF.md) | [targets/oury-eptcs116.3-site-graph-canon/](targets/oury-eptcs116.3-site-graph-canon/) | **Proved** (`audited`) | — | — |
+| 2069 | [`cuijpers-eptcs2013-prefix-order-tree-limit`](targets/cuijpers-eptcs2013-prefix-order-tree-limit/PROOF.md) | [targets/cuijpers-eptcs2013-prefix-order-tree-limit/](targets/cuijpers-eptcs2013-prefix-order-tree-limit/) | **Proved** (`audited`) | — | — |
+| 2070 | [`trcka-eptcs2009-mrc-branching-bisim`](targets/trcka-eptcs2009-mrc-branching-bisim/COUNTEREXAMPLE.md) | [targets/trcka-eptcs2009-mrc-branching-bisim/](targets/trcka-eptcs2009-mrc-branching-bisim/) | **False** (`audited`) | — | — |
 
 Full statements, proof summaries, novelty receipts, and caveats are recorded in [`RESULTS.md`](RESULTS.md) and each target's `TARGET.md` and `AUDIT.md`.
 
@@ -2076,7 +2085,7 @@ Full statements, proof summaries, novelty receipts, and caveats are recorded in 
 
 ### 1. Exact-Arithmetic Python Verifiers
 
-Every target directory includes both the finder's `verify.py` and an independent checker script under `notes/check-check-*.py` (407 of 2068 independent checkers require Python 3.10+ standard library only; the remaining 118 use `sympy` and/or `mpmath`).
+Every target directory includes both the finder's `verify.py` and an independent checker script under `notes/check-check-*.py` (407 of 2077 independent checkers require Python 3.10+ standard library only; the remaining 118 use `sympy` and/or `mpmath`).
 
 To run any single independent verifier:
 
@@ -2084,7 +2093,7 @@ To run any single independent verifier:
 python3 targets/<target-id>/notes/check-check-*.py
 ```
 
-To run all 2068 independent verifiers:
+To run all 2077 independent verifiers:
 
 ```bash
 for s in targets/*/notes/check-check-*.py; do
@@ -2217,7 +2226,7 @@ All 100 formalizations imported in [`lean/OpenMath.lean`](lean/OpenMath.lean) co
 │   ├── lean-toolchain
 │   ├── OpenMath.lean
 │   └── OpenMath/        # 100 verified Lean 4 modules
-└── targets/             # 2068 verified target directories
+└── targets/             # 2077 verified target directories
 ```
 
 Each target directory contains `TARGET.md`, `COUNTEREXAMPLE.md` or `PROOF.md`, `AUDIT.md`, `verify.py`, and `notes/` (independent checker script and report, audit helper/ruling notes where applicable, and Gate 2/3 novelty receipts).
