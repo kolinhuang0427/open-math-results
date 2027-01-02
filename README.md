@@ -1,10 +1,10 @@
 # Open Math — Verified Results
 
-This repository contains **2059 verified mathematical results** and their verification artifacts (exact-arithmetic Python verifiers, independent adversarial audit and novelty reports, and **100 Lean 4 formalizations**).
+This repository contains **2068 verified mathematical results** and their verification artifacts (exact-arithmetic Python verifiers, independent adversarial audit and novelty reports, and **100 Lean 4 formalizations**).
 
 > **Note:** Internal auditing, exact computation, and formalization of primary-source definitions do not constitute external peer review. See [`RESULTS.md`](RESULTS.md) and each target's `AUDIT.md` for full statements, scope, novelty receipts, and caveats.
 
-## Summary of Results (2059 Verified)
+## Summary of Results (2068 Verified)
 
 | # | Target | Conjecture / Problem | Verdict | Independent Python Verifier | Lean 4 Formalization |
 |---|---|---|---|---|---|
@@ -2060,6 +2060,15 @@ This repository contains **2059 verified mathematical results** and their verifi
 | 2050 | [`bonnet-sikora-ipec2015.319-graph-motif-mis`](targets/bonnet-sikora-ipec2015.319-graph-motif-mis/PROOF.md) | [targets/bonnet-sikora-ipec2015.319-graph-motif-mis/](targets/bonnet-sikora-ipec2015.319-graph-motif-mis/) | **Proved** (`audited`) | — | — |
 | 2051 | [`facchini-lmcs2015-ctp-fo-pos-down`](targets/facchini-lmcs2015-ctp-fo-pos-down/PROOF.md) | [targets/facchini-lmcs2015-ctp-fo-pos-down/](targets/facchini-lmcs2015-ctp-fo-pos-down/) | **Proved** (`audited`) | — | — |
 | 2052 | [`barcelo-libkin-lmcs2016-oi-colored-grids`](targets/barcelo-libkin-lmcs2016-oi-colored-grids/PROOF.md) | [targets/barcelo-libkin-lmcs2016-oi-colored-grids/](targets/barcelo-libkin-lmcs2016-oi-colored-grids/) | **Proved** (`audited`) | — | — |
+| 2053 | [`bonsangue-lmcs2015-tau-dl-converse`](targets/bonsangue-lmcs2015-tau-dl-converse/PROOF.md) | [targets/bonsangue-lmcs2015-tau-dl-converse/](targets/bonsangue-lmcs2015-tau-dl-converse/) | **Proved** (`audited`) | — | — |
+| 2054 | [`murray-chao-khuller-esa2016-single-perm-ratio`](targets/murray-chao-khuller-esa2016-single-perm-ratio/PROOF.md) | [targets/murray-chao-khuller-esa2016-single-perm-ratio/](targets/murray-chao-khuller-esa2016-single-perm-ratio/) | **Proved** (`audited`) | — | — |
+| 2055 | [`barbanera-deliguoro-eptcs2014-skip-subbehav`](targets/barbanera-deliguoro-eptcs2014-skip-subbehav/PROOF.md) | [targets/barbanera-deliguoro-eptcs2014-skip-subbehav/](targets/barbanera-deliguoro-eptcs2014-skip-subbehav/) | **Proved** (`audited`) | — | — |
+| 2056 | [`burger-singleton-dmtcs2013.627-mnt-small-orders`](targets/burger-singleton-dmtcs2013.627-mnt-small-orders/PROOF.md) | [targets/burger-singleton-dmtcs2013.627-mnt-small-orders/](targets/burger-singleton-dmtcs2013.627-mnt-small-orders/) | **Proved** (`audited`) | — | — |
+| 2057 | [`lee-luttik-eptcs2016-pi-upd-strong-full-bisim`](targets/lee-luttik-eptcs2016-pi-upd-strong-full-bisim/PROOF.md) | [targets/lee-luttik-eptcs2016-pi-upd-strong-full-bisim/](targets/lee-luttik-eptcs2016-pi-upd-strong-full-bisim/) | **Proved** (`audited`) | — | — |
+| 2058 | [`miyahara-hashimoto-seki-eptcs2013-copy-query-pres`](targets/miyahara-hashimoto-seki-eptcs2013-copy-query-pres/PROOF.md) | [targets/miyahara-hashimoto-seki-eptcs2013-copy-query-pres/](targets/miyahara-hashimoto-seki-eptcs2013-copy-query-pres/) | **Proved** (`audited`) | — | — |
+| 2059 | [`quaas-eptcs2014-lu-pta-mtl`](targets/quaas-eptcs2014-lu-pta-mtl/PROOF.md) | [targets/quaas-eptcs2014-lu-pta-mtl/](targets/quaas-eptcs2014-lu-pta-mtl/) | **Proved** (`audited`) | — | — |
+| 2060 | [`salo-torma-eptcs2012-ca-topology-problems`](targets/salo-torma-eptcs2012-ca-topology-problems/PROOF.md) | [targets/salo-torma-eptcs2012-ca-topology-problems/](targets/salo-torma-eptcs2012-ca-topology-problems/) | **Proved** (`audited`) | — | — |
+| 2061 | [`herrmann-sokoli-ziegler-eptcs2013-7d-cross`](targets/herrmann-sokoli-ziegler-eptcs2013-7d-cross/PROOF.md) | [targets/herrmann-sokoli-ziegler-eptcs2013-7d-cross/](targets/herrmann-sokoli-ziegler-eptcs2013-7d-cross/) | **Proved** (`audited`) | — | — |
 
 Full statements, proof summaries, novelty receipts, and caveats are recorded in [`RESULTS.md`](RESULTS.md) and each target's `TARGET.md` and `AUDIT.md`.
 
@@ -2067,7 +2076,7 @@ Full statements, proof summaries, novelty receipts, and caveats are recorded in 
 
 ### 1. Exact-Arithmetic Python Verifiers
 
-Every target directory includes both the finder's `verify.py` and an independent checker script under `notes/check-check-*.py` (407 of 2059 independent checkers require Python 3.10+ standard library only; the remaining 118 use `sympy` and/or `mpmath`).
+Every target directory includes both the finder's `verify.py` and an independent checker script under `notes/check-check-*.py` (407 of 2068 independent checkers require Python 3.10+ standard library only; the remaining 118 use `sympy` and/or `mpmath`).
 
 To run any single independent verifier:
 
@@ -2075,7 +2084,7 @@ To run any single independent verifier:
 python3 targets/<target-id>/notes/check-check-*.py
 ```
 
-To run all 2059 independent verifiers:
+To run all 2068 independent verifiers:
 
 ```bash
 for s in targets/*/notes/check-check-*.py; do
@@ -2208,7 +2217,7 @@ All 100 formalizations imported in [`lean/OpenMath.lean`](lean/OpenMath.lean) co
 │   ├── lean-toolchain
 │   ├── OpenMath.lean
 │   └── OpenMath/        # 100 verified Lean 4 modules
-└── targets/             # 2059 verified target directories
+└── targets/             # 2068 verified target directories
 ```
 
 Each target directory contains `TARGET.md`, `COUNTEREXAMPLE.md` or `PROOF.md`, `AUDIT.md`, `verify.py`, and `notes/` (independent checker script and report, audit helper/ruling notes where applicable, and Gate 2/3 novelty receipts).
