@@ -1,10 +1,10 @@
 # Open Math — Verified Results
 
-This repository contains **2044 verified mathematical results** and their verification artifacts (exact-arithmetic Python verifiers, independent adversarial audit and novelty reports, and **100 Lean 4 formalizations**).
+This repository contains **2047 verified mathematical results** and their verification artifacts (exact-arithmetic Python verifiers, independent adversarial audit and novelty reports, and **100 Lean 4 formalizations**).
 
 > **Note:** Internal auditing, exact computation, and formalization of primary-source definitions do not constitute external peer review. See [`RESULTS.md`](RESULTS.md) and each target's `AUDIT.md` for full statements, scope, novelty receipts, and caveats.
 
-## Summary of Results (2044 Verified)
+## Summary of Results (2047 Verified)
 
 | # | Target | Conjecture / Problem | Verdict | Independent Python Verifier | Lean 4 Formalization |
 |---|---|---|---|---|---|
@@ -2045,6 +2045,9 @@ This repository contains **2044 verified mathematical results** and their verifi
 | 2035 | [`eberhart-hirschowitz-seiller-lmcs2017-pi-sheaf-model`](targets/eberhart-hirschowitz-seiller-lmcs2017-pi-sheaf-model/PROOF.md) | [targets/eberhart-hirschowitz-seiller-lmcs2017-pi-sheaf-model/](targets/eberhart-hirschowitz-seiller-lmcs2017-pi-sheaf-model/) | **Proved** (`audited`) | — | — |
 | 2036 | [`berger-icdt2019.19-additive-fo`](targets/berger-icdt2019.19-additive-fo/PROOF.md) | [targets/berger-icdt2019.19-additive-fo/](targets/berger-icdt2019.19-additive-fo/) | **Proved** (`audited`) | — | — |
 | 2037 | [`cabrer-metcalfe-lmcs2015-exact-unif-types`](targets/cabrer-metcalfe-lmcs2015-exact-unif-types/PROOF.md) | [targets/cabrer-metcalfe-lmcs2015-exact-unif-types/](targets/cabrer-metcalfe-lmcs2015-exact-unif-types/) | **Proved** (`audited`) | — | — |
+| 2038 | [`dell-ipec2015.294-thr-csp-tw-fptas`](targets/dell-ipec2015.294-thr-csp-tw-fptas/PROOF.md) | [targets/dell-ipec2015.294-thr-csp-tw-fptas/](targets/dell-ipec2015.294-thr-csp-tw-fptas/) | **Proved** (`audited`) | — | — |
+| 2039 | [`enqvist-venema-calco2017.11-disjunctive-bases`](targets/enqvist-venema-calco2017.11-disjunctive-bases/COUNTEREXAMPLE.md) | [targets/enqvist-venema-calco2017.11-disjunctive-bases/](targets/enqvist-venema-calco2017.11-disjunctive-bases/) | **False** (`audited`) | — | — |
+| 2040 | [`fahrenberg-legay-calco2015-phda-hd-st-bisim`](targets/fahrenberg-legay-calco2015-phda-hd-st-bisim/PROOF.md) | [targets/fahrenberg-legay-calco2015-phda-hd-st-bisim/](targets/fahrenberg-legay-calco2015-phda-hd-st-bisim/) | **Proved** (`audited`) | — | — |
 
 Full statements, proof summaries, novelty receipts, and caveats are recorded in [`RESULTS.md`](RESULTS.md) and each target's `TARGET.md` and `AUDIT.md`.
 
@@ -2052,7 +2055,7 @@ Full statements, proof summaries, novelty receipts, and caveats are recorded in 
 
 ### 1. Exact-Arithmetic Python Verifiers
 
-Every target directory includes both the finder's `verify.py` and an independent checker script under `notes/check-check-*.py` (407 of 2044 independent checkers require Python 3.10+ standard library only; the remaining 118 use `sympy` and/or `mpmath`).
+Every target directory includes both the finder's `verify.py` and an independent checker script under `notes/check-check-*.py` (407 of 2047 independent checkers require Python 3.10+ standard library only; the remaining 118 use `sympy` and/or `mpmath`).
 
 To run any single independent verifier:
 
@@ -2060,7 +2063,7 @@ To run any single independent verifier:
 python3 targets/<target-id>/notes/check-check-*.py
 ```
 
-To run all 2044 independent verifiers:
+To run all 2047 independent verifiers:
 
 ```bash
 for s in targets/*/notes/check-check-*.py; do
@@ -2193,7 +2196,7 @@ All 100 formalizations imported in [`lean/OpenMath.lean`](lean/OpenMath.lean) co
 │   ├── lean-toolchain
 │   ├── OpenMath.lean
 │   └── OpenMath/        # 100 verified Lean 4 modules
-└── targets/             # 2044 verified target directories
+└── targets/             # 2047 verified target directories
 ```
 
 Each target directory contains `TARGET.md`, `COUNTEREXAMPLE.md` or `PROOF.md`, `AUDIT.md`, `verify.py`, and `notes/` (independent checker script and report, audit helper/ruling notes where applicable, and Gate 2/3 novelty receipts).
