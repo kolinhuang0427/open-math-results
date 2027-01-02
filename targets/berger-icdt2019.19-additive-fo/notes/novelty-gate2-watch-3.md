@@ -1,0 +1,31 @@
+# Gate 2 Independent Novelty & Literature Receipt — `berger-icdt2019.19-additive-fo`
+
+- **Checker:** `watch-3` (Flash lane, independent of `scout-1`; **`watch-3` is excluded from Gate 3 on this target**)
+- **Timestamp (UTC):** `2027-01-01T23:41:19Z`
+- **Target:** Gerald Berger, Martin Otto, Andreas Pieris, Dimitri Surinx, and Jan Van den Bussche, *"Additive First-Order Queries"*, *ICDT 2019*, *LIPIcs* Vol. **127**, Article **19**, pp. 19:1–19:14 (`2019-03-19`), `doi:10.4230/LIPIcs.ICDT.2019.19`, Section 7 (*Conclusion*), Item 2 (p. 19:13): conjecture that bounded-arity guarded-fragment (`GF`) additivity is in `ExpTime`. See [TARGET.md](../TARGET.md).
+- **Verdict:** **`G2_PASS`** (`0` duplicates, `0` errata/retractions, `0` journal extensions, and `0` prior proofs or refutations found across local ledgers, `2/2` OpenAlex citers, DataCite, OCv2, Zenodo, HAL, arXiv API, and web search `2019–2026`).
+- **OpenAlex budget:** `1` billed query (`filter=cites:W3124350200&include_xpac=true&per-page=200`), plus free single-DOI lookup (`cu=0`). Live `x-ratelimit-remaining=698` (`limit=1000`).
+
+## 1. Local Deduplication & Primary-Source Verification
+
+- **Local repos/ledgers:** `targets/` (`0` duplicates), `RESULTS.md` (`0` collisions), `CONTESTED.md` (`0` hits; only unrelated `banero-1209.4691`), `../open-conjectures` (`0` hits), `tools/novelty_grep.py` (`0` hits for `ICDT.2019.19`; `additive` hits only unrelated papers), `tools/isitsolved_watch.py` (`Surinx`, `guarded fragment`: empty; `additive`: unrelated spanners/bin packing/primes), `eulersolve.org` (`HTTP 200`, `0` hits).
+- **Primary VoR / mirror & license:** Dagstuhl Drops landing/PDF timed out on SSL handshake (`_ssl.c:1015`), so downloaded the Edinburgh Research Explorer copy (`https://www.pure.ed.ac.uk/ws/files/79569294/Additive_first_order_queries.pdf`, `663,531` B, SHA-256 `1fce8880210031af...`, published version with Edinburgh cover sheet; distinct SHA from bare Dagstuhl VoR `1a6028ec...`). Confirmed printed footer `Creative Commons License CC-BY` and verbatim Section 7 Item 2 conjecture (*"We conjecture that additivity for GF formulas of bounded arity is actually in ExpTime, and plan to investigate this in the near future."*).
+- **DataCite (`10.4230/LIPIcs.ICDT.2019.19`):** `HTTP 200`, `publicationYear=2019`, `Available`/`Created`/`Copyrighted=2019-03-19`, `rightsIdentifier='cc by 3.0'` (`Creative Commons Attribution 3.0 Unported license`), `citationCount=0`.
+- **CrossRef / S2 / OCv2 / Zenodo / HAL:** CrossRef `HTTP 404` (expected for DataCite-registered LIPIcs DOI); Semantic Scholar `HTTP 404` for DOI; OpenCitations v2 `HTTP 200` (`0` citers); Zenodo `HTTP 200` (`total=12`; returned top 5 unrelated biology/law/bag-containment hits); HAL API `HTTP 200` (`0` hits for `"Additive First-Order Queries"` and author+`additive` queries).
+
+## 2. Citation Graph, Theses, and arXiv Checks
+
+- **OpenAlex `W3124350200` (`include_xpac=true`, `2/2` returned, `OA_rem=698`):**
+  - `[1]` Bart Bogaerts, Balder ten Cate, Brett McLean, and Jan Van den Bussche, *"Preservation theorems for Tarski's relation algebra"*, *LMCS* **20**(3:20)2024 (`doi:10.46298/lmcs-20(3:20)2024`, `https://lmcs.episciences.org/14201/pdf`, `2,823,244` B, zlib-scanned): all `4` `additive` hits are bibliography / passing citations to `[BOP+19]` alongside `Makowski2004:algorithmic`; `0` hits for `disjunctiveguard`, `guardedfragment`, `exptime`, `connectedformula`, `conjecture`.
+  - `[2]` **Gerald Berger (May 7, 2019 PhD thesis, TU Wien, `doi:10.34726/hss.2019.67802`):** *"Static Analysis for Ontology-Mediated Querying"*. Downloaded from reposiTUm (`2,164,912` B, `236` PDF pp., SHA-256 `05051d896c9364560c6a4b3c845d7334a16c1c789c60c12a8efa05f33f975bd9`). Because the PDF uses `ObjStm` compression (`260` object streams), literal-string zlib extraction yielded only `238` B; visually read **Abstract (p. ix)** and **Table of Contents (pp. xi–xii)** — Chapters 3–6 cover TGDs/OMQs, containment and equivalence for OMQs, FO-rewritability for guarded-based OMQs, and VADALOG, with zero chapters or sections on additive FO queries or GF additivity. (Full 236-page body not text-grepped — noted as residual below.)
+- **Other authors' theses:** Dimitri Surinx's PhD thesis (UHasselt, 2017, *"A framework for comparing query languages in their ability to express boolean queries"*) predates *ICDT 2019*. Martin Otto, Andreas Pieris, and Jan Van den Bussche are senior faculty; no post-2019 supervised thesis resolving GF additivity surfaced.
+- **arXiv API (`tools/arxiv_fetch.py query`, zero direct `arxiv.org` HTTP):**
+  - `all:"Additive First-Order Queries"`: `0` results.
+  - `all:"additive" AND all:"guarded fragment"`: `4` results (top: `2007.01610v2`, Jung–Lutz–Pulcini–Wolter *KR 2020*, logical separability under ontologies — disjoint).
+- **Web search (`6` queries, `2019–2026`):** Checked journal extensions of *"Additive First-Order Queries"*, Berger's 2019 thesis, Surinx's thesis, `"additive" "guarded fragment" "ExpTime"`, `"disjunctive guards" "additive" "GF"`, `LIPIcs.ICDT.2019.19`, and Otto/Pieris/Van den Bussche `2019–2026` follow-ups. Zero journal version or resolution surfaced.
+
+## 3. Explicit Residuals
+
+1. **Dagstuhl bare VoR PDF SSL timeout:** `drops.dagstuhl.de` timed out during SSL handshake; checked Edinburgh Research Explorer published PDF (`1fce8880210031af...`, with cover sheet) and DataCite metadata instead. Gate 3 should re-verify bare Dagstuhl VoR (`1a6028ec...`) and landing page for `0` errata.
+2. **Gerald Berger 2019 thesis full-body text scan:** Visually verified Abstract (p. ix) and Table of Contents (pp. xi–xii) of `berger_thesis_2019_real.pdf` (`236` pp.); body not text-grepped due to `260` `ObjStm` streams and absence of `pdftotext`.
+3. **API / search gaps:** Semantic Scholar `HTTP 404`, CrossRef `HTTP 404` (expected DataCite DOI), Zenodo returned only top 5 of `12` hits (all unrelated), `dblp.org` skipped (Anubis PoW), no `gh` CLI code search executed, `zlib` literal-string extraction only for `bogaerts_lmcs24.pdf`, `2007.01610v2` checked by abstract only (other 3 results from `all:"additive" AND all:"guarded fragment"` truncated at `head -n 30`), and non-citing database-theory/logic literature outside indexed citations.
