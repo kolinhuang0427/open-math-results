@@ -1,10 +1,10 @@
 # Open Math — Verified Results
 
-This repository contains **2047 verified mathematical results** and their verification artifacts (exact-arithmetic Python verifiers, independent adversarial audit and novelty reports, and **100 Lean 4 formalizations**).
+This repository contains **2056 verified mathematical results** and their verification artifacts (exact-arithmetic Python verifiers, independent adversarial audit and novelty reports, and **100 Lean 4 formalizations**).
 
 > **Note:** Internal auditing, exact computation, and formalization of primary-source definitions do not constitute external peer review. See [`RESULTS.md`](RESULTS.md) and each target's `AUDIT.md` for full statements, scope, novelty receipts, and caveats.
 
-## Summary of Results (2047 Verified)
+## Summary of Results (2056 Verified)
 
 | # | Target | Conjecture / Problem | Verdict | Independent Python Verifier | Lean 4 Formalization |
 |---|---|---|---|---|---|
@@ -2048,6 +2048,15 @@ This repository contains **2047 verified mathematical results** and their verifi
 | 2038 | [`dell-ipec2015.294-thr-csp-tw-fptas`](targets/dell-ipec2015.294-thr-csp-tw-fptas/PROOF.md) | [targets/dell-ipec2015.294-thr-csp-tw-fptas/](targets/dell-ipec2015.294-thr-csp-tw-fptas/) | **Proved** (`audited`) | — | — |
 | 2039 | [`enqvist-venema-calco2017.11-disjunctive-bases`](targets/enqvist-venema-calco2017.11-disjunctive-bases/COUNTEREXAMPLE.md) | [targets/enqvist-venema-calco2017.11-disjunctive-bases/](targets/enqvist-venema-calco2017.11-disjunctive-bases/) | **False** (`audited`) | — | — |
 | 2040 | [`fahrenberg-legay-calco2015-phda-hd-st-bisim`](targets/fahrenberg-legay-calco2015-phda-hd-st-bisim/PROOF.md) | [targets/fahrenberg-legay-calco2015-phda-hd-st-bisim/](targets/fahrenberg-legay-calco2015-phda-hd-st-bisim/) | **Proved** (`audited`) | — | — |
+| 2041 | [`kroll-pichler-skritek-icdt2016-wdpt-enum`](targets/kroll-pichler-skritek-icdt2016-wdpt-enum/PROOF.md) | [targets/kroll-pichler-skritek-icdt2016-wdpt-enum/](targets/kroll-pichler-skritek-icdt2016-wdpt-enum/) | **Proved** (`audited`) | — | — |
+| 2042 | [`bastos-coregliano-dmtcs1313-layered-packing`](targets/bastos-coregliano-dmtcs1313-layered-packing/PROOF.md) | [targets/bastos-coregliano-dmtcs1313-layered-packing/](targets/bastos-coregliano-dmtcs1313-layered-packing/) | **Proved** (`audited`) | — | — |
+| 2043 | [`redmond-tlca2015.288-parametric-lambda`](targets/redmond-tlca2015.288-parametric-lambda/PROOF.md) | [targets/redmond-tlca2015.288-parametric-lambda/](targets/redmond-tlca2015.288-parametric-lambda/) | **Proved** (`audited`) | — | — |
+| 2044 | [`walega-time2017.22-hs-horn-expressiveness`](targets/walega-time2017.22-hs-horn-expressiveness/COUNTEREXAMPLE.md) | [targets/walega-time2017.22-hs-horn-expressiveness/](targets/walega-time2017.22-hs-horn-expressiveness/) | **False** (`audited`) | — | — |
+| 2045 | [`csanyi-hajnal-nagy-ejc5697-gyarfas-staircases`](targets/csanyi-hajnal-nagy-ejc5697-gyarfas-staircases/COUNTEREXAMPLE.md) | [targets/csanyi-hajnal-nagy-ejc5697-gyarfas-staircases/](targets/csanyi-hajnal-nagy-ejc5697-gyarfas-staircases/) | **False** (`audited`) | — | — |
+| 2046 | [`boreale-pampaloni-lmcs2015-qif-guessing-cap`](targets/boreale-pampaloni-lmcs2015-qif-guessing-cap/COUNTEREXAMPLE.md) | [targets/boreale-pampaloni-lmcs2015-qif-guessing-cap/](targets/boreale-pampaloni-lmcs2015-qif-guessing-cap/) | **False** (`audited`) | — | — |
+| 2047 | [`chatterjee-doyen-icalp2016.98-ctl-sync-until-complexity`](targets/chatterjee-doyen-icalp2016.98-ctl-sync-until-complexity/PROOF.md) | [targets/chatterjee-doyen-icalp2016.98-ctl-sync-until-complexity/](targets/chatterjee-doyen-icalp2016.98-ctl-sync-until-complexity/) | **Proved** (`audited`) | — | — |
+| 2048 | [`deshmukh-ramalingam-lmcs2011-wypiwyg-linearizability`](targets/deshmukh-ramalingam-lmcs2011-wypiwyg-linearizability/PROOF.md) | [targets/deshmukh-ramalingam-lmcs2011-wypiwyg-linearizability/](targets/deshmukh-ramalingam-lmcs2011-wypiwyg-linearizability/) | **Proved** (`audited`) | — | — |
+| 2049 | [`li-peng-stacs2015.622-sse-adj-list-quad`](targets/li-peng-stacs2015.622-sse-adj-list-quad/PROOF.md) | [targets/li-peng-stacs2015.622-sse-adj-list-quad/](targets/li-peng-stacs2015.622-sse-adj-list-quad/) | **Proved** (`audited`) | — | — |
 
 Full statements, proof summaries, novelty receipts, and caveats are recorded in [`RESULTS.md`](RESULTS.md) and each target's `TARGET.md` and `AUDIT.md`.
 
@@ -2055,7 +2064,7 @@ Full statements, proof summaries, novelty receipts, and caveats are recorded in 
 
 ### 1. Exact-Arithmetic Python Verifiers
 
-Every target directory includes both the finder's `verify.py` and an independent checker script under `notes/check-check-*.py` (407 of 2047 independent checkers require Python 3.10+ standard library only; the remaining 118 use `sympy` and/or `mpmath`).
+Every target directory includes both the finder's `verify.py` and an independent checker script under `notes/check-check-*.py` (407 of 2056 independent checkers require Python 3.10+ standard library only; the remaining 118 use `sympy` and/or `mpmath`).
 
 To run any single independent verifier:
 
@@ -2063,7 +2072,7 @@ To run any single independent verifier:
 python3 targets/<target-id>/notes/check-check-*.py
 ```
 
-To run all 2047 independent verifiers:
+To run all 2056 independent verifiers:
 
 ```bash
 for s in targets/*/notes/check-check-*.py; do
@@ -2196,7 +2205,7 @@ All 100 formalizations imported in [`lean/OpenMath.lean`](lean/OpenMath.lean) co
 │   ├── lean-toolchain
 │   ├── OpenMath.lean
 │   └── OpenMath/        # 100 verified Lean 4 modules
-└── targets/             # 2047 verified target directories
+└── targets/             # 2056 verified target directories
 ```
 
 Each target directory contains `TARGET.md`, `COUNTEREXAMPLE.md` or `PROOF.md`, `AUDIT.md`, `verify.py`, and `notes/` (independent checker script and report, audit helper/ruling notes where applicable, and Gate 2/3 novelty receipts).
