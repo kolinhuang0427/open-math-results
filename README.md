@@ -1,10 +1,10 @@
 # Open Math — Verified Results
 
-This repository contains **2077 verified mathematical results** and their verification artifacts (exact-arithmetic Python verifiers, independent adversarial audit and novelty reports, and **100 Lean 4 formalizations**).
+This repository contains **2083 verified mathematical results** and their verification artifacts (exact-arithmetic Python verifiers, independent adversarial audit and novelty reports, and **100 Lean 4 formalizations**).
 
 > **Note:** Internal auditing, exact computation, and formalization of primary-source definitions do not constitute external peer review. See [`RESULTS.md`](RESULTS.md) and each target's `AUDIT.md` for full statements, scope, novelty receipts, and caveats.
 
-## Summary of Results (2077 Verified)
+## Summary of Results (2083 Verified)
 
 | # | Target | Conjecture / Problem | Verdict | Independent Python Verifier | Lean 4 Formalization |
 |---|---|---|---|---|---|
@@ -2078,6 +2078,12 @@ This repository contains **2077 verified mathematical results** and their verifi
 | 2068 | [`oury-eptcs116.3-site-graph-canon`](targets/oury-eptcs116.3-site-graph-canon/PROOF.md) | [targets/oury-eptcs116.3-site-graph-canon/](targets/oury-eptcs116.3-site-graph-canon/) | **Proved** (`audited`) | — | — |
 | 2069 | [`cuijpers-eptcs2013-prefix-order-tree-limit`](targets/cuijpers-eptcs2013-prefix-order-tree-limit/PROOF.md) | [targets/cuijpers-eptcs2013-prefix-order-tree-limit/](targets/cuijpers-eptcs2013-prefix-order-tree-limit/) | **Proved** (`audited`) | — | — |
 | 2070 | [`trcka-eptcs2009-mrc-branching-bisim`](targets/trcka-eptcs2009-mrc-branching-bisim/COUNTEREXAMPLE.md) | [targets/trcka-eptcs2009-mrc-branching-bisim/](targets/trcka-eptcs2009-mrc-branching-bisim/) | **False** (`audited`) | — | — |
+| 2071 | [`cilleruelo-luca-ejc2010.457-mult-magic-r3`](targets/cilleruelo-luca-ejc2010.457-mult-magic-r3/PROOF.md) | [targets/cilleruelo-luca-ejc2010.457-mult-magic-r3/](targets/cilleruelo-luca-ejc2010.457-mult-magic-r3/) | **Proved** (`audited`) | — | — |
+| 2072 | [`brutsch-thomas-eptcs2016-baire-games`](targets/brutsch-thomas-eptcs2016-baire-games/PROOF.md) | [targets/brutsch-thomas-eptcs2016-baire-games/](targets/brutsch-thomas-eptcs2016-baire-games/) | **Proved** (`audited`) | — | — |
+| 2073 | [`bendkowski-fscd2019.7-subst-resolution-density`](targets/bendkowski-fscd2019.7-subst-resolution-density/PROOF.md) | [targets/bendkowski-fscd2019.7-subst-resolution-density/](targets/bendkowski-fscd2019.7-subst-resolution-density/) | **Proved** (`audited`) | — | — |
+| 2074 | [`dehkordi-farr-ejc2021.8903-lemma15-class`](targets/dehkordi-farr-ejc2021.8903-lemma15-class/PROOF.md) | [targets/dehkordi-farr-ejc2021.8903-lemma15-class/](targets/dehkordi-farr-ejc2021.8903-lemma15-class/) | **Proved** (`audited`) | — | — |
+| 2075 | [`bojanczyk-daviaud-guillon-penelle-sreejith-lmcs2020-msop-vs-msou1`](targets/bojanczyk-daviaud-guillon-penelle-sreejith-lmcs2020-msop-vs-msou1/PROOF.md) | [targets/bojanczyk-daviaud-guillon-penelle-sreejith-lmcs2020-msop-vs-msou1/](targets/bojanczyk-daviaud-guillon-penelle-sreejith-lmcs2020-msop-vs-msou1/) | **Proved** (`audited`) | — | — |
+| 2076 | [`burger-devilliers-vanvuuren-dmtcs2120-secure-stab-conj2`](targets/burger-devilliers-vanvuuren-dmtcs2120-secure-stab-conj2/PROOF.md) | [targets/burger-devilliers-vanvuuren-dmtcs2120-secure-stab-conj2/](targets/burger-devilliers-vanvuuren-dmtcs2120-secure-stab-conj2/) | **Proved** (`audited`) | — | — |
 
 Full statements, proof summaries, novelty receipts, and caveats are recorded in [`RESULTS.md`](RESULTS.md) and each target's `TARGET.md` and `AUDIT.md`.
 
@@ -2085,7 +2091,7 @@ Full statements, proof summaries, novelty receipts, and caveats are recorded in 
 
 ### 1. Exact-Arithmetic Python Verifiers
 
-Every target directory includes both the finder's `verify.py` and an independent checker script under `notes/check-check-*.py` (407 of 2077 independent checkers require Python 3.10+ standard library only; the remaining 118 use `sympy` and/or `mpmath`).
+Every target directory includes both the finder's `verify.py` and an independent checker script under `notes/check-check-*.py` (407 of 2083 independent checkers require Python 3.10+ standard library only; the remaining 118 use `sympy` and/or `mpmath`).
 
 To run any single independent verifier:
 
@@ -2093,7 +2099,7 @@ To run any single independent verifier:
 python3 targets/<target-id>/notes/check-check-*.py
 ```
 
-To run all 2077 independent verifiers:
+To run all 2083 independent verifiers:
 
 ```bash
 for s in targets/*/notes/check-check-*.py; do
@@ -2226,7 +2232,7 @@ All 100 formalizations imported in [`lean/OpenMath.lean`](lean/OpenMath.lean) co
 │   ├── lean-toolchain
 │   ├── OpenMath.lean
 │   └── OpenMath/        # 100 verified Lean 4 modules
-└── targets/             # 2077 verified target directories
+└── targets/             # 2083 verified target directories
 ```
 
 Each target directory contains `TARGET.md`, `COUNTEREXAMPLE.md` or `PROOF.md`, `AUDIT.md`, `verify.py`, and `notes/` (independent checker script and report, audit helper/ruling notes where applicable, and Gate 2/3 novelty receipts).
